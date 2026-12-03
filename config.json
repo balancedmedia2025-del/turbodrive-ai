@@ -1,0 +1,56 @@
+{
+  "model": "gemini-flash-latest",
+  "max_drafts_per_run": 2,
+  "auto_publish": false,
+  "auto_publish_max_per_day": 8,
+  "make_english": false,
+  "labels_ml": [
+    "വാർത്ത",
+    "ലോഞ്ച്",
+    "വരാനിരിക്കുന്നവ",
+    "ഇലക്ട്രിക്",
+    "ബൈക്ക്",
+    "സ്കൂട്ടർ",
+    "വില",
+    "നിയമം",
+    "ഗൈഡ്",
+    "മോട്ടോർസ്പോർട്സ്",
+    "ഇവന്റ്സ്"
+  ],
+  "labels_en": [
+    "News",
+    "Launch",
+    "Upcoming",
+    "Electric",
+    "Bikes",
+    "Scooters",
+    "Prices",
+    "Road rules",
+    "Guides",
+    "Motorsports",
+    "Events"
+  ],
+  "feeds": [
+    {
+      "name": "Google News – car launches India",
+      "url": "https://news.google.com/rss/search?q=car+launch+India+price&hl=en-IN&gl=IN&ceid=IN:en",
+      "max_items": 5
+    },
+    {
+      "name": "Google News – electric vehicles India",
+      "url": "https://news.google.com/rss/search?q=electric+car+India+launch&hl=en-IN&gl=IN&ceid=IN:en",
+      "max_items": 3
+    },
+    {
+      "name": "Google News – motorcycle launches India",
+      "url": "https://news.google.com/rss/search?q=bike+launch+India+price&hl=en-IN&gl=IN&ceid=IN:en",
+      "max_items": 3
+    },
+    {
+      "name": "Google News – Kerala MVD / road rules",
+      "url": "https://news.google.com/rss/search?q=Kerala+MVD+OR+%22motor+vehicles+department%22+Kerala&hl=en-IN&gl=IN&ceid=IN:en",
+      "max_items": 3
+    }
+  ],
+  "pause_seconds": 15
+}
