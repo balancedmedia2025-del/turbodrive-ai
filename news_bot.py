@@ -150,8 +150,12 @@ def gemini(system, user):
                 raise QuotaReached("Gemini free limit reached; remaining items wait for the next run")
             time.sleep(40)
             continue
-        r.raise_for_status()
-        parts = r.json()["candidates"][0]["content"]["parts"]
+        if r.status_code >= 400:
+            raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
+        data = r.json()
+        if not data.get("candidates"):
+            raise RuntimeError("Gemini returned no text: " + json.dumps(data)[:300])
+        parts = data["candidates"][0].get("content", {}).get("parts", [])
         return "".join(p.get("text", "") for p in parts)
     return ""
 
@@ -278,7 +282,8 @@ def main():
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
     items = blogger_notes() + fetch_feed_items()
-    made = 0
+    made = errors = skipped = 0
+    log(f"Found {len(items)} news item(s) to look at.")
     for item in items:
         if made >= CONFIG["max_drafts_per_run"]:
             break
@@ -296,9 +301,16 @@ def main():
             log("⏸ " + str(e))
             break
         except Exception as e:
-            print("AI error:", e)
+            if not item["is_note"]:  # don't lose the story: retry it next run
+                st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]
+            errors += 1
+            log(f"❌ AI error ({item['title'][:60]}): {str(e)[:400]}")
+            if errors >= 3:
+                log("Stopping this run after 3 AI errors. Fix the error above, then run again.")
+                break
             continue
         if not a:
+            skipped += 1
             print("skipped (not relevant):", item["title"])
             continue
 
@@ -336,6 +348,7 @@ def main():
 
     link_published_pairs(st)
     save_state(st)
+    log(f"Skipped as not relevant: {skipped}. AI errors: {errors}.")
     log(f"Done: {made} article(s) this run. Drafts are waiting in Blogger → Posts → Drafts.")
 
 
