@@ -53,7 +53,13 @@
   "967a3b75c1c6a997",
   "4f192955e05eb6b3",
   "1159c8f4194bc584",
-  "081dba71a4b8fb74",
+  "f4a9a21365ed52d3",
+  "7572dafaf5e61f81",
+  "cb7b7b8226dd65fe",
+  "8c6ecceea895aa7a",
+  "82abd814430e48cb",
+  "fa4cf332c261433f",
+  "50e29128c987638a",
   "d340fc3f34c2b5da"
  ],
  "pairs": [],
@@ -99,6 +105,8 @@
   "Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",
   "Himalayan 750 vs Honda XL750 Transalp: Which Bike Is Better for Touring and Off-Road Riding?",
   "Honda unveils redesigned H logo in India, plans new SUVs for future growth",
+  "Honda turns to India for EV growth after scrapping US plans",
+  "Pune men place bench sideways on moving scooter, sit on it for bizarre road stunt",
   "Booked Himalayan 750 after taking back-to-back test rides with the 450"
  ],
  "sources_removed": true,
@@ -106,9 +114,9 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 1,
+ "feed_turn": 2,
  "models": {
-  "indianracingfestivalstreetrace": 1796432235.0,
+  "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
   "royalenfieldhimalayan750": 1796424511.0,
   "italjetdragster": 1796424478.0,
