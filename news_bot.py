@@ -92,6 +92,9 @@ def fetch_feed_items():
             continue
         for e in d.entries[: f.get("max_items", 5)]:
             title = html.unescape(e.get("title", "")).strip()
+            publisher = (e.get("source") or {}).get("title", "") if isinstance(e.get("source"), dict) else ""
+            if publisher and title.endswith(" - " + publisher):
+                title = title[: -len(" - " + publisher)].strip()
             if not title:
                 continue
             if f.get("must_include") and not any(w.lower() in title.lower() for w in f["must_include"]):
@@ -100,11 +103,59 @@ def fetch_feed_items():
                 "title": title,
                 "link": e.get("link", ""),
                 "summary": BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True),
-                "source": f.get("name", ""),
+                "source": publisher or f.get("name", ""),
                 "label_hint": f.get("label", ""),
                 "is_note": False,
             })
     return items
+
+
+STOP = {"the", "a", "an", "in", "at", "of", "for", "to", "and", "with", "on", "is", "india", "launched",
+        "launch", "price", "rs", "lakh", "new", "its", "from", "by", "as", "will", "be", "how", "what"}
+
+
+def words_of(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in STOP and len(w) > 1}
+
+
+def similar(a, b):
+    """True if two headlines are about the same story (shared key words)."""
+    wa, wb = words_of(a), words_of(b)
+    if not wa or not wb:
+        return False
+    return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+
+
+def find_image(query):
+    """Free-licence photo from Wikimedia Commons (safe to use with credit).
+    Returns None if nothing clearly matching the model is found."""
+    query = (query or "").strip()
+    if not query or not CONFIG.get("auto_images", True):
+        return None
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
+            "gsrsearch": "filetype:bitmap " + query, "prop": "imageinfo",
+            "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
+        pages = (r.json().get("query") or {}).get("pages") or {}
+    except Exception as e:
+        print("image search failed:", e)
+        return None
+    need = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 1]
+    for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+        info = (pg.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        title = pg.get("title", "").lower()
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        if sum(w in title for w in need) < min(2, len(need)):   # must name the brand AND model
+            continue
+        if info.get("width", 0) < 800 or not lic or "fair use" in lic.lower():
+            continue
+        artist = BeautifulSoup((meta.get("Artist") or {}).get("value", ""), "html.parser").get_text(" ", strip=True)
+        return {"url": info.get("thumburl") or info.get("url"), "page": info.get("descriptionurl", ""),
+                "credit": f"{artist or 'Wikimedia Commons'} / Wikimedia Commons ({lic})",
+                "w": info.get("thumbwidth") or info.get("width"), "h": info.get("thumbheight") or info.get("height")}
+    return None
 
 
 def fetch_page_text(url, limit=9000):
@@ -183,7 +234,9 @@ def write_article(item, source_text, style, lang):
         f"SUMMARY: {item['summary']}\n\n"
         f"FULL TEXT (may be empty):\n{source_text}"
     )
-    out = parse_json(gemini(style + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels), material))
+    extra = ('\n\nAlso add to the JSON: "image_query": the brand and model name in English for a photo search '
+             '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle.')
+    out = parse_json(gemini(style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels), material))
     if out.get("skip"):
         return None
     if out.get("label") not in labels:
@@ -200,6 +253,13 @@ def clean_slug(text):
 
 def build_html(a, item, lang, draft=True):
     parts = [a["body_html"]]
+    img = a.get("image")
+    if img:
+        cap = ("ചിത്രം" if lang == "ml" else "Photo") + ": " + html.escape(img["credit"])
+        parts.insert(0, f'<figure style="margin:0 0 16px"><img src="{html.escape(img["url"])}" alt="{html.escape(a["title"])}" '
+                        f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto"/>'
+                        f'<figcaption style="font-size:12px;color:#888"><a href="{html.escape(img["page"])}" '
+                        f'rel="nofollow noopener" target="_blank">{cap}</a></figcaption></figure>')
     if item.get("link"):
         src = "ഉറവിടം" if lang == "ml" else "Source"
         parts.append(f'<p><small>{src}: <a href="{html.escape(item["link"])}" rel="nofollow noopener" '
@@ -208,7 +268,11 @@ def build_html(a, item, lang, draft=True):
         notes = list(a.get("needs_check") or [])
         if lang == "ml":
             notes.append("SEO: in Post settings → Permalink → Custom permalink, enter: " + a["slug"])
-        notes.append("Add a photo with alt text: " + a["title"])
+        if img:
+            notes.append("Photo added automatically (free licence, Wikimedia Commons) - check it shows the right model; "
+                         "replace it with an official press photo if you have one.")
+        else:
+            notes.append("Add a photo with alt text: " + a["title"])
         parts.insert(0, '<p style="background:#FFF4D6;padding:10px;border-radius:6px">'
                         '<b>BEFORE PUBLISHING (delete this box):</b><br>'
                         + "<br>".join("• " + html.escape(n) for n in notes) + "</p>")
@@ -270,6 +334,8 @@ def can_auto_publish(st, article):
     """Auto-publish only clean articles (nothing flagged), within the daily limit."""
     if not CONFIG.get("auto_publish") or article.get("needs_check"):
         return False
+    if CONFIG.get("auto_publish_requires_image", True) and not article.get("image"):
+        return False
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800))  # India date
     if st.get("pub_day") != today:
         st["pub_day"], st["pub_count"] = today, 0
@@ -316,17 +382,25 @@ def main():
             if k in st["seen"]:
                 continue
             st["seen"].append(k)
+            recent = st.setdefault("recent_titles", [])
+            if any(similar(item["title"], t) for t in recent):
+                print("duplicate story, skipped:", item["title"])
+                continue
+            recent.append(item["title"])
+            st["recent_titles"] = recent[-400:]
 
         text = "" if item["is_note"] else fetch_page_text(item["link"])
         try:
             a = write_article(item, text, STYLE_ML, "ml")
         except QuotaReached as e:
             st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]  # retry next run
+            st["recent_titles"] = [t for t in st.get("recent_titles", []) if t != item["title"]]
             log("⏸ " + str(e))
             break
         except Exception as e:
             if not item["is_note"]:  # don't lose the story: retry it next run
                 st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]
+                st["recent_titles"] = [t for t in st.get("recent_titles", []) if t != item["title"]]
             errors += 1
             log(f"❌ AI error ({item['title'][:60]}): {str(e)[:400]}")
             if errors >= 3:
@@ -338,6 +412,7 @@ def main():
             print("skipped (not relevant):", item["title"])
             continue
 
+        a["image"] = find_image(a.get("image_query"))
         publish = can_auto_publish(st, a) and not item["is_note"]
         if item["is_note"]:
             # rewrite your 'AI:' note draft in place; it stays a draft
@@ -350,7 +425,7 @@ def main():
             st["pub_count"] += 1
             line = f"✅ Published automatically: {a['title']}\n🏷 {a['label']}\n🔗 {post.get('url', '')}"
         else:
-            line = f"📝 New draft: {a['title']}\n🏷 {a['label']}"
+            line = f"📝 New draft: {a['title']}\n🏷 {a['label']}" + ("\n🖼 photo added" if a.get("image") else "\n🖼 no free photo found")
             if a.get("needs_check"):
                 line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
 
