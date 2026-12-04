@@ -166,5 +166,8 @@
       "www.olaelectric.com"
     ]
   },
-  "use_google_search": true
+  "use_google_search": true,
+  "label_rules_ml": "1. ബൈക്ക് = any motorcycle story (launch, update, price, news).\n2. സ്കൂട്ടർ = any scooter story, petrol or electric.\n3. ഇലക്ട്രിക് = electric CAR stories (launch, upcoming, range, charging, EV policy).\n4. ലോഞ്ച് = a car OFFICIALLY LAUNCHED in India now, with prices announced. Nothing else.\n5. വരാനിരിക്കുന്നവ = a car not yet on sale: unveil, debut, spy shots, test mule, launch date announced, bookings opened before launch, lists of upcoming launches.\n6. വില = price hike, price cut, discounts or new variant prices of a car already on sale.\n7. നിയമം = road rules, traffic fines, Kerala MVD, licence, registration, toll, FASTag, government transport policy.\n8. മോട്ടോർസ്പോർട്സ് = F1, MotoGP, rallies and racing.\n9. ഇവന്റ്സ് = auto shows, Auto Expo, owners' meets, brand events.\n10. ഗൈഡ് = explainers and how-to articles.\n11. വാർത്ത = all other car news: sales figures, company and business news, recalls, plants, exports, awards, safety ratings, partnerships.\nNever use ലോഞ്ച് for sales figures, business news, unveils or upcoming cars.",
+  "label_rules_en": "1. Bikes = any motorcycle story. 2. Scooters = any scooter story. 3. Electric = electric car stories.\n4. Launch = a car officially launched in India now, with prices. Nothing else.\n5. Upcoming = unveils, debuts, spy shots, launch dates, pre-launch bookings, upcoming lists.\n6. Prices = price changes of cars already on sale. 7. Road rules = traffic rules, MVD, licence, toll, policy.\n8. Motorsports = racing. 9. Events = auto shows and brand events. 10. Guides = explainers.\n11. News = all other car news (sales, business, recalls, safety ratings).",
+  "show_source": false
 }

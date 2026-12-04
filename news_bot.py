@@ -131,6 +131,44 @@ def publish_ready():
             log(f"❌ Could not publish '{title}': {str(e)[:300]}")
 
 
+def remove_old_sources(st):
+    """One-time clean-up: delete the 'ഉറവിടം: …' / 'Source: …' line from every existing post
+    (published and drafts). Photo credits are kept - the photo licences require them."""
+    if st.get("sources_removed") or CONFIG.get("show_source", False):
+        return
+    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    if DRY_RUN or not blogs:
+        return
+    fixed = 0
+    for blog in blogs:
+        for status in ("live", "draft", "scheduled"):
+            token = None
+            while True:
+                params = {"status": status, "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+                if token:
+                    params["pageToken"] = token
+                res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+                for p in res.get("items", []):
+                    content = p.get("content", "")
+                    if "ഉറവിടം" not in content and "Source:" not in content:
+                        continue
+                    soup = BeautifulSoup(content, "html.parser")
+                    hit = False
+                    for sm in soup.find_all("small"):
+                        t = sm.get_text(" ", strip=True)
+                        if t.startswith("ഉറവിടം") or t.startswith("Source:"):
+                            (sm.parent if sm.parent and sm.parent.name == "p" else sm).decompose()
+                            hit = True
+                    if hit:
+                        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                        fixed += 1
+                token = res.get("nextPageToken")
+                if not token:
+                    break
+    st["sources_removed"] = True
+    log(f"🧹 Removed the source line from {fixed} existing post(s).")
+
+
 # ---------------------------------------------------------------- sources
 def fetch_feed_items():
     items = []
@@ -423,7 +461,9 @@ def write_article(item, source_text, style, lang):
     extra = ('\n\nAlso add to the JSON: "image_query": the brand and model name in English for a photo search '
              '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle. '
              'Also add "brand": the main vehicle brand in English (e.g. "Toyota", "Royal Enfield"), or "" if none.')
-    system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels)
+    guide = CONFIG.get("label_rules_ml" if lang == "ml" else "label_rules_en", "")
+    system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels) + \
+        ("\nHow to choose the label (follow strictly, check in this order):\n" + guide if guide else "")
     try:
         out = parse_json(gemini(system, material))
     except (ValueError, json.JSONDecodeError):
@@ -462,7 +502,7 @@ def build_html(a, item, lang, draft=True):
                         f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto"/>'
                         f'<figcaption style="font-size:12px;color:#888"><a href="{html.escape(img["page"])}" '
                         f'rel="nofollow noopener" target="_blank">{cap}</a></figcaption></figure>')
-    if item.get("link"):
+    if item.get("link") and CONFIG.get("show_source", False):
         src = "ഉറവിടം" if lang == "ml" else "Source"
         parts.append(f'<p><small>{src}: <a href="{html.escape(item["link"])}" rel="nofollow noopener" '
                       f'target="_blank">{html.escape(item["source"] or item["link"])}</a></small></p>')
@@ -585,6 +625,10 @@ def main():
     ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
+    try:
+        remove_old_sources(st)
+    except Exception as e:
+        log(f"❌ Source clean-up failed (will retry next run): {str(e)[:200]}")
     publish_ready()
     items = blogger_notes() + fetch_feed_items()
     made = errors = skipped = 0
