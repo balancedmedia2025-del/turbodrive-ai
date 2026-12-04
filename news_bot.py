@@ -144,7 +144,7 @@ def gemini(system, user):
         "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 8192, "temperature": 0.4},
     }
     for attempt in range(3):
-        r = requests.post(url, headers={"x-goog-api-key": ENV("GEMINI_API_KEY", "")}, json=body, timeout=120)
+        r = requests.post(url, headers={"x-goog-api-key": ENV("GEMINI_API_KEY", "").strip()}, json=body, timeout=120)
         if r.status_code == 429:  # free-tier limit: wait, then give up for this run
             if attempt == 2:
                 raise QuotaReached("Gemini free limit reached; remaining items wait for the next run")
@@ -209,12 +209,22 @@ def g_token():
     if _token["v"] and time.time() - _token["t"] < 3000:
         return _token["v"]
     r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": ENV("GOOGLE_CLIENT_ID"),
-        "client_secret": ENV("GOOGLE_CLIENT_SECRET"),
-        "refresh_token": ENV("GOOGLE_REFRESH_TOKEN"),
+        "client_id": (ENV("GOOGLE_CLIENT_ID") or "").strip(),
+        "client_secret": (ENV("GOOGLE_CLIENT_SECRET") or "").strip(),
+        "refresh_token": (ENV("GOOGLE_REFRESH_TOKEN") or "").strip(),
         "grant_type": "refresh_token",
     }, timeout=30)
-    r.raise_for_status()
+    if r.status_code >= 400:
+        err = r.text[:300]
+        hint = ""
+        if "invalid_client" in err:
+            hint = "GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET don't match each other (or the client was deleted)."
+        elif "invalid_grant" in err:
+            hint = "GOOGLE_REFRESH_TOKEN is wrong, expired, or was made with a different client. Make a new one in OAuth Playground."
+        elif "unauthorized_client" in err:
+            hint = "The refresh token was made with a different Client ID/secret than the ones saved in GitHub."
+        log(f"❌ Google login failed ({r.status_code}): {err}\n👉 {hint}")
+        raise SystemExit(1)
     _token.update(v=r.json()["access_token"], t=time.time())
     return _token["v"]
 
