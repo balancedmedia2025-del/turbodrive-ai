@@ -136,28 +136,42 @@ class QuotaReached(Exception):
 
 
 def gemini(system, user):
-    """Call Google Gemini (free tier). Key comes from the GEMINI_API_KEY secret."""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{CONFIG['model']}:generateContent"
+    """Call Google Gemini (free tier). Key comes from the GEMINI_API_KEY secret.
+    If a model is busy (503) or out of free quota (429), wait and retry, then try the
+    next model in config.json -> "fallback_models"."""
+    models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
         "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 8192, "temperature": 0.4},
     }
-    for attempt in range(3):
-        r = requests.post(url, headers={"x-goog-api-key": ENV("GEMINI_API_KEY", "").strip()}, json=body, timeout=120)
-        if r.status_code == 429:  # free-tier limit: wait, then give up for this run
-            if attempt == 2:
-                raise QuotaReached("Gemini free limit reached; remaining items wait for the next run")
-            time.sleep(40)
-            continue
-        if r.status_code >= 400:
-            raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
-        data = r.json()
-        if not data.get("candidates"):
-            raise RuntimeError("Gemini returned no text: " + json.dumps(data)[:300])
-        parts = data["candidates"][0].get("content", {}).get("parts", [])
-        return "".join(p.get("text", "") for p in parts)
-    return ""
+    key = ENV("GEMINI_API_KEY", "").strip()
+    quota_hits, last = 0, ""
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=120)
+            if r.status_code in (500, 502, 503, 504):  # busy: wait a little, retry, then next model
+                last = f"{model} busy ({r.status_code})"
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code == 429:  # free limit for this model: try the next model
+                quota_hits += 1
+                last = f"{model} free limit reached"
+                break
+            if r.status_code == 404:  # model name not available: try the next one
+                last = f"{model} not found"
+                break
+            if r.status_code >= 400:
+                raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
+            data = r.json()
+            if not data.get("candidates"):
+                raise RuntimeError("Gemini returned no text: " + json.dumps(data)[:300])
+            parts = data["candidates"][0].get("content", {}).get("parts", [])
+            return "".join(p.get("text", "") for p in parts)
+    if quota_hits == len(models):
+        raise QuotaReached("Gemini free limit reached on all models; remaining items wait for the next run")
+    raise RuntimeError("Gemini unavailable right now (" + last + "). The story will be retried next run.")
 
 
 def write_article(item, source_text, style, lang):
