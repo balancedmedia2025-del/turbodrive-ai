@@ -408,10 +408,39 @@ def similar(a, b):
     return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
 
 
+BRAND_WORDS = {"mahindra", "tata", "maruti", "suzuki", "hyundai", "toyota", "kia", "honda", "mg", "skoda",
+               "volkswagen", "vw", "renault", "nissan", "citroen", "byd", "jeep", "bmw", "mercedes", "benz", "audi",
+               "royal", "enfield", "tvs", "bajaj", "hero", "yamaha", "ktm", "ather", "ola", "electric", "motors",
+               "motor", "india", "jsw", "motocorp", "and", "the"}
+NOT_VEHICLE = {"resort", "hotel", "building", "office", "headquarters", "hq", "logo", "plant", "factory", "store",
+               "tower", "station", "airport", "stadium", "map", "chart", "signboard", "sign", "banner", "club",
+               "hospital", "school", "college", "university", "temple", "church", "beach", "house", "villa"}
+
+
+def _tokens(text):
+    return re.findall(r"[a-z0-9]+", (text or "").lower())
+
+
+def _model_tokens(query):
+    """The model part of a query: 'Mahindra BE 6' -> ['be', '6']; 'Mahindra & Mahindra' -> []."""
+    return [w for w in _tokens(query) if w not in BRAND_WORDS]
+
+
 def _match(query, text):
-    need = [w for w in re.findall(r"[a-z0-9]+", (query or "").lower()) if len(w) > 1]
-    text = (text or "").lower()
-    return bool(need) and sum(w in text for w in need) >= min(2, len(need))   # brand AND model
+    """True only if the text names this exact model (whole words, e.g. 'BE 6' / 'BE6' / 'be-6'),
+    and is not a building, logo, resort, factory etc."""
+    model = _model_tokens(query)
+    if not model:
+        return False                      # only a company name - never pick a 'brand' photo
+    toks = _tokens(text)
+    if set(toks) & NOT_VEHICLE:
+        return False
+    joined = "".join(toks)
+    whole = all(w in toks for w in model)
+    glued = "".join(model) in joined and len("".join(model)) >= 3
+    brand = [w for w in _tokens(query) if w in BRAND_WORDS and w not in ("and", "the", "india")]
+    has_brand = not brand or any(b in toks for b in brand)
+    return (whole or glued) and has_brand
 
 
 def _commons(query):
@@ -500,14 +529,16 @@ def _official(query, brand):
         key = next((k for k in sites if k.lower() in (query or "").lower()), None)
     if not key:
         return None
-    brand_words = set(re.findall(r"[a-z0-9]+", key.lower()))
-    model = [w for w in re.findall(r"[a-z0-9]+", (query or "").lower()) if w not in brand_words and len(w) > 1]
+    brand_words = set(re.findall(r"[a-z0-9]+", key.lower())) | BRAND_WORDS
+    model = [w for w in _tokens(query) if w not in brand_words]
     if not model:
         return None
     for domain in sites[key] if isinstance(sites[key], list) else [sites[key]]:
         prefix = urlparse("https://" + domain).path.rstrip("/").lower()   # e.g. /in/en for Hyundai India
-        pages = [u for u in _sitemap_urls(domain) if urlparse(u).path.lower().startswith(prefix)
-                 and all(w in urlparse(u).path.lower() for w in model)]
+        def fits(u):
+            pt = _tokens(urlparse(u).path)
+            return all(w in pt for w in model) or ("".join(model) in "".join(pt) and len("".join(model)) >= 3)
+        pages = [u for u in _sitemap_urls(domain) if urlparse(u).path.lower().startswith(prefix) and fits(u)]
         pages.sort(key=len)   # the shortest address is usually the model's main page
         for page in pages[:3]:
             try:
