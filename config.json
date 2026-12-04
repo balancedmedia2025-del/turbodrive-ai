@@ -1,12 +1,11 @@
 {
   "model": "gemini-flash-latest",
-  "max_drafts_per_run": 2,
+  "max_drafts_per_run": 3,
   "auto_publish": true,
-  "auto_publish_max_per_day": 6,
+  "auto_publish_max_per_day": 20,
   "make_english": false,
   "labels_ml": [
     "വാർത്ത",
-    "ലോഞ്ച്",
     "വരാനിരിക്കുന്നവ",
     "ഇലക്ട്രിക്",
     "ബൈക്ക്",
@@ -19,7 +18,6 @@
   ],
   "labels_en": [
     "News",
-    "Launch",
     "Upcoming",
     "Electric",
     "Bikes",
@@ -37,9 +35,19 @@
       "max_items": 5
     },
     {
+      "name": "Bike launches India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Royal+Enfield+OR+TVS+OR+Bajaj+OR+Honda+OR+Hero+OR+Yamaha+OR+KTM+bike+launch+when:2d",
+      "max_items": 5
+    },
+    {
       "name": "Upcoming cars India",
       "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=upcoming+car+India+unveil+OR+debut+when:2d",
       "max_items": 3
+    },
+    {
+      "name": "Scooters India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=scooter+launch+India+OR+electric+scooter+India+when:2d",
+      "max_items": 4
     },
     {
       "name": "Top car brands India",
@@ -47,14 +55,19 @@
       "max_items": 4
     },
     {
-      "name": "Electric vehicles India",
-      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=electric+car+OR+electric+scooter+India+launch+when:2d",
+      "name": "Upcoming bikes India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=upcoming+motorcycle+India+OR+bike+spied+India+OR+motorcycle+unveiled+India+when:3d",
       "max_items": 3
     },
     {
-      "name": "Bike launches India",
-      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Royal+Enfield+OR+TVS+OR+Bajaj+OR+Honda+OR+Hero+bike+launch+when:2d",
-      "max_items": 4
+      "name": "Electric cars India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=electric+car+India+launch+when:2d",
+      "max_items": 3
+    },
+    {
+      "name": "Two-wheeler sales & prices",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=two-wheeler+sales+OR+bike+price+hike+India+when:3d",
+      "max_items": 2
     },
     {
       "name": "Kerala motoring news",
@@ -167,7 +180,18 @@
     ]
   },
   "use_google_search": true,
-  "label_rules_ml": "1. ബൈക്ക് = any motorcycle story (launch, update, price, news).\n2. സ്കൂട്ടർ = any scooter story, petrol or electric.\n3. ഇലക്ട്രിക് = electric CAR stories (launch, upcoming, range, charging, EV policy).\n4. ലോഞ്ച് = a car OFFICIALLY LAUNCHED in India now, with prices announced. Nothing else.\n5. വരാനിരിക്കുന്നവ = a car not yet on sale: unveil, debut, spy shots, test mule, launch date announced, bookings opened before launch, lists of upcoming launches.\n6. വില = price hike, price cut, discounts or new variant prices of a car already on sale.\n7. നിയമം = road rules, traffic fines, Kerala MVD, licence, registration, toll, FASTag, government transport policy.\n8. മോട്ടോർസ്പോർട്സ് = F1, MotoGP, rallies and racing.\n9. ഇവന്റ്സ് = auto shows, Auto Expo, owners' meets, brand events.\n10. ഗൈഡ് = explainers and how-to articles.\n11. വാർത്ത = all other car news: sales figures, company and business news, recalls, plants, exports, awards, safety ratings, partnerships.\nNever use ലോഞ്ച് for sales figures, business news, unveils or upcoming cars.",
-  "label_rules_en": "1. Bikes = any motorcycle story. 2. Scooters = any scooter story. 3. Electric = electric car stories.\n4. Launch = a car officially launched in India now, with prices. Nothing else.\n5. Upcoming = unveils, debuts, spy shots, launch dates, pre-launch bookings, upcoming lists.\n6. Prices = price changes of cars already on sale. 7. Road rules = traffic rules, MVD, licence, toll, policy.\n8. Motorsports = racing. 9. Events = auto shows and brand events. 10. Guides = explainers.\n11. News = all other car news (sales, business, recalls, safety ratings).",
-  "show_source": false
+  "label_rules_ml": "1. ബൈക്ക് = any motorcycle story (launch, update, price, news).\n2. സ്കൂട്ടർ = any scooter story, petrol or electric.\n3. ഇലക്ട്രിക് = electric CAR stories (launch, upcoming, range, charging, EV policy).\n4. വരാനിരിക്കുന്നവ = a car not yet on sale: unveil, debut, spy shots, test mule, launch date announced, bookings opened before launch, lists of upcoming launches.\n5. വില = price hike, price cut, discounts or new variant prices of a car already on sale.\n6. നിയമം = road rules, traffic fines, Kerala MVD, licence, registration, toll, FASTag, government transport policy.\n7. മോട്ടോർസ്പോർട്സ് = F1, MotoGP, rallies and racing.\n8. ഇവന്റ്സ് = auto shows, Auto Expo, owners' meets, brand events.\n9. ഗൈഡ് = explainers and how-to articles.\n10. വാർത്ത = all other car news, INCLUDING new car launches with prices, sales figures, company news, recalls, safety ratings.",
+  "label_rules_en": "1. Bikes = any motorcycle story. 2. Scooters = any scooter story. 3. Electric = electric car stories.\n4. Upcoming = unveils, debuts, spy shots, launch dates, pre-launch bookings, upcoming lists.\n5. Prices = price changes of cars already on sale. 6. Road rules = traffic rules, MVD, licence, toll, policy.\n7. Motorsports = racing. 8. Events = auto shows and brand events. 9. Guides = explainers.\n10. News = all other car news, including new car launches.",
+  "show_source": false,
+  "press_releases": true,
+  "pr_label": "TurboDrive PR",
+  "pr_auto_publish": true,
+  "pr_max_per_run": 3,
+  "label_merge": {
+    "ലോഞ്ച്": "വാർത്ത",
+    "Launch": "News"
+  },
+  "same_model_days": 3,
+  "publish_policy": "researched",
+  "incomplete_action": "skip"
 }

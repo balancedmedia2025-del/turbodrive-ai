@@ -169,10 +169,198 @@ def remove_old_sources(st):
     log(f"🧹 Removed the source line from {fixed} existing post(s).")
 
 
+def blog_memory():
+    """Stories already on the blog (published + drafts, newest 150): their model keys,
+    source links and original headlines - so the same story is never written twice."""
+    mem = {"models": {}, "src": set(), "titles": []}
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog:
+        return mem
+    days = CONFIG.get("same_model_days", 3)
+    for status in ("live", "draft"):
+        token, got = None, 0
+        while got < 150:
+            params = {"status": status, "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+            if token:
+                params["pageToken"] = token
+            res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+            for p in res.get("items", []):
+                got += 1
+                c = p.get("content", "")
+                try:
+                    ts = time.mktime(time.strptime(p.get("updated", p.get("published", ""))[:19], "%Y-%m-%dT%H:%M:%S"))
+                except Exception:
+                    ts = time.time()
+                for m in re.finditer(r'class="td-key"[^>]*data-k="([^"]*)"[^>]*data-src="([^"]*)"(?:[^>]*data-t="([^"]*)")?', c):
+                    if m.group(1) and time.time() - ts < days * 86400:
+                        mem["models"][m.group(1)] = ts
+                    if m.group(2):
+                        mem["src"].add(m.group(2))
+                    if m.group(3):
+                        mem["titles"].append(html.unescape(m.group(3)))
+                for m in re.finditer(r'data-q="([^"]*)"', c):   # older drafts
+                    k = re.sub(r"[^a-z0-9]", "", m.group(1).lower())
+                    if k and time.time() - ts < days * 86400:
+                        mem["models"][k] = ts
+            token = res.get("nextPageToken")
+            if not token:
+                break
+    return mem
+
+
+def merge_labels(st):
+    """One-time: move existing posts from merged labels (e.g. ലോഞ്ച് -> വാർത്ത)."""
+    merge = CONFIG.get("label_merge", {})
+    done = st.setdefault("merged_labels", [])
+    todo = {a: b for a, b in merge.items() if a not in done}
+    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    if not todo or DRY_RUN or not blogs:
+        return
+    moved = 0
+    for blog in blogs:
+        for old, new in todo.items():
+            for status in ("live", "draft", "scheduled"):
+                token = None
+                while True:
+                    params = {"status": status, "view": "ADMIN", "labels": old, "maxResults": 50, "fetchBodies": "false"}
+                    if token:
+                        params["pageToken"] = token
+                    res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+                    for p in res.get("items", []):
+                        labels = p.get("labels") or []
+                        if old not in labels:
+                            continue
+                        newl = [new if l == old else l for l in labels]
+                        newl = list(dict.fromkeys(newl))
+                        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"labels": newl})
+                        moved += 1
+                    token = res.get("nextPageToken")
+                    if not token:
+                        break
+    st["merged_labels"] = done + list(todo)
+    log(f"🏷 Moved {moved} post(s): " + ", ".join(f"{a} → {b}" for a, b in todo.items()))
+
+
+# ---------------------------------------------------------------- press releases (Gmail)
+def gmail(method, path, **kw):
+    r = requests.request(method, "https://gmail.googleapis.com/gmail/v1/users/me" + path,
+                         headers={"Authorization": "Bearer " + g_token()}, timeout=30, **kw)
+    if r.status_code == 403 and "insufficient" in r.text.lower():
+        raise PermissionError("no Gmail permission")
+    r.raise_for_status()
+    return r.json() if r.text else {}
+
+
+def _label_id(name, create=False):
+    for l in gmail("GET", "/labels").get("labels", []):
+        if l.get("name", "").lower() == name.lower():
+            return l["id"]
+    if create:
+        return gmail("POST", "/labels", json={"name": name, "labelListVisibility": "labelShow",
+                                              "messageListVisibility": "show"})["id"]
+    return None
+
+
+def _b64(data):
+    import base64
+    return base64.urlsafe_b64decode(data + "=" * (-len(data) % 4))
+
+
+def _pdf_text(raw):
+    try:
+        import io
+        from pypdf import PdfReader
+        return "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(raw)).pages[:15])
+    except Exception as e:
+        print("PDF read failed:", e)
+        return ""
+
+
+def _mail_text(msg_id, part, out):
+    """Collect the email's text (plain text preferred over HTML) and the text of attached PDFs."""
+    mime, body = part.get("mimeType", ""), part.get("body", {})
+    name = (part.get("filename") or "").lower()
+    subs = part.get("parts", []) or []
+    if name.endswith(".pdf") and body.get("attachmentId"):
+        att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
+        out.append("ATTACHED PDF (" + part["filename"] + "):\n" + _pdf_text(_b64(att.get("data", ""))))
+        return
+    if name:
+        return
+    if mime == "multipart/alternative" and subs:
+        plain = [x for x in subs if x.get("mimeType") == "text/plain"]
+        subs = plain or subs
+        return _mail_text(msg_id, subs[0] if plain else subs[-1], out)
+    if mime == "text/plain" and body.get("data"):
+        out.append(_b64(body["data"]).decode("utf-8", "ignore"))
+    elif mime == "text/html" and body.get("data"):
+        out.append(BeautifulSoup(_b64(body["data"]).decode("utf-8", "ignore"), "html.parser").get_text("\n", strip=True))
+    for sub in subs:
+        _mail_text(msg_id, sub, out)
+
+
+def press_releases(st):
+    """Press releases you forward (Gmail label "TurboDrive PR") are rewritten in Malayalam and
+    PUBLISHED straight away - no approval needed. Each email is marked "TD-Published" afterwards."""
+    ml_blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not ml_blog or not CONFIG.get("press_releases", True):
+        return 0
+    label = CONFIG.get("pr_label", "TurboDrive PR")
+    try:
+        lid = _label_id(label)
+        if not lid:
+            print(f"Gmail label '{label}' not found yet - press releases skipped")
+            return 0
+        done = _label_id("TD-Published", create=True)
+        res = gmail("GET", "/messages", params={"labelIds": lid, "q": "-label:TD-Published newer_than:14d",
+                                                 "maxResults": CONFIG.get("pr_max_per_run", 3)})
+    except PermissionError:
+        log("ℹ️ Press releases: the bot doesn't have Gmail permission yet (see setup step for press releases).")
+        return 0
+    count = 0
+    for m in res.get("messages", []):
+        msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
+        heads = {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
+        parts = []
+        _mail_text(m["id"], msg.get("payload", {}), parts)
+        text = "\n\n".join(p for p in parts if p.strip())[:15000]
+        subject = re.sub(r"^\s*(fwd?|fw|re)\s*:\s*", "", heads.get("subject", ""), flags=re.I).strip()
+        item = {"title": subject or "Press release", "link": "", "source": "Official press release",
+                "summary": "This is an OFFICIAL PRESS RELEASE from the company. Its facts are confirmed - "
+                           "do not list them in needs_check. From: " + heads.get("from", ""),
+                "is_note": False}
+        try:
+            a = write_article(item, text, STYLE_ML, "ml")
+        except QuotaReached as e:
+            log("⏸ " + str(e))
+            break
+        except Exception as e:
+            log(f"❌ Press release '{subject[:60]}' failed (retry next run): {str(e)[:200]}")
+            continue
+        if not a:
+            gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
+            log(f"⏭ Press release skipped (not automotive): {subject[:80]}")
+            continue
+        a["needs_check"] = []
+        a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", False), a["labels"],
+                            draft=not CONFIG.get("pr_auto_publish", True), slug=a["slug"])
+        gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
+        count += 1
+        log(f"📨 Press release published: {a['title']}\n🔗 {post.get('url', '')}")
+        time.sleep(CONFIG.get("pause_seconds", 15))
+    return count
+
+
 # ---------------------------------------------------------------- sources
-def fetch_feed_items():
-    items = []
-    for f in CONFIG["feeds"]:
+def fetch_feed_items(start=0):
+    """Reads every feed, then mixes them in turn (car, bike, EV, Kerala…) so each run
+    covers different topics instead of only the first feed. 'start' rotates the order each run."""
+    per_feed = []
+    feeds = CONFIG["feeds"]
+    feeds = feeds[start % len(feeds):] + feeds[:start % len(feeds)] if feeds else []
+    for f in feeds:
+        items = []
         try:
             d = feedparser.parse(f["url"], request_headers=UA)
         except Exception as e:  # keep going if one feed fails
@@ -195,7 +383,13 @@ def fetch_feed_items():
                 "label_hint": f.get("label", ""),
                 "is_note": False,
             })
-    return items
+        per_feed.append(items)
+    mixed = []
+    for i in range(max((len(x) for x in per_feed), default=0)):
+        for x in per_feed:
+            if i < len(x):
+                mixed.append(x[i])
+    return mixed
 
 
 STOP = {"the", "a", "an", "in", "at", "of", "for", "to", "and", "with", "on", "is", "india", "launched",
@@ -407,7 +601,7 @@ def gemini(system, user, search=None):
     quota_hits, last = 0, ""
 
     def make_body(with_search):
-        gen = {"maxOutputTokens": 12000, "temperature": 0.4}
+        gen = {"maxOutputTokens": 16000, "temperature": 0.5}
         b = {"systemInstruction": {"parts": [{"text": system}]},
              "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": gen}
         if with_search:
@@ -449,6 +643,57 @@ def gemini(system, user, search=None):
     raise RuntimeError("Gemini unavailable right now (" + last + "). The story will be retried next run.")
 
 
+def research(item, source_text):
+    """Step 1: Gemini looks the story up on Google Search and lists the current, real facts
+    (prices, specs, launch status). Returns notes ONLY if Google Search was really used -
+    otherwise "" so nothing is filled in from the AI's memory."""
+    if not CONFIG.get("use_google_search", True):
+        return ""
+    ask = ("Use Google Search to research this Indian automotive news item in depth, like an Autocar India "
+           "journalist preparing a full story. Search the brand's official India website/press release and "
+           "Indian auto media. List the CURRENT facts:\n"
+           "1. Status: already on sale in India? Launch date? Or upcoming (expected launch timing)?\n"
+           "2. Prices: every variant with its official ex-showroom price (city), introductory offers, warranty, buy-back\n"
+           "3. Powertrain: engine cc/type, power, torque, gearbox options, claimed mileage - OR for EVs: battery kWh "
+           "and chemistry, claimed range (IDC/MIDC), motor power/torque, top speed, charging times (AC and DC), ride modes\n"
+           "4. What is new vs the previous model / petrol version; design changes; colours\n"
+           "5. Features: infotainment screen size, connectivity, comfort and convenience features\n"
+           "6. Safety: airbags, ABS, ADAS, crash-test rating\n"
+           "7. Dimensions: length, width, height, wheelbase, ground clearance, boot/storage, kerb weight\n"
+           "8. Main rivals in India with their starting prices and one key spec each\n"
+           "9. Bookings, deliveries, dealer network, availability in Kerala\n"
+           "Only write facts you found in search results, with the source name after each line. "
+           "If something is not available, write 'not found'. Plain text, short lines.\n\n"
+           f"HEADLINE: {item['title']}\nSUMMARY: {item['summary'][:1500]}\nTEXT: {source_text[:3000]}")
+    key = ENV("GEMINI_API_KEY", "").strip()
+    models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": key}, timeout=180, json={
+                    "contents": [{"role": "user", "parts": [{"text": ask}]}],
+                    "tools": [{"google_search": {}}],
+                    "generationConfig": {"maxOutputTokens": 6000, "temperature": 0.2}})
+            except Exception as e:
+                print("research request failed:", e)
+                break
+            if r.status_code in (500, 502, 503, 504):
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code >= 400:
+                print(f"research not available on {model}: HTTP {r.status_code} {r.text[:200]}")
+                break
+            cand = (r.json().get("candidates") or [{}])[0]
+            meta = cand.get("groundingMetadata") or {}
+            text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought"))
+            if text.strip() and (meta.get("groundingChunks") or meta.get("webSearchQueries")):
+                return text.strip()[:9000]
+            print("research answer had no Google Search results - not used")
+            return ""
+    return ""
+
+
 def write_article(item, source_text, style, lang):
     labels = CONFIG["labels_ml"] if lang == "ml" else CONFIG["labels_en"]
     material = (
@@ -458,22 +703,37 @@ def write_article(item, source_text, style, lang):
         f"SUMMARY: {item['summary']}\n\n"
         f"FULL TEXT (may be empty):\n{source_text}"
     )
+    notes = item.get("_research")
+    if notes is None:
+        notes = item["_research"] = research(item, source_text)
+    if notes:
+        material += ("\n\nWEB RESEARCH (found on Google Search just now - use these facts for prices, specs and "
+                     "launch status; they override older or vaguer information):\n" + notes)
     extra = ('\n\nAlso add to the JSON: "image_query": the brand and model name in English for a photo search '
              '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle. '
              'Also add "brand": the main vehicle brand in English (e.g. "Toyota", "Royal Enfield"), or "" if none.')
     guide = CONFIG.get("label_rules_ml" if lang == "ml" else "label_rules_en", "")
     system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels) + \
         ("\nHow to choose the label (follow strictly, check in this order):\n" + guide if guide else "")
-    try:
-        out = parse_json(gemini(system, material))
-    except (ValueError, json.JSONDecodeError):
-        # the searched answer wasn't clean JSON: ask again in strict JSON mode
-        out = parse_json(gemini(system, material, search=False))
+    out = parse_json(gemini(system, material, search=False))
     if out.get("skip"):
         return None
+    out["label"] = CONFIG.get("label_merge", {}).get(out.get("label"), out.get("label"))
     if out.get("label") not in labels:
         out["label"] = labels[0]
     out["slug"] = clean_slug(out.get("slug") or item["title"])
+    out["researched"] = bool(notes)
+    # Quality gate: a vehicle already on sale should not have empty spec cells
+    blanks = out.get("body_html", "").count("പ്രഖ്യാപിച്ചിട്ടില്ല") + out.get("body_html", "").count("Not announced")
+    if blanks >= 2 and out.get("label") not in ("വരാനിരിക്കുന്നവ", "Upcoming"):
+        out["needs_check"] = list(out.get("needs_check") or []) + [
+            f"{blanks} spec/price cells say 'not announced' - fill them in from the brand website before publishing"]
+        out["incomplete"] = True
+    if not notes and item.get("source") != "Official press release":
+        out.setdefault("needs_check", [])
+        out["needs_check"] = list(out["needs_check"] or []) + [
+            "Prices/specs NOT checked on the web (Google Search was unavailable) - verify every figure before publishing"]
+        out["incomplete"] = True
     brand = out["brand"] = str(out.get("brand") or "").strip()
     out["labels"] = [out["label"]]
     if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
@@ -529,6 +789,10 @@ def build_html(a, item, lang, draft=True):
                      f'data-q="{html.escape(a.get("image_query") or "")}" data-label="{html.escape(a.get("label", ""))}" '
                      f'data-brand="{html.escape(a.get("brand") or "")}" '
                      f'style="display:none">&#160;</span>')
+    mk = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())
+    src = key_for(item["link"]) if item.get("link") else ""
+    parts.append(f'<span class="td-key" data-k="{mk}" data-src="{src}" '
+                 f'data-t="{html.escape(item.get("title", "")[:150])}" style="display:none">&#160;</span>')
     return "\n".join(parts)
 
 
@@ -585,8 +849,14 @@ def create_draft(blog_id, title, content, label, draft=True, slug=None):
 
 
 def can_auto_publish(st, article):
-    """Auto-publish only clean articles (nothing flagged), within the daily limit."""
-    if not CONFIG.get("auto_publish") or article.get("needs_check"):
+    """Auto-publish complete, web-checked articles within the daily limit.
+    publish_policy "researched": small editor notes don't block a Google-checked, complete article.
+    publish_policy "strict": any note at all keeps it as a draft."""
+    if not CONFIG.get("auto_publish") or article.get("incomplete"):
+        return False
+    if CONFIG.get("publish_policy", "researched") == "strict" and article.get("needs_check"):
+        return False
+    if not article.get("researched") and article.get("needs_check"):
         return False
     if CONFIG.get("auto_publish_requires_image", True) and not article.get("image"):
         return False
@@ -629,20 +899,37 @@ def main():
         remove_old_sources(st)
     except Exception as e:
         log(f"❌ Source clean-up failed (will retry next run): {str(e)[:200]}")
+    try:
+        merge_labels(st)
+    except Exception as e:
+        log(f"❌ Label merge failed (will retry next run): {str(e)[:200]}")
     publish_ready()
-    items = blogger_notes() + fetch_feed_items()
+    try:
+        press_releases(st)
+    except Exception as e:
+        log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
+    st["feed_turn"] = st.get("feed_turn", 0) + 1
+    items = blogger_notes() + fetch_feed_items(st["feed_turn"])
     made = errors = skipped = 0
+    try:
+        mem = blog_memory()
+    except Exception as e:
+        print("could not read recent posts:", e)
+        mem = {"models": {}, "src": set(), "titles": []}
+    for k, ts in mem["models"].items():
+        if ts > st.setdefault("models", {}).get(k, 0):
+            st["models"][k] = ts
     log(f"Found {len(items)} news item(s) to look at.")
     for item in items:
         if made >= CONFIG["max_drafts_per_run"]:
             break
         if not item["is_note"]:
             k = key_for(item["link"] or item["title"])
-            if k in st["seen"]:
+            if k in st["seen"] or (item["link"] and key_for(item["link"]) in mem["src"]):
                 continue
             st["seen"].append(k)
             recent = st.setdefault("recent_titles", [])
-            if any(similar(item["title"], t) for t in recent):
+            if any(similar(item["title"], t) for t in recent + mem["titles"]):
                 print("duplicate story, skipped:", item["title"])
                 continue
             recent.append(item["title"])
@@ -671,6 +958,21 @@ def main():
             print("skipped (not relevant):", item["title"])
             continue
 
+        mkey = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())
+        seen_models = st.setdefault("models", {})
+        days = CONFIG.get("same_model_days", 3)
+        if mkey and not item["is_note"] and time.time() - seen_models.get(mkey, 0) < days * 86400:
+            skipped += 1
+            log(f"⏭ Already covered {a.get('image_query')} in the last {days} days - skipped: {item['title'][:70]}")
+            continue
+        if mkey:
+            seen_models[mkey] = time.time()
+        if a.get("incomplete") and CONFIG.get("incomplete_action", "skip") == "skip" and not item["is_note"]:
+            skipped += 1
+            seen_models.pop(mkey, None)
+            st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]  # try again later
+            log(f"⏭ Not enough verified facts yet - not posted (will retry next run): {item['title'][:80]}")
+            continue
         a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
         publish = can_auto_publish(st, a) and not item["is_note"]
         if item["is_note"]:
@@ -687,7 +989,8 @@ def main():
             im = a.get("image") or {}
             pic = ("🖼 official brand photo added" if im.get("official") else "🖼 representative photo added"
                    if im.get("representative") else "🖼 free-licence photo of the model added") if im else "🖼 no photo found"
-            line = f"📝 New draft: {a['title']}\n🏷 {', '.join(a['labels'])}\n{pic}"
+            line = f"📝 New draft: {a['title']}\n🏷 {', '.join(a['labels'])}\n{pic}\n" + \
+                ("🔎 specs & prices checked on Google" if a.get("researched") else "⚠️ not web-checked - verify figures")
             if a.get("needs_check"):
                 line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
 
