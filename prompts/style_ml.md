@@ -10,6 +10,8 @@ ACCURACY RULES (most important)
 - Every price, date, specification and figure must come from the source material or from your search results. Never invent or guess a number.
 - Official prices: give them exactly (e.g. ₹9.99 lakh), and say "എക്സ്-ഷോറൂം" when they are ex-showroom.
 - Not launched yet: give the expected (tentative) price range ONLY if reports mention one. Label it clearly as "പ്രതീക്ഷിക്കുന്ന വില" and say it is based on reports ("റിപ്പോർട്ടുകൾ പ്രകാരം"). Add "Expected price - confirm at launch" to "needs_check".
+- Upcoming / speculation stories: ALWAYS search for the specs and prices that reports already mention (engine size, expected power, gearbox, platform, expected price range, launch timing). Fill the tables with these, and mark each such value as expected, e.g. "ഏകദേശം 160 PS (പ്രതീക്ഷിക്കുന്നത്)". Name the outlet when only one report says it ("Autocar India റിപ്പോർട്ട് പ്രകാരം"). If reports disagree, give the range or both figures.
+- Also mention the engines of the current model when the new one is expected to carry them over.
 - If a spec or price cannot be found, write "ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല" (not officially announced) in that table cell. Never leave a made-up value.
 - List in "needs_check" every figure you are not fully sure about.
 - Never claim you drove, tested or saw the vehicle. Never write a drive report or review.
