@@ -23,6 +23,7 @@ import time
 import feedparser
 import requests
 from bs4 import BeautifulSoup
+from urllib.parse import urljoin, urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
@@ -81,6 +82,55 @@ def blogger_notes():
     return notes
 
 
+def publish_ready():
+    """Drafts you've checked and labelled PUBLISH: publish them with the English SEO web address,
+    then restore the Malayalam title, remove the yellow box and the PUBLISH label."""
+    ml_blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not ml_blog:
+        return
+    res = blogger("GET", f"/blogs/{ml_blog}/posts",
+                  params={"status": "draft", "view": "ADMIN", "fetchBodies": "true", "maxResults": 50})
+    for p in res.get("items", []):
+        labels = p.get("labels") or []
+        if not any(l.strip().lower() == "publish" for l in labels):
+            continue
+        title, content = p.get("title", ""), p.get("content", "")
+        soup = BeautifulSoup(content, "html.parser")
+        slug, q, lab, br = "", "", "", ""
+        tag = soup.find("span", class_="td-slug")
+        if tag:
+            slug = clean_slug(tag.get("data-slug", ""))
+            q, lab, br = tag.get("data-q", ""), tag.get("data-label", ""), tag.get("data-brand", "")
+            tag.decompose()
+        for box in soup.find_all("p"):
+            if "BEFORE PUBLISHING" in box.get_text():
+                if not slug:
+                    m = re.search(r"(?:enter:|address /)\s*([a-z0-9-]+)", box.get_text())
+                    slug = clean_slug(m.group(1)) if m else ""
+                box.decompose()
+        if not slug:
+            slug = clean_slug(" ".join(re.findall(r"[A-Za-z0-9]+", title)))
+        if not soup.find("img"):   # you didn't add a photo: the bot adds one
+            br = br or next((l for l in labels if l in CONFIG.get("brand_sites", {})), "")
+            img = find_image(q or " ".join(slug.split("-")[:3]), lab or next((l for l in labels if l in GENERIC_Q), ""), br)
+            if img:
+                fig = BeautifulSoup(build_html({"title": title, "body_html": "", "image": img}, {}, "ml", False), "html.parser")
+                soup.insert(0, fig)
+        keep = [l for l in labels if l.strip().lower() != "publish"]
+        body = {"content": str(soup), "labels": keep}
+        try:
+            if slug and slug != "news":
+                blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json=dict(body, title=slug.replace("-", " ")))
+                blogger("POST", f"/blogs/{ml_blog}/posts/{p['id']}/publish")
+                post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json={"title": title})
+            else:
+                blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json=body)
+                post = blogger("POST", f"/blogs/{ml_blog}/posts/{p['id']}/publish")
+            log(f"🚀 Published your checked draft: {title}\n🔗 {post.get('url', '')}")
+        except Exception as e:
+            log(f"❌ Could not publish '{title}': {str(e)[:300]}")
+
+
 # ---------------------------------------------------------------- sources
 def fetch_feed_items():
     items = []
@@ -126,35 +176,155 @@ def similar(a, b):
     return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
 
 
-def find_image(query):
-    """Free-licence photo from Wikimedia Commons (safe to use with credit).
-    Returns None if nothing clearly matching the model is found."""
-    query = (query or "").strip()
-    if not query or not CONFIG.get("auto_images", True):
-        return None
-    try:
-        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
-            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
-            "gsrsearch": "filetype:bitmap " + query, "prop": "imageinfo",
-            "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
-        pages = (r.json().get("query") or {}).get("pages") or {}
-    except Exception as e:
-        print("image search failed:", e)
-        return None
-    need = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 1]
+def _match(query, text):
+    need = [w for w in re.findall(r"[a-z0-9]+", (query or "").lower()) if len(w) > 1]
+    text = (text or "").lower()
+    return bool(need) and sum(w in text for w in need) >= min(2, len(need))   # brand AND model
+
+
+def _commons(query):
+    """Wikimedia Commons: free-licence photos (CC BY / BY-SA / public domain)."""
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 10,
+        "gsrsearch": "filetype:bitmap " + query, "prop": "imageinfo",
+        "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
+    pages = (r.json().get("query") or {}).get("pages") or {}
     for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
         info = (pg.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata") or {}
-        title = pg.get("title", "").lower()
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
-        if sum(w in title for w in need) < min(2, len(need)):   # must name the brand AND model
+        if not _match(query, pg.get("title", "")):
             continue
         if info.get("width", 0) < 800 or not lic or "fair use" in lic.lower():
             continue
         artist = BeautifulSoup((meta.get("Artist") or {}).get("value", ""), "html.parser").get_text(" ", strip=True)
         return {"url": info.get("thumburl") or info.get("url"), "page": info.get("descriptionurl", ""),
-                "credit": f"{artist or 'Wikimedia Commons'} / Wikimedia Commons ({lic})",
+                "credit": f"{artist or 'Unknown'} / Wikimedia Commons ({lic})",
                 "w": info.get("thumbwidth") or info.get("width"), "h": info.get("thumbheight") or info.get("height")}
+    return None
+
+
+def _openverse(query, strict=True):
+    """Openverse (Flickr and other open collections): only licences that allow use on an ad-supported site."""
+    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=20, params={
+        "q": query, "license_type": "commercial", "page_size": 20, "mature": "false"})
+    for it in r.json().get("results") or []:
+        words = (it.get("title") or "") + " " + " ".join(t.get("name", "") for t in it.get("tags") or [])
+        if strict and not _match(query, words):
+            continue
+        w, h = it.get("width") or 0, it.get("height") or 0
+        if (w and w < 800) or (w and h and h > w):   # big enough, landscape
+            continue
+        lic = ("CC " + (it.get("license") or "").upper() + " " + (it.get("license_version") or "")).strip()
+        if lic.upper().startswith("CC CC0") or lic.upper().startswith("CC PDM"):
+            lic = (it.get("license") or "").upper()
+        return {"url": it.get("url"), "page": it.get("foreign_landing_url") or it.get("url"),
+                "credit": f"{it.get('creator') or 'Unknown'} / {it.get('source', 'Openverse').title()} ({lic})",
+                "w": w or 1200, "h": h or 675}
+    return None
+
+
+_sitemap_cache = {}
+
+
+def _sitemap_urls(domain, max_files=8):
+    """All page addresses listed in a brand website's sitemap (cached per run)."""
+    if domain in _sitemap_cache:
+        return _sitemap_cache[domain]
+    base = "https://" + domain.strip("/") + "/"
+    host = urlparse(base).scheme + "://" + urlparse(base).netloc + "/"
+    maps = []
+    try:
+        rob = requests.get(urljoin(host, "robots.txt"), headers=UA, timeout=15).text
+        maps = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rob)
+    except Exception:
+        pass
+    maps = maps or [urljoin(base, "sitemap.xml"), urljoin(host, "sitemap.xml")]
+    urls, done = [], 0
+    while maps and done < max_files:
+        m = maps.pop(0)
+        done += 1
+        try:
+            x = requests.get(m, headers=UA, timeout=20).text
+        except Exception:
+            continue
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", x)
+        if "<sitemapindex" in x:   # an index of sitemaps: look at model/vehicle/product ones first
+            locs.sort(key=lambda u: 0 if re.search(r"model|vehicle|car|bike|product|page", u, re.I) else 1)
+            maps.extend(locs)
+        else:
+            urls.extend(locs)
+    _sitemap_cache[domain] = urls
+    return urls
+
+
+def _official(query, brand):
+    """Photo from the brand's own website: finds the model's page in the site's sitemap
+    and uses the page's main share image (og:image). Credited to the brand."""
+    sites = CONFIG.get("brand_sites", {})
+    key = next((k for k in sites if brand and k.lower() == brand.lower()), None) or \
+        next((k for k in sites if brand and (k.lower() in brand.lower() or brand.lower() in k.lower())), None)
+    if not key:
+        key = next((k for k in sites if k.lower() in (query or "").lower()), None)
+    if not key:
+        return None
+    brand_words = set(re.findall(r"[a-z0-9]+", key.lower()))
+    model = [w for w in re.findall(r"[a-z0-9]+", (query or "").lower()) if w not in brand_words and len(w) > 1]
+    if not model:
+        return None
+    for domain in sites[key] if isinstance(sites[key], list) else [sites[key]]:
+        prefix = urlparse("https://" + domain).path.rstrip("/").lower()   # e.g. /in/en for Hyundai India
+        pages = [u for u in _sitemap_urls(domain) if urlparse(u).path.lower().startswith(prefix)
+                 and all(w in urlparse(u).path.lower() for w in model)]
+        pages.sort(key=len)   # the shortest address is usually the model's main page
+        for page in pages[:3]:
+            try:
+                soup = BeautifulSoup(requests.get(page, headers=UA, timeout=20).text, "html.parser")
+            except Exception:
+                continue
+            tag = (soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+                   or soup.find("meta", property="og:image:url"))
+            if tag and tag.get("content"):
+                return {"url": urljoin(page, tag["content"].strip()), "page": page, "official": True,
+                        "credit": f"{key} (official website)", "w": 1200, "h": 675}
+    return None
+
+
+GENERIC_Q = {"ഇലക്ട്രിക്": "electric car charging", "ബൈക്ക്": "motorcycle road", "സ്കൂട്ടർ": "scooter street",
+             "നിയമം": "traffic police road", "മോട്ടോർസ്പോർട്സ്": "racing car circuit", "ഇവന്റ്സ്": "car show",
+             "വില": "car showroom", "ഗൈഡ്": "car dashboard"}
+
+
+def find_image(query, label="", brand=""):
+    """1) Wikimedia Commons, 2) Openverse - both free licences, credited under the photo.
+    3) If nothing shows the exact model, a 'representative image' that matches the topic.
+    Never takes photos from news websites (copyright)."""
+    if not CONFIG.get("auto_images", True):
+        return None
+    query = (query or "").strip()
+    if query and CONFIG.get("official_images", True):
+        try:
+            img = _official(query, brand)
+            if img:
+                return img
+        except Exception as e:
+            print("official image search failed:", e)
+    for fn in ((_commons, _openverse) if query else ()):
+        try:
+            img = fn(query)
+            if img and img.get("url"):
+                return img
+        except Exception as e:
+            print("image search failed:", fn.__name__, e)
+    if not CONFIG.get("representative_images", True):
+        return None
+    try:
+        img = _openverse(GENERIC_Q.get(label, "car road India"), strict=False)
+        if img and img.get("url"):
+            img["representative"] = True
+            return img
+    except Exception as e:
+        print("representative image search failed:", e)
     return None
 
 
@@ -186,25 +356,41 @@ class QuotaReached(Exception):
     pass
 
 
-def gemini(system, user):
+def gemini(system, user, search=None):
     """Call Google Gemini (free tier). Key comes from the GEMINI_API_KEY secret.
+    With search on, Gemini looks up prices and specs on Google Search (free daily allowance);
+    if search isn't available it carries on without it.
     If a model is busy (503) or out of free quota (429), wait and retry, then try the
     next model in config.json -> "fallback_models"."""
+    if search is None:
+        search = CONFIG.get("use_google_search", True)
     models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
-    body = {
-        "systemInstruction": {"parts": [{"text": system}]},
-        "contents": [{"role": "user", "parts": [{"text": user}]}],
-        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 8192, "temperature": 0.4},
-    }
     key = ENV("GEMINI_API_KEY", "").strip()
     quota_hits, last = 0, ""
+
+    def make_body(with_search):
+        gen = {"maxOutputTokens": 12000, "temperature": 0.4}
+        b = {"systemInstruction": {"parts": [{"text": system}]},
+             "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": gen}
+        if with_search:
+            b["tools"] = [{"google_search": {}}]   # JSON mode can't be combined with search
+        else:
+            gen["responseMimeType"] = "application/json"
+        return b
+
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(2):
-            r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=120)
+        attempt = 0
+        while attempt < 2:
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=make_body(search), timeout=180)
             if r.status_code in (500, 502, 503, 504):  # busy: wait a little, retry, then next model
                 last = f"{model} busy ({r.status_code})"
-                time.sleep(15 * (attempt + 1))
+                attempt += 1
+                time.sleep(15 * attempt)
+                continue
+            if r.status_code in (400, 429) and search:  # search not allowed / search allowance used up
+                print(f"Google Search not available on {model} ({r.status_code}); writing without it")
+                search = False
                 continue
             if r.status_code == 429:  # free limit for this model: try the next model
                 quota_hits += 1
@@ -219,7 +405,7 @@ def gemini(system, user):
             if not data.get("candidates"):
                 raise RuntimeError("Gemini returned no text: " + json.dumps(data)[:300])
             parts = data["candidates"][0].get("content", {}).get("parts", [])
-            return "".join(p.get("text", "") for p in parts)
+            return "".join(p.get("text", "") for p in parts if not p.get("thought"))
     if quota_hits == len(models):
         raise QuotaReached("Gemini free limit reached on all models; remaining items wait for the next run")
     raise RuntimeError("Gemini unavailable right now (" + last + "). The story will be retried next run.")
@@ -235,13 +421,23 @@ def write_article(item, source_text, style, lang):
         f"FULL TEXT (may be empty):\n{source_text}"
     )
     extra = ('\n\nAlso add to the JSON: "image_query": the brand and model name in English for a photo search '
-             '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle.')
-    out = parse_json(gemini(style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels), material))
+             '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle. '
+             'Also add "brand": the main vehicle brand in English (e.g. "Toyota", "Royal Enfield"), or "" if none.')
+    system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels)
+    try:
+        out = parse_json(gemini(system, material))
+    except (ValueError, json.JSONDecodeError):
+        # the searched answer wasn't clean JSON: ask again in strict JSON mode
+        out = parse_json(gemini(system, material, search=False))
     if out.get("skip"):
         return None
     if out.get("label") not in labels:
         out["label"] = labels[0]
     out["slug"] = clean_slug(out.get("slug") or item["title"])
+    brand = out["brand"] = str(out.get("brand") or "").strip()
+    out["labels"] = [out["label"]]
+    if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
+        out["labels"].append(brand.title() if brand.islower() else brand)
     return out
 
 
@@ -255,7 +451,13 @@ def build_html(a, item, lang, draft=True):
     parts = [a["body_html"]]
     img = a.get("image")
     if img:
-        cap = ("ചിത്രം" if lang == "ml" else "Photo") + ": " + html.escape(img["credit"])
+        if img.get("representative"):
+            cap = ("പ്രതീകാത്മക ചിത്രം" if lang == "ml" else "Representative image") + " · " + html.escape(img["credit"])
+        elif img.get("official"):
+            cap = ("ചിത്രം" if lang == "ml" else "Image") + ": " + html.escape(img["credit"].replace(" (official website)", "")) \
+                + (" (ഔദ്യോഗികം)" if lang == "ml" else " (official)")
+        else:
+            cap = ("ചിത്രം" if lang == "ml" else "Photo") + ": " + html.escape(img["credit"])
         parts.insert(0, f'<figure style="margin:0 0 16px"><img src="{html.escape(img["url"])}" alt="{html.escape(a["title"])}" '
                         f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto"/>'
                         f'<figcaption style="font-size:12px;color:#888"><a href="{html.escape(img["page"])}" '
@@ -267,15 +469,26 @@ def build_html(a, item, lang, draft=True):
     if draft:
         notes = list(a.get("needs_check") or [])
         if lang == "ml":
-            notes.append("SEO: in Post settings → Permalink → Custom permalink, enter: " + a["slug"])
-        if img:
-            notes.append("Photo added automatically (free licence, Wikimedia Commons) - check it shows the right model; "
+            notes.append("TO PUBLISH: check the article, then add the label PUBLISH (Labels box on the right) and "
+                         "click Update. The bot publishes it within the hour with the SEO web address /"
+                         + a["slug"] + ".html and removes this box. (Faster: GitHub -> Actions -> Run workflow.)")
+        if img and img.get("representative"):
+            notes.append("A representative photo was added (no free photo of this exact model yet). "
+                         "Replace it with an official press photo if you have one.")
+        elif img and img.get("official"):
+            notes.append("Photo taken from the brand's official website - check it shows the right model.")
+        elif img:
+            notes.append("Photo added automatically (free licence) - check it shows the right model; "
                          "replace it with an official press photo if you have one.")
         else:
             notes.append("Add a photo with alt text: " + a["title"])
         parts.insert(0, '<p style="background:#FFF4D6;padding:10px;border-radius:6px">'
                         '<b>BEFORE PUBLISHING (delete this box):</b><br>'
                         + "<br>".join("• " + html.escape(n) for n in notes) + "</p>")
+        parts.append(f'<span class="td-slug" data-slug="{html.escape(a["slug"])}" '
+                     f'data-q="{html.escape(a.get("image_query") or "")}" data-label="{html.escape(a.get("label", ""))}" '
+                     f'data-brand="{html.escape(a.get("brand") or "")}" '
+                     f'style="display:none">&#160;</span>')
     return "\n".join(parts)
 
 
@@ -315,6 +528,7 @@ def blogger(method, path, **kw):
 
 
 def create_draft(blog_id, title, content, label, draft=True, slug=None):
+    labels = label if isinstance(label, list) else [label]
     if DRY_RUN:
         kind = "draft" if draft else "PUBLISHED"
         addr = f"/{time.strftime('%Y/%m')}/{slug}.html" if (slug and not draft) else ""
@@ -322,11 +536,11 @@ def create_draft(blog_id, title, content, label, draft=True, slug=None):
         return {"id": "dry-" + key_for(title), "url": "https://www.turbodriveindia.com" + (addr or "/dry-run.html")}
     if draft or not slug:
         return blogger("POST", f"/blogs/{blog_id}/posts", params={"isDraft": "true" if draft else "false"},
-                       json={"title": title, "content": content, "labels": [label]})
+                       json={"title": title, "content": content, "labels": labels})
     # Blogger builds the web address from the title at first publish. Publish with the
     # English slug as the title, then switch to the real title: the clean address stays.
     post = blogger("POST", f"/blogs/{blog_id}/posts", params={"isDraft": "false"},
-                   json={"title": slug.replace("-", " "), "content": content, "labels": [label]})
+                   json={"title": slug.replace("-", " "), "content": content, "labels": labels})
     return blogger("PATCH", f"/blogs/{blog_id}/posts/{post['id']}", json={"title": title})
 
 
@@ -371,6 +585,7 @@ def main():
     ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
+    publish_ready()
     items = blogger_notes() + fetch_feed_items()
     made = errors = skipped = 0
     log(f"Found {len(items)} news item(s) to look at.")
@@ -412,20 +627,23 @@ def main():
             print("skipped (not relevant):", item["title"])
             continue
 
-        a["image"] = find_image(a.get("image_query"))
+        a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
         publish = can_auto_publish(st, a) and not item["is_note"]
         if item["is_note"]:
             # rewrite your 'AI:' note draft in place; it stays a draft
             post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{item['note_post_id']}",
-                           json={"title": a["title"], "content": build_html(a, item, "ml", True), "labels": [a["label"]]})
+                           json={"title": a["title"], "content": build_html(a, item, "ml", True), "labels": a["labels"]})
         else:
-            post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["label"],
+            post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["labels"],
                                 draft=not publish, slug=a["slug"])
         if publish:
             st["pub_count"] += 1
             line = f"✅ Published automatically: {a['title']}\n🏷 {a['label']}\n🔗 {post.get('url', '')}"
         else:
-            line = f"📝 New draft: {a['title']}\n🏷 {a['label']}" + ("\n🖼 photo added" if a.get("image") else "\n🖼 no free photo found")
+            im = a.get("image") or {}
+            pic = ("🖼 official brand photo added" if im.get("official") else "🖼 representative photo added"
+                   if im.get("representative") else "🖼 free-licence photo of the model added") if im else "🖼 no photo found"
+            line = f"📝 New draft: {a['title']}\n🏷 {', '.join(a['labels'])}\n{pic}"
             if a.get("needs_check"):
                 line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
 

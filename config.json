@@ -78,5 +78,93 @@
     "gemini-2.5-flash"
   ],
   "auto_publish_requires_image": true,
-  "auto_images": true
+  "auto_images": true,
+  "official_images": true,
+  "brand_sites": {
+    "Maruti Suzuki": [
+      "www.marutisuzuki.com",
+      "www.nexaexperience.com"
+    ],
+    "Tata": [
+      "cars.tatamotors.com",
+      "ev.tatamotors.com"
+    ],
+    "Mahindra": [
+      "auto.mahindra.com"
+    ],
+    "Hyundai": [
+      "www.hyundai.com/in/en"
+    ],
+    "Toyota": [
+      "www.toyotabharat.com"
+    ],
+    "Kia": [
+      "www.kia.com/in"
+    ],
+    "Honda": [
+      "www.hondacarindia.com",
+      "www.honda2wheelersindia.com"
+    ],
+    "MG": [
+      "www.mgmotor.co.in"
+    ],
+    "Skoda": [
+      "www.skoda-auto.co.in"
+    ],
+    "Volkswagen": [
+      "www.volkswagen.co.in"
+    ],
+    "Renault": [
+      "www.renault.co.in"
+    ],
+    "Nissan": [
+      "www.nissan.in"
+    ],
+    "Citroen": [
+      "www.citroen.in"
+    ],
+    "BYD": [
+      "www.bydautoindia.com"
+    ],
+    "Jeep": [
+      "www.jeep-india.com"
+    ],
+    "BMW": [
+      "www.bmw.in"
+    ],
+    "Mercedes-Benz": [
+      "www.mercedes-benz.co.in"
+    ],
+    "Audi": [
+      "www.audi.in"
+    ],
+    "Royal Enfield": [
+      "www.royalenfield.com"
+    ],
+    "TVS": [
+      "www.tvsmotor.com"
+    ],
+    "Bajaj": [
+      "www.bajajauto.com"
+    ],
+    "Hero": [
+      "www.heromotocorp.com"
+    ],
+    "Yamaha": [
+      "www.yamaha-motor-india.com"
+    ],
+    "Suzuki": [
+      "www.suzukimotorcycle.co.in"
+    ],
+    "KTM": [
+      "www.ktm.com/en-in"
+    ],
+    "Ather": [
+      "www.atherenergy.com"
+    ],
+    "Ola Electric": [
+      "www.olaelectric.com"
+    ]
+  },
+  "use_google_search": true
 }
