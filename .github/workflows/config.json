@@ -2,7 +2,7 @@
   "model": "gemini-flash-latest",
   "max_drafts_per_run": 3,
   "auto_publish": true,
-  "auto_publish_max_per_day": 6,
+  "auto_publish_max_per_day": 20,
   "make_english": false,
   "labels_ml": [
     "വാർത്ത",
@@ -40,6 +40,11 @@
       "max_items": 5
     },
     {
+      "name": "EV brands India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Tata+EV+OR+Mahindra+BE+6+OR+XEV+OR+MG+Windsor+OR+BYD+India+OR+Maruti+e+Vitara+OR+Hyundai+Creta+Electric+when:2d",
+      "max_items": 4
+    },
+    {
       "name": "Upcoming cars India",
       "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=upcoming+car+India+unveil+OR+debut+when:2d",
       "max_items": 3
@@ -53,6 +58,11 @@
       "name": "Top car brands India",
       "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Maruti+OR+Tata+OR+Mahindra+OR+Hyundai+OR+Toyota+OR+Kia+new+car+when:1d",
       "max_items": 4
+    },
+    {
+      "name": "EV charging & policy India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=EV+charging+India+OR+electric+vehicle+policy+India+OR+PM+E-DRIVE+OR+Kerala+EV+when:3d",
+      "max_items": 3
     },
     {
       "name": "Upcoming bikes India",
@@ -190,5 +200,8 @@
   "label_merge": {
     "ലോഞ്ച്": "വാർത്ത",
     "Launch": "News"
-  }
+  },
+  "same_model_days": 3,
+  "publish_policy": "researched",
+  "incomplete_action": "skip"
 }
