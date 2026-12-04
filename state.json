@@ -49,7 +49,16 @@
   "204bba02e971682f",
   "aa34fc8fd55c416f",
   "18c3ae25ae8afe43",
-  "ec7a02e90c1c00f7"
+  "ec7a02e90c1c00f7",
+  "967a3b75c1c6a997",
+  "104976cde9931e8c",
+  "eac2293c8c186421",
+  "39d45baf2a0349b7",
+  "4f192955e05eb6b3",
+  "462cce10e6e8771a",
+  "1159c8f4194bc584",
+  "f4a9a21365ed52d3",
+  "7572dafaf5e61f81"
  ],
  "pairs": [],
  "recent_titles": [
@@ -88,7 +97,32 @@
   "Bus Transport Economic Freedom: Kerala, Tamil Nadu & Karnataka",
   "Starlink says it has met India's security rules and awaits spectrum",
   "Rising costs force Kerala's Milma to reduce milk quantity",
-  "Navi Mumbai Lights Up: Indian Racing Festival Set For Maharashtra's First-Ever Night Street Race"
+  "Navi Mumbai Lights Up: Indian Racing Festival Set For Maharashtra's First-Ever Night Street Race",
+  "KTM PowerWear Launches in India",
+  "Himalayan 750 vs Honda XL750 Transalp: Which Bike Is Better for Touring and Off-Road Riding?",
+  "Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",
+  "Tough visa rules cut India-US passenger traffic to COVID-era levels",
+  "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh",
+  "JSW Jaecoo J5-Based SUV Spied Undisguised; Hybrid Version",
+  "JSW Group stake in MG to rise to 45 percent by end 2026",
+  "HC declines to stay amended traffic chalan rules, agrees to examine PIL",
+  "Kia cars to become more expensive from January 2027",
+  "Honda unveils redesigned H logo in India, plans new SUVs for future growth",
+  "Honda turns to India for EV growth after scrapping US plans"
  ],
- "sources_removed": true
+ "sources_removed": true,
+ "merged_labels": [
+  "ലോഞ്ച്",
+  "Launch"
+ ],
+ "feed_turn": 1,
+ "models": {
+  "indianracingfestivalstreetrace": 1796432235.0,
+  "tataandmahindraelectriccarsindia": 1796427920.0,
+  "royalenfieldhimalayan750": 1796424511.0,
+  "italjetdragster": 1796424478.0,
+  "mahindrabe07": 1796417587.0,
+  "marutisuzukiservicecenter": 1796417538.0,
+  "f4indiaracecar": 1796406908.0
+ }
 }
