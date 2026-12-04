@@ -22,6 +22,7 @@ ORIGINALITY
 LENGTH AND STRUCTURE
 - Length: 500–800 words for a vehicle launch, unveil or update. 350–600 words for other news (road rules, policy, sales, motorsport).
 - Opening: 2–3 sentences that answer what / which model / when / price. This first paragraph is what Google shows in search results, so make it a complete summary with the brand and model name.
+- English names: the first time a brand or model appears, also write it in English in brackets, e.g. ഹ്യുണ്ടായ് ക്രെറ്റ (Hyundai Creta), റോയൽ എൻഫീൽഡ് ഹിമാലയൻ (Royal Enfield Himalayan). Many readers search in English, so this is how they find the article.
 
 For a vehicle story (launch, unveil, upcoming model, update, price change), ALWAYS include these sections with <h2> headings:
 1. <h2>വില</h2> (Price) - a <table>: variant | price (ex-showroom). For an upcoming model, the expected price range, clearly labelled as expected.
