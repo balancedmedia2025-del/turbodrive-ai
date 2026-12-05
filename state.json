@@ -105,7 +105,12 @@
   "b56485a2352c0852",
   "03bc183ccc1e5dec",
   "1e6c01361584d544",
-  "00531edbd2e6db81"
+  "00531edbd2e6db81",
+  "fcff1cf658e2c95d",
+  "2c3bfeae24bbf99e",
+  "5ac7e4c0cc241ab4",
+  "874858d0527c483d",
+  "4020f8c7f10093ca"
  ],
  "pairs": [],
  "recent_titles": [
@@ -180,31 +185,38 @@
   "JSW Combat First Impressions – Impressive Product But Overpriced For India",
   "2026 Honda Alpha Variants Explained: Core, Pro And Ultra Compared",
   "PM E-DRIVE Scheme",
-  "Honda Alpha vs Rivals"
+  "Honda Alpha vs Rivals",
+  "India’s EV ecosystem expands with over 46 lakh vehicles supported under MHI schemes",
+  "Hyundai Creta Electric On Road Price Akashiganga Dec 2026 - ₹19.41L",
+  "India’s EV Charging Ecosystem, Part 1: The Infrastructure Layer",
+  "Honda Avancier 7-Seater Hybrid SUV Likely to Launch in India in 2027; Toyota Fortuner Rival"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 14,
+ "feed_turn": 15,
  "models": {
-  "indianracingfestivalstreetrace": 1796433465.0,
+  "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
   "royalenfieldhimalayan750": 1796424511.0,
   "italjetdragster": 1796424478.0,
   "mahindrabe07": 1796417587.0,
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
-  "toyotafortuner": 1796476866.0,
-  "kiacarsindia": 1796476893.0,
-  "marutiertigatoyotainnovahycross": 1796476921.0,
-  "bmwix3": 1796481404.0,
-  "jswcombatsuv": 1796481542.0,
-  "hondaalphaelectricsuv": 1796461989.8074784,
-  "electrictruckcommercialvehicleindia": 1796462106.550583,
-  "hondaalpha": 1796462175.0833757
+  "toyotafortuner": 1796482159.0,
+  "kiacarsindia": 1796482158.0,
+  "marutiertigatoyotainnovahycross": 1796482156.0,
+  "bmwix3": 1796482154.0,
+  "jswcombatsuv": 1796482152.0,
+  "hondaalphaelectricsuv": 1796481809.0,
+  "electrictruckcommercialvehicleindia": 1796481907.0,
+  "hondaalpha": 1796481997.0,
+  "evchargingstationindia": 1796462502.3762686,
+  "hondaavancier": 1796462557.0793889
  },
  "pub_day": "2026-12-05",
- "pub_count": 5
+ "pub_count": 5,
+ "old_photos_fixed_v2": true
 }
