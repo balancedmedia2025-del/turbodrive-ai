@@ -76,7 +76,10 @@
   "6b3789c4e1a3a53f",
   "23ac2fffbdf51143",
   "70c492f6dde05959",
-  "9be0b288fa89c838"
+  "9be0b288fa89c838",
+  "cc377f89827cfd84",
+  "ef35c2715cd17af0",
+  "6dec74535d9ccca1"
  ],
  "pairs": [],
  "recent_titles": [
@@ -134,14 +137,17 @@
   "INTERVIEW | ‘Deep tech Keralam’s next big startup opportunity’",
   "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway",
   "Italjet Dragster 300 Launched in India at Rs. 5.99 Lakh Ex-showroom",
-  "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L"
+  "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L",
+  "Top 10 Car Brands Nov 2026 – Maruti Suzuki, Tata, Mahindra, Hyundai, Kia",
+  "Introducing the new Hyundai i20 N Rally2 EVO: built for customers, ready for 2027",
+  "Delhi HC declines stay on 50% traffic challan deposit rule, seeks Centre’s response | India News"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 9,
+ "feed_turn": 10,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
