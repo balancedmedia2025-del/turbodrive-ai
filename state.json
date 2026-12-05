@@ -147,7 +147,8 @@
   "96567e68ff05852a",
   "dc67e90ff81df4dd",
   "43ddb32300226246",
-  "51c2e5067cbcfea8"
+  "51c2e5067cbcfea8",
+  "40629e3564c6f4a2"
  ],
  "pairs": [],
  "recent_titles": [
@@ -251,14 +252,16 @@
   "Why is JSW betting on hybrid cars to drive India's electric mobility shift?",
   "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies",
   "Can BaaS and 2-wheelers lift Honda’s Alpha in the EV race?",
-  "JSW Combat Bookings Open Today: Here’s A Guide For Delivery Timelines, Booking Process And Booking Amount"
+  "JSW Combat Bookings Open Today: Here’s A Guide For Delivery Timelines, Booking Process And Booking Amount",
+  "BRICS Summit: Delhi Police issues traffic advisory amid VVIP movement",
+  "Toyota Has 6 New Models Coming In 2026. Here's All Of Them"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 35,
+ "feed_turn": 36,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -291,10 +294,11 @@
   "marutibrezzagrandvitara": 1796509269.0,
   "yamahafzs": 1796506411.0,
   "jswmotors": 1796508708.0,
-  "airplaneflightindia": 1796509726.0
+  "airplaneflightindia": 1796509726.0,
+  "delhitrafficpolice": 1796501068.0874007
  },
- "pub_day": "2026-12-05",
- "pub_count": 13,
+ "pub_day": "2026-12-06",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
