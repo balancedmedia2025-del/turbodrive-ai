@@ -121,7 +121,10 @@
   "c4ab0194c1c3389e",
   "8d99e4c2b6bd0dc9",
   "c126401ad2b1eac0",
-  "f394f23bc21689a7"
+  "f394f23bc21689a7",
+  "f9058b24f77fbac1",
+  "68f1fe5f2e70a172",
+  "cc0447124432e315"
  ],
  "pairs": [],
  "recent_titles": [
@@ -207,14 +210,16 @@
   "Kawasaki KLE500 S launched at Rs 6.70 lakh",
   "Ather Energy FY26 Results: Net Loss Narrows to ₹517 Cr, Revenue Jumps 66%",
   "7 Best Electric SUVs Under 25 Lakh in India",
-  "Honda Alpha electric SUV makes global debut in India"
+  "Honda Alpha electric SUV makes global debut in India",
+  "How a car becomes Indian Car of the Year: The rules explained",
+  "Videos of 2026 HONDA REBEL 300 E-CLUTCH REVIEW - WORTH THE WAIT?, news & updates"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 17,
+ "feed_turn": 18,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -237,7 +242,8 @@
   "mahindraxev9e": 1796465227.5491843,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
-  "hondaalphaev": 1796469203.4297552
+  "hondaalphaev": 1796469203.4297552,
+  "hondarebel300": 1796472303.015916
  },
  "pub_day": "2026-12-05",
  "pub_count": 5,
