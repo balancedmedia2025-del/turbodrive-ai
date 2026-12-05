@@ -130,7 +130,10 @@
   "7a871f2100d5cfdd",
   "16c4b96139f4dabb",
   "36d995493fb737dc",
-  "c729b975abb89e1e"
+  "c729b975abb89e1e",
+  "d5728d956c7e074e",
+  "a4be5e6316f43ce6",
+  "8745cf65172aa465"
  ],
  "pairs": [],
  "recent_titles": [
@@ -223,14 +226,16 @@
   "Rajasthan Wildlife Census 2026: State Records 2.73 Lakh Wild Animals; Udaipur District Has 10,070",
   "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
   "Gurugram bans two-wheelers, three-wheelers on national highways, expressways",
-  "BMW iX4 Patented in India: Launch on the Cards Soon?"
+  "BMW iX4 Patented in India: Launch on the Cards Soon?",
+  "Formula 4 racing spectacle thrills Navi Mumbaikars",
+  "MG Hector Tomahawk Features: EV and PHEV Variants Explained"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 20,
+ "feed_turn": 21,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -255,10 +260,16 @@
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796469203.4297552,
   "hondarebel300": 1796492119.0,
-  "hondaelevate": 1796480553.8578146,
-  "bmwix4": 1796480970.317887
+  "hondaelevate": 1796501137.0,
+  "bmwix4": 1796500826.0,
+  "mghectorphev": 1796481728.0180626
  },
  "pub_day": "2026-12-05",
- "pub_count": 6,
- "old_photos_fixed_v2": true
+ "pub_count": 7,
+ "old_photos_fixed_v2": true,
+ "photo_tries": {
+  "3260586033010279913": 1,
+  "5447346479891000026": 1,
+  "3545673560756435733": 1
+ }
 }
