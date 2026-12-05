@@ -68,7 +68,13 @@
   "79ad36ff52172294",
   "bc8d3f85de512c0d",
   "462cce10e6e8771a",
-  "fe9623c5f3c2497e"
+  "fe9623c5f3c2497e",
+  "333e296a321864b3",
+  "d569fda91c9e5582",
+  "077fb50362842ce4",
+  "3475e9eb0edff321",
+  "6b3789c4e1a3a53f",
+  "23ac2fffbdf51143"
  ],
  "pairs": [],
  "recent_titles": [
@@ -122,14 +128,16 @@
   "Mahindra to hike SUV and EV prices by up to 3.5% starting 2027",
   "JSW Motors unveils JSW Combat phev at Rs 40.99 lakh onwards",
   "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh",
-  "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch"
+  "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch",
+  "INTERVIEW | ‘Deep tech Keralam’s next big startup opportunity’",
+  "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 7,
+ "feed_turn": 8,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
