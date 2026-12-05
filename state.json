@@ -138,7 +138,9 @@
   "ac1c9f298109c272",
   "214a70cc2d77a612",
   "80341e215e1ce039",
-  "8887239c18f2c72e"
+  "8887239c18f2c72e",
+  "a47b41e2bb225557",
+  "3b4d356ce60c6abb"
  ],
  "pairs": [],
  "recent_titles": [
@@ -234,14 +236,15 @@
   "BMW iX4 Patented in India: Launch on the Cards Soon?",
   "Formula 4 racing spectacle thrills Navi Mumbaikars",
   "MG Hector Tomahawk Features: EV and PHEV Variants Explained",
-  "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac"
+  "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
+  "How Maruti’s small car base is fuelling its SUV sales"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 23,
+ "feed_turn": 24,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -270,10 +273,11 @@
   "bmwix4": 1796500826.0,
   "mghectorphev": 1796501536.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
-  "kiacarens": 1796501668.0
+  "kiacarens": 1796501668.0,
+  "marutibrezzagrandvitara": 1796485060.2638388
  },
  "pub_day": "2026-12-05",
- "pub_count": 9,
+ "pub_count": 10,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -281,7 +285,8 @@
   "3545673560756435733": 1,
   "2952457550877933226": 2,
   "4988935975171777861": 1,
-  "2238133886672169473": 1,
-  "6551571545377670222": 1
+  "2238133886672169473": 2,
+  "6551571545377670222": 2,
+  "8275659133560266208": 1
  }
 }
