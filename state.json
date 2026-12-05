@@ -63,7 +63,12 @@
   "d340fc3f34c2b5da",
   "eac2293c8c186421",
   "104976cde9931e8c",
-  "0eea3f82673a6361"
+  "0eea3f82673a6361",
+  "832a6f26001b9ed1",
+  "79ad36ff52172294",
+  "bc8d3f85de512c0d",
+  "462cce10e6e8771a",
+  "fe9623c5f3c2497e"
  ],
  "pairs": [],
  "recent_titles": [
@@ -116,14 +121,15 @@
   "Fernando Alonso to Take Aston Martin’s Call of Duty Dreadnought to the Dakar Rally 2027",
   "Mahindra to hike SUV and EV prices by up to 3.5% starting 2027",
   "JSW Motors unveils JSW Combat phev at Rs 40.99 lakh onwards",
-  "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh"
+  "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh",
+  "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 6,
+ "feed_turn": 7,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
