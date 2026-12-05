@@ -141,7 +141,9 @@
   "8887239c18f2c72e",
   "a47b41e2bb225557",
   "a1397b311e4fd0a8",
-  "5a16e0a82f2f7c12"
+  "5a16e0a82f2f7c12",
+  "eae0e456b80c5921",
+  "88d904eba353e5a8"
  ],
  "pairs": [],
  "recent_titles": [
@@ -240,14 +242,16 @@
   "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
   "How Maruti’s small car base is fuelling its SUV sales",
   "Yamaha FZ-S Fi Ver 4.0 variants discontinued",
-  "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits"
+  "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits",
+  "Elite Developers: Ultra-luxury projects in prime locations across Thrissur and Thiruvananthapuram",
+  "Why is JSW betting on hybrid cars to drive India's electric mobility shift?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 28,
+ "feed_turn": 29,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -273,15 +277,16 @@
   "hondaalphaev": 1796469203.4297552,
   "hondarebel300": 1796492119.0,
   "hondaelevate": 1796501137.0,
-  "bmwix4": 1796500826.0,
+  "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
   "kiacarens": 1796505539.0,
   "marutibrezzagrandvitara": 1796505161.0,
-  "yamahafzs": 1796506411.0
+  "yamahafzs": 1796506411.0,
+  "jswmotors": 1796488907.47105
  },
  "pub_day": "2026-12-05",
- "pub_count": 11,
+ "pub_count": 12,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
