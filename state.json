@@ -100,7 +100,12 @@
   "cfc21c5f3110ba81",
   "a3f1f9d3cb052ff7",
   "e5e186be6e7e2423",
-  "b55f9d5b83d041f8"
+  "b55f9d5b83d041f8",
+  "bb5286fdbf66b176",
+  "b56485a2352c0852",
+  "03bc183ccc1e5dec",
+  "1e6c01361584d544",
+  "00531edbd2e6db81"
  ],
  "pairs": [],
  "recent_titles": [
@@ -172,14 +177,17 @@
   "Upcoming MPVs in India: Maruti, Toyota, Hyundai, Kia and Renault Gear Up for the Next Big Battle",
   "India-Spec BMW iX3 Long-Wheelbase First Impressions; Launch At Bharat Mobility Expo 2027",
   "Navi Mumbai to host Maharashtra's first Formula 4 night street race on 3.73-km Palm Beach Road circuit",
-  "JSW Combat First Impressions – Impressive Product But Overpriced For India"
+  "JSW Combat First Impressions – Impressive Product But Overpriced For India",
+  "2026 Honda Alpha Variants Explained: Core, Pro And Ultra Compared",
+  "PM E-DRIVE Scheme",
+  "Honda Alpha vs Rivals"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 13,
+ "feed_turn": 14,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -191,8 +199,11 @@
   "toyotafortuner": 1796476866.0,
   "kiacarsindia": 1796476893.0,
   "marutiertigatoyotainnovahycross": 1796476921.0,
-  "bmwix3": 1796461546.8061664,
-  "jswcombatsuv": 1796461739.0919545
+  "bmwix3": 1796481404.0,
+  "jswcombatsuv": 1796481542.0,
+  "hondaalphaelectricsuv": 1796461989.8074784,
+  "electrictruckcommercialvehicleindia": 1796462106.550583,
+  "hondaalpha": 1796462175.0833757
  },
  "pub_day": "2026-12-05",
  "pub_count": 5
