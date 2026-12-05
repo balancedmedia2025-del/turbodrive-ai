@@ -79,7 +79,14 @@
   "9be0b288fa89c838",
   "cc377f89827cfd84",
   "ef35c2715cd17af0",
-  "6dec74535d9ccca1"
+  "6dec74535d9ccca1",
+  "88a208c0e5325fb6",
+  "71c3a158cd71b460",
+  "d7ad8313c00919b6",
+  "1cf0e29ae1cc8fe0",
+  "cac5957023874301",
+  "78b19e465d8e3167",
+  "7c271c21a701dc18"
  ],
  "pairs": [],
  "recent_titles": [
@@ -140,14 +147,19 @@
   "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L",
   "Top 10 Car Brands Nov 2026 – Maruti Suzuki, Tata, Mahindra, Hyundai, Kia",
   "Introducing the new Hyundai i20 N Rally2 EVO: built for customers, ready for 2027",
-  "Delhi HC declines stay on 50% traffic challan deposit rule, seeks Centre’s response | India News"
+  "Delhi HC declines stay on 50% traffic challan deposit rule, seeks Centre’s response | India News",
+  "India-spec BMW iX3 LWB Revealed; India Launch in February 2027",
+  "BMW iX3 LWB previewed ahead of Auto Expo debut",
+  "NHAI expands digital FASTag Local Pass facility to 121 toll plazas nationwide",
+  "Honda Cars India Begin Production Of Honda Alpha Electric SUV",
+  "Toyota Innova Hycross 2022-2026 On Road Price Karaikudi Dec 2026 - ₹23.31L"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 10,
+ "feed_turn": 11,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
