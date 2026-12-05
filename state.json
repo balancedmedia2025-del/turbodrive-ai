@@ -264,7 +264,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 37,
+ "feed_turn": 38,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -299,7 +299,7 @@
   "jswmotors": 1796508708.0,
   "airplaneflightindia": 1796509726.0,
   "delhitrafficpolice": 1796520869.0,
-  "skodakodiaq": 1796504318.8722928
+  "skodakodiaq": 1796524134.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 2,
@@ -321,7 +321,8 @@
   "4988935975171777861": 4,
   "8748317801622999267": 2,
   "3187614773500495309": 1,
-  "191566020684073927": 1
+  "191566020684073927": 2,
+  "8004992016983447433": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true
