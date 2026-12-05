@@ -139,7 +139,8 @@
   "214a70cc2d77a612",
   "80341e215e1ce039",
   "8887239c18f2c72e",
-  "a47b41e2bb225557"
+  "a47b41e2bb225557",
+  "a1397b311e4fd0a8"
  ],
  "pairs": [],
  "recent_titles": [
@@ -236,7 +237,8 @@
   "Formula 4 racing spectacle thrills Navi Mumbaikars",
   "MG Hector Tomahawk Features: EV and PHEV Variants Explained",
   "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
-  "How Maruti’s small car base is fuelling its SUV sales"
+  "How Maruti’s small car base is fuelling its SUV sales",
+  "Yamaha FZ-S Fi Ver 4.0 variants discontinued"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -273,10 +275,11 @@
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
   "kiacarens": 1796505539.0,
-  "marutibrezzagrandvitara": 1796505161.0
+  "marutibrezzagrandvitara": 1796505161.0,
+  "yamahafzs": 1796485902.6099463
  },
  "pub_day": "2026-12-05",
- "pub_count": 10,
+ "pub_count": 11,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -290,13 +293,8 @@
   "8275659133560266208": 1
  },
  "photo_tries2": {
-  "8275659133560266208": 1,
-  "2238133886672169473": 1,
   "6551571545377670222": 1,
-  "2952457550877933226": 1,
   "3260586033010279913": 1,
-  "4988935975171777861": 1,
-  "5447346479891000026": 1,
-  "3545673560756435733": 1
+  "4988935975171777861": 1
  }
 }
