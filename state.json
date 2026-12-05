@@ -243,7 +243,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 24,
+ "feed_turn": 25,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -253,8 +253,8 @@
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
-  "kiacarsindia": 1796482158.0,
-  "marutiertigatoyotainnovahycross": 1796482156.0,
+  "kiacarsindia": 1796505550.0,
+  "marutiertigatoyotainnovahycross": 1796505548.0,
   "bmwix3": 1796482154.0,
   "jswcombatsuv": 1796482672.0,
   "hondaalphaelectricsuv": 1796483976.0,
@@ -270,10 +270,10 @@
   "hondarebel300": 1796492119.0,
   "hondaelevate": 1796501137.0,
   "bmwix4": 1796500826.0,
-  "mghectorphev": 1796501536.0,
+  "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
-  "kiacarens": 1796501668.0,
-  "marutibrezzagrandvitara": 1796504881.0
+  "kiacarens": 1796505539.0,
+  "marutibrezzagrandvitara": 1796505161.0
  },
  "pub_day": "2026-12-05",
  "pub_count": 10,
@@ -288,5 +288,15 @@
   "6551571545377670222": 1,
   "6592168907319308395": 1,
   "8275659133560266208": 1
+ },
+ "photo_tries2": {
+  "8275659133560266208": 1,
+  "2238133886672169473": 1,
+  "6551571545377670222": 1,
+  "2952457550877933226": 1,
+  "3260586033010279913": 1,
+  "4988935975171777861": 1,
+  "5447346479891000026": 1,
+  "3545673560756435733": 1
  }
 }
