@@ -94,7 +94,13 @@
   "51f169022782b248",
   "377e2753d59bb18d",
   "598d1bcfa443bc0d",
-  "24bc054dc73127b4"
+  "24bc054dc73127b4",
+  "8c873cdf87ffe5e0",
+  "0df8a4c92683e45c",
+  "cfc21c5f3110ba81",
+  "a3f1f9d3cb052ff7",
+  "e5e186be6e7e2423",
+  "b55f9d5b83d041f8"
  ],
  "pairs": [],
  "recent_titles": [
@@ -163,14 +169,17 @@
   "Toyota Innova Hycross 2022-2026 On Road Price Karaikudi Dec 2026 - ₹23.31L",
   "Why The Toyota Fortuner's Global Unveil Got Delayed: New Timeline Revealed",
   "Kia Cars to get Expensive From January 2027",
-  "Upcoming MPVs in India: Maruti, Toyota, Hyundai, Kia and Renault Gear Up for the Next Big Battle"
+  "Upcoming MPVs in India: Maruti, Toyota, Hyundai, Kia and Renault Gear Up for the Next Big Battle",
+  "India-Spec BMW iX3 Long-Wheelbase First Impressions; Launch At Bharat Mobility Expo 2027",
+  "Navi Mumbai to host Maharashtra's first Formula 4 night street race on 3.73-km Palm Beach Road circuit",
+  "JSW Combat First Impressions – Impressive Product But Overpriced For India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 12,
+ "feed_turn": 13,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -179,10 +188,12 @@
   "mahindrabe07": 1796417587.0,
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
-  "toyotafortuner": 1796457060.7283113,
-  "kiacarsindia": 1796457088.9693384,
-  "marutiertigatoyotainnovahycross": 1796457116.9506004
+  "toyotafortuner": 1796476866.0,
+  "kiacarsindia": 1796476893.0,
+  "marutiertigatoyotainnovahycross": 1796476921.0,
+  "bmwix3": 1796461546.8061664,
+  "jswcombatsuv": 1796461739.0919545
  },
  "pub_day": "2026-12-05",
- "pub_count": 3
+ "pub_count": 5
 }
