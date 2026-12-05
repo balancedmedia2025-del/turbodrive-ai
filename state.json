@@ -126,7 +126,11 @@
   "68f1fe5f2e70a172",
   "cc0447124432e315",
   "cf30829991f69774",
-  "e1aceae553899a73"
+  "e1aceae553899a73",
+  "7a871f2100d5cfdd",
+  "16c4b96139f4dabb",
+  "36d995493fb737dc",
+  "c729b975abb89e1e"
  ],
  "pairs": [],
  "recent_titles": [
@@ -216,14 +220,17 @@
   "How a car becomes Indian Car of the Year: The rules explained",
   "Videos of 2026 HONDA REBEL 300 E-CLUTCH REVIEW - WORTH THE WAIT?, news & updates",
   "Bi-Weekly Two-Wheeler News: TVS, Italjet, Bajaj and Kawasaki Launch New Models and Updates",
-  "Rajasthan Wildlife Census 2026: State Records 2.73 Lakh Wild Animals; Udaipur District Has 10,070"
+  "Rajasthan Wildlife Census 2026: State Records 2.73 Lakh Wild Animals; Udaipur District Has 10,070",
+  "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
+  "Gurugram bans two-wheelers, three-wheelers on national highways, expressways",
+  "BMW iX4 Patented in India: Launch on the Cards Soon?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 19,
+ "feed_turn": 20,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -247,9 +254,11 @@
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796469203.4297552,
-  "hondarebel300": 1796492119.0
+  "hondarebel300": 1796492119.0,
+  "hondaelevate": 1796480553.8578146,
+  "bmwix4": 1796480970.317887
  },
  "pub_day": "2026-12-05",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true
 }
