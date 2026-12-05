@@ -143,7 +143,8 @@
   "a1397b311e4fd0a8",
   "5a16e0a82f2f7c12",
   "eae0e456b80c5921",
-  "88d904eba353e5a8"
+  "88d904eba353e5a8",
+  "43ddb32300226246"
  ],
  "pairs": [],
  "recent_titles": [
@@ -244,14 +245,15 @@
   "Yamaha FZ-S Fi Ver 4.0 variants discontinued",
   "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits",
   "Elite Developers: Ultra-luxury projects in prime locations across Thrissur and Thiruvananthapuram",
-  "Why is JSW betting on hybrid cars to drive India's electric mobility shift?"
+  "Why is JSW betting on hybrid cars to drive India's electric mobility shift?",
+  "Can BaaS and 2-wheelers lift Honda’s Alpha in the EV race?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 29,
+ "feed_turn": 30,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -262,7 +264,7 @@
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
   "kiacarsindia": 1796505550.0,
-  "marutiertigatoyotainnovahycross": 1796505548.0,
+  "marutiertigatoyotainnovahycross": 1796509270.0,
   "bmwix3": 1796482154.0,
   "jswcombatsuv": 1796482672.0,
   "hondaalphaelectricsuv": 1796483976.0,
@@ -280,10 +282,10 @@
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
-  "kiacarens": 1796505539.0,
-  "marutibrezzagrandvitara": 1796505161.0,
+  "kiacarens": 1796509269.0,
+  "marutibrezzagrandvitara": 1796509269.0,
   "yamahafzs": 1796506411.0,
-  "jswmotors": 1796488907.47105
+  "jswmotors": 1796508708.0
  },
  "pub_day": "2026-12-05",
  "pub_count": 12,
@@ -305,5 +307,6 @@
   "4988935975171777861": 4,
   "8748317801622999267": 2
  },
- "brand_photo_fix_v1": true
+ "brand_photo_fix_v1": true,
+ "brand_photo_fix_v2": true
 }
