@@ -276,11 +276,16 @@ def _pdf_text(raw):
         return ""
 
 
-def _mail_text(msg_id, part, out):
-    """Collect the email's text (plain text preferred over HTML) and the text of attached PDFs."""
+def _mail_text(msg_id, part, out, imgs=None):
+    """Collect the email's text (plain text preferred over HTML), the text of attached PDFs,
+    and attached / embedded photos (into imgs)."""
     mime, body = part.get("mimeType", ""), part.get("body", {})
     name = (part.get("filename") or "").lower()
     subs = part.get("parts", []) or []
+    if imgs is not None and mime.startswith("image/") and body.get("attachmentId") and mime != "image/gif":
+        att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
+        imgs.append((part.get("filename") or "photo.jpg", _b64(att.get("data", ""))))
+        return
     if name.endswith(".pdf") and body.get("attachmentId"):
         att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
         out.append("ATTACHED PDF (" + part["filename"] + "):\n" + _pdf_text(_b64(att.get("data", ""))))
@@ -290,13 +295,42 @@ def _mail_text(msg_id, part, out):
     if mime == "multipart/alternative" and subs:
         plain = [x for x in subs if x.get("mimeType") == "text/plain"]
         subs = plain or subs
-        return _mail_text(msg_id, subs[0] if plain else subs[-1], out)
+        return _mail_text(msg_id, subs[0] if plain else subs[-1], out, imgs)
     if mime == "text/plain" and body.get("data"):
         out.append(_b64(body["data"]).decode("utf-8", "ignore"))
     elif mime == "text/html" and body.get("data"):
         out.append(BeautifulSoup(_b64(body["data"]).decode("utf-8", "ignore"), "html.parser").get_text("\n", strip=True))
     for sub in subs:
-        _mail_text(msg_id, sub, out)
+        _mail_text(msg_id, sub, out, imgs)
+
+
+def host_photo(raw, name, slug, n):
+    """Resize a press photo (max 1600px wide, JPEG) and store it in your public images repo on GitHub.
+    Returns its web address (served fast by the jsDelivr CDN), or None if it's a tiny logo/icon."""
+    repo, token = CONFIG.get("pr_images_repo", ""), ENV("IMAGES_TOKEN", "").strip()
+    if not repo or not token:
+        return None
+    try:
+        import io, base64
+        from PIL import Image
+        im = Image.open(io.BytesIO(raw))
+        if im.width < 500 or im.height < 300:          # logos, signatures, icons
+            return None
+        im = im.convert("RGB")
+        im.thumbnail((1600, 1600))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=85, optimize=True)
+        path = time.strftime("%Y/%m/") + f"{slug[:60]}-{n}.jpg"
+        r = requests.put(f"https://api.github.com/repos/{repo}/contents/{path}", timeout=60,
+                         headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"},
+                         json={"message": "press photo: " + path, "content": base64.b64encode(buf.getvalue()).decode()})
+        if r.status_code not in (200, 201):
+            print("photo upload failed:", r.status_code, r.text[:200])
+            return None
+        return {"url": f"https://cdn.jsdelivr.net/gh/{repo}@main/{path}", "w": im.width, "h": im.height}
+    except Exception as e:
+        print("photo skipped:", name, e)
+        return None
 
 
 def press_releases(st):
@@ -321,8 +355,8 @@ def press_releases(st):
     for m in res.get("messages", []):
         msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
         heads = {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
-        parts = []
-        _mail_text(m["id"], msg.get("payload", {}), parts)
+        parts, photos = [], []
+        _mail_text(m["id"], msg.get("payload", {}), parts, photos)
         text = "\n\n".join(p for p in parts if p.strip())[:15000]
         subject = re.sub(r"^\s*(fwd?|fw|re)\s*:\s*", "", heads.get("subject", ""), flags=re.I).strip()
         item = {"title": subject or "Press release", "link": "", "source": "Official press release",
@@ -342,12 +376,29 @@ def press_releases(st):
             log(f"⏭ Press release skipped (not automotive): {subject[:80]}")
             continue
         a["needs_check"] = []
-        a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        hosted = []
+        for i, (fname, raw) in enumerate(photos[:CONFIG.get("pr_max_images", 4)], 1):
+            h = host_photo(raw, fname, a["slug"], i)
+            if h:
+                hosted.append(h)
+        who = a.get("brand") or "Company"
+        if hosted:
+            first = hosted[0]
+            a["image"] = {"url": first["url"], "page": first["url"], "official": True,
+                          "credit": f"{who} (official website)", "w": first["w"], "h": first["h"]}
+            if len(hosted) > 1:
+                a["body_html"] += "<h2>ചിത്രങ്ങൾ</h2>" + "".join(
+                    f'<figure style="margin:0 0 14px"><img src="{h["url"]}" alt="{html.escape(a["title"])}" '
+                    f'width="{h["w"]}" height="{h["h"]}" loading="lazy" style="width:100%;height:auto"/>'
+                    f'<figcaption style="font-size:12px;color:#888">ചിത്രം: {html.escape(who)} (ഔദ്യോഗികം)</figcaption></figure>'
+                    for h in hosted[1:])
+        else:
+            a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
         post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", False), a["labels"],
                             draft=not CONFIG.get("pr_auto_publish", True), slug=a["slug"])
         gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
         count += 1
-        log(f"📨 Press release published: {a['title']}\n🔗 {post.get('url', '')}")
+        log(f"📨 Press release published: {a['title']}\n🖼 {len(hosted)} press photo(s) used\n🔗 {post.get('url', '')}")
         time.sleep(CONFIG.get("pause_seconds", 15))
     return count
 
@@ -674,12 +725,74 @@ def gemini(system, user, search=None):
     raise RuntimeError("Gemini unavailable right now (" + last + "). The story will be retried next run.")
 
 
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                             "Chrome/131.0 Safari/537.36", "Accept-Language": "en-IN,en;q=0.9"}
+TRUSTED = ("autocarindia", "overdrive", "carwale", "bikewale", "zigwheels", "team-bhp", "rushlane", "autocarpro",
+           "cardekho", "bikedekho", "timesofindia", "hindustantimes", "livemint", "economictimes", "financialexpress",
+           "news18", "indianexpress", "ndtv", "thehindu", "business-standard", "motorbeam", "evo", "gaadiwaadi",
+           "drivespark", "91wheels", "v3cars", "autox", "cartoq", "manoramaonline", "mathrubhumi", "onmanorama")
+_research_note = {"said": False}
+
+
+def _page_facts(url, limit=5000):
+    """Article text INCLUDING spec/price tables (short cells kept)."""
+    try:
+        r = requests.get(url, headers=BROWSER_UA, timeout=25)
+        if r.status_code >= 400:
+            return ""
+    except Exception:
+        return ""
+    soup = BeautifulSoup(r.text, "html.parser")
+    for t in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
+        t.decompose()
+    out = []
+    for el in soup.find_all(["h1", "h2", "h3", "p", "li", "tr"]):
+        if el.name == "tr":
+            cells = [c.get_text(" ", strip=True) for c in el.find_all(["th", "td"])]
+            line = " | ".join(c for c in cells if c)
+        else:
+            line = el.get_text(" ", strip=True)
+        if len(line) > 6 and line not in out:
+            out.append(line)
+    return "\n".join(out)[:limit]
+
+
+def web_research(item):
+    """Free fallback when Gemini's Google Search isn't available: find the same story on trusted
+    Indian auto sites through Bing News, and read those pages directly. Real pages, not AI memory."""
+    q = re.sub(r"\s+-\s+[^-]+$", "", item["title"])[:150]
+    try:
+        r = requests.get("https://www.bing.com/news/search", headers=BROWSER_UA, timeout=25,
+                         params={"q": q, "format": "rss", "cc": "IN", "setlang": "en-IN"})
+        feed = feedparser.parse(r.text)
+    except Exception as e:
+        print("web research search failed:", e)
+        return ""
+    from urllib.parse import parse_qs
+    links = []
+    for e in feed.entries[:15]:
+        u = e.get("link", "")
+        if "bing.com" in u and "url=" in u:
+            u = parse_qs(urlparse(u).query).get("url", [u])[0]
+        host = urlparse(u).netloc.lower()
+        if u and any(t in host for t in TRUSTED) and u not in links:
+            links.append(u)
+    notes = []
+    for u in links[:4]:
+        text = _page_facts(u)
+        if len(text) > 400:
+            notes.append(f"SOURCE: {urlparse(u).netloc}\n{text}")
+        if len(notes) >= 3:
+            break
+    return "\n\n".join(notes)[:12000]
+
+
 def research(item, source_text):
     """Step 1: Gemini looks the story up on Google Search and lists the current, real facts
     (prices, specs, launch status). Returns notes ONLY if Google Search was really used -
     otherwise "" so nothing is filled in from the AI's memory."""
     if not CONFIG.get("use_google_search", True):
-        return ""
+        return web_research(item)
     ask = ("Use Google Search to research this Indian automotive news item in depth, like an Autocar India "
            "journalist preparing a full story. Search the brand's official India website/press release and "
            "Indian auto media. List the CURRENT facts:\n"
@@ -721,8 +834,11 @@ def research(item, source_text):
             if text.strip() and (meta.get("groundingChunks") or meta.get("webSearchQueries")):
                 return text.strip()[:9000]
             print("research answer had no Google Search results - not used")
-            return ""
-    return ""
+            break
+    if not _research_note["said"]:
+        _research_note["said"] = True
+        log("ℹ️ Gemini's Google Search isn't available on this key - reading trusted auto websites directly instead.")
+    return web_research(item)
 
 
 def write_article(item, source_text, style, lang):
