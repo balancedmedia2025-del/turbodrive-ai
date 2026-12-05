@@ -140,7 +140,8 @@
   "80341e215e1ce039",
   "8887239c18f2c72e",
   "a47b41e2bb225557",
-  "a1397b311e4fd0a8"
+  "a1397b311e4fd0a8",
+  "5a16e0a82f2f7c12"
  ],
  "pairs": [],
  "recent_titles": [
@@ -238,14 +239,15 @@
   "MG Hector Tomahawk Features: EV and PHEV Variants Explained",
   "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
   "How Maruti’s small car base is fuelling its SUV sales",
-  "Yamaha FZ-S Fi Ver 4.0 variants discontinued"
+  "Yamaha FZ-S Fi Ver 4.0 variants discontinued",
+  "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 27,
+ "feed_turn": 28,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -276,7 +278,7 @@
   "autorickshawtrafficpoliceindia": 1796501622.0,
   "kiacarens": 1796505539.0,
   "marutibrezzagrandvitara": 1796505161.0,
-  "yamahafzs": 1796505727.0
+  "yamahafzs": 1796506411.0
  },
  "pub_day": "2026-12-05",
  "pub_count": 11,
@@ -293,9 +295,9 @@
   "8275659133560266208": 1
  },
  "photo_tries2": {
-  "6551571545377670222": 3,
-  "3260586033010279913": 3,
-  "4988935975171777861": 3,
+  "6551571545377670222": 4,
+  "3260586033010279913": 4,
+  "4988935975171777861": 4,
   "8748317801622999267": 2
  },
  "brand_photo_fix_v1": true
