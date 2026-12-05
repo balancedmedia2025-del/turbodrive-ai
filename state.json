@@ -117,7 +117,11 @@
   "65ad8d010199f93a",
   "989b37b5f54fa84d",
   "a36924d5150e29a8",
-  "b7deee8912807a8d"
+  "b7deee8912807a8d",
+  "c4ab0194c1c3389e",
+  "8d99e4c2b6bd0dc9",
+  "c126401ad2b1eac0",
+  "f394f23bc21689a7"
  ],
  "pairs": [],
  "recent_titles": [
@@ -200,14 +204,17 @@
   "MG Hector Tomahawk PHEV Power in Thin Himalayan Air: Scales Over 5,400 Metres",
   "Mahindra XEV 9e Fresh Teaser Shows More Ahead Of 8th December Launch",
   "Top 5 Features We Wish Honda Offered On The Alpha Electric SUV",
-  "Kawasaki KLE500 S launched at Rs 6.70 lakh"
+  "Kawasaki KLE500 S launched at Rs 6.70 lakh",
+  "Ather Energy FY26 Results: Net Loss Narrows to ₹517 Cr, Revenue Jumps 66%",
+  "7 Best Electric SUVs Under 25 Lakh in India",
+  "Honda Alpha electric SUV makes global debut in India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 16,
+ "feed_turn": 17,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -227,7 +234,10 @@
   "evchargingstationindia": 1796482950.0,
   "hondaavancier": 1796482890.0,
   "mghectortomahawkphev": 1796465173.8075705,
-  "mahindraxev9e": 1796465227.5491843
+  "mahindraxev9e": 1796465227.5491843,
+  "ather450x": 1796468723.4675846,
+  "mahindrabe6": 1796468843.3897598,
+  "hondaalphaev": 1796469203.4297552
  },
  "pub_day": "2026-12-05",
  "pub_count": 5,
