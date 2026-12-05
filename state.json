@@ -86,7 +86,15 @@
   "1cf0e29ae1cc8fe0",
   "cac5957023874301",
   "78b19e465d8e3167",
-  "7c271c21a701dc18"
+  "7c271c21a701dc18",
+  "c8592b1af3df9882",
+  "ba747bd8d936c47f",
+  "ab2a136acc4f8a22",
+  "98d009b1622dcb35",
+  "51f169022782b248",
+  "377e2753d59bb18d",
+  "598d1bcfa443bc0d",
+  "24bc054dc73127b4"
  ],
  "pairs": [],
  "recent_titles": [
@@ -152,14 +160,17 @@
   "BMW iX3 LWB previewed ahead of Auto Expo debut",
   "NHAI expands digital FASTag Local Pass facility to 121 toll plazas nationwide",
   "Honda Cars India Begin Production Of Honda Alpha Electric SUV",
-  "Toyota Innova Hycross 2022-2026 On Road Price Karaikudi Dec 2026 - ₹23.31L"
+  "Toyota Innova Hycross 2022-2026 On Road Price Karaikudi Dec 2026 - ₹23.31L",
+  "Why The Toyota Fortuner's Global Unveil Got Delayed: New Timeline Revealed",
+  "Kia Cars to get Expensive From January 2027",
+  "Upcoming MPVs in India: Maruti, Toyota, Hyundai, Kia and Renault Gear Up for the Next Big Battle"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 11,
+ "feed_turn": 12,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -167,6 +178,11 @@
   "italjetdragster": 1796424478.0,
   "mahindrabe07": 1796417587.0,
   "marutisuzukiservicecenter": 1796417538.0,
-  "f4indiaracecar": 1796406908.0
- }
+  "f4indiaracecar": 1796406908.0,
+  "toyotafortuner": 1796457060.7283113,
+  "kiacarsindia": 1796457088.9693384,
+  "marutiertigatoyotainnovahycross": 1796457116.9506004
+ },
+ "pub_day": "2026-12-05",
+ "pub_count": 3
 }
