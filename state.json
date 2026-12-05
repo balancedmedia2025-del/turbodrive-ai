@@ -74,7 +74,9 @@
   "077fb50362842ce4",
   "3475e9eb0edff321",
   "6b3789c4e1a3a53f",
-  "23ac2fffbdf51143"
+  "23ac2fffbdf51143",
+  "70c492f6dde05959",
+  "9be0b288fa89c838"
  ],
  "pairs": [],
  "recent_titles": [
@@ -130,14 +132,16 @@
   "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh",
   "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch",
   "INTERVIEW | ‘Deep tech Keralam’s next big startup opportunity’",
-  "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway"
+  "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway",
+  "Italjet Dragster 300 Launched in India at Rs. 5.99 Lakh Ex-showroom",
+  "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 8,
+ "feed_turn": 9,
  "models": {
   "indianracingfestivalstreetrace": 1796433465.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
