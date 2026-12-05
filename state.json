@@ -245,7 +245,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 25,
+ "feed_turn": 26,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -276,7 +276,7 @@
   "autorickshawtrafficpoliceindia": 1796501622.0,
   "kiacarens": 1796505539.0,
   "marutibrezzagrandvitara": 1796505161.0,
-  "yamahafzs": 1796485902.6099463
+  "yamahafzs": 1796505727.0
  },
  "pub_day": "2026-12-05",
  "pub_count": 11,
@@ -293,8 +293,10 @@
   "8275659133560266208": 1
  },
  "photo_tries2": {
-  "6551571545377670222": 1,
-  "3260586033010279913": 1,
-  "4988935975171777861": 1
- }
+  "6551571545377670222": 2,
+  "3260586033010279913": 2,
+  "4988935975171777861": 2,
+  "8748317801622999267": 1
+ },
+ "brand_photo_fix_v1": true
 }
