@@ -256,7 +256,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 30,
+ "feed_turn": 31,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -289,7 +289,7 @@
   "marutibrezzagrandvitara": 1796509269.0,
   "yamahafzs": 1796506411.0,
   "jswmotors": 1796508708.0,
-  "airplaneflightindia": 1796489517.9275644
+  "airplaneflightindia": 1796509319.0
  },
  "pub_day": "2026-12-05",
  "pub_count": 13,
@@ -309,7 +309,8 @@
   "6551571545377670222": 4,
   "3260586033010279913": 4,
   "4988935975171777861": 4,
-  "8748317801622999267": 2
+  "8748317801622999267": 2,
+  "3187614773500495309": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true
