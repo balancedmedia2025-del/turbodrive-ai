@@ -1,0 +1,2292 @@
+"""
+TurboDrive India - AI news bot
+----------------------------------
+Runs on a schedule (GitHub Actions). Each run it:
+  1. Reads your news feeds (config.json -> "feeds") and any Blogger drafts whose title starts with "AI:"
+  2. Skips items it has already handled
+  3. Asks Google Gemini (free tier) to write an original Malayalam article (and optionally an English one)
+  4. Saves each article to Blogger as a DRAFT with the right label
+  5. Writes a short summary of the run (GitHub -> Actions -> the run)
+  6. Links Malayalam and English posts together once both are published
+
+Nothing is ever published without you. Secrets come from environment variables
+(GitHub repository secrets) - never put keys in this file.
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin, urlparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CONFIG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+STATE_PATH = os.path.join(HERE, "state.json")
+STYLE_ML = open(os.path.join(HERE, "prompts", "style_ml.md"), encoding="utf-8").read()
+STYLE_EN = open(os.path.join(HERE, "prompts", "style_en.md"), encoding="utf-8").read()
+
+ENV = os.environ.get
+DRY_RUN = ENV("DRY_RUN", "0") == "1"
+UA = {"User-Agent": "TurboDriveMalayalamBot/1.0 (+https://turbodriveindia.com)"}
+
+
+# ---------------------------------------------------------------- state
+def load_state():
+    if os.path.exists(STATE_PATH):
+        return json.load(open(STATE_PATH, encoding="utf-8"))
+    return {"seen": [], "pairs": []}
+
+
+def save_state(st):
+    st["seen"] = st["seen"][-3000:]
+    json.dump(st, open(STATE_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def key_for(text):
+    return hashlib.sha1(text.strip().lower().encode("utf-8")).hexdigest()[:16]
+
+
+# ---------------------------------------------------------------- log
+def log(text):
+    """Print to the run log and to the run summary page on GitHub."""
+    print(text)
+    path = ENV("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(text.replace("\n", "  \n") + "\n\n")
+
+
+def blogger_notes():
+    """Your own notes: in the Blogger app, create a draft whose title starts with
+    'AI:' and type the facts in the body. The bot rewrites it into a full article
+    in the same draft (it stays a draft for you to check)."""
+    ml_blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not ml_blog:
+        return []
+    res = blogger("GET", f"/blogs/{ml_blog}/posts",
+                  params={"status": "draft", "view": "ADMIN", "fetchBodies": "true", "maxResults": 20})
+    notes = []
+    for p in res.get("items", []):
+        title = p.get("title", "")
+        if not title.lower().startswith("ai:"):
+            continue
+        body = BeautifulSoup(p.get("content", ""), "html.parser").get_text(" ", strip=True)
+        notes.append({"title": title[3:].strip(), "link": "", "summary": (title[3:] + "\n" + body).strip(),
+                      "source": "Editor's note", "is_note": True, "note_post_id": p["id"]})
+    return notes
+
+
+def publish_ready():
+    """Drafts you've checked and labelled PUBLISH: publish them with the English SEO web address,
+    then restore the Malayalam title, remove the yellow box and the PUBLISH label."""
+    ml_blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not ml_blog:
+        return
+    res = blogger("GET", f"/blogs/{ml_blog}/posts",
+                  params={"status": "draft", "view": "ADMIN", "fetchBodies": "true", "maxResults": 50})
+    for p in res.get("items", []):
+        labels = p.get("labels") or []
+        title, content = p.get("title", ""), p.get("content", "")
+        if not any(l.strip().lower() == "publish" for l in labels):
+            # drafts that were held ONLY because no photo was found: publish them now (photo added later)
+            box = next((b for b in BeautifulSoup(content, "html.parser").find_all("p")
+                        if "BEFORE PUBLISHING" in b.get_text()), None)
+            if not (box and CONFIG.get("auto_publish") and not CONFIG.get("auto_publish_requires_image")):
+                continue
+            notes = [n.strip() for n in box.get_text(" ").split("•")[1:] if n.strip()]
+            if not notes or not all(n.startswith(("TO PUBLISH", "No verified photo", "Add a photo",
+                                                  "Photo from the brand")) for n in notes):
+                continue
+            log("📢 Draft held only for a photo - publishing: " + title[:70])
+        soup = BeautifulSoup(content, "html.parser")
+        slug, q, lab, br = "", "", "", ""
+        tag = soup.find("span", class_="td-slug")
+        if tag:
+            slug = clean_slug(tag.get("data-slug", ""))
+            q, lab, br = tag.get("data-q", ""), tag.get("data-label", ""), tag.get("data-brand", "")
+            # keep the hidden span: later runs need the model name to add / fix photos
+        for box in soup.find_all("p"):
+            if "BEFORE PUBLISHING" in box.get_text():
+                if not slug:
+                    m = re.search(r"(?:enter:|address /)\s*([a-z0-9-]+)", box.get_text())
+                    slug = clean_slug(m.group(1)) if m else ""
+                box.decompose()
+        if not slug:
+            slug = clean_slug(" ".join(re.findall(r"[A-Za-z0-9]+", title)))
+        if not soup.find("img"):   # you didn't add a photo: the bot adds one
+            br = br or next((l for l in labels if l in CONFIG.get("brand_sites", {})), "")
+            img = find_image(q or " ".join(slug.split("-")[:3]), lab or next((l for l in labels if l in GENERIC_Q), ""), br)
+            if img:
+                fig = BeautifulSoup(build_html({"title": title, "body_html": "", "image": img}, {}, "ml", False), "html.parser")
+                soup.insert(0, fig)
+        keep = [l for l in labels if l.strip().lower() != "publish"]
+        body = {"content": str(soup), "labels": keep}
+        try:
+            if slug and slug != "news":
+                blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json=dict(body, title=slug.replace("-", " ")))
+                blogger("POST", f"/blogs/{ml_blog}/posts/{p['id']}/publish")
+                post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json={"title": title})
+            else:
+                blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['id']}", json=body)
+                post = blogger("POST", f"/blogs/{ml_blog}/posts/{p['id']}/publish")
+            log(f"🚀 Published your checked draft: {title}\n🔗 {post.get('url', '')}")
+        except Exception as e:
+            log(f"❌ Could not publish '{title}': {str(e)[:300]}")
+
+
+def remove_old_sources(st):
+    """One-time clean-up: delete the 'ഉറവിടം: …' / 'Source: …' line from every existing post
+    (published and drafts). Photo credits are kept - the photo licences require them."""
+    if st.get("sources_removed") or CONFIG.get("show_source", False):
+        return
+    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    if DRY_RUN or not blogs:
+        return
+    fixed = 0
+    for blog in blogs:
+        for status in ("live", "draft", "scheduled"):
+            token = None
+            while True:
+                params = {"status": status, "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+                if token:
+                    params["pageToken"] = token
+                res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+                for p in res.get("items", []):
+                    content = p.get("content", "")
+                    if "ഉറവിടം" not in content and "Source:" not in content:
+                        continue
+                    soup = BeautifulSoup(content, "html.parser")
+                    hit = False
+                    for sm in soup.find_all("small"):
+                        t = sm.get_text(" ", strip=True)
+                        if t.startswith("ഉറവിടം") or t.startswith("Source:"):
+                            (sm.parent if sm.parent and sm.parent.name == "p" else sm).decompose()
+                            hit = True
+                    if hit:
+                        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                        fixed += 1
+                token = res.get("nextPageToken")
+                if not token:
+                    break
+    st["sources_removed"] = True
+    log(f"🧹 Removed the source line from {fixed} existing post(s).")
+
+
+def hide_off_topic(st):
+    """One-time clean-up: published posts that are not about vehicles (e.g. the Odisha liquor tragedy)
+    are moved back to drafts - nothing is deleted, you can delete or re-publish them in Blogger."""
+    if st.get("off_topic_hidden_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 60})
+    for p in res.get("items", []):
+        key = BeautifulSoup(p.get("content", ""), "html.parser").find("span", class_="td-key")
+        src = key.get("data-t", "") if key else ""
+        if src and not looks_auto(src):
+            blogger("POST", f"/blogs/{blog}/posts/{p['id']}/revert")
+            log(f"🚫 Not a vehicle story - moved back to drafts: {p.get('title', '')[:70]}")
+    st["off_topic_hidden_v1"] = True
+
+
+def fix_wrong_model_photos(st):
+    """One-time repair: posts whose top photo is a car the story is not about (e.g. an EV-charging
+    story that got a Honda City photo because 'electricity' contains 'city'). The wrong photo is
+    removed; the photo fixer then looks for the right one on later runs."""
+    if st.get("model_photo_fix_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    owner = {}
+    for name, d in (CONFIG.get("model_photos") or {}).items():
+        for ph in (d.get("photos") if isinstance(d, dict) else d) or []:
+            owner[ph[0]] = owner[_mirrored(ph[0])] = name
+    for status in ("live", "draft"):
+        res = blogger("GET", f"/blogs/{blog}/posts", params={"status": status, "view": "ADMIN",
+                                                             "fetchBodies": "true", "maxResults": 50})
+        for p in res.get("items", []):
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            fig = soup.find("figure")
+            img = fig.find("img") if fig else None
+            name = owner.get(img.get("src")) if img else None
+            if not name:
+                continue
+            key = soup.find("span", class_="td-key")
+            src = key.get("data-t", "") if key else ""
+            k = key.get("data-k", "") if key else ""
+            mt = [w for w in _model_tokens(name) if w not in NAME_FILLER]
+            if not src or (mt and "".join(mt) in k) or _same_model(model_from_text(src, p.get("title", "")) or "-", name):
+                continue
+            fig.decompose()
+            tag = soup.find("span", class_="td-slug")
+            if tag:
+                tag["data-q"] = ""
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+            log(f"🖼 Wrong car photo ({name}) removed from: {p.get('title', '')[:70]}")
+    st["model_photo_fix_v1"] = True
+
+
+def fix_wrong_brand_photos(st):
+    """One-time repair: posts about ONE model that got a general brand photo (e.g. the Kia Carens story
+    that got a Carnival photo) - the wrong photo is removed and the correct model photo added, if known."""
+    if st.get("brand_photo_fix_v2") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    brand_urls = {ph[0] for d in (CONFIG.get("brand_photos") or {}).values() for ph in d.get("photos", [])}
+    brand_urls |= {_mirrored(u) for u in brand_urls}
+    for status in ("live", "draft"):
+        res = blogger("GET", f"/blogs/{blog}/posts", params={"status": status, "view": "ADMIN",
+                                                             "fetchBodies": "true", "maxResults": 50})
+        for p in res.get("items", []):
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            tag = soup.find("span", class_="td-slug")
+            key = soup.find("span", class_="td-key")
+            q = tag.get("data-q", "") if tag else ""
+            if not _curated(q):   # published posts lost the td-slug note - use the source headline instead
+                q = model_from_text(q, key.get("data-t", "") if key else "", key.get("data-k", "") if key else "",
+                                    p.get("title", "")) or q
+            if not _model_tokens(q):
+                continue
+            bad = [f for f in soup.find_all("figure") if f.find("img") and f.find("img").get("src") in brand_urls
+                   and not _curated(q) or (f.find("img") and f.find("img").get("src") in brand_urls
+                   and f.find("img").get("src") not in [x["url"] for x in _curated(q, many=True)])]
+            if not bad:
+                continue
+            for f in bad:
+                f.decompose()
+            html_out = str(soup)
+            img = find_image(q, brand=tag.get("data-brand", "") if tag else "")
+            if img:
+                html_out = _figure(img, img.get("caption") or q).replace("margin:16px 0", "margin:0 0 16px") + html_out
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": html_out})
+            log(f"🧹 Wrong brand photo removed{' and correct ' + q + ' photo added' if img else ''}: {p.get('title', '')[:60]}")
+    st["brand_photo_fix_v2"] = True
+
+
+def backfill_photos(st):
+    """Published posts that went live without a photo: every run the bot tries again (max 3 posts per run,
+    max 4 tries per post). As soon as a correct, AI-checked photo of the model is found - or you add one to
+    the photo library - it is put at the top of the post automatically."""
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog:
+        return
+    tries = st.setdefault("photo_tries2", {})
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN", "fetchBodies": "true",
+                                                         "maxResults": 25})
+    done = 0
+    for p in res.get("items", []):
+        if done >= CONFIG.get("backfill_per_run", 8):
+            break
+        content = p.get("content", "")
+        if "<img" in content or tries.get(p["id"], 0) >= 4:
+            continue
+        soup = BeautifulSoup(content, "html.parser")
+        tag = soup.find("span", class_="td-slug")
+        key = soup.find("span", class_="td-key")
+        q = tag.get("data-q", "") if tag else ""
+        src_title = key.get("data-t", "") if key else ""
+        if not _curated(q):
+            found = model_from_text(q, src_title, key.get("data-k", "") if key else "", p.get("title", ""))
+            q = found or q
+        if not tag and not key and not q:
+            log("🖼 post without bot data and no known model - add a photo by hand: " + p.get("title", "")[:60])
+        tries[p["id"]] = tries.get(p["id"], 0) + 1
+        done += 1
+        br = tag.get("data-brand", "") if tag else ""
+        img, alt = (find_image(q, brand=br), q) if _model_tokens(q) else (None, p.get("title", ""))
+        if img and img.get("caption"):
+            alt = img["caption"]
+        if not img and not _model_tokens(q):
+            img = place_photo(src_title, p.get("title", ""))
+            alt = (img or {}).get("caption") or alt
+        if not img and not _model_tokens(q):
+            img = brand_photo(br, src_title, p.get("title", ""))
+        if not img and not _model_tokens(q) and src_title:
+            img = official_story_photo(src_title)
+            alt = (img or {}).get("caption") or alt
+        if not img and not _model_tokens(q):
+            sc = (tag.get("data-scene", "") if tag else "") or scene_for(p.get("title", ""))
+            img = find_scene_image(sc, src_title)
+        if img:
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}",
+                    json={"content": (_grid_html(img) if img.get("grid") else
+                                      _figure(img, alt).replace("margin:16px 0", "margin:0 0 16px")) + content})
+            log(f"🖼 Photo added to published post: {p.get('title', '')[:70]}")
+
+
+def fix_old_photos(st):
+    """One-time clean-up of posts made by the OLD bot: removes every 'പ്രതീകാത്മക ചിത്രം' /
+    'Representative image' stock photo and every title card, then puts in an AI-checked photo of the
+    exact model if one can be found (otherwise the post simply has no photo - never a wrong one)."""
+    if st.get("old_photos_fixed_v2"):
+        return
+    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    if DRY_RUN or not blogs:
+        return
+    removed = replaced = 0
+    for blog in blogs:
+        for status in ("live", "draft", "scheduled"):
+            token = None
+            while True:
+                params = {"status": status, "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+                if token:
+                    params["pageToken"] = token
+                res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+                for p in res.get("items", []):
+                    content = p.get("content", "")
+                    if "<figcaption" not in content:
+                        continue
+                    soup = BeautifulSoup(content, "html.parser")
+                    hit = False
+                    unlinked = False
+                    for fc in soup.find_all("figcaption"):     # credit as plain grey text, not a red link
+                        for a_tag in fc.find_all("a"):
+                            a_tag.unwrap()
+                            unlinked = True
+                        fc["style"] = "font-size:11px;color:#777;margin-top:4px"
+                        fc["class"] = "td-credit"
+                    for fig in soup.find_all("figure"):
+                        cap = fig.get_text(" ", strip=True)
+                        if "പ്രതീകാത്മക" in cap or "Representative image" in cap or cap == "TurboDrive India":
+                            fig.decompose()
+                            hit = True
+                    if not hit:
+                        if unlinked:
+                            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                        continue
+                    removed += 1
+                    tag = soup.find("span", class_="td-slug")
+                    q = tag.get("data-q", "") if tag else ""
+                    brand = tag.get("data-brand", "") if tag else ""
+                    img = None
+                    try:
+                        img = find_image(q, brand=brand) if q else None
+                    except Exception as e:
+                        print("photo search failed:", e)
+                    html_out = str(soup)
+                    if img:
+                        lang = "en" if blog == ENV("BLOG_ID_EN") else "ml"
+                        html_out = _figure(img, q, lang).replace('margin:16px 0', 'margin:0 0 16px') + html_out
+                        replaced += 1
+                    blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": html_out})
+                    log(f"🧹 Wrong photo removed{' and exact-model photo added' if img else ''}: {p.get('title', '')[:70]}")
+                token = res.get("nextPageToken")
+                if not token:
+                    break
+    st["old_photos_fixed_v2"] = True
+    log(f"🧹 Old stock photos removed from {removed} post(s); {replaced} got a checked photo of the exact model.")
+
+
+def blog_memory():
+    """Stories already on the blog (published + drafts, newest 150): their model keys,
+    source links and original headlines - so the same story is never written twice."""
+    mem = {"models": {}, "src": set(), "titles": []}
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog:
+        return mem
+    days = CONFIG.get("same_model_days", 3)
+    for status in ("live", "draft"):
+        token, got = None, 0
+        while got < 150:
+            params = {"status": status, "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+            if token:
+                params["pageToken"] = token
+            res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+            for p in res.get("items", []):
+                got += 1
+                c = p.get("content", "")
+                try:
+                    ts = time.mktime(time.strptime(p.get("updated", p.get("published", ""))[:19], "%Y-%m-%dT%H:%M:%S"))
+                except Exception:
+                    ts = time.time()
+                for m in re.finditer(r'class="td-key"[^>]*data-k="([^"]*)"[^>]*data-src="([^"]*)"(?:[^>]*data-t="([^"]*)")?', c):
+                    if m.group(1) and time.time() - ts < days * 86400:
+                        mem["models"][m.group(1)] = ts
+                    if m.group(2):
+                        mem["src"].add(m.group(2))
+                    if m.group(3):
+                        mem["titles"].append(html.unescape(m.group(3)))
+                for m in re.finditer(r'data-q="([^"]*)"', c):   # older drafts
+                    k = re.sub(r"[^a-z0-9]", "", m.group(1).lower())
+                    if k and time.time() - ts < days * 86400:
+                        mem["models"][k] = ts
+            token = res.get("nextPageToken")
+            if not token:
+                break
+    return mem
+
+
+def merge_labels(st):
+    """One-time: move existing posts from merged labels (e.g. ലോഞ്ച് -> വാർത്ത)."""
+    merge = CONFIG.get("label_merge", {})
+    done = st.setdefault("merged_labels", [])
+    todo = {a: b for a, b in merge.items() if a not in done}
+    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    if not todo or DRY_RUN or not blogs:
+        return
+    moved = 0
+    for blog in blogs:
+        for old, new in todo.items():
+            for status in ("live", "draft", "scheduled"):
+                token = None
+                while True:
+                    params = {"status": status, "view": "ADMIN", "labels": old, "maxResults": 50, "fetchBodies": "false"}
+                    if token:
+                        params["pageToken"] = token
+                    res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+                    for p in res.get("items", []):
+                        labels = p.get("labels") or []
+                        if old not in labels:
+                            continue
+                        newl = [new if l == old else l for l in labels]
+                        newl = list(dict.fromkeys(newl))
+                        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"labels": newl})
+                        moved += 1
+                    token = res.get("nextPageToken")
+                    if not token:
+                        break
+    st["merged_labels"] = done + list(todo)
+    log(f"🏷 Moved {moved} post(s): " + ", ".join(f"{a} → {b}" for a, b in todo.items()))
+
+
+# ---------------------------------------------------------------- press releases (Gmail)
+def gmail(method, path, **kw):
+    r = requests.request(method, "https://gmail.googleapis.com/gmail/v1/users/me" + path,
+                         headers={"Authorization": "Bearer " + g_token()}, timeout=30, **kw)
+    if r.status_code == 403 and "insufficient" in r.text.lower():
+        raise PermissionError("no Gmail permission")
+    r.raise_for_status()
+    return r.json() if r.text else {}
+
+
+def _label_id(name, create=False):
+    for l in gmail("GET", "/labels").get("labels", []):
+        if l.get("name", "").lower() == name.lower():
+            return l["id"]
+    if create:
+        return gmail("POST", "/labels", json={"name": name, "labelListVisibility": "labelShow",
+                                              "messageListVisibility": "show"})["id"]
+    return None
+
+
+def _b64(data):
+    import base64
+    return base64.urlsafe_b64decode(data + "=" * (-len(data) % 4))
+
+
+def _pdf_text(raw):
+    try:
+        import io
+        from pypdf import PdfReader
+        return "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(raw)).pages[:15])
+    except Exception as e:
+        print("PDF read failed:", e)
+        return ""
+
+
+def _mail_text(msg_id, part, out, imgs=None):
+    """Collect the email's text (plain text preferred over HTML), the text of attached PDFs,
+    and attached / embedded photos (into imgs)."""
+    mime, body = part.get("mimeType", ""), part.get("body", {})
+    name = (part.get("filename") or "").lower()
+    subs = part.get("parts", []) or []
+    if imgs is not None and mime.startswith("image/") and body.get("attachmentId") and mime != "image/gif":
+        att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
+        imgs.append((part.get("filename") or "photo.jpg", _b64(att.get("data", ""))))
+        return
+    if name.endswith(".pdf") and body.get("attachmentId"):
+        att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
+        out.append("ATTACHED PDF (" + part["filename"] + "):\n" + _pdf_text(_b64(att.get("data", ""))))
+        return
+    if name:
+        return
+    if mime == "multipart/alternative" and subs:
+        plain = [x for x in subs if x.get("mimeType") == "text/plain"]
+        subs = plain or subs
+        return _mail_text(msg_id, subs[0] if plain else subs[-1], out, imgs)
+    if mime == "text/plain" and body.get("data"):
+        out.append(_b64(body["data"]).decode("utf-8", "ignore"))
+    elif mime == "text/html" and body.get("data"):
+        out.append(BeautifulSoup(_b64(body["data"]).decode("utf-8", "ignore"), "html.parser").get_text("\n", strip=True))
+    for sub in subs:
+        _mail_text(msg_id, sub, out, imgs)
+
+
+def host_photo(raw, name, slug, n):
+    """Resize a press photo (max 1600px wide, JPEG) and store it in your public images repo on GitHub.
+    Returns its web address (served fast by the jsDelivr CDN), or None if it's a tiny logo/icon."""
+    repo, token = CONFIG.get("pr_images_repo", ""), ENV("IMAGES_TOKEN", "").strip()
+    if not repo or not token:
+        return None
+    try:
+        import io, base64
+        from PIL import Image
+        im = Image.open(io.BytesIO(raw))
+        if im.width < 500 or im.height < 300:          # logos, signatures, icons
+            return None
+        im = im.convert("RGB")
+        im.thumbnail((1600, 1600))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=85, optimize=True)
+        path = time.strftime("%Y/%m/") + f"{slug[:60]}-{n}.jpg"
+        r = requests.put(f"https://api.github.com/repos/{repo}/contents/{path}", timeout=60,
+                         headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"},
+                         json={"message": "press photo: " + path, "content": base64.b64encode(buf.getvalue()).decode()})
+        if r.status_code not in (200, 201):
+            print("photo upload failed:", r.status_code, r.text[:200])
+            return None
+        return {"url": f"https://cdn.jsdelivr.net/gh/{repo}@main/{path}", "w": im.width, "h": im.height}
+    except Exception as e:
+        print("photo skipped:", name, e)
+        return None
+
+
+LABEL_EN = {"വാർത്ത": "NEWS", "വരാനിരിക്കുന്നവ": "UPCOMING", "ഇലക്ട്രിക്": "ELECTRIC", "ബൈക്ക്": "BIKES",
+            "സ്കൂട്ടർ": "SCOOTERS", "വില": "PRICES", "നിയമം": "ROAD RULES", "മോട്ടോർസ്പോർട്സ്": "MOTORSPORT",
+            "ഇവന്റ്സ്": "EVENTS", "ഗൈഡ്": "GUIDE", "ഡ്രൈവ് റിപ്പോർട്ട്": "DRIVE REPORT", "ഉടമസ്ഥ അനുഭവം": "OWNERSHIP"}
+
+
+def branded_card(a):
+    """When no photo of the exact vehicle exists: a clean TurboDrive title card (1200x675) with the
+    model / topic name, instead of an unrelated stock photo. Needs the photo storage (IMAGES_TOKEN)."""
+    if not ENV("IMAGES_TOKEN", "").strip() or not CONFIG.get("pr_images_repo"):
+        return None
+    try:
+        import io
+        from PIL import Image, ImageDraw, ImageFont
+        W, H = 1200, 675
+        im = Image.new("RGB", (W, H), (11, 11, 11))
+        d = ImageDraw.Draw(im)
+        red = (200, 16, 46)
+        d.polygon([(W - 300, 0), (W, 0), (W, H), (W - 460, H)], fill=(24, 24, 24))
+        d.polygon([(W - 340, 0), (W - 304, 0), (W - 464, H), (W - 500, H)], fill=red)
+        d.rectangle([0, H - 14, W, H], fill=red)
+
+        def font(size, bold=True):
+            for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else
+                      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+                      "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+                try:
+                    return ImageFont.truetype(f, size)
+                except Exception:
+                    pass
+            return ImageFont.load_default(size)
+        d.text((64, 56), "TURBO", font=font(40), fill=(255, 255, 255))
+        d.text((64 + d.textlength("TURBO", font=font(40)), 56), "DRIVE", font=font(40), fill=red)
+        d.text((64 + d.textlength("TURBODRIVE ", font=font(40)), 66), "INDIA", font=font(26, False), fill=(170, 170, 170))
+        tag = LABEL_EN.get(a.get("label", ""), "NEWS")
+        tw = d.textlength(tag, font=font(26))
+        d.rounded_rectangle([64, 250, 64 + tw + 36, 296], radius=8, fill=red)
+        d.text((82, 257), tag, font=font(26), fill=(255, 255, 255))
+        name = (a.get("image_query") or a.get("brand") or "").strip().upper() or "AUTO NEWS"
+        def wrap(sz):
+            lines, cur = [], ""
+            for w in name.split():
+                t = (cur + " " + w).strip()
+                if d.textlength(t, font=font(sz)) > 660 and cur:
+                    lines.append(cur)
+                    cur = w
+                else:
+                    cur = t
+            return lines + [cur]
+        size = 88
+        lines = wrap(size)
+        while (len(lines) > 2 or max(d.textlength(x, font=font(size)) for x in lines) > 660) and size > 40:
+            size -= 6
+            lines = wrap(size)
+        y = 330
+        for ln in lines[:2]:
+            d.text((64, y), ln, font=font(size), fill=(255, 255, 255))
+            y += size + 14
+        d.text((64, H - 70), "turbodriveindia.com", font=font(24, False), fill=(170, 170, 170))
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        h = host_photo(buf.getvalue(), "card.png", a.get("slug", "news"), "card")
+        if h:
+            return {"url": h["url"], "page": h["url"], "card": True, "credit": "TurboDrive India",
+                    "w": h["w"], "h": h["h"]}
+    except Exception as e:
+        print("title card failed:", e)
+    return None
+
+
+def press_releases(st):
+    """Press releases you forward (Gmail label "TurboDrive PR") are rewritten in Malayalam and
+    PUBLISHED straight away - no approval needed. Each email is marked "TD-Published" afterwards."""
+    ml_blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not ml_blog or not CONFIG.get("press_releases", True):
+        return 0
+    label = CONFIG.get("pr_label", "TurboDrive PR")
+    try:
+        lid = _label_id(label)
+        if not lid:
+            print(f"Gmail label '{label}' not found yet - press releases skipped")
+            return 0
+        done = _label_id("TD-Published", create=True)
+        res = gmail("GET", "/messages", params={"labelIds": lid, "q": "-label:TD-Published newer_than:14d",
+                                                 "maxResults": CONFIG.get("pr_max_per_run", 3)})
+    except PermissionError:
+        log("ℹ️ Press releases: the bot doesn't have Gmail permission yet (see setup step for press releases).")
+        return 0
+    count = 0
+    for m in res.get("messages", []):
+        msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
+        heads = {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
+        parts, photos = [], []
+        _mail_text(m["id"], msg.get("payload", {}), parts, photos)
+        text = "\n\n".join(p for p in parts if p.strip())[:15000]
+        subject = re.sub(r"^\s*(fwd?|fw|re)\s*:\s*", "", heads.get("subject", ""), flags=re.I).strip()
+        item = {"title": subject or "Press release", "link": "", "source": "Official press release",
+                "summary": "This is an OFFICIAL PRESS RELEASE from the company. Its facts are confirmed - "
+                           "do not list them in needs_check. From: " + heads.get("from", ""),
+                "is_note": False}
+        try:
+            a = write_article(item, text, STYLE_ML, "ml")
+        except QuotaReached as e:
+            log("⏸ " + str(e))
+            break
+        except Exception as e:
+            log(f"❌ Press release '{subject[:60]}' failed (retry next run): {str(e)[:200]}")
+            continue
+        if not a:
+            gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
+            log(f"⏭ Press release skipped (not automotive): {subject[:80]}")
+            continue
+        a["needs_check"] = []
+        hosted = []
+        for i, (fname, raw) in enumerate(photos[:CONFIG.get("pr_max_images", 4)], 1):
+            h = host_photo(raw, fname, a["slug"], i)
+            if h:
+                hosted.append(h)
+        who = a.get("brand") or "Company"
+        if hosted:
+            first = hosted[0]
+            a["image"] = {"url": first["url"], "page": first["url"], "official": True,
+                          "credit": f"{who} (official website)", "w": first["w"], "h": first["h"]}
+            if len(hosted) > 1:
+                a["body_html"] += "<h2>ചിത്രങ്ങൾ</h2>" + "".join(
+                    f'<figure style="margin:0 0 14px"><img src="{h["url"]}" alt="{html.escape(a["title"])}" '
+                    f'width="{h["w"]}" height="{h["h"]}" loading="lazy" style="width:100%;height:auto" '
+                    f'title="ചിത്രം: {html.escape(who)}"/></figure>'
+                    for h in hosted[1:])
+        else:
+            a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", False), a["labels"],
+                            draft=not CONFIG.get("pr_auto_publish", True), slug=a["slug"])
+        gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
+        count += 1
+        log(f"📨 Press release published: {a['title']}\n🖼 {len(hosted)} press photo(s) used\n🔗 {post.get('url', '')}")
+        time.sleep(CONFIG.get("pause_seconds", 15))
+    return count
+
+
+# ---------------------------------------------------------------- sources
+AUTO_WORDS = {"car", "cars", "suv", "suvs", "sedan", "hatchback", "mpv", "bike", "bikes", "motorcycle", "motorcycles",
+              "scooter", "scooters", "ev", "evs", "electric", "vehicle", "vehicles", "automobile", "auto", "automotive",
+              "bus", "buses", "truck", "trucks", "lorry", "taxi", "cab", "cabs", "rickshaw", "tractor", "tyre", "tyres",
+              "tire", "tires", "fuel", "petrol", "diesel", "cng", "lpg", "charging", "charger", "battery", "highway",
+              "expressway", "road", "roads", "traffic", "toll", "fastag", "licence", "license", "driving", "driver",
+              "drivers", "rider", "riders", "helmet", "challan", "rto", "mvd", "ksrtc", "metro", "ferry", "boat",
+              "launch", "launched", "variant", "variants", "price", "prices", "sales", "bookings", "deliveries",
+              "showroom", "dealer", "dealership", "motorsport", "racing", "f1", "rally", "airbag", "airbags", "adas",
+              "ncap", "crash", "engine", "mileage", "range", "maruti", "suzuki", "tata", "mahindra", "hyundai", "kia",
+              "toyota", "honda", "mg", "skoda", "volkswagen", "renault", "nissan", "jeep", "citroen", "byd", "bmw",
+              "mercedes", "audi", "volvo", "porsche", "lexus", "jsw", "vinfast", "tesla", "yamaha", "bajaj", "tvs",
+              "hero", "ather", "ola", "ultraviolette", "triumph", "ktm", "harley", "kawasaki", "ducati", "enfield",
+              "jawa", "yezdi", "aprilia", "vespa", "piaggio", "ashok", "leyland", "eicher", "force", "isuzu",
+              "transport", "parking", "airport", "airports", "aviation", "flight", "flights", "airline",
+              "airlines", "aircraft", "dgca", "train", "trains", "railway", "railways", "vande", "flyover", "bypass", "nh", "nhai", "pothole", "potholes", "registration"}
+NON_AUTO_WORDS = {"liquor", "hooch", "spurious", "murder", "murdered", "rape", "raped", "cricket", "ipl", "football",
+                  "film", "movie", "actor", "actress", "election", "elections", "poll", "polls", "sensex", "nifty",
+                  "gold", "temple", "festival", "covid", "dengue", "school", "exam", "exams", "weather", "rain",
+                  "cyclone", "earthquake", "terror", "terrorist", "army", "war", "protest", "strike", "stabbed",
+                  "suicide", "drugs", "smuggling", "court", "verdict", "bail"}
+
+
+def looks_auto(title, summary=""):
+    """Keeps the site about vehicles only: a story whose headline is about something else
+    (e.g. a liquor tragedy, cricket, an election) is skipped before the AI writes it."""
+    t = set(re.findall(r"[a-z0-9]+", (title or "").lower()))
+    s = set(re.findall(r"[a-z0-9]+", (summary or "").lower()[:600]))
+    if t & NON_AUTO_WORDS and not (t & AUTO_WORDS - {"road", "roads", "toll", "driver", "drivers", "launch",
+                                                      "price", "prices", "range", "transport", "metro"}):
+        return False
+    return bool((t | s) & AUTO_WORDS)
+
+
+def fetch_feed_items(start=0):
+    """Reads every feed, then mixes them in turn (car, bike, EV, Kerala…) so each run
+    covers different topics instead of only the first feed. 'start' rotates the order each run."""
+    per_feed = []
+    feeds = CONFIG["feeds"]
+    feeds = feeds[start % len(feeds):] + feeds[:start % len(feeds)] if feeds else []
+    for f in feeds:
+        items = []
+        try:
+            d = feedparser.parse(f["url"], request_headers=UA)
+        except Exception as e:  # keep going if one feed fails
+            print("feed error", f["url"], e)
+            continue
+        for e in d.entries[: f.get("max_items", 5)]:
+            title = html.unescape(e.get("title", "")).strip()
+            publisher = (e.get("source") or {}).get("title", "") if isinstance(e.get("source"), dict) else ""
+            if publisher and title.endswith(" - " + publisher):
+                title = title[: -len(" - " + publisher)].strip()
+            if not title:
+                continue
+            if f.get("must_include") and not any(w.lower() in title.lower() for w in f["must_include"]):
+                continue
+            items.append({
+                "title": title,
+                "link": e.get("link", ""),
+                "summary": BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True),
+                "source": publisher or f.get("name", ""),
+                "label_hint": f.get("label", ""),
+                "is_note": False,
+            })
+        per_feed.append(items)
+    mixed = []
+    for i in range(max((len(x) for x in per_feed), default=0)):
+        for x in per_feed:
+            if i < len(x):
+                mixed.append(x[i])
+    return mixed
+
+
+STOP = {"the", "a", "an", "in", "at", "of", "for", "to", "and", "with", "on", "is", "india", "launched",
+        "launch", "price", "rs", "lakh", "new", "its", "from", "by", "as", "will", "be", "how", "what"}
+
+
+def words_of(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in STOP and len(w) > 1}
+
+
+def similar(a, b):
+    """True if two headlines are about the same story (shared key words)."""
+    wa, wb = words_of(a), words_of(b)
+    if not wa or not wb:
+        return False
+    return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+
+
+BRAND_WORDS = {"mahindra", "tata", "maruti", "suzuki", "hyundai", "toyota", "kia", "honda", "mg", "skoda",
+               "volkswagen", "vw", "renault", "nissan", "citroen", "byd", "jeep", "bmw", "mercedes", "benz", "audi",
+               "royal", "enfield", "tvs", "bajaj", "hero", "yamaha", "ktm", "ather", "ola", "motors",
+               "motor", "india", "jsw", "motocorp", "and", "the"}
+NOT_VEHICLE = {"resort", "hotel", "building", "office", "headquarters", "hq", "logo", "plant", "factory", "store",
+               "tower", "station", "airport", "stadium", "map", "chart", "signboard", "sign", "banner", "club",
+               "hospital", "school", "college", "university", "temple", "church", "beach", "house", "villa"}
+
+
+def _tokens(text):
+    return re.findall(r"[a-z0-9]+", (text or "").lower())
+
+
+def _model_tokens(query):
+    """The model part of a query: 'Mahindra BE 6' -> ['be', '6']; 'Mahindra & Mahindra' -> []."""
+    return [w for w in _tokens(query) if w not in BRAND_WORDS]
+
+
+def _match(query, text):
+    """True only if the text names this exact model (whole words, e.g. 'BE 6' / 'BE6' / 'be-6'),
+    and is not a building, logo, resort, factory etc."""
+    model = _model_tokens(query)
+    if not model:
+        return False                      # only a company name - never pick a 'brand' photo
+    toks = _tokens(text)
+    if set(toks) & NOT_VEHICLE:
+        return False
+    joined = "".join(toks)
+    whole = all(w in toks for w in model)
+    glued = "".join(model) in joined and len("".join(model)) >= 3
+    brand = [w for w in _tokens(query) if w in BRAND_WORDS and w not in ("and", "the", "india")]
+    has_brand = not brand or any(b in toks for b in brand)
+    return (whole or glued) and has_brand
+
+
+def _commons(query, many=False, strict=True):
+    """Wikimedia Commons: free-licence photos (CC BY / BY-SA / public domain)."""
+    found = []
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 10,
+        "gsrsearch": "filetype:bitmap " + query, "prop": "imageinfo",
+        "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
+    pages = (r.json().get("query") or {}).get("pages") or {}
+    for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+        info = (pg.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        if strict and not _match(query, pg.get("title", "")):
+            continue
+        if info.get("width", 0) < 800 or not lic or "fair use" in lic.lower():
+            continue
+        if set(_tokens(pg.get("title", ""))) & BAD_PHOTO:
+            continue
+        artist = BeautifulSoup((meta.get("Artist") or {}).get("value", ""), "html.parser").get_text(" ", strip=True)
+        found.append({"url": info.get("thumburl") or info.get("url"), "page": info.get("descriptionurl", ""),
+                      "credit": f"{artist or 'Unknown'} / Wikimedia Commons ({lic})",
+                      "w": info.get("thumbwidth") or info.get("width"), "h": info.get("thumbheight") or info.get("height")})
+        if not many:
+            break
+    return found if many else (found[0] if found else None)
+
+
+BAD_PHOTO = {"accident", "crash", "crashed", "wreck", "wrecked", "damaged", "damage", "collision", "fire", "burnt",
+             "burning", "flood", "flooded", "broken", "injured", "dead", "death", "rescue", "debris", "overturned",
+             "toy", "model", "lego", "diecast", "scale", "drawing", "cartoon", "sketch", "render", "poster"}
+NEED_WORDS = {"car": {"car", "suv", "sedan", "hatchback", "mpv", "automobile", "vehicle"},
+              "motorcycle": {"motorcycle", "motorbike", "bike"}, "scooter": {"scooter"},
+              "electric": {"electric", "ev", "charging", "charger"}, "racing": {"racing", "race", "motorsport", "formula", "f1"},
+              "police": {"police", "traffic"}, "show": {"show", "expo", "motor"}, "showroom": {"showroom", "dealership"},
+              "dashboard": {"dashboard", "interior", "cockpit"}}
+
+
+def _openverse(query, strict=True, many=False):
+    """Openverse (Flickr and other open collections): only licences that allow use on an ad-supported site.
+    Never accident/crash/damage photos; representative photos must clearly show the topic."""
+    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=20, params={
+        "q": query, "license_type": "commercial", "page_size": 30, "mature": "false"})
+    want = [v for k, v in NEED_WORDS.items() if k in _tokens(query)]
+    found = []
+    for it in r.json().get("results") or []:
+        words = (it.get("title") or "") + " " + " ".join(t.get("name", "") for t in it.get("tags") or [])
+        toks = set(_tokens(words))
+        if toks & BAD_PHOTO:
+            continue
+        if strict and not _match(query, words):
+            continue
+        if not strict and want and not all(toks & group for group in want):
+            continue
+        w, h = it.get("width") or 0, it.get("height") or 0
+        if (w and w < 800) or (w and h and h > w):   # big enough, landscape
+            continue
+        lic = ("CC " + (it.get("license") or "").upper() + " " + (it.get("license_version") or "")).strip()
+        if lic.upper().startswith("CC CC0") or lic.upper().startswith("CC PDM"):
+            lic = (it.get("license") or "").upper()
+        found.append({"url": it.get("url"), "page": it.get("foreign_landing_url") or it.get("url"),
+                      "credit": f"{it.get('creator') or 'Unknown'} / {it.get('source', 'Openverse').title()} ({lic})",
+                      "w": w or 1200, "h": h or 675})
+        if not many:
+            break
+    return found if many else (found[0] if found else None)
+
+
+_sitemap_cache = {}
+
+
+def _sitemap_urls(domain, max_files=8):
+    """All page addresses listed in a brand website's sitemap (cached per run)."""
+    if domain in _sitemap_cache:
+        return _sitemap_cache[domain]
+    base = "https://" + domain.strip("/") + "/"
+    host = urlparse(base).scheme + "://" + urlparse(base).netloc + "/"
+    maps = []
+    try:
+        rob = requests.get(urljoin(host, "robots.txt"), headers=UA, timeout=15).text
+        maps = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rob)
+    except Exception:
+        pass
+    maps = maps or [urljoin(base, "sitemap.xml"), urljoin(host, "sitemap.xml")]
+    urls, done = [], 0
+    while maps and done < max_files:
+        m = maps.pop(0)
+        done += 1
+        try:
+            x = requests.get(m, headers=UA, timeout=20).text
+        except Exception:
+            continue
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", x)
+        if "<sitemapindex" in x:   # an index of sitemaps: look at model/vehicle/product ones first
+            locs.sort(key=lambda u: 0 if re.search(r"model|vehicle|car|bike|product|page", u, re.I) else 1)
+            maps.extend(locs)
+        else:
+            urls.extend(locs)
+    _sitemap_cache[domain] = urls
+    return urls
+
+
+def _page_photos(page, brand, soup=None):
+    """All big photos on an official model page: share image + hero/gallery pictures."""
+    if soup is None:
+        try:
+            soup = BeautifulSoup(requests.get(page, headers=BROWSER_UA, timeout=25).text, "html.parser")
+        except Exception:
+            return []
+    srcs = []
+    for tag in (soup.find("meta", property="og:image"), soup.find("meta", attrs={"name": "twitter:image"}),
+                soup.find("meta", property="og:image:url")):
+        if tag and tag.get("content"):
+            srcs.append(tag["content"].strip())
+    for im in soup.find_all(["img", "source"])[:150]:
+        for u in (im.get("data-src"), im.get("src"), (im.get("srcset") or im.get("data-srcset") or "").split(" ")[0]):
+            u = (u or "").strip()
+            if re.search(r"\.(jpe?g|webp|png)(\?|$|/)", u, re.I) and not re.search(
+                    r"logo|icon|sprite|offer|emi|badge|award|qr|thumb|-mobile|_mobile|mob[-_]", u, re.I):
+                srcs.append(u)
+    out, seen = [], set()
+    for u in srcs:
+        u = urljoin(page, u)
+        if u not in seen:
+            seen.add(u)
+            out.append({"url": u, "page": page, "official": True, "credit": f"{brand} (official website)",
+                        "w": 1200, "h": 675})
+    return out
+
+
+def _official(query, brand, many=False):
+    """Photo from the brand's own website: finds the model's page in the site's sitemap
+    and uses the page's main share image (og:image). Credited to the brand."""
+    sites = CONFIG.get("brand_sites", {})
+    key = next((k for k in sites if brand and k.lower() == brand.lower()), None) or \
+        next((k for k in sites if brand and (k.lower() in brand.lower() or brand.lower() in k.lower())), None)
+    if not key:
+        key = next((k for k in sites if k.lower() in (query or "").lower()), None)
+    if not key:
+        return None
+    brand_words = set(re.findall(r"[a-z0-9]+", key.lower())) | BRAND_WORDS
+    model = [w for w in _tokens(query) if w not in brand_words]
+    if not model:
+        return None
+    found = []
+    for name, page in CONFIG.get("model_pages", {}).items():     # exact model pages you/I listed
+        if _same_model(name, query):
+            found += _page_photos(page, key)
+    if found and not many:
+        return found[0]
+    for domain in sites[key] if isinstance(sites[key], list) else [sites[key]]:
+        prefix = urlparse("https://" + domain).path.rstrip("/").lower()   # e.g. /in/en for Hyundai India
+        def fits(u):
+            pt = _tokens(urlparse(u).path)
+            return all(w in pt for w in model) or ("".join(model) in "".join(pt) and len("".join(model)) >= 3)
+        pages = [u for u in _sitemap_urls(domain) if urlparse(u).path.lower().startswith(prefix) and fits(u)]
+        pages.sort(key=len)   # the shortest address is usually the model's main page
+        for page in pages[:3]:
+            soup = None
+            for f in _page_photos(page, key, soup):
+                if f["url"] not in [x["url"] for x in found]:
+                    found.append(f)
+            if found and not many:
+                return found[0]
+            if len(found) >= 8:
+                return found
+    return found if many else (found[0] if found else None)
+
+
+GENERIC_Q = {"ഇലക്ട്രിക്": "electric car charging", "ബൈക്ക്": "motorcycle", "സ്കൂട്ടർ": "scooter",
+             "നിയമം": "traffic police", "മോട്ടോർസ്പോർട്സ്": "racing car", "ഇവന്റ്സ്": "motor show car",
+             "വില": "car showroom", "ഗൈഡ്": "car dashboard", "വാർത്ത": "new car", "വരാനിരിക്കുന്നവ": "new car"}
+
+
+_library_cache = {}
+PHOTO_LOG = []
+
+
+def _library_repo():
+    return CONFIG.get("photo_library_repo") or CONFIG.get("pr_images_repo", "")
+
+
+def _library_files():
+    """Your photo library: the folder 'library' in your public images repo on GitHub.
+    One sub-folder per model, e.g. library/kia-carnival/front.jpg, library/maruti-suzuki-ertiga/1.jpg"""
+    if "files" in _library_cache:
+        return _library_cache["files"]
+    repo, files = _library_repo(), []
+    if repo:
+        try:
+            hdr = {"Accept": "application/vnd.github+json"}
+            if ENV("IMAGES_TOKEN", "").strip():
+                hdr["Authorization"] = "Bearer " + ENV("IMAGES_TOKEN").strip()
+            r = requests.get(f"https://api.github.com/repos/{repo}/git/trees/main?recursive=1", headers=hdr, timeout=30)
+            files = [t["path"] for t in r.json().get("tree", []) if t.get("type") == "blob"
+                     and t["path"].lower().startswith("library/") and re.search(r"\.(jpe?g|png|webp)$", t["path"], re.I)]
+        except Exception as e:
+            print("photo library not readable:", e)
+    _library_cache["files"] = files
+    return files
+
+
+NAME_FILLER = {"mpv", "suv", "muv", "sedan", "hatchback", "new", "facelift", "launch", "launched",
+               "price", "prices", "india", "indian", "car", "cars", "model", "2024", "2025", "2026", "2027",
+               "petrol", "diesel", "cng", "bike", "scooter", "motorcycle", "update", "updated"}
+# note: EV / electric / hybrid are NOT filler - a Nexon EV looks different from a Nexon
+
+
+def _same_model(a, b):
+    """'Kia Carens MPV' = 'Kia Carens' = 'carens'. Filler words (MPV, SUV, new, 2026...) are ignored,
+    but the model itself must match exactly - 'Carens' never matches 'Carnival'."""
+    ma = [w for w in _model_tokens(a) if w not in NAME_FILLER]
+    mb = [w for w in _model_tokens(b) if w not in NAME_FILLER]
+    return bool(ma) and ("".join(ma) == "".join(mb))
+
+
+def _library(query, many=False):
+    """Photos YOU put in the library are trusted: used first, no AI check needed.
+    Several photos in one folder are used in turn, so posts don't all look the same."""
+    folders = {}
+    for f in _library_files():
+        parts = f.split("/")
+        if len(parts) >= 3 and _same_model(parts[1].replace("-", " "), query):
+            folders.setdefault(parts[1], []).append(f)
+    if not folders:
+        return [] if many else None
+    folder = sorted(folders)[0]
+    pics = sorted(folders[folder])
+    st = _library_cache.setdefault("turn", {})
+    k = st.get(folder, int(time.time() // 3600)) % len(pics)
+    st[folder] = k + 1
+    pics = pics[k:] + pics[:k]
+    brand = _brand_of(query) or folder.split("-")[0].title()
+    out = [{"url": f"https://cdn.jsdelivr.net/gh/{_library_repo()}@main/{p}", "page": f"https://github.com/{_library_repo()}",
+            "credit": f"{brand} (official website)" if CONFIG.get("library_is_official", True) else "TurboDrive India",
+            "official": CONFIG.get("library_is_official", True), "library": True, "w": 1200, "h": 675} for p in pics]
+    return out if many else out[0]
+
+
+def save_to_library(img, query, name=None):
+    """Every AI-checked photo is also saved into your library, so the library grows by itself
+    (needs the IMAGES_TOKEN secret). You can delete any photo you don't like from GitHub."""
+    if not img or img.get("library") or not CONFIG.get("grow_library", True):
+        return
+    repo, token = _library_repo(), ENV("IMAGES_TOKEN", "").strip()
+    if not repo or not token or DRY_RUN:
+        return
+    try:
+        import base64
+        raw, w, h = _photo_bytes(img["url"], max_side=1600)
+        folder = "-".join(_tokens(query))[:60]
+        path = f"library/{folder}/{name or time.strftime('%Y%m%d%H%M%S')}.jpg"
+        r = requests.put(f"https://api.github.com/repos/{repo}/contents/{path}", timeout=60,
+                         headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"},
+                         json={"message": "library: " + query, "content": base64.b64encode(raw).decode()})
+        if r.status_code in (200, 201):
+            print("📚 saved to photo library:", path)
+            _library_cache.setdefault("files", []).append(path)
+            return path
+        if r.status_code == 422:       # already there
+            return path
+        log(f"📚 library save failed ({r.status_code}) - check the IMAGES_TOKEN secret: {r.text[:120]}")
+    except Exception as e:
+        log(f"📚 library save skipped for {query}: {str(e)[:100]}")
+    return None
+
+
+MIRROR = {}
+
+
+def mirror_curated(st):
+    """Copies every photo on the official photo list (config.json -> model_photos / brand_photos) into
+    YOUR library (turbodrive-images/library/<model>/). Posts then load the photos from your own copy,
+    so they keep working even if a car maker changes or removes its web page. ~20 photos per run."""
+    global MIRROR
+    MIRROR = st.setdefault("mirrored", {})
+    if DRY_RUN or not ENV("IMAGES_TOKEN", "").strip():
+        if not ENV("IMAGES_TOKEN", "").strip():
+            log("📚 IMAGES_TOKEN secret not found - photo library cannot be filled")
+        return
+    todo = []
+    for group in ("model_photos", "brand_photos"):
+        for name, d in (CONFIG.get(group) or {}).items():
+            for n, ph in enumerate(d.get("photos", []), 1):
+                if ph[0] not in MIRROR:
+                    todo.append((name, n, ph[0]))
+    done = 0
+    for name, n, url in todo[:CONFIG.get("mirror_per_run", 20)]:
+        path = save_to_library({"url": url}, name, name=f"official-{n}")
+        if path:
+            MIRROR[url] = path
+            done += 1
+    if done:
+        log(f"📚 {done} official photos copied to your library ({len(MIRROR)} in total, {max(0, len(todo) - done)} to go)")
+
+
+def _mirrored(url):
+    """Your library copy of an official photo, if it has been copied already."""
+    path = MIRROR.get(url)
+    return f"https://cdn.jsdelivr.net/gh/{_library_repo()}@main/{path}" if path else url
+
+
+def build_library(st):
+    """Builds your photo library by itself: every run it takes a few popular Indian models from
+    config.json -> "library_models", collects photos from the brand's OFFICIAL website, lets the AI
+    check each one (exact model, real, undamaged, no text banner) and saves up to 3 good ones per model.
+    After a few days, almost every story about a popular model gets a correct official photo."""
+    if DRY_RUN or not ENV("IMAGES_TOKEN", "").strip() or not CONFIG.get("library_models"):
+        return
+    tried = st.setdefault("lib_tried", {})
+    have = {f.split("/")[1] for f in _library_files() if f.count("/") >= 2}
+    todo = [m for m in CONFIG["library_models"]
+            if not any(_same_model(h.replace("-", " "), m) for h in have) and time.time() - tried.get(m, 0) > 7 * 86400]
+    for model in todo[:CONFIG.get("library_per_run", 4)]:
+        tried[model] = time.time()
+        brand = _brand_of(model)
+        try:
+            cands = _official(model, brand, many=True) or []
+        except Exception as e:
+            print("library: official site failed for", model, e)
+            continue
+        saved = checks = 0
+        for img in cands:
+            if saved >= 3 or checks >= CONFIG.get("library_checks_per_model", 5):
+                break
+            checks += 1
+            if verify_photo(img["url"], model):
+                save_to_library(img, model)
+                saved += 1
+        log(f"📚 Photo library: {model} - {saved} official photo(s) saved" if saved else
+            f"📚 Photo library: {model} - no clear official photo found (add one yourself in library/)")
+
+
+def _curated(query, many=False):
+    """Hand-picked OFFICIAL photos (config.json -> "model_photos"), like the ones used in the
+    MG Hector Tomahawk drive report. Used first, without any checking. Each entry:
+    "Kia Carens Clavis": {"aliases": ["Kia Carens"], "credit": "Kia India", "photos": [[url, caption], ...]}"""
+    for name, d in (CONFIG.get("model_photos") or {}).items():
+        if any(_same_model(n, query) for n in [name] + d.get("aliases", [])):
+            out = [{"url": _mirrored(ph[0]), "page": ph[0], "official": True, "curated": True,
+                    "caption": ph[1] if len(ph) > 1 else name, "section": ph[2] if len(ph) > 2 else "",
+                    "small": d.get("small", False),
+                    "credit": f"{d.get('credit') or _brand_of(name) or 'Official'} (official website)",
+                    "w": 1200, "h": 675} for ph in d.get("photos", [])]
+            if out:
+                return out if many else out[0]
+    return [] if many else None
+
+
+COMMON_NAMES = {"city", "alpha", "shine", "unicorn", "hornet", "amaze", "elevate", "combat", "neo", "classic", "safari",
+                "punch", "venue", "aura", "swift", "compass", "comet", "windsor", "terrain", "sierra", "glamour",
+                "passion", "splendor", "pleasure", "destini", "jupiter", "ronin", "raider", "apache", "scorpio",
+                "xtreme", "maverick", "hunter", "bullet", "meteor", "guerrilla", "bear", "shotgun", "super", "star",
+                "sport", "avenger", "platina", "chetak", "freedom", "dominar", "rider", "dio", "legend", "vision",
+                "magnite", "exter", "verna", "creta", "alto", "dzire", "ignis", "ertiga", "jimny", "invicto", "astor",
+                "hector", "gloster", "kushaq", "slavia", "kylaq", "taigun", "virtus", "tiguan", "glanza", "camry",
+                "carnival", "carens", "sonet", "seltos", "syros", "clavis", "nexon", "harrier", "curvv", "altroz",
+                "tiago", "tigor", "thar", "bolero", "triber", "kiger", "kwid", "duster", "fortuner", "innova", "hycross",
+                "crysta", "rumion", "hyryder", "fronx", "brezza", "baleno", "celerio", "wagon", "grand", "vitara",
+                "kodiaq", "octavia", "superb", "elantra", "tucson", "ioniq", "kona", "zs", "mt", "fz", "r15", "ray",
+                "fascino", "aerox", "himalayan", "interceptor", "continental", "scram", "classic", "x", "e", "q", "s"}
+
+
+def model_from_text(*texts):
+    """Finds which model on the hand-picked photo list a post is about, from its English source
+    headline, hidden model key or title. The longest (most specific) name wins, so a
+    'Creta Electric' story never gets a plain Creta photo."""
+    raw = " ".join(t for t in texts if t)
+    toks = set(_tokens(raw))
+    compact = re.sub(r"[^a-z0-9]", "", raw.lower())
+    best, size = "", 0
+    for name, d in (CONFIG.get("model_photos") or {}).items():
+        brand = [w for w in _tokens(name) if w in BRAND_WORDS]
+        for n in [name] + d.get("aliases", []):
+            mt = [w for w in _model_tokens(n) if w not in NAME_FILLER]
+            if not mt:
+                continue
+            # whole words only ('electricity' is not a Honda City); joined spelling only for 2+ words ('XUV 700' = 'XUV700')
+            hit = all(w in toks for w in mt) or (len(mt) >= 2 and "".join(mt) in toks)
+            if hit and len(mt) == 1 and mt[0] in COMMON_NAMES and not (set(brand) & toks):
+                hit = False   # 'city', 'venue', 'punch'... count only when the brand is named too
+            if hit and len("".join(mt)) > size:
+                best, size = name, len("".join(mt))
+    return best
+
+
+def bing_pages(query, sites):
+    """Like searching Google yourself, but only on OFFICIAL websites (government press office,
+    ministries, car makers). Returns page addresses from those sites only."""
+    from urllib.parse import parse_qs
+    q = query + " (" + " OR ".join("site:" + d for d in sites) + ")"
+    try:
+        r = requests.get("https://www.bing.com/search", headers=BROWSER_UA, timeout=25,
+                         params={"q": q, "format": "rss", "cc": "IN", "setlang": "en-IN"})
+        feed = feedparser.parse(r.text)
+    except Exception as e:
+        print("official search failed:", e)
+        return []
+    out = []
+    for e in feed.entries[:10]:
+        u = e.get("link", "")
+        if "bing.com" in u and "url=" in u:
+            u = parse_qs(urlparse(u).query).get("url", [u])[0]
+        host = urlparse(u).netloc.lower()
+        if u and any(host == d or host.endswith("." + d) for d in sites) and u not in out:
+            out.append(u)
+    return out
+
+
+def official_story_photo(*texts):
+    """Government / policy / road-rules / aviation stories: the photo or infographic from the official
+    press release on PIB (Press Information Bureau) or a ministry website - published by the
+    government for the media to use. Found the same way you would on Google Images, but only
+    from official sites, so there are no copyright problems."""
+    query = next((t for t in texts if t and re.search(r"[A-Za-z]{4}", t)), "")
+    query = re.sub(r"\s+-\s+[^-]+$", "", query)[:120]
+    if not query or not CONFIG.get("official_photos", True):
+        return None
+    sites = CONFIG.get("official_photo_sites", ["pib.gov.in", "morth.nic.in", "civilaviation.gov.in", "mygov.in"])
+    for page in bing_pages(query, sites)[:3]:
+        try:
+            soup = BeautifulSoup(requests.get(page, headers=BROWSER_UA, timeout=25).text, "html.parser")
+        except Exception:
+            continue
+        for im in soup.find_all("img"):
+            u = urljoin(page, (im.get("src") or im.get("data-src") or "").strip())
+            if not re.search(r"\.(jpe?g|png|webp)(\?|$)", u, re.I):
+                continue
+            if "pib.gov.in" in page and "/userfiles/image/" not in u:
+                continue          # skip PIB logos, emblem and footer banners - keep the release's own pictures
+            if re.search(r"logo|emblem|icon|banner|footer|header|play|ios|android|qr", u, re.I):
+                continue
+            try:
+                raw, w, h = _photo_bytes(u)
+            except Exception:
+                continue
+            if w < 500:
+                continue
+            log(f"🏛 official photo from {urlparse(page).netloc}: {query[:60]}")
+            return {"url": u, "page": page, "official": True, "caption": "",
+                    "credit": "PIB" if "pib.gov.in" in page else urlparse(page).netloc, "w": w, "h": h}
+    return None
+
+
+def _has_word(text, word):
+    """Whole-word match for English names ('MG' is not inside 'imgs', 'city' is not 'electricity');
+    Malayalam words are matched as written (they take endings like -യുടെ, -ക്ക്)."""
+    w = word.lower()
+    if re.search(r"[a-z0-9]", w):
+        return re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", text.lower()) is not None
+    return w in text.lower()
+
+
+def place_photo(*texts):
+    """Stories about a known place (Paliyekkara toll plaza, Vyttila hub, Kochi Metro...):
+    1) your own photo in the library folder library/<place-name>/ (e.g. library/paliyekkara-toll-plaza/1.jpg),
+    2) a photo on the list in config.json -> place_photos,
+    3) a free-licence photo of that kind of place (searched, then checked by the AI)."""
+    t = " ".join(x for x in texts if x)
+    for place, d in (CONFIG.get("place_photos") or {}).items():
+        if not any(_has_word(t, n) for n in [place] + d.get("aliases", [])):
+            continue
+        lib = _library(place)
+        if lib:
+            lib.update({"credit": "TurboDrive India", "official": False, "caption": d.get("caption", place)})
+            print("📍 place photo from your library:", place)
+            return lib
+        if d.get("photos"):
+            u, cap = d["photos"][0][:2]
+            return {"url": _mirrored(u), "page": u, "curated": True, "caption": cap, "official": False,
+                    "credit": d.get("credit", ""), "w": 1200, "h": 675}
+        for q in d.get("search", []):
+            img = find_scene_image(q, q)
+            if img:
+                img["caption"] = d.get("caption", place)
+                return img
+        log(f"📍 No photo yet for {place} - add one to library/{re.sub(r'[^a-z0-9]+', '-', place.lower()).strip('-')}/ in turbodrive-images")
+        return None
+    return None
+
+
+def brand_photo(*texts):
+    """Company / sales / price-hike / brand stories: an official photo of that brand's car
+    (config.json -> "brand_photos"). Brand names are matched in English or Malayalam."""
+    t = " ".join(x for x in texts if x).lower()
+    for brand, d in (CONFIG.get("brand_photos") or {}).items():
+        names = [brand] + d.get("aliases", [])
+        needs = d.get("needs")   # e.g. Honda: car words -> Honda Cars photo, bike words -> Honda 2W photo
+        if needs and not any(_has_word(t, w) for w in needs):
+            continue
+        if any(_has_word(t, n) for n in names) and d.get("photos"):
+            pics = d["photos"]
+            u, cap = pics[0][:2]   # first photo in the list = the brand's main photo
+            n = CONFIG.get("brand_grid_photos", 4)
+            grid = [{"url": _mirrored(x[0]), "caption": x[1]} for x in pics[:n]] if len(pics) >= 2 and n >= 2 else []
+            return {"url": _mirrored(u), "page": u, "official": True, "curated": True, "caption": cap, "brand_photo": True,
+                    "small": d.get("small", False), "grid": grid,
+                    "credit": f"{d.get('credit') or brand} (official website)", "w": 1200, "h": 675}
+    return None
+
+
+def _grid_html(img, title=""):
+    """Brand-wide stories (price hikes, sales, offers): several of the brand's cars together,
+    2 per row, each with its name - instead of one car standing for the whole brand."""
+    cells = "".join(
+        f'<div style="background:#fff;border-radius:10px;padding:6px;text-align:center">'
+        f'<img src="{html.escape(g["url"])}" alt="{html.escape(g["caption"])}" title="{html.escape(img.get("credit", "").replace(" (official website)", ""))}" '
+        f'style="width:100%;height:auto;margin:0;padding:0;border-radius:6px;background:#fff"/>'
+        f'<div style="color:#222;font-size:14px;line-height:1.3;padding:4px 2px 2px">{html.escape(g["caption"])}</div></div>'
+        for g in img["grid"])
+    return (f'<figure class="td-grid" style="margin:0 0 16px"><div style="display:grid;'
+            f'grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">{cells}</div></figure>')
+
+
+def _photo_bytes(url, max_side=900):
+    """Download a candidate photo and shrink it for the AI check. Returns (jpeg bytes, width, height)."""
+    from io import BytesIO
+    from PIL import Image
+    r = requests.get(url, headers=BROWSER_UA, timeout=25)
+    r.raise_for_status()
+    im = Image.open(BytesIO(r.content))
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        bg = Image.new("RGB", im.size, (255, 255, 255))
+        bg.paste(im, mask=im.split()[-1])
+        im = bg
+    else:
+        im = im.convert("RGB")
+    w, h = im.size
+    im.thumbnail((max_side, max_side))
+    buf = BytesIO()
+    im.save(buf, "JPEG", quality=85)
+    return buf.getvalue(), w, h
+
+
+def verify_photo(url, query, scene=False):
+    """The AI LOOKS at the photo and confirms it really shows this exact vehicle
+    (right brand, right model and generation, real and undamaged, not a toy/render/logo/building).
+    Anything doubtful is rejected - better no photo than a wrong one."""
+    import base64
+    try:
+        raw, w, h = _photo_bytes(url)
+    except Exception as e:
+        print("photo download failed:", url[:90], e)
+        PHOTO_LOG.append(f"download failed: {urlparse(url).netloc}")
+        return None
+    if w < 600 or h > w * 1.1:          # too small, or a tall/portrait image
+        PHOTO_LOG.append(f"too small/portrait {w}x{h}")
+        return None
+    prompt = (f'Look at this photo. Does it clearly show the vehicle "{query}" (this exact brand AND model, '
+              'current generation as sold in India)? Reject if it shows a different model, only a logo, a building, '
+              'a person without the vehicle, a toy/scale model/render/drawing, an accident or damaged vehicle, '
+              'mostly text/price banner, or if you are not sure. Reply JSON only: '
+              '{"exact_model": true/false, "model_seen": "...", "confidence": 0-100, "reason": "..."}')
+    if scene:
+        prompt = (f'This photo would illustrate a news story. Does it clearly and realistically show: "{query}"? '
+                  'It must be a real, good-quality, recent-looking photo that fits the story. Reject accidents, crashes, '
+                  'damaged vehicles, injured people, police violence, protests, toys/renders/drawings, logos, text '
+                  'or price banners, unrelated scenes, and anything not clearly matching. Reply JSON only: '
+                  '{"exact_model": true/false, "model_seen": "what the photo shows", "confidence": 0-100, "reason": "..."}')
+    key = ENV("GEMINI_API_KEY", "").strip()
+    models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
+    body = {"contents": [{"role": "user", "parts": [
+        {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(raw).decode()}}, {"text": prompt}]}],
+        "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 600}}
+    for model in models:
+        for attempt in range(2):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": key}, json=body, timeout=90)
+            except Exception:
+                continue
+            if r.status_code in (429, 500, 502, 503, 504):
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code >= 400:
+                PHOTO_LOG.append(f"AI check error {r.status_code} ({model})")
+                break
+            try:
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                v = parse_json("".join(p.get("text", "") for p in parts if not p.get("thought")))
+            except Exception:
+                break
+            ok = v.get("exact_model") is True and int(v.get("confidence") or 0) >= CONFIG.get("photo_min_confidence", 85)
+            print(("✔ photo OK " if ok else "✘ photo rejected ") + f"({v.get('model_seen')}, {v.get('confidence')}): {url[:90]}")
+            if not ok:
+                PHOTO_LOG.append(f"rejected: AI saw '{v.get('model_seen')}' ({v.get('confidence')}%)")
+            return {"w": w, "h": h} if ok else None
+    print("photo check unavailable - photo not used:", url[:90])
+    PHOTO_LOG.append("AI photo check unavailable (Gemini busy/quota)")
+    return None   # could not check -> do not use
+
+
+def find_scene_image(scene, title=""):
+    """Stories that are not about one model (traffic rules, fuel prices, roads, EV charging, policy):
+    a real photo of the SCENE the story is about (e.g. 'motorcycles riding on an Indian expressway'),
+    from Wikimedia Commons / Openverse. The AI looks at each photo and only accepts one that clearly
+    shows that scene - never accidents, damage or unrelated pictures."""
+    scene = (scene or "").strip()
+    if not scene or not CONFIG.get("scene_photos", True):
+        return None
+    words = set(re.findall(r"[a-z0-9]+", (scene + " " + (title or "")).lower()))
+    words |= {w[:-2] for w in words if w.endswith("es")} | {w[:-1] for w in words if w.endswith("s")}
+    queries = [scene]
+    for key, qs in (CONFIG.get("scene_queries") or {}).items():   # simpler phrases that photo sites know
+        if set(key.lower().split()) <= words:
+            queries += qs
+    short = " ".join(scene.split()[-3:])
+    if short != scene:
+        queries.append(short)
+    queries = list(dict.fromkeys(q for q in queries if q))[:5]
+    cands, seen = [], set()
+    for q in queries:
+        for fn in (lambda q: _commons(q, many=True, strict=False), lambda q: _openverse(q, strict=False, many=True)):
+            try:
+                for img in fn(q) or []:
+                    if img.get("url") and img["url"] not in seen:
+                        seen.add(img["url"])
+                        cands.append(img)
+            except Exception as e:
+                print("scene photo search failed:", q, e)
+    checks = 0
+    for img in cands:
+        if checks >= CONFIG.get("max_scene_checks", 8):
+            break
+        checks += 1
+        size = verify_photo(img["url"], scene, scene=True)
+        if size:
+            img.update(size)
+            return img
+    log(f"🖼 No scene photo for '{scene}' (tried {', '.join(queries)}): {len(cands)} found, {checks} checked")
+    return None
+
+
+def scene_for(title):
+    """Asks the AI for a short photo description for a headline (used for older posts)."""
+    try:
+        out = gemini("You write photo search phrases.", "Give ONE short English photo search phrase (3-7 words) "
+                     "describing a real photo that would illustrate this Indian motoring news headline. No brand "
+                     "names unless one specific vehicle is the topic. Reply with the phrase only.\n\n" + title,
+                     search=False)
+        return re.sub(r"[^A-Za-z0-9 \-]", "", out or "").strip()[:80]
+    except Exception:
+        return ""
+
+
+def find_image(query, label="", brand="", max_checks=None):
+    """Only a photo of the EXACT model named in the story:
+    1) the brand's official website, 2) Wikimedia Commons, 3) Openverse (free licences).
+    Every candidate is checked by the AI looking at the picture; doubtful photos are rejected.
+    No stock/representative photos, no title cards. If nothing passes, the post gets no photo
+    (and stays a draft so you can add the right press photo)."""
+    if not CONFIG.get("auto_images", True):
+        return None
+    query = (query or "").strip()
+    if not _model_tokens(query):
+        print("no specific model named - no photo searched")
+        return None
+    cur = _curated(query)
+    if cur:
+        print("⭐ hand-picked official photo:", query)
+        return cur
+    lib = _library(query)
+    if lib:
+        print("📚 photo from your library:", query)
+        return lib
+    candidates = []
+    if CONFIG.get("official_images", True):
+        try:
+            candidates += _official(query, brand, many=True) or []
+        except Exception as e:
+            print("official image search failed:", e)
+    for fn in (_commons, _openverse):
+        try:
+            candidates += fn(query, many=True) or []
+        except Exception as e:
+            print("image search failed:", fn.__name__, e)
+    checks = 0
+    for img in candidates:
+        if not img.get("url"):
+            continue
+        if not CONFIG.get("verify_photos", True):
+            return img
+        if checks >= (max_checks or CONFIG.get("max_photo_checks", 8)):
+            break
+        checks += 1
+        size = verify_photo(img["url"], query)
+        if size:
+            img.update(size)
+            save_to_library(img, query)
+            return img
+    print(f"no verified photo of {query} ({len(candidates)} candidates, {checks} checked)")
+    from collections import Counter
+    why = "; ".join(f"{k} x{n}" for k, n in Counter(PHOTO_LOG[-checks:] if checks else []).most_common(3))
+    log(f"🖼 No photo for {query}: {len(candidates)} found, {checks} checked" + (f" – {why}" if why else
+        " – nothing found on brand site / Wikimedia / Openverse"))
+    return None
+
+
+def _figure(img, alt, lang="ml"):
+    cap = ("ചിത്രം" if lang == "ml" else "Photo") + ": " + html.escape(img["credit"].replace(" (official website)", "")) \
+        + ((" (ഔദ്യോഗികം)" if lang == "ml" else " (official)") if img.get("official") else "")
+    small = ' class="td-small"' if img.get("small") else ""
+    return (f'<figure style="margin:16px 0"><img{small} src="{html.escape(img["url"])}" alt="{html.escape(alt)}" loading="lazy" '
+            f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto" '
+            f'title="{cap}"/><figcaption class="td-cap" style="font-size:12px;color:#888;margin-top:4px">'
+            f'{html.escape(alt)}</figcaption></figure>')   # photo name only; source kept only as a hover tooltip
+
+
+def _brand_of(model):
+    sites = CONFIG.get("brand_sites", {})
+    return next((k for k in sorted(sites, key=len, reverse=True) if k.lower() in model.lower()), "")
+
+
+def add_model_photos(a, lang="ml"):
+    """Stories about several vehicles (comparisons, upcoming lists): every model named gets its own
+    AI-checked photo, placed right after the paragraph that talks about it. Models with no verified
+    photo (e.g. not launched yet) simply get none - never a look-alike."""
+    main = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())
+    done, added = {main}, []
+    used = {(a.get("image") or {}).get("url")}
+    limit = CONFIG.get("max_model_photos", 6)
+    body = a["body_html"]
+    for model in a.get("models") or []:
+        if len(added) >= limit:
+            break
+        key = re.sub(r"[^a-z0-9]", "", (model or "").lower())
+        if not key or key in done or not _model_tokens(model):
+            continue
+        done.add(key)
+        img = find_image(model, brand=_brand_of(model), max_checks=CONFIG.get("max_photo_checks_per_model", 4))
+        if not img or img.get("url") in used or img.get("url") in body:
+            continue       # never the same photo twice in one story
+        used.add(img.get("url"))
+        fig = _figure(img, model, lang)
+        # find where the article first names this model (English names are written in brackets)
+        toks = _model_tokens(model)
+        pos = -1
+        for m in re.finditer(r"<(p|h2|h3|li)\b[^>]*>(.*?)</\1>", body, re.S | re.I):
+            t = _tokens(BeautifulSoup(m.group(2), "html.parser").get_text(" "))
+            if all(w in t for w in toks) or "".join(toks) in "".join(t):
+                pos = m.end()
+                if m.group(1).lower() in ("h2", "h3"):          # put it after the paragraph under the heading
+                    nxt = body.find("</p>", pos)
+                    pos = nxt + 4 if nxt != -1 else pos
+                break
+        if pos != -1:
+            before = body[:pos].lower()
+            if before.count("<table") > before.count("</table>"):   # never inside a table / list
+                pos = body.lower().find("</table>", pos) + 8
+            elif before.count("<ul") + before.count("<ol") > before.count("</ul>") + before.count("</ol>"):
+                pos = min(x for x in (body.lower().find("</ul>", pos), body.lower().find("</ol>", pos)) if x != -1) + 5
+        if pos <= 0:
+            added.append(fig)          # not found in text: goes into the gallery at the end
+            continue
+        body = body[:pos] + fig + body[pos:]
+        print("🖼 photo added for", model)
+    if added:
+        body += "<h2>" + ("ചിത്രങ്ങൾ" if lang == "ml" else "Photos") + "</h2>" + "".join(added)
+    a["body_html"] = body
+    return a
+
+
+SECTION_WORDS = {   # photo section -> word stems found in the article's sub-headings
+    "exterior": ["പുതിയത", "ഡിസൈ", "രൂപ", "എക്സ്റ്റീരിയ", "design", "exterior"],
+    "interior": ["ഫീച്ച", "ഇന്റീരിയ", "ക്യാബി", "ഉൾവശ", "feature", "interior", "cabin"],
+    "engine": ["എഞ്ചി", "എൻജി", "പ്രകടന", "ബാറ്ററി", "റേഞ്ച", "പവർട്രെയി", "engine", "battery", "performance"],
+    "safety": ["സുരക്ഷ", "safety"],
+    "space": ["അളവ", "സീറ്റ", "ബൂട്ട", "സ്ഥല", "പ്രായോഗി", "dimension", "boot", "seat", "space"],
+}
+
+
+def place_section_photos(a, photos, lang="ml"):
+    """Puts each official photo under the matching sub-heading (exterior under the design / what's-new
+    section, cabin photos under features, boot/seats under dimensions...), after that section's first
+    paragraph, list or table - like the MG Hector Tomahawk drive report. Max 2 photos per section;
+    photos with no matching heading go into a 'ചിത്രങ്ങൾ' gallery at the end."""
+    body, left, count = a["body_html"], [], {}
+    used = {(a.get("image") or {}).get("url")}
+    for ph in photos:
+        if ph.get("url") in used or ph.get("url") in body:
+            continue       # never the same photo twice in one story
+        used.add(ph.get("url"))
+        words = SECTION_WORDS.get(ph.get("section") or "", [])
+        fig = _figure(ph, ph.get("caption") or a.get("image_query") or "", lang)
+        pos = -1
+        for m in re.finditer(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S):
+            t = BeautifulSoup(m.group(1), "html.parser").get_text(" ").lower()
+            if words and any(w.lower() in t for w in words) and count.get(m.group(1), 0) < 2:
+                nxt = re.search(r"</(p|ul|table)>", body[m.end():])
+                pos = m.end() + nxt.end() if nxt else m.end()
+                while body.startswith("<figure", pos):            # keep earlier photos first
+                    pos = body.index("</figure>", pos) + 9
+                count[m.group(1)] = count.get(m.group(1), 0) + 1
+                break
+        if pos == -1:
+            left.append(fig)
+        else:
+            body = body[:pos] + fig + body[pos:]
+    if left:
+        body += "<h2>" + ("ചിത്രങ്ങൾ" if lang == "ml" else "Photos") + "</h2>" + "".join(left)
+    a["body_html"] = body
+    return a
+
+
+def fetch_page_text(url, limit=9000):
+    if not url:
+        return ""
+    try:
+        r = requests.get(url, headers=UA, timeout=25)
+        r.raise_for_status()
+    except Exception:
+        return ""
+    soup = BeautifulSoup(r.text, "html.parser")
+    for t in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
+        t.decompose()
+    paras = [p.get_text(" ", strip=True) for p in soup.find_all(["p", "li", "td", "h2", "h3"])]
+    text = "\n".join(p for p in paras if len(p) > 30)
+    return text[:limit]
+
+
+# ---------------------------------------------------------------- AI
+def parse_json(text):
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    start, end = text.find("{"), text.rfind("}")
+    return json.loads(text[start:end + 1])
+
+
+class QuotaReached(Exception):
+    pass
+
+
+def gemini(system, user, search=None):
+    """Call Google Gemini (free tier). Key comes from the GEMINI_API_KEY secret.
+    With search on, Gemini looks up prices and specs on Google Search (free daily allowance);
+    if search isn't available it carries on without it.
+    If a model is busy (503) or out of free quota (429), wait and retry, then try the
+    next model in config.json -> "fallback_models"."""
+    if search is None:
+        search = CONFIG.get("use_google_search", True)
+    models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
+    key = ENV("GEMINI_API_KEY", "").strip()
+    quota_hits, last = 0, ""
+
+    def make_body(with_search):
+        gen = {"maxOutputTokens": 16000, "temperature": 0.5}
+        b = {"systemInstruction": {"parts": [{"text": system}]},
+             "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": gen}
+        if with_search:
+            b["tools"] = [{"google_search": {}}]   # JSON mode can't be combined with search
+        else:
+            gen["responseMimeType"] = "application/json"
+        return b
+
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        attempt = 0
+        while attempt < 2:
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=make_body(search), timeout=180)
+            if r.status_code in (500, 502, 503, 504):  # busy: wait a little, retry, then next model
+                last = f"{model} busy ({r.status_code})"
+                attempt += 1
+                time.sleep(15 * attempt)
+                continue
+            if r.status_code in (400, 429) and search:  # search not allowed / search allowance used up
+                print(f"Google Search not available on {model} ({r.status_code}); writing without it")
+                search = False
+                continue
+            if r.status_code == 429:  # free limit for this model: try the next model
+                quota_hits += 1
+                last = f"{model} free limit reached"
+                break
+            if r.status_code == 404:  # model name not available: try the next one
+                last = f"{model} not found"
+                break
+            if r.status_code >= 400:
+                raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
+            data = r.json()
+            if not data.get("candidates"):
+                raise RuntimeError("Gemini returned no text: " + json.dumps(data)[:300])
+            parts = data["candidates"][0].get("content", {}).get("parts", [])
+            return "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    if quota_hits == len(models):
+        raise QuotaReached("Gemini free limit reached on all models; remaining items wait for the next run")
+    raise RuntimeError("Gemini unavailable right now (" + last + "). The story will be retried next run.")
+
+
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                             "Chrome/131.0 Safari/537.36", "Accept-Language": "en-IN,en;q=0.9"}
+TRUSTED = ("autocarindia", "overdrive", "carwale", "bikewale", "zigwheels", "team-bhp", "rushlane", "autocarpro",
+           "cardekho", "bikedekho", "timesofindia", "hindustantimes", "livemint", "economictimes", "financialexpress",
+           "news18", "indianexpress", "ndtv", "thehindu", "business-standard", "motorbeam", "evo", "gaadiwaadi",
+           "drivespark", "91wheels", "v3cars", "autox", "cartoq", "manoramaonline", "mathrubhumi", "onmanorama")
+_research_note = {"said": False}
+
+
+def _page_facts(url, limit=5000):
+    """Article text INCLUDING spec/price tables (short cells kept)."""
+    try:
+        r = requests.get(url, headers=BROWSER_UA, timeout=25)
+        if r.status_code >= 400:
+            return ""
+    except Exception:
+        return ""
+    soup = BeautifulSoup(r.text, "html.parser")
+    for t in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
+        t.decompose()
+    out = []
+    for el in soup.find_all(["h1", "h2", "h3", "p", "li", "tr"]):
+        if el.name == "tr":
+            cells = [c.get_text(" ", strip=True) for c in el.find_all(["th", "td"])]
+            line = " | ".join(c for c in cells if c)
+        else:
+            line = el.get_text(" ", strip=True)
+        if len(line) > 6 and line not in out:
+            out.append(line)
+    return "\n".join(out)[:limit]
+
+
+def web_research(item):
+    """Free fallback when Gemini's Google Search isn't available: find the same story on trusted
+    Indian auto sites through Bing News, and read those pages directly. Real pages, not AI memory."""
+    q = re.sub(r"\s+-\s+[^-]+$", "", item["title"])[:150]
+    try:
+        r = requests.get("https://www.bing.com/news/search", headers=BROWSER_UA, timeout=25,
+                         params={"q": q, "format": "rss", "cc": "IN", "setlang": "en-IN"})
+        feed = feedparser.parse(r.text)
+    except Exception as e:
+        print("web research search failed:", e)
+        return ""
+    from urllib.parse import parse_qs
+    links = []
+    for e in feed.entries[:15]:
+        u = e.get("link", "")
+        if "bing.com" in u and "url=" in u:
+            u = parse_qs(urlparse(u).query).get("url", [u])[0]
+        host = urlparse(u).netloc.lower()
+        if u and any(t in host for t in TRUSTED) and u not in links:
+            links.append(u)
+    notes = []
+    for u in links[:4]:
+        text = _page_facts(u)
+        if len(text) > 400:
+            notes.append(f"SOURCE: {urlparse(u).netloc}\n{text}")
+        if len(notes) >= 3:
+            break
+    return "\n\n".join(notes)[:12000]
+
+
+def research(item, source_text):
+    """Step 1: Gemini looks the story up on Google Search and lists the current, real facts
+    (prices, specs, launch status). Returns notes ONLY if Google Search was really used -
+    otherwise "" so nothing is filled in from the AI's memory."""
+    if not CONFIG.get("use_google_search", True):
+        return web_research(item)
+    ask = ("Use Google Search to research this Indian automotive news item in depth, like an Autocar India "
+           "journalist preparing a full story. Search the brand's official India website/press release and "
+           "Indian auto media. List the CURRENT facts:\n"
+           "1. Status: already on sale in India? Launch date? Or upcoming (expected launch timing)?\n"
+           "2. Prices: every variant with its official ex-showroom price (city), introductory offers, warranty, buy-back\n"
+           "3. Powertrain: engine cc/type, power, torque, gearbox options, claimed mileage - OR for EVs: battery kWh "
+           "and chemistry, claimed range (IDC/MIDC), motor power/torque, top speed, charging times (AC and DC), ride modes\n"
+           "4. What is new vs the previous model / petrol version; design changes; colours\n"
+           "5. Features: infotainment screen size, connectivity, comfort and convenience features\n"
+           "6. Safety: airbags, ABS, ADAS, crash-test rating\n"
+           "7. Dimensions: length, width, height, wheelbase, ground clearance, boot/storage, kerb weight\n"
+           "8. Main rivals in India with their starting prices and one key spec each\n"
+           "9. Bookings, deliveries, dealer network, availability in Kerala\n"
+           "Only write facts you found in search results, with the source name after each line. "
+           "If something is not available, write 'not found'. Plain text, short lines.\n\n"
+           f"HEADLINE: {item['title']}\nSUMMARY: {item['summary'][:1500]}\nTEXT: {source_text[:3000]}")
+    key = ENV("GEMINI_API_KEY", "").strip()
+    models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": key}, timeout=180, json={
+                    "contents": [{"role": "user", "parts": [{"text": ask}]}],
+                    "tools": [{"google_search": {}}],
+                    "generationConfig": {"maxOutputTokens": 6000, "temperature": 0.2}})
+            except Exception as e:
+                print("research request failed:", e)
+                break
+            if r.status_code in (500, 502, 503, 504):
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code >= 400:
+                print(f"research not available on {model}: HTTP {r.status_code} {r.text[:200]}")
+                break
+            cand = (r.json().get("candidates") or [{}])[0]
+            meta = cand.get("groundingMetadata") or {}
+            text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought"))
+            if text.strip() and (meta.get("groundingChunks") or meta.get("webSearchQueries")):
+                return text.strip()[:9000]
+            print("research answer had no Google Search results - not used")
+            break
+    if not _research_note["said"]:
+        _research_note["said"] = True
+        log("ℹ️ Gemini's Google Search isn't available on this key - reading trusted auto websites directly instead.")
+    return web_research(item)
+
+
+def write_article(item, source_text, style, lang):
+    labels = CONFIG["labels_ml"] if lang == "ml" else CONFIG["labels_en"]
+    material = (
+        f"SOURCE NAME: {item['source']}\n"
+        f"SOURCE URL: {item['link'] or '(editor note, no URL)'}\n"
+        f"HEADLINE: {item['title']}\n"
+        f"SUMMARY: {item['summary']}\n\n"
+        f"FULL TEXT (may be empty):\n{source_text}"
+    )
+    notes = item.get("_research")
+    if notes is None:
+        notes = item["_research"] = research(item, source_text)
+    if notes:
+        material += ("\n\nWEB RESEARCH (found on Google Search just now - use these facts for prices, specs and "
+                     "launch status; they override older or vaguer information):\n" + notes)
+    extra = ('\n\nAlso add to the JSON: "image_query": the brand and model name in English for a photo search. '
+             'For a list or comparison of several models, give the FIRST or most important model named. '
+             '(2-4 words, e.g. "Honda Elevate", "Royal Enfield Himalayan"), or "" if the story is not about one specific vehicle. '
+             'Also add "brand": the main vehicle brand in English (e.g. "Toyota", "Royal Enfield"), or "" if none. '
+             'Also add "models": a list of EVERY specific vehicle model discussed in the article, in the order they '
+             'appear, brand + model in English (e.g. ["Kia Carnival", "Maruti Suzuki Ertiga", "Renault Triber"]); '
+             '[] if none. Use the exact names as written in brackets in the article. '
+             'Also add "prices": ONLY if the article states an OFFICIAL India ex-showroom price, a list of '
+             '{"variant": "variant name in English", "ex_showroom": price in rupees as a plain number (e.g. 1188490), '
+             '"fuel": "petrol"|"diesel"|"cng"|"electric"|"hybrid"|"phev", "vehicle": "car"|"two_wheeler", '
+             '"battery_rental": true/false} for each variant (max 8); [] for expected/estimated prices or none. '
+             'Also add "photo_scene": a short English description (3-7 words) of a real photo that would illustrate '
+             'the story if it is NOT about one specific vehicle, e.g. "motorcycles riding on Indian expressway", '
+             '"electric car charging station India", "petrol pump India"; "" if it is about one vehicle.')
+    guide = CONFIG.get("label_rules_ml" if lang == "ml" else "label_rules_en", "")
+    system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels) + \
+        ("\nHow to choose the label (follow strictly, check in this order):\n" + guide if guide else "")
+    out = parse_json(gemini(system, material, search=False))
+    if out.get("skip"):
+        return None
+    out["label"] = CONFIG.get("label_merge", {}).get(out.get("label"), out.get("label"))
+    if out.get("label") not in labels:
+        out["label"] = labels[0]
+    out["slug"] = clean_slug(out.get("slug") or item["title"])
+    out["researched"] = bool(notes)
+    # Quality gate: a vehicle already on sale should not have empty spec cells
+    blanks = out.get("body_html", "").count("പ്രഖ്യാപിച്ചിട്ടില്ല") + out.get("body_html", "").count("Not announced")
+    if blanks >= 2 and out.get("label") not in ("വരാനിരിക്കുന്നവ", "Upcoming"):
+        out["needs_check"] = list(out.get("needs_check") or []) + [
+            f"{blanks} spec/price cells say 'not announced' - fill them in from the brand website before publishing"]
+        out["incomplete"] = True
+    if not notes and item.get("source") != "Official press release":
+        out.setdefault("needs_check", [])
+        out["needs_check"] = list(out["needs_check"] or []) + [
+            "Prices/specs NOT checked on the web (Google Search was unavailable) - verify every figure before publishing"]
+        out["incomplete"] = True
+    ms = out.get("models") if isinstance(out.get("models"), list) else []
+    out["models"] = [str(m).strip() for m in ms if str(m).strip()][:10]
+    brand = out["brand"] = str(out.get("brand") or "").strip()
+    out["labels"] = [out["label"]]
+    if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
+        out["labels"].append(brand.title() if brand.islower() else brand)
+    return out
+
+
+def _slab(price, slabs):
+    for upto, rate in slabs:
+        if upto is None or price <= upto:
+            return rate
+    return slabs[-1][1]
+
+
+def kochi_onroad_row(p):
+    """Estimated on-road price in Kochi (Ernakulam RTO) from the ex-showroom price.
+    Kerala lifetime road tax (private vehicles) + registration/HSRP/FASTag + insurance (+1% TCS above ₹10 lakh).
+    Rates live in config.json -> "kerala_tax" so they can be updated when the state changes them."""
+    kt = CONFIG["kerala_tax"]
+    ex = int(p["ex_showroom"])
+    fuel = (p.get("fuel") or "petrol").lower()
+    two = (p.get("vehicle") or "car") == "two_wheeler"
+    ev = fuel == "electric"
+    if two:
+        rate = kt["ev_two_wheeler"] if ev else _slab(ex, kt["two_wheeler"])
+        reg = kt["reg_two_wheeler"]
+        ins = round(ex * kt["ins_two_wheeler_pct"] / 100 + kt["ins_two_wheeler_tp"])
+    else:
+        rate = kt["ev_battery_rental"] if ev and p.get("battery_rental") else \
+            _slab(ex, kt["ev_car"] if ev else kt["car"])
+        reg = kt["reg_car"]
+        ins = round(ex * _slab(ex, kt["ins_car_pct"]) / 100)
+    tax = round(ex * rate / 100)
+    tcs = round(ex * 0.01) if ex > 1000000 else 0
+    return {"variant": p.get("variant") or "", "ex": ex, "rate": rate, "tax": tax, "reg": reg, "ins": ins,
+            "tcs": tcs, "total": ex + tax + reg + ins + tcs}
+
+
+def _inr(n):
+    """Indian style: 40,99,000 -> ₹40.99 ലക്ഷം for big numbers, ₹1,88,490 otherwise."""
+    if n >= 10000000:
+        return f"₹{n / 10000000:.2f} കോടി"
+    if n >= 1000000:
+        return f"₹{n / 100000:.2f} ലക്ഷം"
+    s_ = str(int(n))
+    if len(s_) > 3:
+        head, tail = s_[:-3], s_[-3:]
+        head = re.sub(r"(\d)(?=(\d\d)+$)", r"\1,", head)
+        s_ = head + "," + tail
+    return "₹" + s_
+
+
+def add_kochi_onroad(a):
+    """Adds 'കൊച്ചിയിലെ ഓൺ-റോഡ് വില (ഏകദേശം)' right after the price table of the article."""
+    if not CONFIG.get("kochi_onroad", True) or not CONFIG.get("kerala_tax"):
+        return a
+    rows = []
+    for p in (a.get("prices") or [])[:8]:
+        try:
+            if int(p.get("ex_showroom") or 0) >= 30000:
+                rows.append(kochi_onroad_row(p))
+        except Exception:
+            continue
+    if not rows:
+        return a
+    tr = "".join(
+        f"<tr><td>{html.escape(r['variant'])}</td><td>{_inr(r['ex'])}</td>"
+        f"<td>{_inr(r['tax'])} ({r['rate']:g}%)</td><td>{_inr(r['reg'] + r['ins'] + r['tcs'])}</td>"
+        f"<td><b>{_inr(r['total'])}</b></td></tr>" for r in rows)
+    tcs_note = " ₹10 ലക്ഷത്തിന് മുകളിലുള്ള വാഹനങ്ങൾക്ക് 1% TCS ഉൾപ്പെടുത്തിയിട്ടുണ്ട് (ആദായനികുതി റിട്ടേണിൽ തിരികെ ലഭിക്കും)." \
+        if any(r["tcs"] for r in rows) else ""
+    block = ('<h2>കൊച്ചിയിലെ ഓൺ-റോഡ് വില (ഏകദേശം)</h2>'
+             '<table class="td-onroad"><tr><th>വേരിയന്റ്</th><th>എക്സ്-ഷോറൂം</th><th>റോഡ് ടാക്സ് (കേരളം)</th>'
+             '<th>രജിസ്ട്രേഷൻ + ഇൻഷുറൻസ്</th><th>ഓൺ-റോഡ് (കൊച്ചി)</th></tr>' + tr + '</table>'
+             '<p><small>കേരള മോട്ടോർ വാഹന വകുപ്പിന്റെ നിലവിലെ ആജീവനാന്ത നികുതി നിരക്കുകൾ അടിസ്ഥാനമാക്കി '
+             'TurboDrive India കണക്കാക്കിയ ഏകദേശ വില. ഇൻഷുറൻസ്, ആക്സസറികൾ, ഡീലർ ഓഫറുകൾ എന്നിവ അനുസരിച്ച് '
+             'യഥാർത്ഥ വിലയിൽ മാറ്റം വരാം.' + tcs_note + '</small></p>')
+    body = a["body_html"]
+    pos = -1
+    for m in re.finditer(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S):
+        if "വില" in m.group(1) or "price" in m.group(1).lower():
+            end = body.find("</table>", m.end())
+            pos = end + 8 if end != -1 else -1
+            if pos == -1:
+                nxt = body.find("</p>", m.end())
+                pos = nxt + 4 if nxt != -1 else -1
+            break
+    if pos == -1:
+        end = body.find("</table>")
+        pos = end + 8 if end != -1 else len(body)
+    a["body_html"] = body[:pos] + block + body[pos:]
+    return a
+
+
+def clean_slug(text):
+    """lowercase English words joined by hyphens, max 8 words (for SEO-friendly web addresses)"""
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    return "-".join(words[:8]) or "news"
+
+
+def build_html(a, item, lang, draft=True):
+    parts = [a["body_html"]]
+    img = a.get("image")
+    if img:
+        if img.get("card"):
+            cap = "TurboDrive India"
+        elif img.get("representative"):
+            cap = ("പ്രതീകാത്മക ചിത്രം" if lang == "ml" else "Representative image") + " · " + html.escape(img["credit"])
+        elif img.get("official"):
+            cap = ("ചിത്രം" if lang == "ml" else "Image") + ": " + html.escape(img["credit"].replace(" (official website)", "")) \
+                + (" (ഔദ്യോഗികം)" if lang == "ml" else " (official)")
+        else:
+            cap = ("ചിത്രം" if lang == "ml" else "Photo") + ": " + html.escape(img["credit"])
+        if img.get("grid"):
+            parts.insert(0, _grid_html(img, a["title"]))
+        else:
+            parts.insert(0, f'<figure style="margin:0 0 16px"><img{" class=\"td-small\"" if img.get("small") else ""} '
+                            f'src="{html.escape(img["url"])}" alt="{html.escape(a["title"])}" '
+                            f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto" '
+                            f'title="{cap}"/></figure>')
+    if item.get("link") and CONFIG.get("show_source", False):
+        src = "ഉറവിടം" if lang == "ml" else "Source"
+        parts.append(f'<p><small>{src}: <a href="{html.escape(item["link"])}" rel="nofollow noopener" '
+                      f'target="_blank">{html.escape(item["source"] or item["link"])}</a></small></p>')
+    if draft:
+        notes = list(a.get("needs_check") or [])
+        if lang == "ml":
+            notes.append("TO PUBLISH: check the article, then add the label PUBLISH (Labels box on the right) and "
+                         "click Update. The bot publishes it within the hour with the SEO web address /"
+                         + a["slug"] + ".html and removes this box. (Faster: GitHub -> Actions -> Run workflow.)")
+        if img and img.get("representative"):
+            notes.append("A representative photo was added (no free photo of this exact model yet). "
+                         "Replace it with an official press photo if you have one.")
+        elif img and img.get("official"):
+            notes.append("Photo from the brand's official website (AI-checked as the exact model).")
+        elif img:
+            notes.append("Photo added automatically (free licence) - check it shows the right model; "
+                         "replace it with an official press photo if you have one.")
+        else:
+            notes.append("No verified photo of this exact model was found. Add the official press photo "
+                         "(alt text: " + a["title"] + "), then add the PUBLISH label.")
+        parts.insert(0, '<p style="background:#FFF4D6;padding:10px;border-radius:6px">'
+                        '<b>BEFORE PUBLISHING (delete this box):</b><br>'
+                        + "<br>".join("• " + html.escape(n) for n in notes) + "</p>")
+        parts.append(f'<span class="td-slug" data-slug="{html.escape(a["slug"])}" '
+                     f'data-q="{html.escape(a.get("image_query") or "")}" data-label="{html.escape(a.get("label", ""))}" '
+                     f'data-brand="{html.escape(a.get("brand") or "")}" '
+                     f'data-scene="{html.escape(a.get("photo_scene") or "")}" '
+                     f'style="display:none">&#160;</span>')
+    mk = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())
+    src = key_for(item["link"]) if item.get("link") else ""
+    parts.append(f'<span class="td-key" data-k="{mk}" data-src="{src}" '
+                 f'data-t="{html.escape(item.get("title", "")[:150])}" style="display:none">&#160;</span>')
+    return "\n".join(parts)
+
+
+# ---------------------------------------------------------------- blogger
+_token = {"v": None, "t": 0}
+
+
+def g_token():
+    if _token["v"] and time.time() - _token["t"] < 3000:
+        return _token["v"]
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": (ENV("GOOGLE_CLIENT_ID") or "").strip(),
+        "client_secret": (ENV("GOOGLE_CLIENT_SECRET") or "").strip(),
+        "refresh_token": (ENV("GOOGLE_REFRESH_TOKEN") or "").strip(),
+        "grant_type": "refresh_token",
+    }, timeout=30)
+    if r.status_code >= 400:
+        err = r.text[:300]
+        hint = ""
+        if "invalid_client" in err:
+            hint = "GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET don't match each other (or the client was deleted)."
+        elif "invalid_grant" in err:
+            hint = "GOOGLE_REFRESH_TOKEN is wrong, expired, or was made with a different client. Make a new one in OAuth Playground."
+        elif "unauthorized_client" in err:
+            hint = "The refresh token was made with a different Client ID/secret than the ones saved in GitHub."
+        log(f"❌ Google login failed ({r.status_code}): {err}\n👉 {hint}")
+        raise SystemExit(1)
+    _token.update(v=r.json()["access_token"], t=time.time())
+    return _token["v"]
+
+
+def blogger(method, path, **kw):
+    r = requests.request(method, "https://www.googleapis.com/blogger/v3" + path,
+                         headers={"Authorization": "Bearer " + g_token()}, timeout=30, **kw)
+    r.raise_for_status()
+    return r.json()
+
+
+def create_draft(blog_id, title, content, label, draft=True, slug=None):
+    labels = label if isinstance(label, list) else [label]
+    if DRY_RUN:
+        kind = "draft" if draft else "PUBLISHED"
+        addr = f"/{time.strftime('%Y/%m')}/{slug}.html" if (slug and not draft) else ""
+        print(f"[{kind}:{blog_id}] {title} [{label}] {addr}\n{content[:400]}...\n")
+        return {"id": "dry-" + key_for(title), "url": "https://www.turbodriveindia.com" + (addr or "/dry-run.html")}
+    if draft or not slug:
+        return blogger("POST", f"/blogs/{blog_id}/posts", params={"isDraft": "true" if draft else "false"},
+                       json={"title": title, "content": content, "labels": labels})
+    # Blogger builds the web address from the title at first publish. Publish with the
+    # English slug as the title, then switch to the real title: the clean address stays.
+    post = blogger("POST", f"/blogs/{blog_id}/posts", params={"isDraft": "false"},
+                   json={"title": slug.replace("-", " "), "content": content, "labels": labels})
+    return blogger("PATCH", f"/blogs/{blog_id}/posts/{post['id']}", json={"title": title})
+
+
+def can_auto_publish(st, article):
+    """Auto-publish complete, web-checked articles within the daily limit.
+    publish_policy "researched": small editor notes don't block a Google-checked, complete article.
+    publish_policy "strict": any note at all keeps it as a draft."""
+    if not CONFIG.get("auto_publish") or article.get("incomplete"):
+        return False
+    if CONFIG.get("publish_policy", "researched") == "strict" and article.get("needs_check"):
+        return False
+    if not article.get("researched") and article.get("needs_check"):
+        return False
+    # a photo is required only when the story is about a specific vehicle model;
+    # policy / scheme / industry stories (e.g. PM E-DRIVE) can go live without one
+    if CONFIG.get("auto_publish_requires_image", True) and not article.get("image") \
+            and _model_tokens(article.get("image_query") or ""):
+        return False
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800))  # India date
+    if st.get("pub_day") != today:
+        st["pub_day"], st["pub_count"] = today, 0
+    return st["pub_count"] < CONFIG.get("auto_publish_max_per_day", 3)
+
+
+def link_published_pairs(st):
+    """When both the Malayalam and English versions are live, add the hidden
+    language link to the Malayalam post so the theme shows 'Read in English'."""
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
+    if DRY_RUN or not en_blog:
+        return
+    keep = []
+    for p in st["pairs"]:
+        try:
+            ml = blogger("GET", f"/blogs/{ml_blog}/posts/{p['ml']}", params={"view": "ADMIN"})
+            en = blogger("GET", f"/blogs/{en_blog}/posts/{p['en']}", params={"view": "ADMIN"})
+        except Exception:
+            continue  # deleted or not reachable: drop the pair
+        if ml.get("status") == "LIVE" and en.get("status") == "LIVE":
+            tag = f'<span class="td-alt" data-lang="en" data-url="{en["url"]}">en</span>'
+            if "td-alt" not in ml.get("content", ""):
+                blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['ml']}", json={"content": ml["content"] + tag})
+                log(f"🔗 Linked Malayalam ↔ English: {ml['title']}")
+        elif time.time() - p.get("t", 0) < 30 * 86400:
+            keep.append(p)  # keep waiting up to 30 days
+    st["pairs"] = keep
+
+
+# ---------------------------------------------------------------- main
+def main():
+    st = load_state()
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
+    make_en = CONFIG.get("make_english", False) and bool(en_blog)
+
+    try:
+        hide_off_topic(st)
+    except Exception as e:
+        log(f"🚫 off-topic check failed: {str(e)[:150]}")
+    try:
+        mirror_curated(st)          # runs first, on its own, so nothing else can stop it
+    except Exception as e:
+        log(f"📚 library copy failed: {str(e)[:200]}")
+    try:
+        remove_old_sources(st)
+        try:
+            fix_old_photos(st)
+            build_library(st)
+            fix_wrong_brand_photos(st)
+            fix_wrong_model_photos(st)
+            backfill_photos(st)
+        except Exception as e:
+            log(f"🖼 photo clean-up failed: {str(e)[:200]}")
+    except Exception as e:
+        log(f"❌ Source clean-up failed (will retry next run): {str(e)[:200]}")
+    try:
+        merge_labels(st)
+    except Exception as e:
+        log(f"❌ Label merge failed (will retry next run): {str(e)[:200]}")
+    publish_ready()
+    try:
+        press_releases(st)
+    except Exception as e:
+        log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
+    st["feed_turn"] = st.get("feed_turn", 0) + 1
+    items = blogger_notes() + fetch_feed_items(st["feed_turn"])
+    made = errors = skipped = 0
+    try:
+        mem = blog_memory()
+    except Exception as e:
+        print("could not read recent posts:", e)
+        mem = {"models": {}, "src": set(), "titles": []}
+    for k, ts in mem["models"].items():
+        if ts > st.setdefault("models", {}).get(k, 0):
+            st["models"][k] = ts
+    log(f"Found {len(items)} news item(s) to look at.")
+    for item in items:
+        if made >= CONFIG["max_drafts_per_run"]:
+            break
+        if not item["is_note"]:
+            k = key_for(item["link"] or item["title"])
+            if k in st["seen"] or (item["link"] and key_for(item["link"]) in mem["src"]):
+                continue
+            st["seen"].append(k)
+            recent = st.setdefault("recent_titles", [])
+            if any(similar(item["title"], t) for t in recent + mem["titles"]):
+                print("duplicate story, skipped:", item["title"])
+                continue
+            recent.append(item["title"])
+            st["recent_titles"] = recent[-400:]
+
+        if not item["is_note"] and not looks_auto(item["title"], item.get("summary", "")):
+            skipped += 1
+            print("skipped (not about vehicles):", item["title"])
+            continue
+        text = "" if item["is_note"] else fetch_page_text(item["link"])
+        try:
+            a = write_article(item, text, STYLE_ML, "ml")
+        except QuotaReached as e:
+            st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]  # retry next run
+            st["recent_titles"] = [t for t in st.get("recent_titles", []) if t != item["title"]]
+            log("⏸ " + str(e))
+            break
+        except Exception as e:
+            if not item["is_note"]:  # don't lose the story: retry it next run
+                st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]
+                st["recent_titles"] = [t for t in st.get("recent_titles", []) if t != item["title"]]
+            errors += 1
+            log(f"❌ AI error ({item['title'][:60]}): {str(e)[:400]}")
+            if errors >= 3:
+                log("Stopping this run after 3 AI errors. Fix the error above, then run again.")
+                break
+            continue
+        if not a:
+            skipped += 1
+            print("skipped (not relevant):", item["title"])
+            continue
+
+        mkey = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())
+        seen_models = st.setdefault("models", {})
+        days = CONFIG.get("same_model_days", 3)
+        if mkey and not item["is_note"] and time.time() - seen_models.get(mkey, 0) < days * 86400:
+            skipped += 1
+            log(f"⏭ Already covered {a.get('image_query')} in the last {days} days - skipped: {item['title'][:70]}")
+            continue
+        if mkey:
+            seen_models[mkey] = time.time()
+        if a.get("incomplete") and CONFIG.get("incomplete_action", "skip") == "skip" and not item["is_note"]:
+            skipped += 1
+            seen_models.pop(mkey, None)
+            st["seen"] = [x for x in st["seen"] if x != key_for(item["link"] or item["title"])]  # try again later
+            log(f"⏭ Not enough verified facts yet - not posted (will retry next run): {item['title'][:80]}")
+            continue
+        add_kochi_onroad(a)
+        if not _curated(a.get("image_query")):
+            listed = model_from_text(a.get("image_query"), item.get("title", ""))
+            if listed:
+                a["image_query"] = listed
+        a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        if not a["image"] and not _model_tokens(a.get("image_query") or ""):
+            a["image"] = place_photo(item.get("title", ""), a.get("title", ""))
+        if not a["image"] and not _model_tokens(a.get("image_query") or "") and a.get("label") in \
+                CONFIG.get("official_photo_labels", ["നിയമം", "ഇലക്ട്രിക്", "വാർത്ത"]):
+            a["image"] = official_story_photo(item.get("title", ""), a.get("photo_scene"))
+        if not a["image"] and not _model_tokens(a.get("image_query") or ""):
+            # company / sales stories only - a story about one model never gets another model's photo
+            a["image"] = brand_photo(a.get("brand"), a.get("title"), item.get("title", ""))
+        if not a["image"] and not _model_tokens(a.get("image_query") or ""):
+            a["image"] = find_scene_image(a.get("photo_scene") or scene_for(a.get("title", "")), item.get("title", ""))
+            if a["image"]:
+                a["image"]["scene"] = True
+        if len(a.get("models") or []) > 1:
+            add_model_photos(a, "ml")
+        elif a["image"] and a["image"].get("curated"):
+            extra = _curated(a.get("image_query"), many=True)[1:CONFIG.get("gallery_photos", 6) + 1]
+            if extra:
+                place_section_photos(a, extra, "ml")
+        publish = can_auto_publish(st, a) and not item["is_note"]
+        if item["is_note"]:
+            # rewrite your 'AI:' note draft in place; it stays a draft
+            post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{item['note_post_id']}",
+                           json={"title": a["title"], "content": build_html(a, item, "ml", True), "labels": a["labels"]})
+        else:
+            post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["labels"],
+                                draft=not publish, slug=a["slug"])
+        if publish:
+            st["pub_count"] += 1
+            line = f"✅ Published automatically: {a['title']}\n🏷 {a['label']}\n🔗 {post.get('url', '')}"
+        else:
+            im = a.get("image") or {}
+            pic = (("🖼 official brand photo (AI-checked)" if im.get("official")
+                    else "🖼 free-licence photo of the exact model (AI-checked)")
+                   if im else "🖼 no verified photo of this model - add an official press photo")
+            line = f"📝 New draft: {a['title']}\n🏷 {', '.join(a['labels'])}\n{pic}\n" + \
+                ("🔎 specs & prices checked on Google" if a.get("researched") else "⚠️ not web-checked - verify figures")
+            if a.get("needs_check"):
+                line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
+
+        if make_en:
+            try:
+                e = write_article(item, text, STYLE_EN, "en")
+                if e:
+                    en_live = publish and not e.get("needs_check")
+                    en_post = create_draft(en_blog, e["title"], build_html(e, item, "en", not en_live), e["label"],
+                                           draft=not en_live, slug=e["slug"])
+                    st["pairs"].append({"ml": post["id"], "en": en_post["id"], "t": time.time()})
+                    line += "\n🇬🇧 English draft ready too"
+            except Exception as ex:
+                print("English draft failed:", ex)
+
+        log(line)
+        made += 1
+        time.sleep(CONFIG.get("pause_seconds", 15))  # stay under free-tier per-minute limits
+
+    link_published_pairs(st)
+    save_state(st)
+    log(f"Skipped as not relevant: {skipped}. AI errors: {errors}.")
+    log(f"Done: {made} article(s) this run. Drafts are waiting in Blogger → Posts → Drafts.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
