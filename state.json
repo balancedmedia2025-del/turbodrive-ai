@@ -155,7 +155,12 @@
   "cd1a209553d129a6",
   "945fb35d91967c7a",
   "3c87d1b3bd6ad781",
-  "78df62daa4fd6c50"
+  "78df62daa4fd6c50",
+  "8f0499719e1185d8",
+  "79b56cf3f6e2e716",
+  "cc8e9577e7b30c47",
+  "734cbf126015d17e",
+  "2e13d972a38e7a4d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -266,14 +271,15 @@
   "Top 6 Cruiser Motorcycles Under Rs 3 Lakh in 2026: Meteor 350, Rebel 300 and More",
   "Second Hand 2025 MG Windsor EV Essence 38.0 kWh for sale at Rs. 15,25,000 in Bangalore.",
   "Vidyasagar Setu accidents in Kolkata claim 2 lives ahead of Sunday bridge closure",
-  "Honda CB350: Mileage Tested and explained"
+  "Honda CB350: Mileage Tested and explained",
+  "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 42,
+ "feed_turn": 43,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -308,12 +314,13 @@
   "jswmotors": 1796508708.0,
   "airplaneflightindia": 1796509726.0,
   "delhitrafficpolice": 1796520869.0,
-  "skodakodiaq": 1796524134.0,
+  "skodakodiaq": 1796547736.0,
   "royalenfieldmeteor350": 1796531178.0,
-  "hondacb350": 1796526106.752825
+  "hondacb350": 1796545908.0,
+  "tatasafariev": 1796528063.0171313
  },
  "pub_day": "2026-12-06",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -336,5 +343,6 @@
   "8004992016983447433": 4
  },
  "brand_photo_fix_v1": true,
- "brand_photo_fix_v2": true
+ "brand_photo_fix_v2": true,
+ "mirrored": {}
 }
