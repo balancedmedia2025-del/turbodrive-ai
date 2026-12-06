@@ -203,7 +203,10 @@
   "05f2a8b0420fe530",
   "958f1ea5368bde37",
   "4d0997c1de0e4af7",
-  "89ca4f9eaf915a20"
+  "89ca4f9eaf915a20",
+  "dad582759231f928",
+  "5ae1e56f3b4b9f23",
+  "2adac43e3797164c"
  ],
  "pairs": [],
  "recent_titles": [
@@ -348,14 +351,17 @@
   "Honda is bringing back its premium appeal in India: Prelude, Avancier SUVs to lead 2027 push",
   "Bajaj Adventure Bike India Launch Likely in Q1 2027 – Details",
   "'Dirty Money' - McLaren joins Cadillac F1 sale talk criticism",
-  "Discussion: F1 Abu Dhabi Grand Prix live updates: Follow today’s race with Isack Hadjar on pole, predictions, highlights"
+  "Discussion: F1 Abu Dhabi Grand Prix live updates: Follow today’s race with Isack Hadjar on pole, predictions, highlights",
+  "Nashik traffic police challan 254 motorists, collect ₹1.82 lakh in four-day enforcement drive",
+  "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
+  "Switch Mobility earmarks Rs 500 crore for expansion, plans 6-7 new electric vehicle models by 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 56,
+ "feed_turn": 57,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -411,11 +417,12 @@
   "switchmobilityelectricbus": 1796567732.0,
   "tvsronin": 1796575161.0,
   "hondacityehev": 1796575204.0,
-  "bajajadventuremotorcycletestmule": 1796558423.921512,
-  "f1abudhabigrandprixlandonorris": 1796558696.3408017
+  "bajajadventuremotorcycletestmule": 1796578266.0,
+  "f1abudhabigrandprixlandonorris": 1796578498.0,
+  "trafficpolicecheckingvehiclesindia": 1796562752.130166
  },
  "pub_day": "2026-12-06",
- "pub_count": 21,
+ "pub_count": 22,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -444,7 +451,9 @@
   "7545246667156469886": 4,
   "5265570456990499283": 1,
   "2238133886672169473": 1,
-  "6580114268504430000": 3
+  "6580114268504430000": 4,
+  "8797104277144323696": 1,
+  "902708561164971966": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -469,7 +478,9 @@
   "Hyundai Verna": 1796554809.4460096,
   "Hyundai Exter": 1796554815.944225,
   "Hyundai i20": 1796558247.4947815,
-  "Hyundai Alcazar": 1796558251.8477194
+  "Hyundai Alcazar": 1796558251.8477194,
+  "Hyundai Aura": 1796562605.4008176,
+  "Tata Nexon": 1796562610.4107537
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
