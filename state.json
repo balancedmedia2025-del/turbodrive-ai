@@ -186,7 +186,13 @@
   "b51f7176ec4b7b64",
   "b7b24bcd5c4c8cbc",
   "013ce6f17631ecb3",
-  "79f8bac0b4711e81"
+  "79f8bac0b4711e81",
+  "c690cfa1a82ec239",
+  "4a18d7c64f6ba56e",
+  "35c1912bbf519f31",
+  "c3799bcd443f2f96",
+  "6e56c88754dc382b",
+  "44575dae624100f9"
  ],
  "pairs": [],
  "recent_titles": [
@@ -319,14 +325,18 @@
   "Tata Cars Get Up To Rs 1.70 Lakh Discounts – Sierra, Nexon & More",
   "Honda Avancier India Launch in 2027 – 7-Seats, New Hybrid Tech & More",
   "Tata Curvv EV Prices Hiked by Rs. 10,000",
-  "41 seconds upon starting the powertrain of a BEV, HEV, PHEV and an ICE-powered vehicle, what happens?"
+  "41 seconds upon starting the powertrain of a BEV, HEV, PHEV and an ICE-powered vehicle, what happens?",
+  "‘Justice for my father means ensuring no other family collapses like mine’, says Bhadrakeerthi",
+  "The Alpha is wild, but can it revive Honda's future ambitions in India?",
+  "Mahaparinirvan Diwas 2026: Traffic Restrictions, No-Parking Rules, BEST Buses And How To Reach Chaityabhoomi At Dadar",
+  "5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 53,
+ "feed_turn": 54,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -376,8 +386,10 @@
   "tollplazaindia": 1796556045.0,
   "kiaelectricsuv": 1796536327.544871,
   "hyundaicretaelectric": 1796556146.0,
-  "hondaavanciersuv": 1796541876.6646805,
-  "tatacurvvev": 1796541911.5789616
+  "hondaavanciersuv": 1796561687.0,
+  "tatacurvvev": 1796561716.0,
+  "bharatmobilityglobalexpo": 1796568392.0,
+  "switchmobilityelectricbus": 1796567732.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 17,
@@ -406,9 +418,10 @@
   "1928517320199241829": 4,
   "537284743730012498": 2,
   "4441097721775811458": 4,
-  "7545246667156469886": 3,
+  "7545246667156469886": 4,
   "5265570456990499283": 1,
-  "2238133886672169473": 1
+  "2238133886672169473": 1,
+  "6580114268504430000": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -427,7 +440,9 @@
   "Maruti Suzuki e Vitara": 1796536686.8369832,
   "Maruti Suzuki Wagon R": 1796536691.0116398,
   "Maruti Suzuki Jimny": 1796541837.7653615,
-  "Maruti Suzuki Invicto": 1796541841.712867
+  "Maruti Suzuki Invicto": 1796541841.712867,
+  "Hyundai Creta": 1796551322.380825,
+  "Hyundai Venue": 1796551326.6961098
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
