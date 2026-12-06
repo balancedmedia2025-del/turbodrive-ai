@@ -402,7 +402,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 72,
+ "feed_turn": 73,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -506,7 +506,7 @@
   "7900474185345456519": 4,
   "1864690428591914999": 4,
   "9151454257543009727": 4,
-  "2240247961596778964": 3,
+  "2240247961596778964": 4,
   "2994873817702601743": 1
  },
  "brand_photo_fix_v1": true,
@@ -564,7 +564,9 @@
   "Kia Carens Clavis": 1796590702.1061387,
   "Kia Carnival": 1796590704.677085,
   "Honda City": 1796594243.7431593,
-  "Honda Amaze": 1796594248.35754
+  "Honda Amaze": 1796594248.35754,
+  "Honda Elevate": 1796597773.1718714,
+  "MG Windsor": 1796597778.775127
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
