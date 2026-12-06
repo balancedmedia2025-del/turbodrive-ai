@@ -383,7 +383,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 60,
+ "feed_turn": 61,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -477,8 +477,9 @@
   "6580114268504430000": 4,
   "8797104277144323696": 4,
   "902708561164971966": 4,
-  "8344565024779849329": 3,
-  "8532813951941851958": 2
+  "8344565024779849329": 4,
+  "8532813951941851958": 3,
+  "7900474185345456519": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -511,7 +512,9 @@
   "Tata Safari": 1796567351.0019326,
   "Tata Altroz": 1796567353.044282,
   "Tata Tiago": 1796569158.955256,
-  "Tata Curvv": 1796569163.6852078
+  "Tata Curvv": 1796569163.6852078,
+  "Tata Sierra": 1796570928.247907,
+  "Tata Harrier EV": 1796570932.6577144
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
