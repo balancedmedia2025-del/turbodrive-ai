@@ -369,14 +369,15 @@
   "2026 Honda Alpha Launched in India at Rs 18.99 Lakh; Bass Variant Priced at Rs 10.89 Lakh",
   "Kerala Blasters Thrash Churchill Brothers 4-1 in Kochi",
   "Opinion: India’s bittersweet presence at EICMA 2026",
-  "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options"
+  "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
+  "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 58,
+ "feed_turn": 59,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -435,7 +436,7 @@
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
   "trafficpolicecheckingvehiclesindia": 1796582555.0,
-  "tvselectricscooterbike": 1796566779.579566
+  "tvselectricscooterbike": 1796586620.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 23,
@@ -468,9 +469,10 @@
   "5265570456990499283": 1,
   "2238133886672169473": 1,
   "6580114268504430000": 4,
-  "8797104277144323696": 2,
-  "902708561164971966": 2,
-  "8344565024779849329": 1
+  "8797104277144323696": 3,
+  "902708561164971966": 3,
+  "8344565024779849329": 2,
+  "8532813951941851958": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -499,7 +501,9 @@
   "Hyundai Aura": 1796562605.4008176,
   "Tata Nexon": 1796562610.4107537,
   "Tata Punch": 1796566388.685997,
-  "Tata Harrier": 1796566392.8705337
+  "Tata Harrier": 1796566392.8705337,
+  "Tata Safari": 1796567351.0019326,
+  "Tata Altroz": 1796567353.044282
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
