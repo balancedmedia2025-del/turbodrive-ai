@@ -161,7 +161,9 @@
   "cc8e9577e7b30c47",
   "734cbf126015d17e",
   "2e13d972a38e7a4d",
-  "003e8537454bf1c5"
+  "003e8537454bf1c5",
+  "944733d713292ed0",
+  "9e7337232c6800c0"
  ],
  "pairs": [],
  "recent_titles": [
@@ -273,14 +275,17 @@
   "Second Hand 2025 MG Windsor EV Essence 38.0 kWh for sale at Rs. 15,25,000 in Bangalore.",
   "Vidyasagar Setu accidents in Kolkata claim 2 lives ahead of Sunday bridge closure",
   "Honda CB350: Mileage Tested and explained",
-  "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira"
+  "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira",
+  "Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027",
+  "BLive eyes to deploy 100 public EV charging stations by ’27",
+  "Auto Expo 2027 Tickets, Public Timings And Exhibitor List"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 45,
+ "feed_turn": 46,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -319,10 +324,11 @@
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796545908.0,
   "tatasafariev": 1796528063.0171313,
-  "tatasafari": 1796548695.0
+  "tatasafari": 1796548695.0,
+  "autoexponewdelhi": 1796534154.8786976
  },
  "pub_day": "2026-12-06",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
