@@ -216,7 +216,11 @@
   "7b1482d8c493a6f9",
   "4710f218d8fcc450",
   "f6f6831c95267492",
-  "c1820c7d48d8dca9"
+  "c1820c7d48d8dca9",
+  "4f16a909415f8449",
+  "f51a96ddba1463fe",
+  "b4f1c3e659805799",
+  "a29a6aedca7f6c19"
  ],
  "pairs": [],
  "recent_titles": [
@@ -370,14 +374,16 @@
   "Kerala Blasters Thrash Churchill Brothers 4-1 in Kochi",
   "Opinion: India’s bittersweet presence at EICMA 2026",
   "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
-  "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day"
+  "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
+  "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
+  "Not paid e-challan? You may not be able to sell your car"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 59,
+ "feed_turn": 60,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -439,7 +445,7 @@
   "tvselectricscooterbike": 1796586620.0
  },
  "pub_day": "2026-12-06",
- "pub_count": 23,
+ "pub_count": 24,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -469,10 +475,10 @@
   "5265570456990499283": 1,
   "2238133886672169473": 1,
   "6580114268504430000": 4,
-  "8797104277144323696": 3,
-  "902708561164971966": 3,
-  "8344565024779849329": 2,
-  "8532813951941851958": 1
+  "8797104277144323696": 4,
+  "902708561164971966": 4,
+  "8344565024779849329": 3,
+  "8532813951941851958": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -503,7 +509,9 @@
   "Tata Punch": 1796566388.685997,
   "Tata Harrier": 1796566392.8705337,
   "Tata Safari": 1796567351.0019326,
-  "Tata Altroz": 1796567353.044282
+  "Tata Altroz": 1796567353.044282,
+  "Tata Tiago": 1796569158.955256,
+  "Tata Curvv": 1796569163.6852078
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
