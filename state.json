@@ -285,7 +285,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 46,
+ "feed_turn": 47,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -325,7 +325,7 @@
   "hondacb350": 1796545908.0,
   "tatasafariev": 1796528063.0171313,
   "tatasafari": 1796548695.0,
-  "autoexponewdelhi": 1796534154.8786976
+  "autoexponewdelhi": 1796553956.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 6,
@@ -348,9 +348,14 @@
   "8748317801622999267": 2,
   "3187614773500495309": 1,
   "191566020684073927": 4,
-  "8004992016983447433": 4
+  "8004992016983447433": 4,
+  "3626189419990250526": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
- "mirrored": {}
+ "mirrored": {},
+ "lib_tried": {
+  "JSW Combat": 1796534935.8647337,
+  "Maruti Suzuki Swift": 1796534935.8648508
+ }
 }
