@@ -206,7 +206,17 @@
   "89ca4f9eaf915a20",
   "dad582759231f928",
   "5ae1e56f3b4b9f23",
-  "2adac43e3797164c"
+  "2adac43e3797164c",
+  "1f11db93615bb4dd",
+  "68554f60a2b07c57",
+  "6bc9a90790c74942",
+  "7103f071cc939a91",
+  "3adc660dc9561a85",
+  "af7cdd4e8ac92afc",
+  "7b1482d8c493a6f9",
+  "4710f218d8fcc450",
+  "f6f6831c95267492",
+  "c1820c7d48d8dca9"
  ],
  "pairs": [],
  "recent_titles": [
@@ -354,14 +364,19 @@
   "Discussion: F1 Abu Dhabi Grand Prix live updates: Follow today’s race with Isack Hadjar on pole, predictions, highlights",
   "Nashik traffic police challan 254 motorists, collect ₹1.82 lakh in four-day enforcement drive",
   "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
-  "Switch Mobility earmarks Rs 500 crore for expansion, plans 6-7 new electric vehicle models by 2027"
+  "Switch Mobility earmarks Rs 500 crore for expansion, plans 6-7 new electric vehicle models by 2027",
+  "TVS Gears Up For Multiple New Two-Wheeler Launches",
+  "2026 Honda Alpha Launched in India at Rs 18.99 Lakh; Bass Variant Priced at Rs 10.89 Lakh",
+  "Kerala Blasters Thrash Churchill Brothers 4-1 in Kochi",
+  "Opinion: India’s bittersweet presence at EICMA 2026",
+  "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 57,
+ "feed_turn": 58,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -419,10 +434,11 @@
   "hondacityehev": 1796575204.0,
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
-  "trafficpolicecheckingvehiclesindia": 1796562752.130166
+  "trafficpolicecheckingvehiclesindia": 1796582555.0,
+  "tvselectricscooterbike": 1796566779.579566
  },
  "pub_day": "2026-12-06",
- "pub_count": 22,
+ "pub_count": 23,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -452,8 +468,9 @@
   "5265570456990499283": 1,
   "2238133886672169473": 1,
   "6580114268504430000": 4,
-  "8797104277144323696": 1,
-  "902708561164971966": 1
+  "8797104277144323696": 2,
+  "902708561164971966": 2,
+  "8344565024779849329": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -480,7 +497,9 @@
   "Hyundai i20": 1796558247.4947815,
   "Hyundai Alcazar": 1796558251.8477194,
   "Hyundai Aura": 1796562605.4008176,
-  "Tata Nexon": 1796562610.4107537
+  "Tata Nexon": 1796562610.4107537,
+  "Tata Punch": 1796566388.685997,
+  "Tata Harrier": 1796566392.8705337
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
