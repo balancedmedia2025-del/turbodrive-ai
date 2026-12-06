@@ -384,7 +384,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 63,
+ "feed_turn": 64,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -480,7 +480,7 @@
   "902708561164971966": 4,
   "8344565024779849329": 4,
   "8532813951941851958": 4,
-  "7900474185345456519": 3
+  "7900474185345456519": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -519,7 +519,9 @@
   "Mahindra XUV 3XO": 1796572619.24197,
   "Mahindra XUV 7XO": 1796572621.1285985,
   "Mahindra Scorpio N": 1796574562.2121916,
-  "Mahindra Thar": 1796574564.494584
+  "Mahindra Thar": 1796574564.494584,
+  "Mahindra Thar Roxx": 1796576259.0567448,
+  "Mahindra BE 6": 1796576261.3907855
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
