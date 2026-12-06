@@ -182,7 +182,11 @@
   "64a4e0798173674a",
   "98053482d22feb1b",
   "fd36f5a94d176574",
-  "4628a7a8a7042e46"
+  "4628a7a8a7042e46",
+  "b51f7176ec4b7b64",
+  "b7b24bcd5c4c8cbc",
+  "013ce6f17631ecb3",
+  "79f8bac0b4711e81"
  ],
  "pairs": [],
  "recent_titles": [
@@ -311,14 +315,18 @@
   "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends",
   "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur",
   "Kia’s New Electric SUV Coming in 2028 – Creta Electric & eVitara Rival",
-  "F1 free live stream: How to watch Formula 1 2026 Abu Dhabi Grand Prix without cable"
+  "F1 free live stream: How to watch Formula 1 2026 Abu Dhabi Grand Prix without cable",
+  "Tata Cars Get Up To Rs 1.70 Lakh Discounts – Sierra, Nexon & More",
+  "Honda Avancier India Launch in 2027 – 7-Seats, New Hybrid Tech & More",
+  "Tata Curvv EV Prices Hiked by Rs. 10,000",
+  "41 seconds upon starting the powertrain of a BEV, HEV, PHEV and an ICE-powered vehicle, what happens?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 52,
+ "feed_turn": 53,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -367,10 +375,12 @@
   "hondacity": 1796555742.0,
   "tollplazaindia": 1796556045.0,
   "kiaelectricsuv": 1796536327.544871,
-  "hyundaicretaelectric": 1796556146.0
+  "hyundaicretaelectric": 1796556146.0,
+  "hondaavanciersuv": 1796541876.6646805,
+  "tatacurvvev": 1796541911.5789616
  },
  "pub_day": "2026-12-06",
- "pub_count": 15,
+ "pub_count": 17,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -396,7 +406,7 @@
   "1928517320199241829": 4,
   "537284743730012498": 2,
   "4441097721775811458": 4,
-  "7545246667156469886": 2,
+  "7545246667156469886": 3,
   "5265570456990499283": 1,
   "2238133886672169473": 1
  },
@@ -415,7 +425,9 @@
   "Maruti Suzuki Grand Vitara": 1796536290.9390805,
   "Maruti Suzuki Victoris": 1796536293.9091742,
   "Maruti Suzuki e Vitara": 1796536686.8369832,
-  "Maruti Suzuki Wagon R": 1796536691.0116398
+  "Maruti Suzuki Wagon R": 1796536691.0116398,
+  "Maruti Suzuki Jimny": 1796541837.7653615,
+  "Maruti Suzuki Invicto": 1796541841.712867
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
