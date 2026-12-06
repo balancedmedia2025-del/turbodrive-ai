@@ -233,7 +233,8 @@
   "f6115380e659e80b",
   "47fb2b2b3065cc58",
   "60b7956933ad4959",
-  "4f14b5750c47caa3"
+  "4f14b5750c47caa3",
+  "8899e5fe77def116"
  ],
  "pairs": [],
  "recent_titles": [
@@ -402,7 +403,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 73,
+ "feed_turn": 74,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -566,7 +567,9 @@
   "Honda City": 1796594243.7431593,
   "Honda Amaze": 1796594248.35754,
   "Honda Elevate": 1796597773.1718714,
-  "MG Windsor": 1796597778.775127
+  "MG Windsor": 1796597778.775127,
+  "MG Hector": 1796601289.3212934,
+  "MG Comet": 1796601292.1505654
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
