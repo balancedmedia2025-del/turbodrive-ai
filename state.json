@@ -223,7 +223,8 @@
   "a29a6aedca7f6c19",
   "eaf83fdbfacdd620",
   "bdd343c0c81edb7d",
-  "cdab8d01eb37efda"
+  "cdab8d01eb37efda",
+  "88280ba671423f81"
  ],
  "pairs": [],
  "recent_titles": [
@@ -388,7 +389,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 66,
+ "feed_turn": 67,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -449,7 +450,7 @@
   "trafficpolicecheckingvehiclesindia": 1796582555.0,
   "tvselectricscooterbike": 1796586620.0,
   "maxverstappenabudhabigp": 1796597956.0,
-  "tatacarslineup": 1796597987.0
+  "tatacarslineup": 1796598967.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 26,
@@ -487,7 +488,7 @@
   "8344565024779849329": 4,
   "8532813951941851958": 4,
   "7900474185345456519": 4,
-  "1864690428591914999": 1
+  "1864690428591914999": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -532,7 +533,9 @@
   "Mahindra XEV 9e": 1796578130.1600993,
   "Mahindra Bolero": 1796578132.05452,
   "Toyota Innova Hycross": 1796579097.309984,
-  "Toyota Innova Crysta": 1796579101.1608183
+  "Toyota Innova Crysta": 1796579101.1608183,
+  "Toyota Fortuner": 1796579704.8329947,
+  "Toyota Hyryder": 1796579708.7435908
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
