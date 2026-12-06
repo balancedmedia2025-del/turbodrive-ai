@@ -221,7 +221,9 @@
   "f51a96ddba1463fe",
   "b4f1c3e659805799",
   "a29a6aedca7f6c19",
-  "eaf83fdbfacdd620"
+  "eaf83fdbfacdd620",
+  "bdd343c0c81edb7d",
+  "cdab8d01eb37efda"
  ],
  "pairs": [],
  "recent_titles": [
@@ -377,14 +379,16 @@
   "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
   "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
   "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
-  "Not paid e-challan? You may not be able to sell your car"
+  "Not paid e-challan? You may not be able to sell your car",
+  "Max Verstappen ends F1’s season with tears in Abu Dhabi, and all the momentum for 2027",
+  "Tata Car Discounts In December 2026: Benefits Of Up To Rs. 1.70 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 64,
+ "feed_turn": 65,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -443,10 +447,12 @@
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
   "trafficpolicecheckingvehiclesindia": 1796582555.0,
-  "tvselectricscooterbike": 1796586620.0
+  "tvselectricscooterbike": 1796586620.0,
+  "maxverstappenabudhabigp": 1796578151.1109264,
+  "tatacarslineup": 1796578182.2889252
  },
  "pub_day": "2026-12-06",
- "pub_count": 24,
+ "pub_count": 26,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -521,7 +527,9 @@
   "Mahindra Scorpio N": 1796574562.2121916,
   "Mahindra Thar": 1796574564.494584,
   "Mahindra Thar Roxx": 1796576259.0567448,
-  "Mahindra BE 6": 1796576261.3907855
+  "Mahindra BE 6": 1796576261.3907855,
+  "Mahindra XEV 9e": 1796578130.1600993,
+  "Mahindra Bolero": 1796578132.05452
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
