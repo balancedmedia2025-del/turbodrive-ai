@@ -230,7 +230,9 @@
   "3af25c8d6b3b14df",
   "5fd992fe8394ebe4",
   "b464207a0267c849",
-  "f6115380e659e80b"
+  "f6115380e659e80b",
+  "47fb2b2b3065cc58",
+  "60b7956933ad4959"
  ],
  "pairs": [],
  "recent_titles": [
@@ -391,14 +393,15 @@
   "Tata Car Discounts In December 2026: Benefits Of Up To Rs. 1.70 Lakh",
   "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit",
   "McLaren loses out on third in F1 constructors’ championship after post-race Lando Norris penalty",
-  "Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growt"
+  "Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growt",
+  "Kochi city police intensify checks against underage driving"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 70,
+ "feed_turn": 71,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -462,7 +465,7 @@
   "tatacarslineup": 1796598967.0,
   "yasmarinacircuitf1": 1796601588.0,
   "maxverstappenabudhabigrandprix": 1796603607.0,
-  "marutisuzukicarsshowroomindia": 1796587394.2812712
+  "marutisuzukicarsshowroomindia": 1796610505.0
  },
  "pub_day": "2026-12-07",
  "pub_count": 2,
@@ -501,8 +504,9 @@
   "8532813951941851958": 4,
   "7900474185345456519": 4,
   "1864690428591914999": 4,
-  "9151454257543009727": 2,
-  "2240247961596778964": 1
+  "9151454257543009727": 3,
+  "2240247961596778964": 2,
+  "2994873817702601743": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -555,7 +559,9 @@
   "Toyota Taisor": 1796583764.6439252,
   "Kia Seltos": 1796583768.7438185,
   "Kia Sonet": 1796587363.3028343,
-  "Kia Syros": 1796587365.4821055
+  "Kia Syros": 1796587365.4821055,
+  "Kia Carens Clavis": 1796590702.1061387,
+  "Kia Carnival": 1796590704.677085
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
