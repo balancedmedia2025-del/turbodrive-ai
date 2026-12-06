@@ -220,7 +220,8 @@
   "4f16a909415f8449",
   "f51a96ddba1463fe",
   "b4f1c3e659805799",
-  "a29a6aedca7f6c19"
+  "a29a6aedca7f6c19",
+  "eaf83fdbfacdd620"
  ],
  "pairs": [],
  "recent_titles": [
@@ -383,7 +384,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 62,
+ "feed_turn": 63,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -479,7 +480,7 @@
   "902708561164971966": 4,
   "8344565024779849329": 4,
   "8532813951941851958": 4,
-  "7900474185345456519": 2
+  "7900474185345456519": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -516,7 +517,9 @@
   "Tata Sierra": 1796570928.247907,
   "Tata Harrier EV": 1796570932.6577144,
   "Mahindra XUV 3XO": 1796572619.24197,
-  "Mahindra XUV 7XO": 1796572621.1285985
+  "Mahindra XUV 7XO": 1796572621.1285985,
+  "Mahindra Scorpio N": 1796574562.2121916,
+  "Mahindra Thar": 1796574564.494584
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
