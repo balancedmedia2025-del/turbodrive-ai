@@ -227,7 +227,8 @@
   "88280ba671423f81",
   "8e67a934b4c3e53b",
   "393dd66b68062a68",
-  "3af25c8d6b3b14df"
+  "3af25c8d6b3b14df",
+  "5fd992fe8394ebe4"
  ],
  "pairs": [],
  "recent_titles": [
@@ -386,14 +387,15 @@
   "Not paid e-challan? You may not be able to sell your car",
   "Max Verstappen ends F1’s season with tears in Abu Dhabi, and all the momentum for 2027",
   "Tata Car Discounts In December 2026: Benefits Of Up To Rs. 1.70 Lakh",
-  "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit"
+  "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit",
+  "McLaren loses out on third in F1 constructors’ championship after post-race Lando Norris penalty"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 68,
+ "feed_turn": 69,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -455,10 +457,11 @@
   "tvselectricscooterbike": 1796586620.0,
   "maxverstappenabudhabigp": 1796597956.0,
   "tatacarslineup": 1796598967.0,
-  "yasmarinacircuitf1": 1796581781.305682
+  "yasmarinacircuitf1": 1796601588.0,
+  "maxverstappenabudhabigrandprix": 1796583800.490433
  },
- "pub_day": "2026-12-06",
- "pub_count": 27,
+ "pub_day": "2026-12-07",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -493,7 +496,8 @@
   "8344565024779849329": 4,
   "8532813951941851958": 4,
   "7900474185345456519": 4,
-  "1864690428591914999": 3
+  "1864690428591914999": 4,
+  "9151454257543009727": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -542,7 +546,9 @@
   "Toyota Fortuner": 1796579704.8329947,
   "Toyota Hyryder": 1796579708.7435908,
   "Toyota Glanza": 1796581604.8136835,
-  "Toyota Rumion": 1796581609.3818293
+  "Toyota Rumion": 1796581609.3818293,
+  "Toyota Taisor": 1796583764.6439252,
+  "Kia Seltos": 1796583768.7438185
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
