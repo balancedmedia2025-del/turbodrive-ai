@@ -177,7 +177,9 @@
   "07f908f75cc81498",
   "3c9aee9045f17e59",
   "be87c32cc6d4068e",
-  "d1bac646fd1c50d9"
+  "d1bac646fd1c50d9",
+  "0cc8ee06e15759d3",
+  "64a4e0798173674a"
  ],
  "pairs": [],
  "recent_titles": [
@@ -302,14 +304,16 @@
   "November 2026 Auto Sales Decoded: Post-Festive Demand Holds, EVs Surge 95%",
   "Kerala HC mandates display of traffic helpline number on public and private buses in Kochi",
   "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models",
-  "TN petroleum dealers seek electricity tariff relief to expand EV charging network"
+  "TN petroleum dealers seek electricity tariff relief to expand EV charging network",
+  "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends",
+  "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 49,
+ "feed_turn": 50,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -353,11 +357,13 @@
   "kiaseltosindia": 1796554913.0,
   "electricbusindia": 1796554941.0,
   "kochiboatjettyswtdferry": 1796554964.0,
-  "mahindrasuvlineup": 1796555518.0,
-  "electriccarchargingstationindia": 1796535941.721835
+  "mahindrasuvlineup": 1796555873.0,
+  "electriccarchargingstationindia": 1796535941.721835,
+  "hondacity": 1796555742.0,
+  "tollplazaindia": 1796536242.7204318
  },
  "pub_day": "2026-12-06",
- "pub_count": 13,
+ "pub_count": 14,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -379,10 +385,10 @@
   "191566020684073927": 4,
   "8004992016983447433": 4,
   "3626189419990250526": 1,
-  "2009383656072018518": 2,
-  "1928517320199241829": 2,
+  "2009383656072018518": 3,
+  "1928517320199241829": 3,
   "537284743730012498": 1,
-  "4441097721775811458": 1
+  "4441097721775811458": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -393,7 +399,9 @@
   "Maruti Suzuki Dzire": 1796535614.3656538,
   "Maruti Suzuki Baleno": 1796535617.864414,
   "Maruti Suzuki Brezza": 1796535911.283942,
-  "Maruti Suzuki Fronx": 1796535912.897391
+  "Maruti Suzuki Fronx": 1796535912.897391,
+  "Maruti Suzuki Ertiga": 1796536198.317927,
+  "Maruti Suzuki XL6": 1796536202.2073717
  },
  "off_topic_hidden_v1": true
 }
