@@ -192,7 +192,14 @@
   "35c1912bbf519f31",
   "c3799bcd443f2f96",
   "6e56c88754dc382b",
-  "44575dae624100f9"
+  "44575dae624100f9",
+  "4d85f40111c0ebce",
+  "42929923aea6efff",
+  "464c5e3129c466fe",
+  "a654ec923dbe5b3b",
+  "b76ede37acdb5728",
+  "6f9911f0e415b836",
+  "fef34282ca5176ef"
  ],
  "pairs": [],
  "recent_titles": [
@@ -329,14 +336,19 @@
   "‘Justice for my father means ensuring no other family collapses like mine’, says Bhadrakeerthi",
   "The Alpha is wild, but can it revive Honda's future ambitions in India?",
   "Mahaparinirvan Diwas 2026: Traffic Restrictions, No-Parking Rules, BEST Buses And How To Reach Chaityabhoomi At Dadar",
-  "5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler"
+  "5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler",
+  "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Electric Car Sales Nearly Double",
+  "TVS Ronin price in Kolkata - December 2026 on road price of Ronin in Kolkata",
+  "Honda Cars India considers hybrid flex-fuel vehicles for Indian market",
+  "EVs hit record 38% share of new car registrations in Germany in November, Chinese automakers gain",
+  "Honda is bringing back its premium appeal in India: Prelude, Avancier SUVs to lead 2027 push"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 54,
+ "feed_turn": 55,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -389,10 +401,12 @@
   "hondaavanciersuv": 1796561687.0,
   "tatacurvvev": 1796561716.0,
   "bharatmobilityglobalexpo": 1796568392.0,
-  "switchmobilityelectricbus": 1796567732.0
+  "switchmobilityelectricbus": 1796567732.0,
+  "tvsronin": 1796555350.0890121,
+  "hondacityehev": 1796555399.6447597
  },
  "pub_day": "2026-12-06",
- "pub_count": 17,
+ "pub_count": 19,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -421,7 +435,7 @@
   "7545246667156469886": 4,
   "5265570456990499283": 1,
   "2238133886672169473": 1,
-  "6580114268504430000": 1
+  "6580114268504430000": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -442,7 +456,9 @@
   "Maruti Suzuki Jimny": 1796541837.7653615,
   "Maruti Suzuki Invicto": 1796541841.712867,
   "Hyundai Creta": 1796551322.380825,
-  "Hyundai Venue": 1796551326.6961098
+  "Hyundai Venue": 1796551326.6961098,
+  "Hyundai Verna": 1796554809.4460096,
+  "Hyundai Exter": 1796554815.944225
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
