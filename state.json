@@ -224,7 +224,10 @@
   "eaf83fdbfacdd620",
   "bdd343c0c81edb7d",
   "cdab8d01eb37efda",
-  "88280ba671423f81"
+  "88280ba671423f81",
+  "8e67a934b4c3e53b",
+  "393dd66b68062a68",
+  "3af25c8d6b3b14df"
  ],
  "pairs": [],
  "recent_titles": [
@@ -382,14 +385,15 @@
   "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
   "Not paid e-challan? You may not be able to sell your car",
   "Max Verstappen ends F1’s season with tears in Abu Dhabi, and all the momentum for 2027",
-  "Tata Car Discounts In December 2026: Benefits Of Up To Rs. 1.70 Lakh"
+  "Tata Car Discounts In December 2026: Benefits Of Up To Rs. 1.70 Lakh",
+  "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 67,
+ "feed_turn": 68,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -450,10 +454,11 @@
   "trafficpolicecheckingvehiclesindia": 1796582555.0,
   "tvselectricscooterbike": 1796586620.0,
   "maxverstappenabudhabigp": 1796597956.0,
-  "tatacarslineup": 1796598967.0
+  "tatacarslineup": 1796598967.0,
+  "yasmarinacircuitf1": 1796581781.305682
  },
  "pub_day": "2026-12-06",
- "pub_count": 26,
+ "pub_count": 27,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -488,7 +493,7 @@
   "8344565024779849329": 4,
   "8532813951941851958": 4,
   "7900474185345456519": 4,
-  "1864690428591914999": 2
+  "1864690428591914999": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -535,7 +540,9 @@
   "Toyota Innova Hycross": 1796579097.309984,
   "Toyota Innova Crysta": 1796579101.1608183,
   "Toyota Fortuner": 1796579704.8329947,
-  "Toyota Hyryder": 1796579708.7435908
+  "Toyota Hyryder": 1796579708.7435908,
+  "Toyota Glanza": 1796581604.8136835,
+  "Toyota Rumion": 1796581609.3818293
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
