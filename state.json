@@ -166,7 +166,15 @@
   "9e7337232c6800c0",
   "72a76d2a21ea6a32",
   "45fa5c46e565c783",
-  "ef34d7e072f9438f"
+  "ef34d7e072f9438f",
+  "c55e940462f2a10f",
+  "e11db99e3ab6bef0",
+  "b149b0f1e2e9010c",
+  "7850c0ae53fb9c7a",
+  "c9fe18aab4078bcd",
+  "594019e1ac5cbc8d",
+  "8c8a8ede5d5e49f6",
+  "07f908f75cc81498"
  ],
  "pairs": [],
  "recent_titles": [
@@ -285,14 +293,19 @@
   "Kia Announces Price Hike Of Up To 2% From January 2027",
   "India Loves Cheap Scooters. So Naturally Italjet Is Bringing Its Expensive Ones",
   "Gujarat plans to deploy 750 electric buses across eight cities under PM-eBus Sewa",
-  "Passengers decry inadequate SWTD ferry services in Ernakulam-West Kochi corridor"
+  "Passengers decry inadequate SWTD ferry services in Ernakulam-West Kochi corridor",
+  "Odisha spurious liquor tragedy: Toll rises to 34; seven officials suspended",
+  "Honda Alpha Accessories Detailed With Prices",
+  "November 2026 Auto Sales Decoded: Post-Festive Demand Holds, EVs Surge 95%",
+  "Kerala HC mandates display of traffic helpline number on public and private buses in Kochi",
+  "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 47,
+ "feed_turn": 48,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -332,13 +345,14 @@
   "hondacb350": 1796545908.0,
   "tatasafariev": 1796528063.0171313,
   "tatasafari": 1796548695.0,
-  "autoexponewdelhi": 1796553956.0,
-  "kiaseltosindia": 1796535108.3175132,
-  "electricbusindia": 1796535140.0246885,
-  "kochiboatjettyswtdferry": 1796535163.0414712
+  "autoexponewdelhi": 1796555033.0,
+  "kiaseltosindia": 1796554913.0,
+  "electricbusindia": 1796554941.0,
+  "kochiboatjettyswtdferry": 1796554964.0,
+  "mahindrasuvlineup": 1796535709.3773987
  },
  "pub_day": "2026-12-06",
- "pub_count": 9,
+ "pub_count": 12,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -359,13 +373,17 @@
   "3187614773500495309": 1,
   "191566020684073927": 4,
   "8004992016983447433": 4,
-  "3626189419990250526": 1
+  "3626189419990250526": 1,
+  "2009383656072018518": 1,
+  "1928517320199241829": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
  "mirrored": {},
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
-  "Maruti Suzuki Swift": 1796535088.907096
+  "Maruti Suzuki Swift": 1796535088.907096,
+  "Maruti Suzuki Dzire": 1796535614.3656538,
+  "Maruti Suzuki Baleno": 1796535617.864414
  }
 }
