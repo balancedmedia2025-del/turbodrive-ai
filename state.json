@@ -279,7 +279,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 43,
+ "feed_turn": 44,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -317,7 +317,8 @@
   "skodakodiaq": 1796547736.0,
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796545908.0,
-  "tatasafariev": 1796528063.0171313
+  "tatasafariev": 1796528063.0171313,
+  "tatasafari": 1796548695.0
  },
  "pub_day": "2026-12-06",
  "pub_count": 5,
