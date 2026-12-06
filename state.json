@@ -179,7 +179,10 @@
   "be87c32cc6d4068e",
   "d1bac646fd1c50d9",
   "0cc8ee06e15759d3",
-  "64a4e0798173674a"
+  "64a4e0798173674a",
+  "98053482d22feb1b",
+  "fd36f5a94d176574",
+  "4628a7a8a7042e46"
  ],
  "pairs": [],
  "recent_titles": [
@@ -306,14 +309,16 @@
   "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models",
   "TN petroleum dealers seek electricity tariff relief to expand EV charging network",
   "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends",
-  "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur"
+  "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur",
+  "Kia’s New Electric SUV Coming in 2028 – Creta Electric & eVitara Rival",
+  "F1 free live stream: How to watch Formula 1 2026 Abu Dhabi Grand Prix without cable"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 50,
+ "feed_turn": 51,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -323,7 +328,7 @@
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
-  "kiacarsindia": 1796505550.0,
+  "kiacarsindia": 1796556099.0,
   "marutiertigatoyotainnovahycross": 1796509270.0,
   "bmwix3": 1796482154.0,
   "jswcombatsuv": 1796482672.0,
@@ -342,28 +347,29 @@
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
-  "kiacarens": 1796509269.0,
+  "kiacarens": 1796556112.0,
   "marutibrezzagrandvitara": 1796509269.0,
   "yamahafzs": 1796506411.0,
-  "jswmotors": 1796508708.0,
+  "jswmotors": 1796556112.0,
   "airplaneflightindia": 1796555709.0,
   "delhitrafficpolice": 1796520869.0,
   "skodakodiaq": 1796547736.0,
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796545908.0,
   "tatasafariev": 1796528063.0171313,
-  "tatasafari": 1796548695.0,
+  "tatasafari": 1796556097.0,
   "autoexponewdelhi": 1796555033.0,
-  "kiaseltosindia": 1796554913.0,
+  "kiaseltosindia": 1796556096.0,
   "electricbusindia": 1796554941.0,
   "kochiboatjettyswtdferry": 1796554964.0,
-  "mahindrasuvlineup": 1796555873.0,
+  "mahindrasuvlineup": 1796556103.0,
   "electriccarchargingstationindia": 1796535941.721835,
   "hondacity": 1796555742.0,
-  "tollplazaindia": 1796536242.7204318
+  "tollplazaindia": 1796556045.0,
+  "kiaelectricsuv": 1796536327.544871
  },
  "pub_day": "2026-12-06",
- "pub_count": 14,
+ "pub_count": 15,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -385,10 +391,13 @@
   "191566020684073927": 4,
   "8004992016983447433": 4,
   "3626189419990250526": 1,
-  "2009383656072018518": 3,
-  "1928517320199241829": 3,
-  "537284743730012498": 1,
-  "4441097721775811458": 2
+  "2009383656072018518": 4,
+  "1928517320199241829": 4,
+  "537284743730012498": 2,
+  "4441097721775811458": 3,
+  "7545246667156469886": 1,
+  "5265570456990499283": 1,
+  "2238133886672169473": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -401,7 +410,10 @@
   "Maruti Suzuki Brezza": 1796535911.283942,
   "Maruti Suzuki Fronx": 1796535912.897391,
   "Maruti Suzuki Ertiga": 1796536198.317927,
-  "Maruti Suzuki XL6": 1796536202.2073717
+  "Maruti Suzuki XL6": 1796536202.2073717,
+  "Maruti Suzuki Grand Vitara": 1796536290.9390805,
+  "Maruti Suzuki Victoris": 1796536293.9091742
  },
- "off_topic_hidden_v1": true
+ "off_topic_hidden_v1": true,
+ "model_photo_fix_v1": true
 }
