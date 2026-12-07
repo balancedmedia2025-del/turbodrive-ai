@@ -501,9 +501,32 @@ def merge_labels(st):
 
 
 # ---------------------------------------------------------------- press releases (Gmail)
+_gtoken = {"v": None, "t": 0}
+
+
+def gmail_token():
+    """Press-release mailbox. If GMAIL_REFRESH_TOKEN is set (a separate email id just for press
+    releases), that account is read; otherwise the blog owner's Google account."""
+    rt = (ENV("GMAIL_REFRESH_TOKEN") or "").strip()
+    if not rt:
+        return g_token()
+    if _gtoken["v"] and time.time() - _gtoken["t"] < 3000:
+        return _gtoken["v"]
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": (ENV("GOOGLE_CLIENT_ID") or "").strip(),
+        "client_secret": (ENV("GOOGLE_CLIENT_SECRET") or "").strip(),
+        "refresh_token": rt, "grant_type": "refresh_token"}, timeout=30)
+    if r.status_code >= 400:
+        log(f"❌ Press-release Gmail login failed ({r.status_code}): {r.text[:200]}\n"
+            "👉 Make a new GMAIL_REFRESH_TOKEN in OAuth Playground (scope gmail.modify) with the press-release email id.")
+        raise PermissionError("gmail login failed")
+    _gtoken.update(v=r.json()["access_token"], t=time.time())
+    return _gtoken["v"]
+
+
 def gmail(method, path, **kw):
     r = requests.request(method, "https://gmail.googleapis.com/gmail/v1/users/me" + path,
-                         headers={"Authorization": "Bearer " + g_token()}, timeout=30, **kw)
+                         headers={"Authorization": "Bearer " + gmail_token()}, timeout=30, **kw)
     if r.status_code == 403 and "insufficient" in r.text.lower():
         raise PermissionError("no Gmail permission")
     r.raise_for_status()
