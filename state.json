@@ -307,7 +307,9 @@
   "32e0a8c58a96d83b",
   "8a3f1e5903fadd29",
   "9d5e4c955b950d0a",
-  "cbadd9c62d79ccb7"
+  "cbadd9c62d79ccb7",
+  "730c79f2dcbdfe7d",
+  "93eb82977aec689d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -518,14 +520,15 @@
   "Louisiana to issue new QR code car stickers in 2027",
   "Udaipur Traffic Enforcement Drive: 1,440 Challans Issued in 3 Hours",
   "Classic Coyotes Jersey - Royal Enfield Classic 350 Price All New Colours Images In Nepal",
-  "Italjet Motorcycles Dragster 459 Silver/Black – Check Silver/Black Price & Images"
+  "Italjet Motorcycles Dragster 459 Silver/Black – Check Silver/Black Price & Images",
+  "Updated Triumph Bonneville T100 Launched in India; Prices Start at Rs 9.69 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 92,
+ "feed_turn": 93,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -611,10 +614,11 @@
   "triumphscrambler400x": 1796683316.0,
   "royalenfieldhimalayan": 1796683570.0,
   "hyundaicreta": 1796685636.0,
-  "italjetdragster459": 1796667347.4129589
+  "italjetdragster459": 1796687263.0,
+  "triumphbonnevillet100": 1796668344.3084507
  },
- "pub_day": "2026-12-07",
- "pub_count": 22,
+ "pub_day": "2026-12-08",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -721,7 +725,27 @@
   "https://s7ap1.scene7.com/is/image/tatamotors/nitro-crimson-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-harrier/official-1.jpg",
   "https://s7ap1.scene7.com/is/image/tatamotors/harrier-ev-nav?wid=1100&fit=fit&fmt=png-alpha": "library/tata-harrier-ev/official-1.jpg",
   "https://s7ap1.scene7.com/is/image/tatamotors/safari-red-dark-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-safari/official-1.jpg",
-  "https://s7ap1.scene7.com/is/image/tatamotors/all-new-altroz-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-altroz/official-1.jpg"
+  "https://s7ap1.scene7.com/is/image/tatamotors/all-new-altroz-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-altroz/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/the-next-gen-tiago-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-tiago/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/creative-plus-24-dehradun-dew?wid=1100&fit=fit&fmt=png-alpha": "library/tata-tiago-ev/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/curvv-new-pure-grey?wid=1100&fit=fit&fmt=png-alpha": "library/tata-curvv/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/curvv-ev?wid=1100&fit=fit&fmt=png-alpha": "library/tata-curvv-ev/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/sierra-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-sierra/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw3408d691/images/SCN/large/Z8L/Z8L_Oceanic_602x339.png": "library/mahindra-scorpio-n/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw95797f68/images/SCRC/large/ScorpioClassic_602x339.png": "library/mahindra-scorpio-classic/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw2de0a99b/images/BOL/large/BoleroClassic_602x339.png": "library/mahindra-bolero/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/goan-classic-350.webp": "library/royal-enfield-goan-classic-350/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/classic-350.webp": "library/royal-enfield-classic-350/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/hunter-350.webp": "library/royal-enfield-hunter-350/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/bullet-350.webp": "library/royal-enfield-bullet-350/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/meteor-350-black-home.webp": "library/royal-enfield-meteor-350/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/himalayan-450.webp": "library/royal-enfield-himalayan-450/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/home/motorcycle-home-red.webp": "library/royal-enfield-guerrilla-450/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/header/scram-440-new-motorcycle.webp": "library/royal-enfield-scram-440/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/interceptor.webp": "library/royal-enfield-interceptor-650/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/continental-gt-rocker-red.webp": "library/royal-enfield-continental-gt-650/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/super-meteor-650.webp": "library/royal-enfield-super-meteor-650/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/shotgun-650.webp": "library/royal-enfield-shotgun-650/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -815,7 +839,9 @@
   "Bajaj Platina": 1796666427.0091882,
   "Hero Xtreme 160R": 1796666606.3300889,
   "Hero Vida": 1796667276.8476505,
-  "Yamaha R15": 1796667302.5921087
+  "Yamaha R15": 1796667302.5921087,
+  "Yamaha MT-15": 1796668313.8093705,
+  "Yamaha FZ": 1796668316.8639688
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
