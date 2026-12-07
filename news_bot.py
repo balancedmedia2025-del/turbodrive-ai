@@ -299,9 +299,18 @@ def backfill_photos(st):
         if done >= CONFIG.get("backfill_per_run", 8):
             break
         content = p.get("content", "")
-        if "<img" in content or tries.get(p["id"], 0) >= 5:
-            continue
-        last_try = tries.get(p["id"], 0) >= 3   # 4th try: if still nothing, a title card
+        card = re.search(r'<img[^>]+src="[^"]*-card\.(?:png|jpg)', content)
+        if card:
+            # title-card posts: keep looking for a real photo (up to 24 tries), then swap it in
+            ck = "card-" + p["id"]
+            if tries.get(ck, 0) >= 24:
+                continue
+            tries[ck] = tries.get(ck, 0) + 1
+            last_try = False
+        else:
+            if "<img" in content or tries.get(p["id"], 0) >= 5:
+                continue
+            last_try = tries.get(p["id"], 0) >= 3   # 4th try: if still nothing, a title card
         soup = BeautifulSoup(content, "html.parser")
         tag = soup.find("span", class_="td-slug")
         key = soup.find("span", class_="td-key")
@@ -312,7 +321,8 @@ def backfill_photos(st):
             q = found or q
         if not tag and not key and not q:
             log("🖼 post without bot data and no known model - add a photo by hand: " + p.get("title", "")[:60])
-        tries[p["id"]] = tries.get(p["id"], 0) + 1
+        if not card:
+            tries[p["id"]] = tries.get(p["id"], 0) + 1
         done += 1
         br = tag.get("data-brand", "") if tag else ""
         sl = CONFIG.get("scene_labels", ["മോട്ടോർസ്പോർട്സ്"])
@@ -338,6 +348,16 @@ def backfill_photos(st):
                                      "label": tag.get("data-label", "") if tag else "",
                                      "slug": (tag.get("data-slug", "") if tag else "") or "post-" + p["id"]},
                                     src_title)
+        if img and card and img.get("card"):
+            img = None
+        if img and card:
+            # remove the title card, the real photo goes in its place
+            for fig in soup.find_all("figure"):
+                im = fig.find("img")
+                if im and re.search(r"-card\.(?:png|jpg)", im.get("src", "")):
+                    fig.decompose()
+            content = str(soup)
+            log(f"🔁 Title card replaced with a real photo: {p.get('title', '')[:70]}")
         if img:
             blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}",
                     json={"content": (_grid_html(img) if img.get("grid") else
