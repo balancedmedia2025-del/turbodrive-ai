@@ -1350,9 +1350,9 @@ def _grid_html(img, title=""):
     """Brand-wide stories (price hikes, sales, offers): several of the brand's cars together,
     2 per row, each with its name - instead of one car standing for the whole brand."""
     cells = "".join(
-        f'<div style="background:#fff;border-radius:10px;padding:6px;text-align:center">'
+        f'<div style="background:#E6E8EB;border-radius:10px;padding:6px;text-align:center">'
         f'<img src="{html.escape(g["url"])}" alt="{html.escape(g["caption"])}" title="{html.escape(img.get("credit", "").replace(" (official website)", ""))}" '
-        f'style="width:100%;height:auto;margin:0;padding:0;border-radius:6px;background:#fff"/>'
+        f'style="width:100%;height:auto;margin:0;padding:0;border-radius:6px;background:transparent"/>'
         f'<div style="color:#222;font-size:14px;line-height:1.3;padding:4px 2px 2px">{html.escape(g["caption"])}</div></div>'
         for g in img["grid"])
     return (f'<figure class="td-grid" style="margin:0 0 16px"><div style="display:grid;'
