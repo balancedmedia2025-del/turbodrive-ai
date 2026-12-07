@@ -296,7 +296,12 @@
   "437d425be061bed7",
   "d9babc1df2e6d34e",
   "23c62919b3c134f3",
-  "7f7b430a88259b92"
+  "7f7b430a88259b92",
+  "23e24d68435c8dd3",
+  "84cd4cd7a2f79a13",
+  "98525e82b4a639c9",
+  "ef80cf95d65537b3",
+  "32e0a8c58a96d83b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -500,14 +505,18 @@
   "2026 Maruti Dzire One-Below-Top ZXi Variant Explored In Detail",
   "Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]",
   "Pre-Trial... - DuPage County State's Attorney's Office",
-  "Tata Harrier EV, MG Hector Tomahawk, Mahindra XEV 9e: Best EVs Under 30 Lakh (December 2026)"
+  "Tata Harrier EV, MG Hector Tomahawk, Mahindra XEV 9e: Best EVs Under 30 Lakh (December 2026)",
+  "Honda ADV 160 Starts Reaching Dealerships",
+  "Updated Triumph Scrambler 400 X spotted testing",
+  "Benefits of up to Rs 1.90 lakh on Maruti Victoris in December 2026",
+  "IMOTY 2027 Finalists: Yamaha YZF-R2, Himalayan 750 and More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 88,
+ "feed_turn": 89,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -588,10 +597,12 @@
   "marutisuzukievitara": 1796670536.0,
   "marutidzire": 1796675135.0,
   "royalenfieldhimalayan450": 1796675226.0,
-  "mghectortomahawkev": 1796676691.0
+  "mghectortomahawkev": 1796676691.0,
+  "triumphscrambler400x": 1796663499.2781854,
+  "marutivictoris": 1796663543.6557264
  },
  "pub_day": "2026-12-07",
- "pub_count": 19,
+ "pub_count": 21,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -634,7 +645,7 @@
   "4902756758991020796": 4,
   "19039016018114787": 4,
   "7787552631187207039": 4,
-  "7430233775779168676": 3
+  "7430233775779168676": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -723,7 +734,9 @@
   "TVS Apache RTR 160": 1796656756.6441917,
   "TVS Raider": 1796656767.2334037,
   "TVS Ntorq": 1796661808.4673052,
-  "TVS iQube": 1796661820.7673745
+  "TVS iQube": 1796661820.7673745,
+  "Bajaj Pulsar NS200": 1796663355.3997715,
+  "Bajaj Pulsar N160": 1796663362.302873
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
