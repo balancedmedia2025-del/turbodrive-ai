@@ -196,6 +196,21 @@ def hide_off_topic(st):
     st["off_topic_hidden_v1"] = True
 
 
+def unpublish_listed(st):
+    """Posts you want taken down: config.json -> unpublish_titles (each entry = words that must all be
+    in the title). They go back to drafts - nothing is deleted."""
+    rules = [r for r in CONFIG.get("unpublish_titles", []) if r]
+    if not rules or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN", "maxResults": 60})
+    for p in res.get("items", []):
+        t = p.get("title", "")
+        if any(all(w in t for w in r) for r in rules):
+            blogger("POST", f"/blogs/{blog}/posts/{p['id']}/revert")
+            log(f"🗂 Moved back to drafts (listed in unpublish_titles): {t[:70]}")
+
+
 def fix_wrong_model_photos(st):
     """One-time repair: posts whose top photo is a car the story is not about (e.g. an EV-charging
     story that got a Honda City photo because 'electricity' contains 'city'). The wrong photo is
@@ -2209,6 +2224,7 @@ def main():
 
     try:
         hide_off_topic(st)
+        unpublish_listed(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
     try:
