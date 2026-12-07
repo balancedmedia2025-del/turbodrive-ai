@@ -283,7 +283,15 @@
   "cb41361d61b1e328",
   "efe3f03daed6bee0",
   "f689ce5e4eb8958c",
-  "6e26a172e1adc92b"
+  "6e26a172e1adc92b",
+  "a0df6029d8da38a5",
+  "2586d4b26b70d70b",
+  "a967dbd080d622bd",
+  "5a64d0a71f8376fa",
+  "49959fa835180fcc",
+  "9c8b148a0b67f291",
+  "3eb2eef30d1f8f18",
+  "d5ae97d0a38be08e"
  ],
  "pairs": [],
  "recent_titles": [
@@ -478,14 +486,21 @@
   "EVs now account for 1 in 10 vehicle sales: What's driving the growth?",
   "Night racing thrills Navi Mumbai, residents raise civic concerns",
   "Škoda Launches Its Brand in Sri Lanka With Three Made-in-India Models",
-  "Mahindra XEV 9e Stiluxe Edition To Launch Tomorrow"
+  "Mahindra XEV 9e Stiluxe Edition To Launch Tomorrow",
+  "Buying a car is getting costlier as higher EMIs, price hikes bite",
+  "FADA November 2026 Vehicle Retail Sales: Record 41.72 Lakh Units, India Crosses 3 Crore Annual Sales",
+  "Telangana eyes auto, EV hub status, targets 6,000 charging stations by 2030",
+  "Mabunda clinches Indian F4 title, Kichcha’s Kings Bengaluru wins IRL crown in Navi Mumbai",
+  "New TVS Jupiter 125 Launched in India at ₹96,900 with India’s First ABS-CBS scooter",
+  "2026 Maruti Dzire One-Below-Top ZXi Variant Explored In Detail",
+  "Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 85,
+ "feed_turn": 86,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -562,11 +577,13 @@
   "ksrtcelectricbus": 1796653780.0,
   "marutisuzukigrandvitarahybrid": 1796634083.2803817,
   "marutisuzukigrandvitara": 1796653895.0,
-  "heromotocorpmotorcyclesshowroomindia": 1796650487.9489229,
-  "marutisuzukievitara": 1796650660.0477026
+  "heromotocorpmotorcyclesshowroomindia": 1796670335.0,
+  "marutisuzukievitara": 1796670536.0,
+  "marutidzire": 1796655323.5821679,
+  "royalenfieldhimalayan450": 1796655425.3321376
  },
  "pub_day": "2026-12-07",
- "pub_count": 16,
+ "pub_count": 18,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -607,8 +624,9 @@
   "2994873817702601743": 1,
   "2802095145444127912": 4,
   "4902756758991020796": 4,
-  "19039016018114787": 3,
-  "7787552631187207039": 3
+  "19039016018114787": 4,
+  "7787552631187207039": 4,
+  "7430233775779168676": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -691,7 +709,9 @@
   "Royal Enfield Interceptor 650": 1796645527.9886417,
   "Royal Enfield Guerrilla 450": 1796645537.6258237,
   "Honda Activa": 1796650434.6330035,
-  "Honda Shine": 1796650439.731787
+  "Honda Shine": 1796650439.731787,
+  "Honda SP 125": 1796655055.6516302,
+  "TVS Jupiter": 1796655059.0658069
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
