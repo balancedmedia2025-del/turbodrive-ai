@@ -249,7 +249,13 @@
   "b9ae7a6d2020544a",
   "740c218265090dd5",
   "dcb1a56cd733f4c7",
-  "697749776993ce3a"
+  "697749776993ce3a",
+  "570d4a0234a643c6",
+  "f23f854951d3d51f",
+  "d2f05eb3727121f5",
+  "e51da374884ef439",
+  "b3ae7c3f953025da",
+  "532d922dc46ec9e4"
  ],
  "pairs": [],
  "recent_titles": [
@@ -424,14 +430,19 @@
   "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
   "Commercial Vehicle Sales in India Grow 3.47% in November: FADA",
   "Italjet Dragster 700 launched in India at Rs 14.20 lakh",
-  "India records highest-ever vehicle registrations in Nov; 2026 crosses 3 crore for 1st time"
+  "India records highest-ever vehicle registrations in Nov; 2026 crosses 3 crore for 1st time",
+  "Harley-Davidson X350T Showcased In India: Highlights",
+  "India Two-Wheeler Sales Rise 28% to Record 33.85 Lakh: FADA",
+  "India auto dealers cautious in December after record November",
+  "Ferrari Names 499 P2 As Successor To Le Mans-Winning 499P, Sets 2027 WEC Debut",
+  "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 79,
+ "feed_turn": 80,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -498,10 +509,12 @@
   "marutisuzukicarsshowroomindia": 1796610505.0,
   "bmwix3lwb": 1796632909.0,
   "mahindraxuv3xo": 1796635257.0,
-  "carshowroomindia": 1796617802.9811869
+  "carshowroomindia": 1796637611.0,
+  "harleydavidsonx350t": 1796622899.2251103,
+  "marutisuzukicarslineup": 1796622960.0114834
  },
  "pub_day": "2026-12-07",
- "pub_count": 5,
+ "pub_count": 8,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -540,7 +553,7 @@
   "9151454257543009727": 4,
   "2240247961596778964": 4,
   "2994873817702601743": 1,
-  "2802095145444127912": 2
+  "2802095145444127912": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -611,7 +624,9 @@
   "Renault Triber": 1796615434.326155,
   "Renault Kiger": 1796615434.5283477,
   "Nissan Magnite": 1796617660.000078,
-  "Citroen Basalt": 1796617660.8208544
+  "Citroen Basalt": 1796617660.8208544,
+  "BYD Atto 3": 1796622879.318454,
+  "BYD Sealion 7": 1796622879.6066265
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
