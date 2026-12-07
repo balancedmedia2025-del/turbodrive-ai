@@ -1443,6 +1443,7 @@ def find_scene_image(scene, title=""):
     a real photo of the SCENE the story is about (e.g. 'motorcycles riding on an Indian expressway'),
     from Wikimedia Commons / Openverse. The AI looks at each photo and only accepts one that clearly
     shows that scene - never accidents, damage or unrelated pictures."""
+    scene = re.sub(r"^\s*search\s*phrase\s*:?\s*", "", scene or "", flags=re.I).strip()
     scene = (scene or "").strip()
     if not scene or not CONFIG.get("scene_photos", True):
         return None
