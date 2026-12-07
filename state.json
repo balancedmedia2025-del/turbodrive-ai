@@ -306,7 +306,8 @@
   "3e36409c1de8b028",
   "32e0a8c58a96d83b",
   "8a3f1e5903fadd29",
-  "9d5e4c955b950d0a"
+  "9d5e4c955b950d0a",
+  "cbadd9c62d79ccb7"
  ],
  "pairs": [],
  "recent_titles": [
@@ -516,14 +517,15 @@
   "Royal Enfield commences 3rd edition of ‘Journeying Across the Himalayas’ in Delhi",
   "Louisiana to issue new QR code car stickers in 2027",
   "Udaipur Traffic Enforcement Drive: 1,440 Challans Issued in 3 Hours",
-  "Classic Coyotes Jersey - Royal Enfield Classic 350 Price All New Colours Images In Nepal"
+  "Classic Coyotes Jersey - Royal Enfield Classic 350 Price All New Colours Images In Nepal",
+  "Italjet Motorcycles Dragster 459 Silver/Black – Check Silver/Black Price & Images"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 91,
+ "feed_turn": 92,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -608,10 +610,11 @@
   "marutivictoris": 1796683356.0,
   "triumphscrambler400x": 1796683316.0,
   "royalenfieldhimalayan": 1796683570.0,
-  "hyundaicreta": 1796685636.0
+  "hyundaicreta": 1796685636.0,
+  "italjetdragster459": 1796667347.4129589
  },
  "pub_day": "2026-12-07",
- "pub_count": 21,
+ "pub_count": 22,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -698,7 +701,27 @@
   "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/home/gallery_carousel/r15s.webp": "library/yamaha-r15s/official-1.jpg",
   "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/home/gallery_carousel/mt15v2.webp": "library/yamaha-mt-15/official-1.jpg",
   "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/home/gallery_carousel/xsr155.webp": "library/yamaha-xsr-155/official-1.jpg",
-  "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/home/gallery_carousel/fz_rave.webp": "library/yamaha-fz-rave/official-1.jpg"
+  "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/home/gallery_carousel/fz_rave.webp": "library/yamaha-fz-rave/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/verna_thumbanil_pc.png": "library/hyundai-verna/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/aura_thumbnail_pc.png": "library/hyundai-aura/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/venue_thumbnail_pc.png": "library/hyundai-venue/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/venue_n_line_thumbnail_pc.png": "library/hyundai-venue-n-line/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/creta-suvpc.png": "library/hyundai-creta/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/creta-thumbnail-pc.png": "library/hyundai-creta-n-line/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/exter_thumbnail_pc.png": "library/hyundai-exter/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/thumbnail460x250.png": "library/hyundai-alcazar/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/grandi10nios_thumbnail_pc.png": "library/hyundai-grand-i10-nios/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/i20pe_PC.png": "library/hyundai-i20/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/ioniq_thumbnail_pc.png": "library/hyundai-ioniq-5/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/creta_thumbnail_pc.png": "library/hyundai-creta-electric/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/navigation-2?wid=1100&fit=fit&fmt=png-alpha": "library/tata-nexon/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/oxide?wid=1100&fit=fit&fmt=png-alpha": "library/tata-nexon-ev/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/punch-mce-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-punch/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/punch-ev-fearlessyellow-new?wid=1100&fit=fit&fmt=png-alpha": "library/tata-punch-ev/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/nitro-crimson-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-harrier/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/harrier-ev-nav?wid=1100&fit=fit&fmt=png-alpha": "library/tata-harrier-ev/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/safari-red-dark-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-safari/official-1.jpg",
+  "https://s7ap1.scene7.com/is/image/tatamotors/all-new-altroz-navigation?wid=1100&fit=fit&fmt=png-alpha": "library/tata-altroz/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -790,7 +813,9 @@
   "Bajaj Chetak": 1796665988.3396978,
   "Hero Splendor Plus": 1796665993.692259,
   "Bajaj Platina": 1796666427.0091882,
-  "Hero Xtreme 160R": 1796666606.3300889
+  "Hero Xtreme 160R": 1796666606.3300889,
+  "Hero Vida": 1796667276.8476505,
+  "Yamaha R15": 1796667302.5921087
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
