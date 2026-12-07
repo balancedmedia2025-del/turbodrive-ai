@@ -295,7 +295,8 @@
   "b865bd9ce0f2e8a2",
   "437d425be061bed7",
   "d9babc1df2e6d34e",
-  "23c62919b3c134f3"
+  "23c62919b3c134f3",
+  "7f7b430a88259b92"
  ],
  "pairs": [],
  "recent_titles": [
@@ -506,7 +507,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 87,
+ "feed_turn": 88,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -587,7 +588,7 @@
   "marutisuzukievitara": 1796670536.0,
   "marutidzire": 1796675135.0,
   "royalenfieldhimalayan450": 1796675226.0,
-  "mghectortomahawkev": 1796656880.9850547
+  "mghectortomahawkev": 1796676691.0
  },
  "pub_day": "2026-12-07",
  "pub_count": 19,
@@ -633,7 +634,7 @@
   "4902756758991020796": 4,
   "19039016018114787": 4,
   "7787552631187207039": 4,
-  "7430233775779168676": 2
+  "7430233775779168676": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -720,7 +721,9 @@
   "Honda SP 125": 1796655055.6516302,
   "TVS Jupiter": 1796655059.0658069,
   "TVS Apache RTR 160": 1796656756.6441917,
-  "TVS Raider": 1796656767.2334037
+  "TVS Raider": 1796656767.2334037,
+  "TVS Ntorq": 1796661808.4673052,
+  "TVS iQube": 1796661820.7673745
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
