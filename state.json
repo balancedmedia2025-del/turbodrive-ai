@@ -234,7 +234,9 @@
   "47fb2b2b3065cc58",
   "60b7956933ad4959",
   "4f14b5750c47caa3",
-  "8899e5fe77def116"
+  "8899e5fe77def116",
+  "8b56c3f92f190743",
+  "6bbad23646fe169c"
  ],
  "pairs": [],
  "recent_titles": [
@@ -396,14 +398,16 @@
   "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit",
   "McLaren loses out on third in F1 constructors’ championship after post-race Lando Norris penalty",
   "Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growt",
-  "Kochi city police intensify checks against underage driving"
+  "Kochi city police intensify checks against underage driving",
+  "Ferrari – F1 Racing Team – Leclerc, Hamilton",
+  "IIT Delhi EV technology programme 2027: 11th batch applications open till December 10, 2026; check eligibility, fee Rs 1,35,000 and modules"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 75,
+ "feed_turn": 76,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -571,7 +575,9 @@
   "MG Hector": 1796601289.3212934,
   "MG Comet": 1796601292.1505654,
   "MG ZS EV": 1796606842.0922825,
-  "Skoda Kylaq": 1796606844.2201455
+  "Skoda Kylaq": 1796606844.2201455,
+  "Skoda Kushaq": 1796611562.728579,
+  "Skoda Slavia": 1796611579.6151483
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
