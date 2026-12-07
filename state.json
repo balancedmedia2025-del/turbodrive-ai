@@ -301,7 +301,9 @@
   "23e24d68435c8dd3",
   "aebd629e731b8817",
   "ce615f9295f65329",
-  "f6c7bc93ac30de05"
+  "f6c7bc93ac30de05",
+  "f0c42ce1ea390192",
+  "3e36409c1de8b028"
  ],
  "pairs": [],
  "recent_titles": [
@@ -508,14 +510,15 @@
   "Tata Harrier EV, MG Hector Tomahawk, Mahindra XEV 9e: Best EVs Under 30 Lakh (December 2026)",
   "Honda ADV 160 Starts Reaching Dealerships",
   "New-Generation Toyota Fortuner Launch Date, Expected Price, Specs",
-  "Royal Enfield commences 3rd edition of ‘Journeying Across the Himalayas’ in Delhi"
+  "Royal Enfield commences 3rd edition of ‘Journeying Across the Himalayas’ in Delhi",
+  "2027 Hyundai Creta Angular Design Previewed in Latest Renders: Boxier Stance"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 89,
+ "feed_turn": 90,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -599,10 +602,11 @@
   "mghectortomahawkev": 1796676691.0,
   "marutivictoris": 1796683356.0,
   "triumphscrambler400x": 1796683316.0,
-  "royalenfieldhimalayan": 1796663769.5095532
+  "royalenfieldhimalayan": 1796683570.0,
+  "hyundaicreta": 1796665580.7302485
  },
  "pub_day": "2026-12-07",
- "pub_count": 20,
+ "pub_count": 21,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -649,7 +653,28 @@
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
- "mirrored": {},
+ "mirrored": {
+  "https://mgmotor.scene7.com/is/image/mgmotor/001-interior-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-1.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/003-interior-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-2.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/004-interior-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-3.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/005-interior-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-4.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/002-interior-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-5.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/003-mg-starlight-hotspot-banner-modal-landscape?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-6.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/001-interiors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-phev/official-7.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/001-exteriors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-ev/official-1.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/004-exteriors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-ev/official-2.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/010-interiors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-ev/official-3.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/011-interiors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-ev/official-4.jpg",
+  "https://mgmotor.scene7.com/is/image/mgmotor/002-exteriors-image?wid=1200&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85": "library/mg-hector-tomahawk-ev/official-5.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/clavis_d.jpg": "library/kia-carens-clavis/official-1.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-2.png": "library/kia-carens-clavis/official-2.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-3.png": "library/kia-carens-clavis/official-3.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/Int-2.png": "library/kia-carens-clavis/official-4.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/int_10.webp": "library/kia-carens-clavis/official-5.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/Int-1.png": "library/kia-carens-clavis/official-6.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/banner/main-b-1-d.jpg": "library/kia-carnival/official-1.jpg",
+  "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/banner/main-1-d.jpg": "library/kia-carnival/official-2.jpg"
+ },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
   "Maruti Suzuki Swift": 1796535088.907096,
@@ -736,7 +761,9 @@
   "TVS Ntorq": 1796661808.4673052,
   "TVS iQube": 1796661820.7673745,
   "Bajaj Pulsar NS200": 1796663696.648361,
-  "Bajaj Pulsar N160": 1796663703.2143888
+  "Bajaj Pulsar N160": 1796663703.2143888,
+  "Bajaj Chetak": 1796665376.514668,
+  "Bajaj Platina": 1796665380.9309886
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
