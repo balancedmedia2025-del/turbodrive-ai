@@ -403,7 +403,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 74,
+ "feed_turn": 75,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -569,7 +569,9 @@
   "Honda Elevate": 1796597773.1718714,
   "MG Windsor": 1796597778.775127,
   "MG Hector": 1796601289.3212934,
-  "MG Comet": 1796601292.1505654
+  "MG Comet": 1796601292.1505654,
+  "MG ZS EV": 1796606842.0922825,
+  "Skoda Kylaq": 1796606844.2201455
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
