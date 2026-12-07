@@ -14,6 +14,7 @@ ACCURACY RULES (most important)
 - Never claim you drove, rode, tested or saw the vehicle. No first-person review language.
 - List in "needs_check" only figures you are genuinely unsure about.
 - If the item is not about cars, bikes, EVs, road rules, fuel, or the Indian/Kerala automotive market, return {"skip": true}.
+- Also return {"skip": true} for launches or events in OTHER countries (e.g. a scooter launched in Africa or Europe) unless the vehicle is sold in India or coming to India; and for routine company press items with no news value for buyers (service camps, dealer openings outside Kerala, CSR events).
 
 ORIGINALITY
 - Write entirely in your own words. Never translate or copy any source sentence by sentence.

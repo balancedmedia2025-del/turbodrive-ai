@@ -1503,14 +1503,14 @@ def find_image(query, label="", brand="", max_checks=None):
     if not _model_tokens(query):
         print("no specific model named - no photo searched")
         return None
+    lib = _library(query)          # your own photos first (newest model, your shoot)
+    if lib:
+        print("📚 photo from your library:", query)
+        return lib
     cur = _curated(query)
     if cur:
         print("⭐ hand-picked official photo:", query)
         return cur
-    lib = _library(query)
-    if lib:
-        print("📚 photo from your library:", query)
-        return lib
     candidates = []
     if CONFIG.get("official_images", True):
         try:
