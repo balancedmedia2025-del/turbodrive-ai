@@ -236,7 +236,11 @@
   "4f14b5750c47caa3",
   "8899e5fe77def116",
   "8b56c3f92f190743",
-  "6bbad23646fe169c"
+  "6bbad23646fe169c",
+  "c58477225a39eb11",
+  "16513704eda99774",
+  "8ec09b360d1d6439",
+  "fa75bf3ac99f63c1"
  ],
  "pairs": [],
  "recent_titles": [
@@ -400,14 +404,18 @@
   "Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growt",
   "Kochi city police intensify checks against underage driving",
   "Ferrari – F1 Racing Team – Leclerc, Hamilton",
-  "IIT Delhi EV technology programme 2027: 11th batch applications open till December 10, 2026; check eligibility, fee Rs 1,35,000 and modules"
+  "IIT Delhi EV technology programme 2027: 11th batch applications open till December 10, 2026; check eligibility, fee Rs 1,35,000 and modules",
+  "BMW iX3 LWB India Launch Confirmed – Expected Price, Range & More",
+  "Maruti Suzuki Super Carry On Road Price Narayanpur (CH) Dec 2026 - ₹6.12L",
+  "Honda's Project Ignite: A comeback, or a last chance?",
+  "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 76,
+ "feed_turn": 77,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -471,10 +479,11 @@
   "tatacarslineup": 1796598967.0,
   "yasmarinacircuitf1": 1796601588.0,
   "maxverstappenabudhabigrandprix": 1796603607.0,
-  "marutisuzukicarsshowroomindia": 1796610505.0
+  "marutisuzukicarsshowroomindia": 1796610505.0,
+  "bmwix3lwb": 1796613050.5041916
  },
  "pub_day": "2026-12-07",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -577,7 +586,9 @@
   "MG ZS EV": 1796606842.0922825,
   "Skoda Kylaq": 1796606844.2201455,
   "Skoda Kushaq": 1796611562.728579,
-  "Skoda Slavia": 1796611579.6151483
+  "Skoda Slavia": 1796611579.6151483,
+  "Volkswagen Virtus": 1796613023.7931545,
+  "Volkswagen Taigun": 1796613028.6139805
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
