@@ -466,7 +466,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 82,
+ "feed_turn": 83,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -539,9 +539,10 @@
   "heromotocorphondabikes": 1796644847.0,
   "electriccarsindiacharging": 1796644931.0,
   "jswmotorcombatsuv": 1796644965.0,
-  "ashokleylandtruck": 1796633901.278337,
-  "ksrtcelectricbus": 1796633978.980878,
-  "marutisuzukigrandvitarahybrid": 1796634083.2803817
+  "ashokleylandtruck": 1796653702.0,
+  "ksrtcelectricbus": 1796653780.0,
+  "marutisuzukigrandvitarahybrid": 1796634083.2803817,
+  "marutisuzukigrandvitara": 1796653895.0
  },
  "pub_day": "2026-12-07",
  "pub_count": 14,
@@ -584,7 +585,9 @@
   "2240247961596778964": 4,
   "2994873817702601743": 1,
   "2802095145444127912": 4,
-  "4902756758991020796": 2
+  "4902756758991020796": 3,
+  "19039016018114787": 1,
+  "7787552631187207039": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -661,7 +664,9 @@
   "Jeep Compass": 1796624935.3184726,
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
-  "Royal Enfield Bullet 350": 1796633705.6271667
+  "Royal Enfield Bullet 350": 1796633705.6271667,
+  "Royal Enfield Himalayan": 1796639418.2084196,
+  "Royal Enfield Meteor 350": 1796639429.045999
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
