@@ -266,7 +266,12 @@
   "3ca96bcb48864d9e",
   "06eb798dde69393e",
   "237b869b5cfa379d",
-  "54c178dc24068210"
+  "54c178dc24068210",
+  "4db945291c9dda4c",
+  "14e07509e6264d6c",
+  "cc57b83fc98bf0c9",
+  "06b08e34bc8c2704",
+  "07fce33ca9072020"
  ],
  "pairs": [],
  "recent_titles": [
@@ -450,14 +455,18 @@
   "FADA November 2026 Two-Wheeler Sales Report: Hero Leads with 11.94 Lakh Units",
   "Electric car sales nearly double in November as EV penetration rises; 2030 target still some distance away",
   "Honda Avancier Hybrid SUV Launched in Thailand with AWD and 21.7kmpl Mileage",
-  "JSW Motor Targets 100,000 Sales with Mid-Priced Cars"
+  "JSW Motor Targets 100,000 Sales with Mid-Priced Cars",
+  "Riding a bike, scooter on these expressways could cost you ₹20,000; check rules and routes",
+  "Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January",
+  "Over 50 KSRTC e-buses grounded due to battery failures, passengers suffer",
+  "Best Strong-Hybrid Cars Under Rs 20 Lakh in India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 81,
+ "feed_turn": 82,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -527,12 +536,15 @@
   "carshowroomindia": 1796637611.0,
   "harleydavidsonx350t": 1796642706.0,
   "marutisuzukicarslineup": 1796642772.0,
-  "heromotocorphondabikes": 1796624987.523733,
-  "electriccarsindiacharging": 1796625118.617239,
-  "jswmotorcombatsuv": 1796625163.5018218
+  "heromotocorphondabikes": 1796644847.0,
+  "electriccarsindiacharging": 1796644931.0,
+  "jswmotorcombatsuv": 1796644965.0,
+  "ashokleylandtruck": 1796633901.278337,
+  "ksrtcelectricbus": 1796633978.980878,
+  "marutisuzukigrandvitarahybrid": 1796634083.2803817
  },
  "pub_day": "2026-12-07",
- "pub_count": 11,
+ "pub_count": 14,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -572,7 +584,7 @@
   "2240247961596778964": 4,
   "2994873817702601743": 1,
   "2802095145444127912": 4,
-  "4902756758991020796": 1
+  "4902756758991020796": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -647,7 +659,9 @@
   "BYD Atto 3": 1796622879.318454,
   "BYD Sealion 7": 1796622879.6066265,
   "Jeep Compass": 1796624935.3184726,
-  "Royal Enfield Classic 350": 1796624936.4595046
+  "Royal Enfield Classic 350": 1796624936.4595046,
+  "Royal Enfield Hunter 350": 1796633696.0263863,
+  "Royal Enfield Bullet 350": 1796633705.6271667
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
