@@ -273,7 +273,17 @@
   "06b08e34bc8c2704",
   "07fce33ca9072020",
   "79fd53455d9d815e",
-  "810146984abe4c9c"
+  "810146984abe4c9c",
+  "d471f6045bb76c5d",
+  "4b864e2bc0041967",
+  "8669089cfa201539",
+  "dd062a1008507449",
+  "fbdbccf54564d5c6",
+  "40a2eaf542d49b51",
+  "cb41361d61b1e328",
+  "efe3f03daed6bee0",
+  "f689ce5e4eb8958c",
+  "6e26a172e1adc92b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -461,14 +471,21 @@
   "Riding a bike, scooter on these expressways could cost you ₹20,000; check rules and routes",
   "Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January",
   "Over 50 KSRTC e-buses grounded due to battery failures, passengers suffer",
-  "Best Strong-Hybrid Cars Under Rs 20 Lakh in India"
+  "Best Strong-Hybrid Cars Under Rs 20 Lakh in India",
+  "Two-Wheeler Retail Sales Surge 28% In November; Hero MotoCorp Leads Market",
+  "Kush Maini to race in Japan's Super Formula for 2027 season",
+  "Indian Car Of The Year (ICOTY) 2027 Finalists: Winners To Be Announced On December 15",
+  "EVs now account for 1 in 10 vehicle sales: What's driving the growth?",
+  "Night racing thrills Navi Mumbai, residents raise civic concerns",
+  "Škoda Launches Its Brand in Sri Lanka With Three Made-in-India Models",
+  "Mahindra XEV 9e Stiluxe Edition To Launch Tomorrow"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 84,
+ "feed_turn": 85,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -544,10 +561,12 @@
   "ashokleylandtruck": 1796653702.0,
   "ksrtcelectricbus": 1796653780.0,
   "marutisuzukigrandvitarahybrid": 1796634083.2803817,
-  "marutisuzukigrandvitara": 1796653895.0
+  "marutisuzukigrandvitara": 1796653895.0,
+  "heromotocorpmotorcyclesshowroomindia": 1796650487.9489229,
+  "marutisuzukievitara": 1796650660.0477026
  },
  "pub_day": "2026-12-07",
- "pub_count": 14,
+ "pub_count": 16,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -588,8 +607,8 @@
   "2994873817702601743": 1,
   "2802095145444127912": 4,
   "4902756758991020796": 4,
-  "19039016018114787": 2,
-  "7787552631187207039": 2
+  "19039016018114787": 3,
+  "7787552631187207039": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -670,7 +689,9 @@
   "Royal Enfield Himalayan": 1796639418.2084196,
   "Royal Enfield Meteor 350": 1796639429.045999,
   "Royal Enfield Interceptor 650": 1796645527.9886417,
-  "Royal Enfield Guerrilla 450": 1796645537.6258237
+  "Royal Enfield Guerrilla 450": 1796645537.6258237,
+  "Honda Activa": 1796650434.6330035,
+  "Honda Shine": 1796650439.731787
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
