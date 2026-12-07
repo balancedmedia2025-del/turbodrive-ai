@@ -297,11 +297,11 @@
   "d9babc1df2e6d34e",
   "23c62919b3c134f3",
   "7f7b430a88259b92",
+  "d44ba89caca09021",
   "23e24d68435c8dd3",
-  "84cd4cd7a2f79a13",
-  "98525e82b4a639c9",
-  "ef80cf95d65537b3",
-  "32e0a8c58a96d83b"
+  "aebd629e731b8817",
+  "ce615f9295f65329",
+  "f6c7bc93ac30de05"
  ],
  "pairs": [],
  "recent_titles": [
@@ -507,9 +507,8 @@
   "Pre-Trial... - DuPage County State's Attorney's Office",
   "Tata Harrier EV, MG Hector Tomahawk, Mahindra XEV 9e: Best EVs Under 30 Lakh (December 2026)",
   "Honda ADV 160 Starts Reaching Dealerships",
-  "Updated Triumph Scrambler 400 X spotted testing",
-  "Benefits of up to Rs 1.90 lakh on Maruti Victoris in December 2026",
-  "IMOTY 2027 Finalists: Yamaha YZF-R2, Himalayan 750 and More"
+  "New-Generation Toyota Fortuner Launch Date, Expected Price, Specs",
+  "Royal Enfield commences 3rd edition of ‘Journeying Across the Himalayas’ in Delhi"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -598,11 +597,12 @@
   "marutidzire": 1796675135.0,
   "royalenfieldhimalayan450": 1796675226.0,
   "mghectortomahawkev": 1796676691.0,
-  "triumphscrambler400x": 1796663499.2781854,
-  "marutivictoris": 1796663543.6557264
+  "marutivictoris": 1796683356.0,
+  "triumphscrambler400x": 1796683316.0,
+  "royalenfieldhimalayan": 1796663769.5095532
  },
  "pub_day": "2026-12-07",
- "pub_count": 21,
+ "pub_count": 20,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -735,8 +735,8 @@
   "TVS Raider": 1796656767.2334037,
   "TVS Ntorq": 1796661808.4673052,
   "TVS iQube": 1796661820.7673745,
-  "Bajaj Pulsar NS200": 1796663355.3997715,
-  "Bajaj Pulsar N160": 1796663362.302873
+  "Bajaj Pulsar NS200": 1796663696.648361,
+  "Bajaj Pulsar N160": 1796663703.2143888
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
