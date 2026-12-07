@@ -255,7 +255,18 @@
   "d2f05eb3727121f5",
   "e51da374884ef439",
   "b3ae7c3f953025da",
-  "532d922dc46ec9e4"
+  "532d922dc46ec9e4",
+  "d4cc06198fc5a420",
+  "a53658b20a7b5e86",
+  "7672ca7506fc55e9",
+  "9f9a812ed254e6a6",
+  "6249da400177a4ff",
+  "70c203f83ed52bac",
+  "37c889e0f0a20483",
+  "3ca96bcb48864d9e",
+  "06eb798dde69393e",
+  "237b869b5cfa379d",
+  "54c178dc24068210"
  ],
  "pairs": [],
  "recent_titles": [
@@ -435,14 +446,18 @@
   "India Two-Wheeler Sales Rise 28% to Record 33.85 Lakh: FADA",
   "India auto dealers cautious in December after record November",
   "Ferrari Names 499 P2 As Successor To Le Mans-Winning 499P, Sets 2027 WEC Debut",
-  "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November"
+  "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November",
+  "FADA November 2026 Two-Wheeler Sales Report: Hero Leads with 11.94 Lakh Units",
+  "Electric car sales nearly double in November as EV penetration rises; 2030 target still some distance away",
+  "Honda Avancier Hybrid SUV Launched in Thailand with AWD and 21.7kmpl Mileage",
+  "JSW Motor Targets 100,000 Sales with Mid-Priced Cars"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 80,
+ "feed_turn": 81,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -510,11 +525,14 @@
   "bmwix3lwb": 1796632909.0,
   "mahindraxuv3xo": 1796635257.0,
   "carshowroomindia": 1796637611.0,
-  "harleydavidsonx350t": 1796622899.2251103,
-  "marutisuzukicarslineup": 1796622960.0114834
+  "harleydavidsonx350t": 1796642706.0,
+  "marutisuzukicarslineup": 1796642772.0,
+  "heromotocorphondabikes": 1796624987.523733,
+  "electriccarsindiacharging": 1796625118.617239,
+  "jswmotorcombatsuv": 1796625163.5018218
  },
  "pub_day": "2026-12-07",
- "pub_count": 8,
+ "pub_count": 11,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -553,7 +571,8 @@
   "9151454257543009727": 4,
   "2240247961596778964": 4,
   "2994873817702601743": 1,
-  "2802095145444127912": 3
+  "2802095145444127912": 4,
+  "4902756758991020796": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -626,7 +645,9 @@
   "Nissan Magnite": 1796617660.000078,
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
-  "BYD Sealion 7": 1796622879.6066265
+  "BYD Sealion 7": 1796622879.6066265,
+  "Jeep Compass": 1796624935.3184726,
+  "Royal Enfield Classic 350": 1796624936.4595046
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
