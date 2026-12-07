@@ -271,7 +271,9 @@
   "14e07509e6264d6c",
   "cc57b83fc98bf0c9",
   "06b08e34bc8c2704",
-  "07fce33ca9072020"
+  "07fce33ca9072020",
+  "79fd53455d9d815e",
+  "810146984abe4c9c"
  ],
  "pairs": [],
  "recent_titles": [
@@ -466,7 +468,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 83,
+ "feed_turn": 84,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -585,9 +587,9 @@
   "2240247961596778964": 4,
   "2994873817702601743": 1,
   "2802095145444127912": 4,
-  "4902756758991020796": 3,
-  "19039016018114787": 1,
-  "7787552631187207039": 1
+  "4902756758991020796": 4,
+  "19039016018114787": 2,
+  "7787552631187207039": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -666,7 +668,9 @@
   "Royal Enfield Hunter 350": 1796633696.0263863,
   "Royal Enfield Bullet 350": 1796633705.6271667,
   "Royal Enfield Himalayan": 1796639418.2084196,
-  "Royal Enfield Meteor 350": 1796639429.045999
+  "Royal Enfield Meteor 350": 1796639429.045999,
+  "Royal Enfield Interceptor 650": 1796645527.9886417,
+  "Royal Enfield Guerrilla 450": 1796645537.6258237
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
