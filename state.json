@@ -308,7 +308,16 @@
   "8a3f1e5903fadd29",
   "9d5e4c955b950d0a",
   "cbadd9c62d79ccb7",
-  "730c79f2dcbdfe7d"
+  "730c79f2dcbdfe7d",
+  "4088f09e2934ad9f",
+  "a81524c453ec5165",
+  "654db9672a5e1904",
+  "871298cf7fc004e2",
+  "d24a94fd1f384e3e",
+  "818819eed943ce9d",
+  "ee9fea2b252661a7",
+  "708eaefa10afed00",
+  "9672ee0c37b67eae"
  ],
  "pairs": [],
  "recent_titles": [
@@ -520,20 +529,26 @@
   "Udaipur Traffic Enforcement Drive: 1,440 Challans Issued in 3 Hours",
   "Classic Coyotes Jersey - Royal Enfield Classic 350 Price All New Colours Images In Nepal",
   "Italjet Motorcycles Dragster 459 Silver/Black – Check Silver/Black Price & Images",
-  "Updated Triumph Bonneville T100 Launched in India; Prices Start at Rs 9.69 Lakh"
+  "Updated Triumph Bonneville T100 Launched in India; Prices Start at Rs 9.69 Lakh",
+  "Mahindra BE 07 Spied Charging – Frames Doors, Triple Screen",
+  "Speed Demons Delhi's Ntiyiso Mabunda Seals Indian F4 Title In Historic Navi Mumbai Finale",
+  "Fire and Injury Risks Prompt Safety Alerts for Several Car Models in Cyprus",
+  "India needs long-term plan to accelerate electric CVs, says Principal Scientific Advisor",
+  "India Motorcycle Market 2026: Sales Surge 18.3% as Electric Two-Wheelers Exceed 2 Million Units",
+  "DHL Launches EV Battery Logistics Network in India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 93,
+ "feed_turn": 94,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
   "royalenfieldhimalayan750": 1796424511.0,
   "italjetdragster": 1796424478.0,
-  "mahindrabe07": 1796417587.0,
+  "mahindrabe07": 1796678290.5409608,
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
@@ -600,11 +615,11 @@
   "heromotocorphondabikes": 1796644847.0,
   "electriccarsindiacharging": 1796644931.0,
   "jswmotorcombatsuv": 1796644965.0,
-  "ashokleylandtruck": 1796686687.0,
-  "ksrtcelectricbus": 1796686624.0,
+  "ashokleylandtruck": 1796692256.0,
+  "ksrtcelectricbus": 1796692255.0,
   "marutisuzukigrandvitarahybrid": 1796634083.2803817,
   "marutisuzukigrandvitara": 1796653895.0,
-  "heromotocorpmotorcyclesshowroomindia": 1796686613.0,
+  "heromotocorpmotorcyclesshowroomindia": 1796692195.0,
   "marutisuzukievitara": 1796670536.0,
   "marutidzire": 1796675135.0,
   "royalenfieldhimalayan450": 1796675226.0,
@@ -613,11 +628,12 @@
   "triumphscrambler400x": 1796683316.0,
   "royalenfieldhimalayan": 1796683570.0,
   "hyundaicreta": 1796685636.0,
-  "italjetdragster459": 1796687263.0,
-  "triumphbonnevillet100": 1796688253.0
+  "italjetdragster459": 1796689376.0,
+  "triumphbonnevillet100": 1796688253.0,
+  "electrictruckindia": 1796678538.784687
  },
  "pub_day": "2026-12-08",
- "pub_count": 1,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -660,7 +676,9 @@
   "4902756758991020796": 5,
   "19039016018114787": 5,
   "7787552631187207039": 5,
-  "7430233775779168676": 5
+  "7430233775779168676": 5,
+  "card-4902756758991020796": 1,
+  "card-2802095145444127912": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -744,7 +762,27 @@
   "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/interceptor.webp": "library/royal-enfield-interceptor-650/official-1.jpg",
   "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/continental-gt-rocker-red.webp": "library/royal-enfield-continental-gt-650/official-1.jpg",
   "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/super-meteor-650.webp": "library/royal-enfield-super-meteor-650/official-1.jpg",
-  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/shotgun-650.webp": "library/royal-enfield-shotgun-650/official-1.jpg"
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/shotgun-650.webp": "library/royal-enfield-shotgun-650/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/home/motorcycles/new/bear-650.webp": "library/royal-enfield-bear-650/official-1.jpg",
+  "https://www.royalenfield.com/content/dam/royal-enfield-revamp/motorcycles/home/webp/classic-650.webp": "library/royal-enfield-classic-650/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/Scooter--EV/activa110.jpg": "library/honda-activa/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/Scooter--EV/activa125.jpg": "library/honda-activa-125/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/Scooter--EV/activa-e.jpg": "library/honda-activa-e/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/Scooter--EV/qc1.jpg": "library/honda-qc1/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/Scooter--EV/dio110.jpg": "library/honda-dio/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/shine-100.jpg": "library/honda-shine-100/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/shine-125.jpg": "library/honda-shine/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/sp-125.jpg": "library/honda-sp-125/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/sp-160.jpg": "library/honda-sp-160/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/Unicorn.jpg": "library/honda-unicorn/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/NX200.jpg": "library/honda-nx200/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/RedWing/Hornet.jpg": "library/honda-hornet-2-0/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/BigWing/CB350-menu.jpg": "library/honda-cb350/official-1.jpg",
+  "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/menu/BigWing/Hness.jpg": "library/honda-h-ness-cb350/official-1.jpg",
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/city.png": "library/honda-city/official-1.jpg",
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/amaze.png": "library/honda-amaze/official-1.jpg",
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/elevate_oct2026_v2.png": "library/honda-elevate/official-1.jpg",
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/zr-v.png": "library/honda-zr-v/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -840,7 +878,9 @@
   "Hero Vida": 1796667276.8476505,
   "Yamaha R15": 1796667302.5921087,
   "Yamaha FZ": 1796668519.558761,
-  "Suzuki Access": 1796668522.5366237
+  "Suzuki Access": 1796668522.5366237,
+  "KTM Duke 390": 1796677715.8803582,
+  "KTM Duke 200": 1796677724.7719378
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
