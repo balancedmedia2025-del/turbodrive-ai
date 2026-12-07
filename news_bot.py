@@ -826,6 +826,20 @@ def fetch_feed_items(start=0):
     return mixed
 
 
+EV_WORDS = ("electric", " ev", "ev ", "e-scooter", "e-bike", "e-bus", "battery", "charging", "hybrid",
+            "ather", "ola s1", "iqube", "chetak", "vida", "byd", "tesla", "vinfast", "nexon.ev", "be 6",
+            "xev", "windsor", "e vitara", "ioniq", "kwh")
+
+
+def ev_first(items):
+    """More EV news: the first few EV stories (config ev_per_run, default 2) are tried first each run."""
+    n = CONFIG.get("ev_per_run", 2)
+    if not n:
+        return items
+    ev = [x for x in items if any(w in (" " + x["title"].lower() + " ") for w in EV_WORDS)][:n]
+    return ev + [x for x in items if x not in ev]
+
+
 STOP = {"the", "a", "an", "in", "at", "of", "for", "to", "and", "with", "on", "is", "india", "launched",
         "launch", "price", "rs", "lakh", "new", "its", "from", "by", "as", "will", "be", "how", "what"}
 
@@ -2273,7 +2287,7 @@ def main():
     except Exception as e:
         log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
     st["feed_turn"] = st.get("feed_turn", 0) + 1
-    items = blogger_notes() + fetch_feed_items(st["feed_turn"])
+    items = blogger_notes() + ev_first(fetch_feed_items(st["feed_turn"]))
     made = errors = skipped = 0
     try:
         mem = blog_memory()

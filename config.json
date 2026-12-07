@@ -30,6 +30,21 @@
   ],
   "feeds": [
     {
+      "name": "Electric two-wheelers India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Ather+OR+Ola+Electric+OR+TVS+iQube+OR+Bajaj+Chetak+OR+Hero+Vida+OR+electric+scooter+OR+electric+motorcycle+India+when:2d",
+      "max_items": 4
+    },
+    {
+      "name": "EV news India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=electric+vehicle+India+OR+EV+India+launch+OR+EV+sales+India+when:1d",
+      "max_items": 4
+    },
+    {
+      "name": "New EV brands India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=BYD+India+OR+Tesla+India+OR+VinFast+India+OR+Kia+EV+India+OR+Mahindra+BE+6+OR+XEV+9e+when:3d",
+      "max_items": 3
+    },
+    {
       "name": "Car launches India",
       "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=car+launch+India+price+when:1d",
       "max_items": 5
@@ -2640,5 +2655,6 @@
       "നോറിസ്",
       "ചാമ്പ്യൻ"
     ]
-  ]
+  ],
+  "ev_per_run": 2
 }
