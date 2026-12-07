@@ -34,7 +34,7 @@ STYLE_EN = open(os.path.join(HERE, "prompts", "style_en.md"), encoding="utf-8").
 
 ENV = os.environ.get
 DRY_RUN = ENV("DRY_RUN", "0") == "1"
-UA = {"User-Agent": "TurboDriveMalayalamBot/1.0 (+https://turbodriveindia.com)"}
+UA = {"User-Agent": "TurboDriveIndiaBot/1.1 (https://turbodriveindia.com) python-requests"}
 
 
 # ---------------------------------------------------------------- state
@@ -848,7 +848,7 @@ def _commons(query, many=False, strict=True):
     r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 10,
         "gsrsearch": "filetype:bitmap " + query, "prop": "imageinfo",
-        "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
+        "iiprop": "url|size|extmetadata", "iiurlwidth": 960})
     pages = (r.json().get("query") or {}).get("pages") or {}
     for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
         info = (pg.get("imageinfo") or [{}])[0]
@@ -1387,7 +1387,18 @@ def _photo_bytes(url, max_side=900):
     """Download a candidate photo and shrink it for the AI check. Returns (jpeg bytes, width, height)."""
     from io import BytesIO
     from PIL import Image
-    r = requests.get(url, headers=BROWSER_UA, timeout=25)
+    wiki = "wikimedia.org" in url
+    # Wikimedia blocks fake-browser requests from servers (429): use our honest bot name, go slowly
+    hdr = {"User-Agent": "TurboDriveIndiaBot/1.1 (https://turbodriveindia.com; news photo check) python-requests"} \
+        if wiki else BROWSER_UA
+    for attempt in range(3):
+        if wiki:
+            time.sleep(1.5)
+        r = requests.get(url, headers=hdr, timeout=25)
+        if r.status_code == 429 and attempt < 2:
+            time.sleep(min(int(r.headers.get("Retry-After", "5") or 5), 20) + 3 * attempt)
+            continue
+        break
     r.raise_for_status()
     im = Image.open(BytesIO(r.content))
     if im.mode in ("RGBA", "LA", "P"):
