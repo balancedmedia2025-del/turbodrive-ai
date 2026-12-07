@@ -245,7 +245,11 @@
   "11dad6beda49727f",
   "9ee0679b59742d7b",
   "efb9f7179809295f",
-  "a4fb0c39db5a248d"
+  "a4fb0c39db5a248d",
+  "b9ae7a6d2020544a",
+  "740c218265090dd5",
+  "dcb1a56cd733f4c7",
+  "697749776993ce3a"
  ],
  "pairs": [],
  "recent_titles": [
@@ -416,14 +420,18 @@
   "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?",
   "Tata Nexon vs Mahindra XUV 3XO vs Maruti Brezza: Which SUV Should You Buy?",
   "Switch Mobility plans ₹500 cr investment in products, multi-city fleet deployment and exports | Hindustan Times",
-  "10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV"
+  "10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV",
+  "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
+  "Commercial Vehicle Sales in India Grow 3.47% in November: FADA",
+  "Italjet Dragster 700 launched in India at Rs 14.20 lakh",
+  "India records highest-ever vehicle registrations in Nov; 2026 crosses 3 crore for 1st time"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 78,
+ "feed_turn": 79,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -489,10 +497,11 @@
   "maxverstappenabudhabigrandprix": 1796603607.0,
   "marutisuzukicarsshowroomindia": 1796610505.0,
   "bmwix3lwb": 1796632909.0,
-  "mahindraxuv3xo": 1796615456.8317559
+  "mahindraxuv3xo": 1796635257.0,
+  "carshowroomindia": 1796617802.9811869
  },
  "pub_day": "2026-12-07",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -531,7 +540,7 @@
   "9151454257543009727": 4,
   "2240247961596778964": 4,
   "2994873817702601743": 1,
-  "2802095145444127912": 1
+  "2802095145444127912": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -600,7 +609,9 @@
   "Volkswagen Virtus": 1796613023.7931545,
   "Volkswagen Taigun": 1796613028.6139805,
   "Renault Triber": 1796615434.326155,
-  "Renault Kiger": 1796615434.5283477
+  "Renault Kiger": 1796615434.5283477,
+  "Nissan Magnite": 1796617660.000078,
+  "Citroen Basalt": 1796617660.8208544
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
