@@ -240,7 +240,12 @@
   "c58477225a39eb11",
   "16513704eda99774",
   "8ec09b360d1d6439",
-  "fa75bf3ac99f63c1"
+  "fa75bf3ac99f63c1",
+  "a5d035b06a5e2542",
+  "11dad6beda49727f",
+  "9ee0679b59742d7b",
+  "efb9f7179809295f",
+  "a4fb0c39db5a248d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -408,14 +413,17 @@
   "BMW iX3 LWB India Launch Confirmed – Expected Price, Range & More",
   "Maruti Suzuki Super Carry On Road Price Narayanpur (CH) Dec 2026 - ₹6.12L",
   "Honda's Project Ignite: A comeback, or a last chance?",
-  "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?"
+  "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?",
+  "Tata Nexon vs Mahindra XUV 3XO vs Maruti Brezza: Which SUV Should You Buy?",
+  "Switch Mobility plans ₹500 cr investment in products, multi-city fleet deployment and exports | Hindustan Times",
+  "10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 77,
+ "feed_turn": 78,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -480,10 +488,11 @@
   "yasmarinacircuitf1": 1796601588.0,
   "maxverstappenabudhabigrandprix": 1796603607.0,
   "marutisuzukicarsshowroomindia": 1796610505.0,
-  "bmwix3lwb": 1796613050.5041916
+  "bmwix3lwb": 1796632909.0,
+  "mahindraxuv3xo": 1796615456.8317559
  },
  "pub_day": "2026-12-07",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -521,7 +530,8 @@
   "1864690428591914999": 4,
   "9151454257543009727": 4,
   "2240247961596778964": 4,
-  "2994873817702601743": 1
+  "2994873817702601743": 1,
+  "2802095145444127912": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -588,7 +598,9 @@
   "Skoda Kushaq": 1796611562.728579,
   "Skoda Slavia": 1796611579.6151483,
   "Volkswagen Virtus": 1796613023.7931545,
-  "Volkswagen Taigun": 1796613028.6139805
+  "Volkswagen Taigun": 1796613028.6139805,
+  "Renault Triber": 1796615434.326155,
+  "Renault Kiger": 1796615434.5283477
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true
