@@ -284,8 +284,9 @@ def backfill_photos(st):
         if done >= CONFIG.get("backfill_per_run", 8):
             break
         content = p.get("content", "")
-        if "<img" in content or tries.get(p["id"], 0) >= 4:
+        if "<img" in content or tries.get(p["id"], 0) >= 5:
             continue
+        last_try = tries.get(p["id"], 0) >= 3   # 4th try: if still nothing, a title card
         soup = BeautifulSoup(content, "html.parser")
         tag = soup.find("span", class_="td-slug")
         key = soup.find("span", class_="td-key")
@@ -317,6 +318,11 @@ def backfill_photos(st):
         if not img and (racing or not _model_tokens(q)):
             sc = (tag.get("data-scene", "") if tag else "") or scene_for(p.get("title", ""))
             img = find_scene_image(sc, src_title)
+        if not img and last_try:
+            img = last_resort_photo({"image_query": q, "brand": br, "title": p.get("title", ""),
+                                     "label": tag.get("data-label", "") if tag else "",
+                                     "slug": (tag.get("data-slug", "") if tag else "") or "post-" + p["id"]},
+                                    src_title)
         if img:
             blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}",
                     json={"content": (_grid_html(img) if img.get("grid") else
@@ -620,6 +626,23 @@ def branded_card(a):
     return None
 
 
+def last_resort_photo(a, *texts):
+    """Every post must have a photo. When nothing exact was found: a topic photo for general
+    stories, else a clean TurboDrive title card with the model / topic name (never a wrong car)."""
+    if a.get("image"):
+        return a["image"]
+    if not _model_tokens(a.get("image_query") or ""):
+        im = topic_photo(*texts, a.get("title", ""), a.get("brand") or "")
+        if im:
+            return im
+    if CONFIG.get("title_cards", True):
+        im = branded_card(a)
+        if im:
+            print("🪧 no exact photo - TurboDrive title card used")
+            return im
+    return None
+
+
 def press_releases(st):
     """Press releases you forward (Gmail label "TurboDrive PR") are rewritten in Malayalam and
     PUBLISHED straight away - no approval needed. Each email is marked "TD-Published" afterwards."""
@@ -681,6 +704,7 @@ def press_releases(st):
                     for h in hosted[1:])
         else:
             a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        a["image"] = last_resort_photo(a, a.get("title", ""))
         post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", False), a["labels"],
                             draft=not CONFIG.get("pr_auto_publish", True), slug=a["slug"])
         gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
@@ -2294,6 +2318,8 @@ def main():
             a["image"] = find_scene_image(a.get("photo_scene") or scene_for(a.get("title", "")), item.get("title", ""))
             if a["image"]:
                 a["image"]["scene"] = True
+        if not a["image"]:
+            a["image"] = last_resort_photo(a, item.get("title", ""))
         if len(a.get("models") or []) > 1:
             add_model_photos(a, "ml")
         elif a["image"] and a["image"].get("curated"):

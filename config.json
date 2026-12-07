@@ -240,7 +240,7 @@
   "pr_images_repo": "balancedmedia2025-del/turbodrive-images",
   "pr_max_images": 4,
   "representative_images": false,
-  "title_cards": false,
+  "title_cards": true,
   "verify_photos": true,
   "photo_min_confidence": 80,
   "max_photo_checks": 8,
