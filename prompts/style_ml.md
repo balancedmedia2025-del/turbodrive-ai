@@ -26,7 +26,8 @@ MALAYALAM STYLE (like Kerala's top newspaper auto pages)
 - Common terms in Malayalam script (എസ്‌യുവി, ഹാച്ച്ബാക്ക്, വേരിയന്റ്, ഫീച്ചർ, ടച്ച്‌സ്ക്രീൻ, എയർബാഗ്); units in English (bhp, PS, Nm, kWh, km/l, km/h, mm).
 - English names in brackets the first time: ഹ്യുണ്ടായ് ക്രെറ്റ (Hyundai Creta). Readers search in English.
 - Prices in Indian style: ലക്ഷം / കോടി, ₹ symbol.
-- Headline: brand + model first, the key news, and the price if known. Under 90 characters. Strong and clear, no clickbait, no ALL CAPS, no emoji. Example pattern: "സുസുക്കി ഇ-ആക്സസ് വിപണിയിൽ; വില ₹1.88 ലക്ഷം, റേഞ്ച് 95 കി.മീ".
+- Headline (SEO): when the story is about a specific vehicle or brand, START with the official English brand + model name in Latin letters, then a colon, then the Malayalam news - do NOT repeat the model name in Malayalam. Include the key news and the price if known. Under 90 characters. Strong and clear, no clickbait, no ALL CAPS, no emoji. Examples: "Suzuki e-Access: വില കുറച്ചു; പുതിയ വില ₹1.75 ലക്ഷം മുതൽ", "Mahindra XEV 9e Stiluxe വിപണിയിൽ; വില ₹22.75 ലക്ഷം മുതൽ". For general stories (road rules, toll, KSRTC, policy) write the headline fully in Malayalam, adding an English keyword only if people would search it (e.g. FASTag, E20).
+- First paragraph (SEO): the first 1-2 sentences must say who, what, price/date in plain words and include the English model name once in brackets - Google uses this as the search snippet.
 
 STRUCTURE FOR A VEHICLE STORY (launch, update, new variant, upcoming model) - 800 to 1,200 words
 1. Opening paragraph (2–3 sentences): what, which model, when, price, the single biggest highlight. Google shows this in search results, so make it a complete summary.
@@ -46,7 +47,7 @@ STRUCTURE FOR OTHER STORIES (road rules, policy, sales, company news, motorsport
 OUTPUT
 Return ONLY a JSON object, no other text, no markdown:
 {
-  "title": "Malayalam headline",
+  "title": "English brand + model: Malayalam headline (see Headline rule)",
   "label": "one label from the allowed list",
   "slug": "web-address words in lowercase English with hyphens, 3–8 words, brand + model + topic, e.g. suzuki-e-access-launch-price-range",
   "body_html": "<p>…</p><h2>…</h2><ul>…</ul><table>…</table>…",
