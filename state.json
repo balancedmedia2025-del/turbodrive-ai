@@ -357,7 +357,12 @@
   "063adfe9a66d7cf8",
   "d641117b5f6ab715",
   "3bfc3991dcd02f8f",
-  "ddf103ac77d9621a"
+  "ddf103ac77d9621a",
+  "2555c759a0fa961d",
+  "b876edf3facca1d5",
+  "1e15857e9add34f6",
+  "3d9c13d4f3d8a0fa",
+  "52513fa3345a17bc"
  ],
  "pairs": [],
  "recent_titles": [
@@ -601,14 +606,18 @@
   "Bajaj Pulsar NS125 with TFT display spotted ahead of launch",
   "BMW to debut Alpina luxury brand in India on January 14",
   "Kerala Waste Management Corporation Plan Raises Autonomy Concerns",
-  "Ashok Leyland plans CV price hike of up to 2.5 pc"
+  "Ashok Leyland plans CV price hike of up to 2.5 pc",
+  "Renault India hikes vehicle prices by up to 3.5%",
+  "Gurugram traffic police impound vehicle with 35 pending challans of Rs 6.95L",
+  "Two-wheeler retail sales jump 46% MoM in November on festive demand: Report",
+  "Kerala HC asks whether temple ritual is must for conversion to Hinduism | The Morning Standard - newspaper"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 105,
+ "feed_turn": 106,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -713,8 +722,8 @@
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1796732569.0,
-  "bmwalpinab7": 1796712887.0995383,
-  "ashokleylandcommercialtruckindia": 1796713021.2661495
+  "bmwalpinab7": 1796732791.0,
+  "ashokleylandcommercialtruckindia": 1796732828.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 18,
@@ -771,7 +780,8 @@
   "card-3255264235940817542": 3,
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
-  "card-157906499026967336": 1
+  "card-157906499026967336": 2,
+  "card-6700751848547102383": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1009,5 +1019,8 @@
  "rival_photo_fix_v2": true,
  "restore_v1": true,
  "restore_v2": true,
- "restore_v3": true
+ "restore_v3": true,
+ "queued_done": {
+  "stellantis-citroen-jeep-price-hike.json": "https://www.turbodriveindia.com/2026/12/citroen-jeep-price-hike-january-2027.html"
+ }
 }
