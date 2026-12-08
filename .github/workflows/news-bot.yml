@@ -2,9 +2,9 @@ name: TurboDrive AI news bot
 
 on:
   schedule:
-    - cron: "17 * * * *"       # every hour, at 17 minutes past
+    - cron: "17 2-17 * * *"    # every hour 7:47 AM - 10:47 PM IST (no runs 11 PM - 7 AM)
     - cron: "47 1-4 * * *"     # extra runs 7:17-10:17 AM IST (morning reading peak)
-    - cron: "47 13-17 * * *"   # extra runs 7:17-11:17 PM IST (evening reading peak)
+    - cron: "47 13-16 * * *"   # extra runs 7:17-10:17 PM IST (evening reading peak)
   workflow_dispatch: {}         # "Run workflow" button for a manual run
 
 permissions:
