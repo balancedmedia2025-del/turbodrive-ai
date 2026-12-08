@@ -2671,5 +2671,12 @@
     "gemini-3.5-flash-lite",
     "gemini-flash-lite-latest"
   ],
-  "run_budget_min": 12
+  "run_budget_min": 12,
+  "photo_swaps": [
+    {
+      "post": "maruti-grand-vitara-discounts-december",
+      "old": "maruti-suzuki-grand-vitara/official-1.jpg",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg"
+    }
+  ]
 }

@@ -247,6 +247,35 @@ def fix_wrong_model_photos(st):
     st["model_photo_fix_v1"] = True
 
 
+def swap_photos(st):
+    """Photo changes you ask Claude for: config.json -> photo_swaps
+    [{"post": "part of the post address", "old": "part of the old photo address", "new": "full new photo URL"}].
+    Each is done once."""
+    swaps = [w for w in CONFIG.get("photo_swaps", []) if w.get("post") and w.get("new")]
+    done = st.setdefault("photo_swaps_done", [])
+    todo = [w for w in swaps if json.dumps(w, sort_keys=True) not in done]
+    if not todo or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 100})
+    for w in todo:
+        for p in res.get("items", []):
+            if w["post"] not in p.get("url", ""):
+                continue
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            imgs = [i for i in soup.find_all("img") if not w.get("old") or w["old"] in i.get("src", "")]
+            if imgs:
+                imgs[0]["src"] = w["new"]
+                for a in ("srcset", "width", "height"):
+                    if a in imgs[0].attrs:
+                        del imgs[0][a]
+                blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                log(f"🖼 Photo changed as asked: {p.get('title', '')[:70]}")
+            break
+        done.append(json.dumps(w, sort_keys=True))
+
+
 def restore_posts(st):
     """One-time repairs (8 Dec): wrong photos that replaced title cards (building, other scooters) -> card back."""
     if st.get("restore_v3") or DRY_RUN or not ENV("BLOG_ID_ML"):
@@ -2433,6 +2462,7 @@ def main():
         hide_off_topic(st)
         unpublish_listed(st)
         restore_posts(st)
+        swap_photos(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
     try:
