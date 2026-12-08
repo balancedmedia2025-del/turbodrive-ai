@@ -339,7 +339,14 @@
   "096b4ad289b34c87",
   "e7e2507188a12da9",
   "554a0cf7f676fbd1",
-  "bfab0b6a3e125067"
+  "bfab0b6a3e125067",
+  "54e6934f8dafdf9f",
+  "f1fe91605aad887d",
+  "70027ff4f17839d5",
+  "95242679746355fe",
+  "dd699ed070f1eed6",
+  "d56a41dd723e109d",
+  "33e76ff011eff172"
  ],
  "pairs": [],
  "recent_titles": [
@@ -573,14 +580,18 @@
   "Two killed, multiple people injured in major collision in front of car wash",
   "6 New 7 Seat SUVs Confirmed For 2027: Renault Boreal To Mahindra BE07",
   "Interview: Nicael Designs Founders On Blending Automotive Engineering With Contemporary Furniture",
-  "Hyundai Bayon Gets Rs. 1.0 Lakh Year-End Discounts In Dec 2026"
+  "Hyundai Bayon Gets Rs. 1.0 Lakh Year-End Discounts In Dec 2026",
+  "Suzuki e-Access Electric Scooter Price Reduced",
+  "Renault Bridger to Be Offered with CNG, 7-Seat Bigster with Hybrid Engine",
+  "Kerala Approves Rs. 70.8 bn Pumped-Storage Project in Kozhikode",
+  "Tata Sierra EV vs Mahindra BE 6 real-world range compared"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 102,
+ "feed_turn": 103,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -677,10 +688,13 @@
   "marutigrandvitara": 1796721465.0,
   "mahindrabe6electricsuv": 1796721314.0,
   "kiasonet": 1796721268.0,
-  "tatanexonev": 1796721502.0
+  "tatanexonev": 1796721502.0,
+  "suzukieaccesselectricscooter": 1796710329.8273313,
+  "renaultbridger": 1796710484.330893,
+  "tatasierraev": 1796710581.581725
  },
  "pub_day": "2026-12-08",
- "pub_count": 10,
+ "pub_count": 13,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -731,7 +745,7 @@
   "6774801386261267238": 1,
   "4622918065018379932": 1,
   "3255264235940817542": 4,
-  "card-3255264235940817542": 1
+  "card-3255264235940817542": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
