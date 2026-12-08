@@ -248,37 +248,35 @@ def fix_wrong_model_photos(st):
 
 
 def restore_posts(st):
-    """One-time repair (8 Dec): undo the rival-photo clean-up mistake and fix the Innova post by hand."""
-    if st.get("restore_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+    """One-time repairs (8 Dec): Italjet post got a wrong scooter photo -> title card; Innova post rival photos out."""
+    if st.get("restore_v2") or DRY_RUN or not ENV("BLOG_ID_ML"):
         return
     blog = ENV("BLOG_ID_ML")
     card = "https://cdn.jsdelivr.net/gh/" + _library_repo() + "@main/2026/12/italjet-dragster-459-silver-black-price-specs-card.jpg"
     res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
-                                                         "fetchBodies": "true", "maxResults": 60})
+                                                         "fetchBodies": "true", "maxResults": 100})
+    bad = ("kia-carens-clavis", "BYD_eMAX", "20-years-ruling", "Honda_PS125i")
     for p in res.get("items", []):
         url, content = p.get("url", ""), p.get("content", "")
-        new = None
-        if url.endswith("/tvs-x-electric-scooter-review-malayalam.html"):
-            new = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "restore", "tvs-x-drive-report.html"),
-                       encoding="utf-8").read()
-        elif "italjet-dragster-459" in url and "<img" not in content:
+        if "italjet-dragster-459" not in url and "toyota-innova-hycross-facelift-reaches" not in url:
+            continue
+        soup = BeautifulSoup(content, "html.parser")
+        for im in soup.find_all("img"):
+            if any(x in im.get("src", "") for x in bad):
+                (im.find_parent("figure") or im.find_parent("div") or im).decompose()
+        for h in soup.find_all("h2"):
+            if h.get_text(strip=True) == "ചിത്രങ്ങൾ" and not h.find_next("img"):
+                h.decompose()
+        new = str(soup)
+        if "italjet-dragster-459" in url and "<img" not in new:
             new = (f'<figure style="margin:0 0 16px"><img src="{card}" alt="Italjet Dragster 459" loading="lazy" '
-                   f'style="width:100%;height:auto"/></figure>') + content
-        elif "toyota-innova-hycross-facelift-reaches" in url:
-            soup = BeautifulSoup(content, "html.parser")
-            for f in soup.find_all("figure"):
-                im = f.find("img")
-                if im and any(x in im.get("src", "") for x in ("kia-carens-clavis", "BYD_eMAX", "20-years-ruling")):
-                    f.decompose()
-            for h in soup.find_all("h2"):
-                if h.get_text(strip=True) == "ചിത്രങ്ങൾ" and not h.find_next("figure"):
-                    h.decompose()
-            new = str(soup)
-        if new and new != content:
+                   f'style="width:100%;height:auto"/></figure>') + new
+        if new != content:
             blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": new})
             log(f"🔧 Post repaired: {p.get('title', '')[:70]}")
-    st["restore_v1"] = True
-
+        else:
+            log(f"🔧 nothing to repair in: {url}")
+    st["restore_v2"] = True
 
 def strip_rival_photos(st):
     """One-time clean-up: single-model stories (e.g. Innova Hycross facelift) that got photos of their
@@ -419,6 +417,8 @@ def backfill_photos(st):
         if not img and not _model_tokens(q) and src_title:
             img = official_story_photo(src_title)
             alt = (img or {}).get("caption") or alt
+        if not _model_tokens(q):
+            q = model_from_text(src_title, p.get("title", "")) or q   # a model story never gets a random scene photo
         if not img and (racing or not _model_tokens(q)):
             sc = (tag.get("data-scene", "") if tag else "") or scene_for(p.get("title", ""))
             img = find_scene_image(sc, src_title)
