@@ -401,7 +401,19 @@
   "27d8dcb93a84a7e9",
   "dc54ac7071099a61",
   "6886e791d28945fd",
-  "3ef76b7267075de0"
+  "3ef76b7267075de0",
+  "739e01f38b16d357",
+  "5cfca12aaa851a8a",
+  "ae4940ff67c17071",
+  "f6ab8f8dd11ab20a",
+  "8a837a770b66c106",
+  "f8c07f54f3181fb6",
+  "c8518055e1076ff8",
+  "ac69676594e5b05c",
+  "6e78c8f8757f4642",
+  "4c74ccff2533e295",
+  "ba6789860ced5736",
+  "ae7dcbf69d6ec5a7"
  ],
  "pairs": [],
  "recent_titles": [
@@ -666,14 +678,20 @@
   "2026 Tata Punch EV: BHPian compiles 60 Frequently Asked Questions",
   "Electric car retail sales rise 97% YoY in November 2026, Tata leads the market",
   "Skoda Auto Volkswagen India Launch Skoda Brand In Sri Lanka (Press Release)",
-  "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port"
+  "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port",
+  "Aster adds 454 beds in Kerala with ₹555-crore hospital in Thiruvananthapuram",
+  "Auto Retail Sales Surge 21% In November; EV Share Reaches 10% In CY2026",
+  "Ride Sharing Market Size, Share & Forecast 2036",
+  "EVs cross 10% of India's auto retail as sales surge nearly 50% in Jan-Nov",
+  "Second Hand 2023 Mahindra XUV400 EL 39.4 KWH for sale at Rs. 11,49,000 in Mumbai.",
+  "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 116,
+ "feed_turn": 117,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -786,11 +804,13 @@
   "renaultcarsindialineup": 1796741272.0,
   "marutisuzukiapp": 1796743213.0,
   "citroenjeepcarsindia": 1796743253.0,
-  "tataelectriccarsindia": 1796728405.1876812,
-  "skodakylaqkushaqslavia": 1796728481.5777817
+  "tataelectriccarsindia": 1796748211.0,
+  "skodakylaqkushaqslavia": 1796748330.0,
+  "electricvehiclesindiacharging": 1796732242.5964737,
+  "mercedesbenzsclassmaybach": 1796732476.4376929
  },
  "pub_day": "2026-12-08",
- "pub_count": 26,
+ "pub_count": 27,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -845,9 +865,9 @@
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
-  "card-6700751848547102383": 7,
+  "card-6700751848547102383": 8,
   "card-1198112412988944882": 4,
-  "card-7647082366212875749": 6
+  "card-7647082366212875749": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
