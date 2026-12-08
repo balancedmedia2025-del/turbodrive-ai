@@ -431,7 +431,8 @@
   "8328a12b5a76f87a",
   "871b9ac09cc6c0d7",
   "51d1e0c06277e805",
-  "b0a055bbb51e0195"
+  "b0a055bbb51e0195",
+  "af6082726909d4cb"
  ],
  "pairs": [],
  "recent_titles": [
@@ -714,14 +715,15 @@
   "Electric two-wheeler sales jump 79% YoY to 2.23 lakh units in November 2026",
   "Upcoming Cars In December 2026 - Alpha, Combat, XEV 9e Stiluxe & Virtus",
   "Delhi gets revamped traffic training park to promote road safety among students",
-  "December Car Discounts: Volkswagen, Tata, Hyundai, Maruti And More - Check Model-Wise Offers"
+  "December Car Discounts: Volkswagen, Tata, Hyundai, Maruti And More - Check Model-Wise Offers",
+  "IMOTY 2027 Contenders Announced"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 126,
+ "feed_turn": 127,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -844,7 +846,9 @@
   "hondaalphaevchargingstation": 1796741289.133389,
   "electricscooterchargingindia": 1796761141.0,
   "herovidaev": 1796762922.0,
-  "mgehubevchargingapp": 1796763439.0
+  "mgehubevchargingapp": 1796763439.0,
+  "hyundaibayon": 1796764047.0,
+  "tvsjupiter125": 1796764000.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -906,8 +910,8 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 8,
-  "card-3460573186671699784": 8
+  "card-1082162428132852360": 9,
+  "card-3460573186671699784": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1163,5 +1167,10 @@
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
  ],
- "ev_relabel_v1": true
+ "ev_relabel_v1": true,
+ "usage_day": "2026-12-08",
+ "usage_minutes": 812,
+ "usage_alerts": {
+  "2026-12": []
+ }
 }
