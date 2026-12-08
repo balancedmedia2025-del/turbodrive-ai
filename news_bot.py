@@ -249,27 +249,38 @@ def fix_wrong_model_photos(st):
 
 def strip_rival_photos(st):
     """One-time clean-up: single-model stories (e.g. Innova Hycross facelift) that got photos of their
-    rivals (Kia Carens Clavis, BYD eMAX 7...) - those rival photos are removed. Comparisons/lists keep theirs."""
-    if st.get("rival_photo_fix_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+    rivals (Kia Carens Clavis, BYD eMAX 7...) - those rival photos are removed. Comparisons/lists keep theirs.
+    Only model photos (English model name as caption) are touched - never the main photo."""
+    if st.get("rival_photo_fix_v2") or DRY_RUN or not ENV("BLOG_ID_ML"):
         return
     blog = ENV("BLOG_ID_ML")
+    ml_multi = ("താരതമ്യ", "മികച്ച", "വരാനിരിക്കുന്ന", "ടോപ്പ്", "എതിരാളി", " vs ")
     res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
                                                          "fetchBodies": "true", "maxResults": 60})
     for p in res.get("items", []):
         soup = BeautifulSoup(p.get("content", ""), "html.parser")
         key = soup.find("span", class_="td-key")
         src = key.get("data-t", "") if key else ""
-        tag = soup.find("span", class_="td-slug")
-        q = tag.get("data-q", "") if tag else ""
-        if not src or MULTI_WORDS.search(src):
+        if MULTI_WORDS.search(src) or any(w in p.get("title", "") for w in ml_multi):
             continue
-        keep = set(_tokens(src)) | set(_tokens(q))
+        figs = [f for f in soup.find_all("figure") if f.find("img")]
+        if len(figs) < 2:
+            continue
+        tag = soup.find("span", class_="td-slug")
+        keep = set(_tokens(src)) | set(_tokens(tag.get("data-q", "") if tag else ""))
+        m = re.search(r"/library/([a-z0-9-]+)/", figs[0].find("img").get("src", ""))
+        if m:
+            keep |= set(m.group(1).split("-"))
+        if not _model_tokens(" ".join(keep)):
+            continue          # main model unknown: leave the post alone
         removed = []
-        for f in soup.find_all("figure"):
-            im = f.find("img")
-            mt = set(_model_tokens(im.get("alt", ""))) if im else set()
+        for f in figs[1:]:
+            alt = f.find("img").get("alt", "")
+            if re.search(r"[\u0D00-\u0D7F]", alt):
+                continue      # Malayalam caption = not a model photo
+            mt = set(_model_tokens(alt))
             if mt and not mt <= keep:
-                removed.append(im.get("alt", ""))
+                removed.append(alt)
                 f.decompose()
         if not removed:
             continue
@@ -278,8 +289,7 @@ def strip_rival_photos(st):
                 h.decompose()
         blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
         log(f"🧹 Rival photos removed ({', '.join(removed)[:80]}): {p.get('title', '')[:60]}")
-    st["rival_photo_fix_v1"] = True
-
+    st["rival_photo_fix_v2"] = True
 
 def fix_wrong_brand_photos(st):
     """One-time repair: posts about ONE model that got a general brand photo (e.g. the Kia Carens story
