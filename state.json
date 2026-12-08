@@ -373,7 +373,9 @@
   "a429b0e2a8288af4",
   "61f37b9df0bd4e6d",
   "a5e964b91da35d20",
-  "05995b74f3c48c7a"
+  "05995b74f3c48c7a",
+  "3c2523db3af91163",
+  "45ced50762074e70"
  ],
  "pairs": [],
  "recent_titles": [
@@ -634,7 +636,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 108,
+ "feed_turn": 109,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -728,7 +730,7 @@
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
   "toyotainnovahycross": 1796721066.0,
-  "marutigrandvitara": 1796721465.0,
+  "marutigrandvitara": 1796736510.0,
   "mahindrabe6electricsuv": 1796721314.0,
   "kiasonet": 1796721268.0,
   "tatanexonev": 1796721502.0,
@@ -742,7 +744,7 @@
   "bmwalpinab7": 1796732791.0,
   "ashokleylandcommercialtruckindia": 1796732828.0,
   "hondacompactsuv": 1796734951.0,
-  "tvsiqubeelectricscooter": 1796716167.7716236
+  "tvsiqubeelectricscooter": 1796736515.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 20,
@@ -799,8 +801,8 @@
   "card-3255264235940817542": 3,
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
-  "card-157906499026967336": 4,
-  "card-6700751848547102383": 3
+  "card-157906499026967336": 5,
+  "card-6700751848547102383": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1042,5 +1044,8 @@
  "queued_done": {
   "stellantis-citroen-jeep-price-hike.json": "https://www.turbodriveindia.com/2026/12/citroen-jeep-price-hike-january-2027.html",
   "mahindra-xev-9e-stiluxe-launch.json": "https://www.turbodriveindia.com/2026/12/mahindra-xev-9e-stiluxe-launched-price.html"
- }
+ },
+ "photo_swaps_done": [
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
+ ]
 }
