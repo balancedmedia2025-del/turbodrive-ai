@@ -248,35 +248,35 @@ def fix_wrong_model_photos(st):
 
 
 def restore_posts(st):
-    """One-time repairs (8 Dec): Italjet post got a wrong scooter photo -> title card; Innova post rival photos out."""
-    if st.get("restore_v2") or DRY_RUN or not ENV("BLOG_ID_ML"):
+    """One-time repairs (8 Dec): wrong photos that replaced title cards (building, other scooters) -> card back."""
+    if st.get("restore_v3") or DRY_RUN or not ENV("BLOG_ID_ML"):
         return
     blog = ENV("BLOG_ID_ML")
-    card = "https://cdn.jsdelivr.net/gh/" + _library_repo() + "@main/2026/12/italjet-dragster-459-silver-black-price-specs-card.jpg"
+    lib = "https://cdn.jsdelivr.net/gh/" + _library_repo() + "@main/2026/12/"
+    fixes = {"italjet-dragster-459": lib + "italjet-dragster-459-silver-black-price-specs-card.jpg",
+             "suzuki-e-access": lib + "suzuki-e-access-price-cut-india-card.jpg"}
+    bad = ("M%C3%BCnster", "DSC_8248", "Honda_PS125i")
     res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
                                                          "fetchBodies": "true", "maxResults": 100})
-    bad = ("kia-carens-clavis", "BYD_eMAX", "20-years-ruling", "Honda_PS125i")
+    tries = st.setdefault("photo_tries2", {})
     for p in res.get("items", []):
         url, content = p.get("url", ""), p.get("content", "")
-        if "italjet-dragster-459" not in url and "toyota-innova-hycross-facelift-reaches" not in url:
+        card = next((c for k, c in fixes.items() if k in url), None)
+        if not card:
             continue
         soup = BeautifulSoup(content, "html.parser")
         for im in soup.find_all("img"):
-            if any(x in im.get("src", "") for x in bad):
-                (im.find_parent("figure") or im.find_parent("div") or im).decompose()
-        for h in soup.find_all("h2"):
-            if h.get_text(strip=True) == "ചിത്രങ്ങൾ" and not h.find_next("img"):
-                h.decompose()
+            if any(x in im.get("src", "") for x in bad) or im.get("alt", "") == "Suzuki Access":
+                (im.find_parent("figure") or im).decompose()
         new = str(soup)
-        if "italjet-dragster-459" in url and "<img" not in new:
-            new = (f'<figure style="margin:0 0 16px"><img src="{card}" alt="Italjet Dragster 459" loading="lazy" '
-                   f'style="width:100%;height:auto"/></figure>') + new
+        if card not in new:
+            new = (f'<figure style="margin:0 0 16px"><img src="{card}" alt="{html.escape(p.get("title", ""))}" '
+                   f'loading="lazy" style="width:100%;height:auto"/></figure>') + new
+        tries["card-" + p["id"]] = 24       # no more automatic swaps on these two
         if new != content:
             blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": new})
             log(f"🔧 Post repaired: {p.get('title', '')[:70]}")
-        else:
-            log(f"🔧 nothing to repair in: {url}")
-    st["restore_v2"] = True
+    st["restore_v3"] = True
 
 def strip_rival_photos(st):
     """One-time clean-up: single-model stories (e.g. Innova Hycross facelift) that got photos of their
@@ -396,6 +396,11 @@ def backfill_photos(st):
         if not _curated(q):
             found = model_from_text(q, src_title, key.get("data-k", "") if key else "", p.get("title", ""))
             q = found or q
+        if card and not _model_tokens(q):
+            m = re.search(r'/([a-z0-9-]+)-card\.(?:png|jpg)', content)
+            q = (model_from_text(m.group(1).replace("-", " ")) if m else "") or q
+            if not _model_tokens(q):
+                continue          # a title card is only ever swapped for an exact photo of the model
         if not tag and not key and not q:
             log("🖼 post without bot data and no known model - add a photo by hand: " + p.get("title", "")[:60])
         if not card:
@@ -407,19 +412,19 @@ def backfill_photos(st):
         img, alt = (find_image(q, brand=br), q) if _model_tokens(q) else (None, p.get("title", ""))
         if img and img.get("caption"):
             alt = img["caption"]
-        if not img and (racing or not _model_tokens(q)):
+        if not img and not card and (racing or not _model_tokens(q)):
             img = place_photo(src_title, p.get("title", ""))
             alt = (img or {}).get("caption") or alt
-        if not img and (racing or not _model_tokens(q)):
+        if not img and not card and (racing or not _model_tokens(q)):
             img = topic_photo(src_title, p.get("title", ""), br)
-        if not img and (not _model_tokens(q) or any(l in CONFIG.get("brand_grid_labels", ["വില"]) for l in p.get("labels", []))):
+        if not img and not card and (not _model_tokens(q) or any(l in CONFIG.get("brand_grid_labels", ["വില"]) for l in p.get("labels", []))):
             img = brand_photo(br, src_title, p.get("title", ""))
-        if not img and not _model_tokens(q) and src_title:
+        if not img and not card and not _model_tokens(q) and src_title:
             img = official_story_photo(src_title)
             alt = (img or {}).get("caption") or alt
         if not _model_tokens(q):
             q = model_from_text(src_title, p.get("title", "")) or q   # a model story never gets a random scene photo
-        if not img and (racing or not _model_tokens(q)):
+        if not img and not card and (racing or not _model_tokens(q)):
             sc = (tag.get("data-scene", "") if tag else "") or scene_for(p.get("title", ""))
             img = find_scene_image(sc, src_title)
         if not img and last_try:
@@ -1781,7 +1786,8 @@ def add_model_photos(a, lang="ml", src_title=""):
     for model in a.get("models") or []:
         if len(added) >= limit:
             break
-        if not multi and not set(_model_tokens(model)) <= title_toks:
+        same_brand = bool(a.get("brand")) and _brand_of(model).lower().split()[:1] == (a.get("brand") or "").lower().split()[:1]
+        if not multi and not same_brand and not set(_model_tokens(model)) <= title_toks:
             print("rival/side model - no photo in a single-model story:", model)
             continue
         key = re.sub(r"[^a-z0-9]", "", (model or "").lower())
