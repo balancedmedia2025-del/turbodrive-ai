@@ -437,7 +437,8 @@
   "31fe7f0fb8ee2fbb",
   "58fa64566aae7f78",
   "36706c7e1b2c68b0",
-  "68abf2abf61cd266"
+  "68abf2abf61cd266",
+  "fc8a0c9d50fdfcde"
  ],
  "pairs": [],
  "recent_titles": [
@@ -732,7 +733,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 134,
+ "feed_turn": 135,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -926,8 +927,8 @@
   "card-4779799286738702905": 1,
   "card-1082162428132852360": 15,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 7,
-  "card-7792736542005588033": 1
+  "card-122738524695587231": 8,
+  "card-7792736542005588033": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1183,7 +1184,8 @@
   "page-kevin-v2.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v3.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v4.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
-  "page-kevin-v5.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
+  "page-kevin-v5.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
+  "page-kevin-v6.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
