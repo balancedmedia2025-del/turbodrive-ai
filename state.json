@@ -332,9 +332,7 @@
   "62943aef566b0706",
   "8540c968fa37d85a",
   "f541621eae62fe3b",
-  "b8d571708ef1aa9f",
-  "8438e45b680a9924",
-  "0ba44b5b0f81b0ee"
+  "55d0a7c1b0e08476"
  ],
  "pairs": [],
  "recent_titles": [
@@ -562,9 +560,8 @@
   "EV sales grow faster riding on festive boost",
   "Hyundai+motor+india+price+increase",
   "Toyota Innova Hycross Facelift Reaches Dealerships, Deliveries Begin Soon",
-  "Kia Launching 2 New Hybrid Cars In 2027 – What to Expect?",
-  "Mahindra expands BE 6, XEV 9S line-up with new battery options; prices to rise from January 1",
-  "Maruti Grand Vitara discounts go up to Rs 1.36 lakh in December 2026"
+  "5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457",
+  "JSW Combat vs. Competition: How Does The New PHEV SUV Compare To Others In India"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -575,7 +572,6 @@
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
-  "royalenfieldhimalayan750": 1796424511.0,
   "italjetdragster": 1796424478.0,
   "mahindrabe07": 1796721068.0,
   "marutisuzukiservicecenter": 1796417538.0,
@@ -657,7 +653,7 @@
   "triumphscrambler400x": 1796721071.0,
   "royalenfieldhimalayan": 1796683570.0,
   "hyundaicreta": 1796721070.0,
-  "italjetdragster459": 1796721092.0,
+  "italjetdragster459": 1796721511.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796717802.0,
   "delhitrafficpoliceechallan": 1796716955.0,
@@ -666,10 +662,10 @@
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
   "toyotainnovahycross": 1796721066.0,
-  "tatanexonev": 1796721203.0,
-  "kiasonet": 1796701422.4944468,
-  "mahindrabe6electricsuv": 1796701510.7311661,
-  "marutigrandvitara": 1796701664.9479337
+  "marutigrandvitara": 1796721465.0,
+  "mahindrabe6electricsuv": 1796721314.0,
+  "kiasonet": 1796721268.0,
+  "tatanexonev": 1796721502.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 10,
@@ -720,11 +716,9 @@
   "card-2802095145444127912": 1,
   "card-6533604592427518607": 1,
   "card-2657569938320849144": 2,
-  "6468100007005890270": 1,
-  "5560312870714429877": 1,
+  "6774801386261267238": 1,
   "4622918065018379932": 1,
-  "3255264235940817542": 1,
-  "4739328749866812186": 1
+  "3255264235940817542": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
