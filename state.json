@@ -392,7 +392,8 @@
   "c01194d0efc89880",
   "60f6cfb62e1e0e0c",
   "5e6a77893a064d11",
-  "126a001cf701a40c"
+  "126a001cf701a40c",
+  "eade351ab0ce850d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -652,14 +653,15 @@
   "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
   "India EV Sales Soar 51% in Nov, Cross 10% Penetration",
   "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut",
-  "MG Darion PHEV Launch Date, Expected Price, Specs"
+  "MG Darion PHEV Launch Date, Expected Price, Specs",
+  "Stellantis India Announces Price Hikes For Citroen, Jeep From January 1"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 114,
+ "feed_turn": 115,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -770,10 +772,11 @@
   "tvsiqubeelectricscooter": 1796736515.0,
   "electricvehicleschargingstationindia": 1796740614.0,
   "renaultcarsindialineup": 1796741272.0,
-  "marutisuzukiapp": 1796741683.0
+  "marutisuzukiapp": 1796743213.0,
+  "citroenjeepcarsindia": 1796723438.6495838
  },
  "pub_day": "2026-12-08",
- "pub_count": 23,
+ "pub_count": 24,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -828,9 +831,9 @@
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
-  "card-6700751848547102383": 5,
+  "card-6700751848547102383": 6,
   "card-1198112412988944882": 4,
-  "card-7647082366212875749": 4
+  "card-7647082366212875749": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
