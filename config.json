@@ -2685,5 +2685,7 @@
   "pr_senders": [
     "contact.kevindrives@gmail.com",
     "contact@turbodrive.in"
-  ]
+  ],
+  "notify_email": "contact.kevindrives@gmail.com",
+  "notify_until": "2026-12-11"
 }

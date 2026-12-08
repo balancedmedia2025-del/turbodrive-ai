@@ -887,6 +887,24 @@ def ev_relabel(st):
     st["ev_relabel_v1"] = True
 
 
+def notify_published(title, url, subject=""):
+    """Email you when a forwarded press release goes live (config notify_email, until notify_until)."""
+    to, until = CONFIG.get("notify_email", ""), CONFIG.get("notify_until", "")
+    if not to or (until and time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800)) > until):
+        return
+    try:
+        import base64
+        from email.mime.text import MIMEText
+        body = (f"Your press release is now live on TurboDrive India.\n\n{title}\n{url}\n\n"
+                f"Original email: {subject}\n\n- TurboDrive bot")
+        msg = MIMEText(body, "plain", "utf-8")
+        msg["To"], msg["Subject"] = to, "Published: " + title[:120]
+        gmail("POST", "/messages/send", json={"raw": base64.urlsafe_b64encode(msg.as_bytes()).decode()})
+        print("📧 Notification sent to", to)
+    except Exception as e:
+        print("Notification email failed:", str(e)[:150])
+
+
 def press_releases(st):
     """Press releases you forward (Gmail label "TurboDrive PR") are rewritten in Malayalam and
     PUBLISHED straight away - no approval needed. Each email is marked "TD-Published" afterwards."""
@@ -961,6 +979,7 @@ def press_releases(st):
         gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
         count += 1
         log(f"📨 Press release published: {a['title']}\n🖼 {len(hosted)} press photo(s) used\n🔗 {post.get('url', '')}")
+        notify_published(a["title"], post.get("url", ""), subject)
         time.sleep(CONFIG.get("pause_seconds", 15))
     return count
 
