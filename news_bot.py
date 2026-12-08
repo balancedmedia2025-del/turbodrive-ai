@@ -247,6 +247,40 @@ def fix_wrong_model_photos(st):
     st["model_photo_fix_v1"] = True
 
 
+def strip_rival_photos(st):
+    """One-time clean-up: single-model stories (e.g. Innova Hycross facelift) that got photos of their
+    rivals (Kia Carens Clavis, BYD eMAX 7...) - those rival photos are removed. Comparisons/lists keep theirs."""
+    if st.get("rival_photo_fix_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 60})
+    for p in res.get("items", []):
+        soup = BeautifulSoup(p.get("content", ""), "html.parser")
+        key = soup.find("span", class_="td-key")
+        src = key.get("data-t", "") if key else ""
+        tag = soup.find("span", class_="td-slug")
+        q = tag.get("data-q", "") if tag else ""
+        if not src or MULTI_WORDS.search(src):
+            continue
+        keep = set(_tokens(src)) | set(_tokens(q))
+        removed = []
+        for f in soup.find_all("figure"):
+            im = f.find("img")
+            mt = set(_model_tokens(im.get("alt", ""))) if im else set()
+            if mt and not mt <= keep:
+                removed.append(im.get("alt", ""))
+                f.decompose()
+        if not removed:
+            continue
+        for h in soup.find_all("h2"):       # an empty 'ചിത്രങ്ങൾ' gallery heading goes too
+            if h.get_text(strip=True) in ("ചിത്രങ്ങൾ", "Photos") and not h.find_next("figure"):
+                h.decompose()
+        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+        log(f"🧹 Rival photos removed ({', '.join(removed)[:80]}): {p.get('title', '')[:60]}")
+    st["rival_photo_fix_v1"] = True
+
+
 def fix_wrong_brand_photos(st):
     """One-time repair: posts about ONE model that got a general brand photo (e.g. the Kia Carens story
     that got a Carnival photo) - the wrong photo is removed and the correct model photo added, if known."""
@@ -1685,7 +1719,10 @@ def _brand_of(model):
     return next((k for k in sorted(sites, key=len, reverse=True) if k.lower() in model.lower()), "")
 
 
-def add_model_photos(a, lang="ml"):
+MULTI_WORDS = re.compile(r"\b(vs|versus|rivals?|compared?|comparison|top \d+|best|upcoming|list|\d+ (new|cars|bikes|scooters|suvs|evs|models))\b", re.I)
+
+
+def add_model_photos(a, lang="ml", src_title=""):
     """Stories about several vehicles (comparisons, upcoming lists): every model named gets its own
     AI-checked photo, placed right after the paragraph that talks about it. Models with no verified
     photo (e.g. not launched yet) simply get none - never a look-alike."""
@@ -1694,9 +1731,16 @@ def add_model_photos(a, lang="ml"):
     used = {(a.get("image") or {}).get("url")}
     limit = CONFIG.get("max_model_photos", 6)
     body = a["body_html"]
+    # a story about ONE model (e.g. Innova Hycross facelift) never shows photos of its rivals:
+    # only comparisons / lists ('X vs Y', 'top 5', 'upcoming') get a photo for every model named
+    multi = bool(MULTI_WORDS.search(src_title or "")) or len(_model_tokens(a.get("image_query") or "")) == 0
+    title_toks = set(_tokens(src_title or ""))
     for model in a.get("models") or []:
         if len(added) >= limit:
             break
+        if not multi and not set(_model_tokens(model)) <= title_toks:
+            print("rival/side model - no photo in a single-model story:", model)
+            continue
         key = re.sub(r"[^a-z0-9]", "", (model or "").lower())
         if not key or key in done or not _model_tokens(model):
             continue
@@ -2318,6 +2362,7 @@ def main():
     try:
         hide_off_topic(st)
         unpublish_listed(st)
+        strip_rival_photos(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
     try:
@@ -2448,7 +2493,7 @@ def main():
         if not a["image"]:
             a["image"] = last_resort_photo(a, item.get("title", ""))
         if len(a.get("models") or []) > 1:
-            add_model_photos(a, "ml")
+            add_model_photos(a, "ml", item.get("title", ""))
         elif a["image"] and a["image"].get("curated"):
             extra = _curated(a.get("image_query"), many=True)[1:CONFIG.get("gallery_photos", 6) + 1]
             if extra:
