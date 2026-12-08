@@ -365,7 +365,15 @@
   "52513fa3345a17bc",
   "1a7e3c29fb51af36",
   "551982d0bc4e2204",
-  "5a2d37a465099b89"
+  "5a2d37a465099b89",
+  "04f3b2e25f032e92",
+  "922acbb914735bf1",
+  "827f01e3bf549cb3",
+  "4474e141118e2c22",
+  "a429b0e2a8288af4",
+  "61f37b9df0bd4e6d",
+  "a5e964b91da35d20",
+  "05995b74f3c48c7a"
  ],
  "pairs": [],
  "recent_titles": [
@@ -614,14 +622,19 @@
   "Gurugram traffic police impound vehicle with 35 pending challans of Rs 6.95L",
   "Two-wheeler retail sales jump 46% MoM in November on festive demand: Report",
   "Kerala HC asks whether temple ritual is must for conversion to Hinduism | The Morning Standard - newspaper",
-  "Upcoming Honda Sub-4m SUV Expected Price, Launch Date And Engine Details"
+  "Upcoming Honda Sub-4m SUV Expected Price, Launch Date And Engine Details",
+  "Where Does Traffic Challan Money Go in India? Understanding the Revenue Trail",
+  "Safety audit initiated in Fort Kochi ahead of Christmas-New Year festivities",
+  "Electric Two-Wheeler Sales Nov 2026: TVS, Bajaj, Ather, Vida, Ola",
+  "Volvo CE Launches 155-Tonne EC1500 Electric Excavator for Mining Operations",
+  "Spinny opens new used-car facility in Ludhiana"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 107,
+ "feed_turn": 108,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -728,10 +741,11 @@
   "bajajpulsarns125": 1796732569.0,
   "bmwalpinab7": 1796732791.0,
   "ashokleylandcommercialtruckindia": 1796732828.0,
-  "hondacompactsuv": 1796715137.6860933
+  "hondacompactsuv": 1796734951.0,
+  "tvsiqubeelectricscooter": 1796716167.7716236
  },
  "pub_day": "2026-12-08",
- "pub_count": 19,
+ "pub_count": 20,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -785,8 +799,8 @@
   "card-3255264235940817542": 3,
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
-  "card-157906499026967336": 3,
-  "card-6700751848547102383": 2
+  "card-157906499026967336": 4,
+  "card-6700751848547102383": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1026,6 +1040,7 @@
  "restore_v2": true,
  "restore_v3": true,
  "queued_done": {
-  "stellantis-citroen-jeep-price-hike.json": "https://www.turbodriveindia.com/2026/12/citroen-jeep-price-hike-january-2027.html"
+  "stellantis-citroen-jeep-price-hike.json": "https://www.turbodriveindia.com/2026/12/citroen-jeep-price-hike-january-2027.html",
+  "mahindra-xev-9e-stiluxe-launch.json": "https://www.turbodriveindia.com/2026/12/mahindra-xev-9e-stiluxe-launched-price.html"
  }
 }
