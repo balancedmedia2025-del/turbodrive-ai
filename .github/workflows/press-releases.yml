@@ -1,8 +1,8 @@
-name: Press releases (every 5 min)
+name: Press releases (hourly, 9 AM - 7 PM IST)
 
 on:
   schedule:
-    - cron: "*/5 * * * *"      # GitHub may start these a few minutes late at busy times
+    - cron: "30 3-13 * * *"    # every hour from 9:00 AM to 7:00 PM IST (03:30-13:30 UTC)
   workflow_dispatch: {}
 
 permissions:
