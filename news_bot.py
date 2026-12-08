@@ -2379,6 +2379,20 @@ def upsert_page(meta, body):
     for status in ("live", "draft"):
         pages += blogger("GET", f"/blogs/{blog}/pages", params={"status": status, "view": "ADMIN"}).get("items", [])
     old = next((p for p in pages if p.get("url", "").endswith(path)), None)
+    if meta.get("mode") == "replace_text":
+        if not old:
+            log(f"📄 Page not found for text change: {path}")
+            return ""
+        full = blogger("GET", f"/blogs/{blog}/pages/{old['id']}", params={"view": "ADMIN"})
+        text = full.get("content", "")
+        for f in meta.get("find", []):
+            text = text.replace(f, meta["replace"]).replace("mailto:" + f, "mailto:" + meta["replace"])
+        if text != full.get("content", ""):
+            blogger("PATCH", f"/blogs/{blog}/pages/{old['id']}", json={"content": text})
+            log(f"📄 Page text changed: {old.get('title', '')} → {old.get('url', '')}")
+        else:
+            log(f"📄 Nothing to change on: {old.get('url', '')}")
+        return old.get("url", "")
     if old:
         if meta.get("mode") == "create_if_missing":
             log(f"📄 Page already exists, left as it is: {path}")
@@ -2405,7 +2419,7 @@ def queued_posts(st):
             continue
         try:
             meta = json.load(open(os.path.join(folder, name), encoding="utf-8"))
-            body = open(os.path.join(folder, meta["html"]), encoding="utf-8").read()
+            body = open(os.path.join(folder, meta["html"]), encoding="utf-8").read() if meta.get("html") else ""
             if meta.get("type") == "page":
                 done[name] = upsert_page(meta, body)
                 continue
