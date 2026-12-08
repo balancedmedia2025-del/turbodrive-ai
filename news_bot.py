@@ -671,6 +671,27 @@ def _pdf_text(raw):
         return ""
 
 
+def _docx_text(raw, imgs=None):
+    """Text (and photos) from an attached Word file."""
+    try:
+        import io, zipfile, html as _h
+        z = zipfile.ZipFile(io.BytesIO(raw))
+        xml = z.read("word/document.xml").decode("utf-8", "ignore")
+        paras = []
+        for p in re.findall(r"<w:p[ >].*?</w:p>", xml, re.S):
+            t = "".join(re.findall(r"<w:t[^>]*>([^<]*)</w:t>", p))
+            if t.strip():
+                paras.append(_h.unescape(t))
+        if imgs is not None:
+            for n in z.namelist():
+                if n.startswith("word/media/") and n.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+                    imgs.append((n.split("/")[-1], z.read(n)))
+        return "\n".join(paras)
+    except Exception as e:
+        print("Word file read failed:", e)
+        return ""
+
+
 def _mail_text(msg_id, part, out, imgs=None):
     """Collect the email's text (plain text preferred over HTML), the text of attached PDFs,
     and attached / embedded photos (into imgs)."""
@@ -684,6 +705,10 @@ def _mail_text(msg_id, part, out, imgs=None):
     if name.endswith(".pdf") and body.get("attachmentId"):
         att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
         out.append("ATTACHED PDF (" + part["filename"] + "):\n" + _pdf_text(_b64(att.get("data", ""))))
+        return
+    if name.endswith(".docx") and body.get("attachmentId"):
+        att = gmail("GET", f"/messages/{msg_id}/attachments/{body['attachmentId']}")
+        out.append("ATTACHED WORD FILE (" + part["filename"] + "):\n" + _docx_text(_b64(att.get("data", "")), imgs))
         return
     if name:
         return
