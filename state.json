@@ -432,7 +432,11 @@
   "871b9ac09cc6c0d7",
   "51d1e0c06277e805",
   "b0a055bbb51e0195",
-  "af6082726909d4cb"
+  "af6082726909d4cb",
+  "790cf9248cf1d3e3",
+  "31fe7f0fb8ee2fbb",
+  "58fa64566aae7f78",
+  "36706c7e1b2c68b0"
  ],
  "pairs": [],
  "recent_titles": [
@@ -716,14 +720,17 @@
   "Upcoming Cars In December 2026 - Alpha, Combat, XEV 9e Stiluxe & Virtus",
   "Delhi gets revamped traffic training park to promote road safety among students",
   "December Car Discounts: Volkswagen, Tata, Hyundai, Maruti And More - Check Model-Wise Offers",
-  "IMOTY 2027 Contenders Announced"
+  "IMOTY 2027 Contenders Announced",
+  "Smart City electric buses off roads; commuters struggle with last-mile connectivity",
+  "Delhi’s New Policy: Get ₹10,000 For Scrapping Old Car",
+  "Transport dept tightens traffic challan rules"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 127,
+ "feed_turn": 128,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -848,7 +855,11 @@
   "herovidaev": 1796762922.0,
   "mgehubevchargingapp": 1796763439.0,
   "hyundaibayon": 1796764047.0,
-  "tvsjupiter125": 1796764000.0
+  "tvsjupiter125": 1796764000.0,
+  "ubercarindiaairport": 1796769168.0,
+  "dhlelectricvehiclebatterylogisticscenterindia": 1796769072.0,
+  "skodaoctavia": 1796767204.0,
+  "trafficpoliceechallanindia": 1796750016.29383
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -910,8 +921,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 9,
-  "card-3460573186671699784": 9
+  "card-1082162428132852360": 10,
+  "card-3460573186671699784": 9,
+  "card-122738524695587231": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1162,7 +1174,8 @@
   "page-privacy-v2.json": "https://www.turbodriveindia.com/p/privacy-policy.html",
   "maruti-suzuki-app-6-million.json": "https://www.turbodriveindia.com/2026/12/maruti-suzuki-app-6-million-downloads.html",
   "page-car-advisor.json": "https://www.turbodriveindia.com/p/car-advisor.html",
-  "page-car-advisor-v2.json": "https://www.turbodriveindia.com/p/car-advisor.html"
+  "page-car-advisor-v2.json": "https://www.turbodriveindia.com/p/car-advisor.html",
+  "page-kevin.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
