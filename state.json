@@ -436,7 +436,8 @@
   "790cf9248cf1d3e3",
   "31fe7f0fb8ee2fbb",
   "58fa64566aae7f78",
-  "36706c7e1b2c68b0"
+  "36706c7e1b2c68b0",
+  "68abf2abf61cd266"
  ],
  "pairs": [],
  "recent_titles": [
@@ -723,14 +724,15 @@
   "IMOTY 2027 Contenders Announced",
   "Smart City electric buses off roads; commuters struggle with last-mile connectivity",
   "Delhi’s New Policy: Get ₹10,000 For Scrapping Old Car",
-  "Transport dept tightens traffic challan rules"
+  "Transport dept tightens traffic challan rules",
+  "India EV retail sales jump 50% to 32 lakh units in January-November"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 128,
+ "feed_turn": 129,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -859,7 +861,7 @@
   "ubercarindiaairport": 1796769168.0,
   "dhlelectricvehiclebatterylogisticscenterindia": 1796769072.0,
   "skodaoctavia": 1796767204.0,
-  "trafficpoliceechallanindia": 1796750016.29383
+  "trafficpoliceechallanindia": 1796769818.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -921,9 +923,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 10,
+  "card-1082162428132852360": 11,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 1
+  "card-122738524695587231": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
