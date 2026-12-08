@@ -27,6 +27,11 @@
 #tdadv .pill{font-family:Inter,sans-serif;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
 #tdadv .pill.ok{background:rgba(27,122,58,.18);color:#3FBF6A}
 #tdadv .pill.warn{background:rgba(242,160,40,.18);color:#E9A23B}
+.pill.bad{background:rgba(200,16,46,.18);color:#FF5A6E}
+.advpick .ph{width:100%;aspect-ratio:16/9;object-fit:contain;background:#E6E8EB;border-radius:8px}
+.advpick .specs{display:flex;flex-wrap:wrap;gap:.35rem}
+.advpick .specs span{font-family:Inter,sans-serif;font-size:12.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line,#444)}
+.advpick .note{font-size:14px;color:#E9A23B}
 #tdadv .statline{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
 #tdadv .statline div{display:flex;flex-direction:column}
 #tdadv .statline strong{font-family:Inter,sans-serif;font-size:18px}
@@ -98,6 +103,8 @@
     ['TVS','iQube','Scooter','Electric',95000,2,0,1],['Ather','Rizta','Scooter','Electric',110000,2,0,1],
     ['Bajaj','Chetak','Scooter','Electric',100000,2,0,1],['Ola','S1 X','Scooter','Electric',75000,2,0,1]
   ];
+  var PHOTO_BASE='https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/';
+  var PHOTOS={"Maruti Suzuki Swift": "library/maruti-suzuki-swift/official-1.jpg", "Maruti Suzuki Baleno": "library/maruti-suzuki-baleno/baleno-2026-1.jpg", "Maruti Suzuki Fronx": "library/maruti-suzuki-fronx/fronx-blue.jpg", "Maruti Suzuki Brezza": "library/maruti-suzuki-brezza/official-1.jpg", "Maruti Suzuki Grand Vitara": "library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg", "Maruti Suzuki XL6": "library/maruti-suzuki-xl6/official-1.jpg", "Hyundai Grand i10 Nios": "library/hyundai-grand-i10-nios/official-1.jpg", "Hyundai Exter": "library/hyundai-exter/official-1.jpg", "Hyundai i20": "library/hyundai-i20/official-1.jpg", "Hyundai Venue": "library/hyundai-venue/official-1.jpg", "Hyundai Creta": "library/hyundai-creta/official-1.jpg", "Hyundai Verna": "library/hyundai-verna/official-1.jpg", "Hyundai Alcazar": "library/hyundai-alcazar/official-1.jpg", "Hyundai Creta Electric": "library/hyundai-creta-electric/official-1.jpg", "Tata Tiago": "library/tata-tiago/official-1.jpg", "Tata Punch": "library/tata-punch/official-1.jpg", "Tata Altroz": "library/tata-altroz/official-1.jpg", "Tata Nexon": "library/tata-nexon/official-1.jpg", "Tata Harrier": "library/tata-harrier/harrier-1.jpg", "Tata Safari": "library/tata-safari/official-1.jpg", "Tata Tiago EV": "library/tata-tiago-ev/official-1.jpg", "Tata Punch EV": "library/tata-punch-ev/official-1.jpg", "Tata Nexon EV": "library/tata-nexon-ev/official-1.jpg", "Mahindra XUV 3XO": "library/mahindra-xuv-3xo/official-1.jpg", "Mahindra Bolero Neo": "library/mahindra-bolero-neo/official-1.jpg", "Mahindra Thar": "library/mahindra-thar/official-1.jpg", "Mahindra Scorpio-N": "library/mahindra-scorpio-n/official-1.jpg", "Mahindra XUV 7XO": "library/mahindra-xuv-7xo/official-1.jpg", "Mahindra BE 6": "library/mahindra-be-6/20261207211904.jpg", "Kia Sonet": "library/kia-sonet/20261208034355.jpg", "Kia Carens Clavis": "library/kia-carens-clavis/clavis-1.jpg", "Toyota Innova Hycross": "library/toyota-innova-hycross/official-1.jpg", "Toyota Innova Crysta": "library/toyota-innova-crysta/20261208031418.jpg", "Toyota Fortuner": "library/toyota-fortuner/official-1.jpg", "Honda Amaze": "library/honda-amaze/official-1.jpg", "Honda Elevate": "library/honda-elevate/official-1.jpg", "Honda City": "library/honda-city/official-1.jpg", "Skoda Kylaq": "library/skoda-kylaq/20261208034426.jpg", "Renault Kiger": "library/renault-kiger/20261208134219.jpg", "Renault Triber": "library/renault-triber/20261208134209.jpg", "TVS Jupiter": "library/tvs-jupiter/jupiter-1.jpg", "Honda Shine 100": "library/honda-shine-100/official-1.jpg", "Honda SP 125": "library/honda-sp-125/official-1.jpg", "Yamaha FZ-S Fi": "library/yamaha-fz-s-fi/official-1.jpg", "Yamaha R15 V4": "library/yamaha-r15-v4/official-1.jpg", "Royal Enfield Hunter 350": "library/royal-enfield-hunter-350/official-1.jpg", "Royal Enfield Classic 350": "library/royal-enfield-classic-350/official-1.jpg", "Royal Enfield Meteor 350": "library/royal-enfield-meteor-350/official-1.jpg", "Ather Rizta": "library/ather-rizta/20261207231911.jpg", "Toyota Urban Cruiser Hyryder": "library/toyota-hyryder/20261207174918.jpg", "MG Comet EV": "library/mg-comet/20261208031246.jpg", "MG Windsor EV": "library/mg-windsor/20261208031231.jpg", "Honda Activa 110": "library/honda-activa/official-1.jpg", "Suzuki Access 125": "library/suzuki-access/20261208061234.jpg", "TVS iQube": "library/tvs-iqube-electric-scooter/20261208074938.jpg"};
   var VEHICLES=DATA.map(function(d,i){return {id:i,brand:d[0],model:d[1],type:d[2],fuel:d[3],price:d[4],seats:d[5],eff:d[6],bike:!!d[7]}});
   function vname(v){return v.brand+' '+v.model}
   var state={};try{state=JSON.parse(localStorage.getItem('td_adv')||'{}')}catch(x){}
@@ -143,28 +150,34 @@
     }).map(function(v){
       var on=onRoad(v),down=Math.min(q.sav,on),loan=on-down,e=emi(loan,RATE,TEN),rc=runCost(v,q.km);
       var total=e+rc.total,share=total/q.inc*100,st;
-      if(down<on*0.10)st='short';else if(e<=comfy&&share<=30)st='ok';else if(e<=stretch&&share<=40)st='stretch';else st='over';
+      if(e<=comfy&&share<=30)st='ok';else if(e<=stretch&&share<=40)st='stretch';else st='over';
       return {v:v,on:on,down:down,emi:e,run:rc,total:total,share:share,st:st,need:Math.max(0,on*0.10-down)};
     });
     var by=function(st){return list.filter(function(x){return x.st===st})};
     var picks=by('ok').sort(function(a,b){return b.on-a.on}).slice(0,3),label='Comfortable',pcl='ok';
     if(!picks.length){picks=by('stretch').sort(function(a,b){return a.total-b.total}).slice(0,3);label='A stretch';pcl='warn'}
+    if(!picks.length){picks=list.slice().sort(function(a,b){return a.total-b.total}).slice(0,3);label='Over budget';pcl='bad'}
     var cheap=by('ok').concat(by('stretch')).sort(function(a,b){return a.run.total-b.run.total})[0];
     var maxPrice=q.sav+pv(comfy);
     var head='<p>Your monthly income is <strong>'+rs(q.inc)+'</strong>'+(q.ex?' and you already pay <strong>'+rs(q.ex)+'</strong> in EMIs':'')+'. A comfortable EMI for you is about <strong>'+rs(comfy)+'</strong> a month (15% of income), and I would not go above <strong>'+rs(stretch)+'</strong>.</p>'+
       (comfy>0?'<p>With your savings of '+rs(q.sav)+' and a '+(TEN/12)+' year loan at about '+RATE+'%, that is a comfortable Kerala on-road price of up to <strong>'+rs(maxPrice)+'</strong>.</p>':'<p>Your existing EMIs already use most of what a lender would allow, so I would pay those down before taking a new loan.</p>');
     var body='';
     if(picks.length){
-      body+='<p><strong>'+(pcl==='ok'?'Here is what I would look at, best fit first.':'Nothing fits comfortably, so these are the closest, and they will be tight.')+'</strong></p>'+picks.map(function(x,i){
+      body+='<p><strong>'+(pcl==='ok'?'Here is what I would look at, best fit first.':pcl==='warn'?'Nothing fits comfortably, so these are the closest, and they will be tight.':'Nothing fits this budget yet. These are the closest options, so you can see what you would need.')+'</strong></p>'+picks.map(function(x,i){
         var why=[];
         if(x.st==='ok')why.push('EMI '+rs(x.emi)+' is within your comfortable limit.');
         if(x.st==='stretch')why.push('EMI '+rs(x.emi)+' is above the comfortable limit of '+rs(comfy)+'. Budget carefully.');
+        if(x.st==='over'){var ni=Math.ceil(Math.max(x.emi/0.15,(x.emi+q.ex)/0.4)/1000)*1000;why.push('EMI '+rs(x.emi)+' is above your limit. A comfortable income for this one is about '+rs(ni)+' a month.');}
         why.push('Running cost is about '+rs(x.run.total)+' a month for '+nf(q.km)+' km (fuel or charging '+rs(x.run.fuel)+', service '+rs(x.run.svc)+').');
         why.push('EMI plus running cost is '+Math.round(x.share)+'% of your income.');
         if(q.kind==='car')why.push('Seats '+x.v.seats+'.');
         if(cheap&&cheap.v.id===x.v.id)why.push('Cheapest of all your options to run.');
-        return '<div class="advpick"><div class="row"><div><h3>'+(i+1)+'. '+esc(vname(x.v))+'</h3><span class="sub">'+esc(x.v.type)+' · '+esc(x.v.fuel)+' · from '+rs(x.v.price)+' ex-showroom</span></div><span class="pill '+pcl+'">'+label+'</span></div>'+
+        var key=vname(x.v),img=PHOTOS[key]?'<img class="ph" loading="lazy" alt="'+esc(key)+'" src="'+PHOTO_BASE+PHOTOS[key]+'" onerror="this.remove()"/>':'';
+        var specs=[(x.v.bike?'2 seats':x.v.seats+' seats'),(x.v.fuel==='Electric'?'Electric, no fuel cost':'About '+x.v.eff+' km/l')];
+        var downNote=x.need>0?'<p class="note">Down payment needed: at least '+rs(x.on*0.10)+' (10%). You are '+rs(x.need)+' short.</p>':'';
+        return '<div class="advpick">'+img+'<div class="row"><div><h3>'+(i+1)+'. '+esc(vname(x.v))+'</h3><span class="sub">'+esc(x.v.type)+' · '+esc(x.v.fuel)+' · from '+rs(x.v.price)+' ex-showroom</span></div><span class="pill '+pcl+'">'+label+'</span></div>'+
           '<div class="statline"><div><strong>'+rs(x.on)+'</strong><span class="sub">Kochi on-road (approx.)</span></div><div><strong>'+rs(x.emi)+'</strong><span class="sub">EMI a month</span></div><div><strong>'+rs(x.down)+'</strong><span class="sub">down payment</span></div></div>'+
+          '<div class="specs">'+specs.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'+downNote+
           '<ul>'+why.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>'+
           '<div class="actions" style="margin-top:.2rem"><a class="btn small" href="/search?q='+encodeURIComponent(x.v.model)+'">'+esc(x.v.model)+' news and reviews</a></div></div>';
       }).join('');
@@ -175,8 +188,6 @@
         body+='<p>I could not find a fit for that budget. The closest is the <strong>'+esc(vname(near.v))+'</strong> at '+rs(near.on)+' on-road, with an EMI of '+rs(near.emi)+(near.need?' and a down payment of at least '+rs(near.on*0.10)+' (you are '+rs(near.need)+' short of the 10% minimum)':'')+'. To afford it comfortably you would need an income of about '+rs(needInc)+' a month, or a bigger down payment.</p>';
       }else body+='<p>No vehicle matches those choices. Try setting body type or fuel to Any.</p>';
     }
-    var skip=list.filter(function(x){return x.st==='short'&&picks.indexOf(x)<0});
-    if(picks.length&&skip.length)body+='<p class="sub">Not shown: '+skip.slice(0,6).map(function(x){return esc(vname(x.v))}).join(', ')+(skip.length>6?' and others':'')+'. Your savings are under the 10% down payment a lender usually asks for.</p>';
     body+='<p class="sub">ഇത് ഏകദേശ കണക്കാണ്: approximate starting prices, a Kerala on-road estimate, a '+(TEN/12)+'-year loan, and all EMIs together kept under 40% of income. Before buying, confirm the price with a dealer and the loan with your bank.</p>';
     $('#advOut').innerHTML='<div class="msg"><span class="avatar" aria-hidden="true">TD</span><div class="bubble">'+head+body+'</div></div>';
   }
