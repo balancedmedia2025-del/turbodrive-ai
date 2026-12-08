@@ -438,7 +438,8 @@
   "58fa64566aae7f78",
   "36706c7e1b2c68b0",
   "68abf2abf61cd266",
-  "fc8a0c9d50fdfcde"
+  "fc8a0c9d50fdfcde",
+  "4adbfaef648cd4cf"
  ],
  "pairs": [],
  "recent_titles": [
@@ -726,14 +727,15 @@
   "Smart City electric buses off roads; commuters struggle with last-mile connectivity",
   "Delhi’s New Policy: Get ₹10,000 For Scrapping Old Car",
   "Transport dept tightens traffic challan rules",
-  "India EV retail sales jump 50% to 32 lakh units in January-November"
+  "India EV retail sales jump 50% to 32 lakh units in January-November",
+  "One In Ten New Vehicles Sold In India Is An EV- We Explain"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 135,
+ "feed_turn": 136,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -863,7 +865,8 @@
   "dhlelectricvehiclebatterylogisticscenterindia": 1796769072.0,
   "skodaoctavia": 1796767204.0,
   "trafficpoliceechallanindia": 1796769818.0,
-  "axorhelmetmotoverse": 1796772307.0
+  "axorhelmetmotoverse": 1796772307.0,
+  "hondaelectricsuvindia": 1796753145.5434325
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -927,8 +930,8 @@
   "card-4779799286738702905": 1,
   "card-1082162428132852360": 15,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 8,
-  "card-7792736542005588033": 2
+  "card-122738524695587231": 9,
+  "card-7792736542005588033": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1185,7 +1188,8 @@
   "page-kevin-v3.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v4.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v5.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
-  "page-kevin-v6.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
+  "page-kevin-v6.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
+  "page-kevin-v7.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
