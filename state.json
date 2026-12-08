@@ -393,7 +393,15 @@
   "60f6cfb62e1e0e0c",
   "5e6a77893a064d11",
   "126a001cf701a40c",
-  "eade351ab0ce850d"
+  "eade351ab0ce850d",
+  "831506026619438d",
+  "5bb43b3b14d485bc",
+  "e95e5aa714454368",
+  "d365f7696f073f21",
+  "27d8dcb93a84a7e9",
+  "dc54ac7071099a61",
+  "6886e791d28945fd",
+  "3ef76b7267075de0"
  ],
  "pairs": [],
  "recent_titles": [
@@ -654,14 +662,18 @@
   "India EV Sales Soar 51% in Nov, Cross 10% Penetration",
   "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut",
   "MG Darion PHEV Launch Date, Expected Price, Specs",
-  "Stellantis India Announces Price Hikes For Citroen, Jeep From January 1"
+  "Stellantis India Announces Price Hikes For Citroen, Jeep From January 1",
+  "2026 Tata Punch EV: BHPian compiles 60 Frequently Asked Questions",
+  "Electric car retail sales rise 97% YoY in November 2026, Tata leads the market",
+  "Skoda Auto Volkswagen India Launch Skoda Brand In Sri Lanka (Press Release)",
+  "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 115,
+ "feed_turn": 116,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -773,10 +785,12 @@
   "electricvehicleschargingstationindia": 1796740614.0,
   "renaultcarsindialineup": 1796741272.0,
   "marutisuzukiapp": 1796743213.0,
-  "citroenjeepcarsindia": 1796723438.6495838
+  "citroenjeepcarsindia": 1796743253.0,
+  "tataelectriccarsindia": 1796728405.1876812,
+  "skodakylaqkushaqslavia": 1796728481.5777817
  },
  "pub_day": "2026-12-08",
- "pub_count": 24,
+ "pub_count": 26,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -831,9 +845,9 @@
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
-  "card-6700751848547102383": 6,
+  "card-6700751848547102383": 7,
   "card-1198112412988944882": 4,
-  "card-7647082366212875749": 5
+  "card-7647082366212875749": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
