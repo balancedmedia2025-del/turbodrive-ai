@@ -383,7 +383,11 @@
   "8af09998e4d6c0cb",
   "bcdb7194e67f6aa4",
   "101f1874cf6e2f45",
-  "e857f553fa95d2b8"
+  "e857f553fa95d2b8",
+  "a558fc5ed2523ba8",
+  "fe8066e34fe7e50f",
+  "60f6cfb62e1e0e0c",
+  "6f4be98434918e1e"
  ],
  "pairs": [],
  "recent_titles": [
@@ -640,14 +644,16 @@
   "Spinny opens new used-car facility in Ludhiana",
   "India’s EV sales cross 10% of overall vehicle retail for first time in November",
   "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
-  "Renault joins Mahindra and Audi in raising car prices from January as input costs increase"
+  "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
+  "Maruti Suzuki App Crosses 6 Million Downloads, Adds AI-Based Mobility Features",
+  "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 110,
+ "feed_turn": 111,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -756,11 +762,12 @@
   "ashokleylandcommercialtruckindia": 1796732828.0,
   "hondacompactsuv": 1796734951.0,
   "tvsiqubeelectricscooter": 1796736515.0,
-  "electricvehicleschargingstationindia": 1796720809.6766174,
-  "renaultcarsindialineup": 1796721461.0227513
+  "electricvehicleschargingstationindia": 1796740614.0,
+  "renaultcarsindialineup": 1796741272.0,
+  "marutisuzukiapp": 1796721876.392143
  },
  "pub_day": "2026-12-08",
- "pub_count": 22,
+ "pub_count": 23,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -815,7 +822,8 @@
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
-  "card-6700751848547102383": 5
+  "card-6700751848547102383": 6,
+  "card-7647082366212875749": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
