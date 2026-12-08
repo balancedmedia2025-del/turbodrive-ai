@@ -872,7 +872,7 @@ def press_releases(st):
     try:
         lid = _label_id(label)
         if not lid:
-            print(f"Gmail label '{label}' not found yet - press releases skipped")
+            log(f"ℹ️ Press releases: Gmail label '{label}' not found in the press-release inbox - create it with exactly this name")
             return 0
         done = _label_id("TD-Published", create=True)
         res = gmail("GET", "/messages", params={"labelIds": lid, "q": "-label:TD-Published newer_than:14d",
@@ -881,6 +881,7 @@ def press_releases(st):
         log("ℹ️ Press releases: the bot doesn't have Gmail permission yet (see setup step for press releases).")
         return 0
     count = 0
+    print(f"📧 Press-release inbox connected: {len(res.get('messages', []))} new mail(s) with label '{label}'")
     for m in res.get("messages", []):
         msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
         heads = {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
