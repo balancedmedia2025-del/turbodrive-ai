@@ -1,8 +1,8 @@
-name: Press releases (hourly, 9 AM - 7 PM IST)
+name: Press releases (hourly, 11 AM - 7 PM IST)
 
 on:
   schedule:
-    - cron: "30 3-13 * * *"    # every hour from 9:00 AM to 7:00 PM IST (03:30-13:30 UTC)
+    - cron: "30 5-13 * * *"    # every hour from 11:00 AM to 7:00 PM IST (05:30-13:30 UTC)
   workflow_dispatch: {}
 
 permissions:
