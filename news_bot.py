@@ -797,6 +797,12 @@ NON_AUTO_WORDS = {"liquor", "hooch", "spurious", "murder", "murdered", "rape", "
                   "suicide", "drugs", "smuggling", "court", "verdict", "bail"}
 
 
+USED_LISTING = re.compile(r"\b(used 20\d\d|pre-owned|preowned|second[- ]hand|for sale|olx|cars24|spinny)\b", re.I)
+LAUNCH_CLAIM = re.compile(r"(വിപണിയിൽ|പുറത്തിറക്കി|അവതരിപ്പിച്ചു|launched|launches|unveiled)", re.I)
+LAUNCH_SRC = re.compile(r"\b(launch|launched|launches|introduce[sd]?|unveil(?:s|ed)?|debut(?:s|ed)?|rolls out|"
+                        r"rolled out|price[sd]? at|priced|arrives|goes on sale|on sale|bookings open)\b", re.I)
+
+
 def looks_auto(title, summary=""):
     """Keeps the site about vehicles only: a story whose headline is about something else
     (e.g. a liquor tragedy, cricket, an election) is skipped before the AI writes it."""
@@ -2369,6 +2375,10 @@ def main():
             recent.append(item["title"])
             st["recent_titles"] = recent[-400:]
 
+        if not item["is_note"] and USED_LISTING.search(item["title"]):
+            skipped += 1
+            print("skipped (used-vehicle listing, not news):", item["title"])
+            continue
         if not item["is_note"] and not looks_auto(item["title"], item.get("summary", "")):
             skipped += 1
             print("skipped (not about vehicles):", item["title"])
@@ -2444,6 +2454,9 @@ def main():
             if extra:
                 place_section_photos(a, extra, "ml")
         publish = can_auto_publish(st, a) and not item["is_note"]
+        if publish and LAUNCH_CLAIM.search(a.get("title", "")) and not LAUNCH_SRC.search(item["title"]):
+            publish = False   # headline says "launched" but the source didn't: keep for you to check
+            log(f"✋ Kept as draft - headline says launched, the source headline doesn't: {item['title'][:80]}")
         if item["is_note"]:
             # rewrite your 'AI:' note draft in place; it stays a draft
             post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{item['note_post_id']}",
