@@ -426,7 +426,8 @@
   "87bb4e75e04de29a",
   "e5c74ea08ce6da3a",
   "18f3fd95537f46c5",
-  "ed6d6f02e82b6863"
+  "ed6d6f02e82b6863",
+  "cd60fd8f22335b9b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -714,7 +715,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 122,
+ "feed_turn": 123,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -835,7 +836,7 @@
   "mercedesbenz": 1796757010.0,
   "renaultandcitroencarsindia": 1796757142.0,
   "hondaalphaevchargingstation": 1796741289.133389,
-  "electricscooterchargingindia": 1796741332.2068348
+  "electricscooterchargingindia": 1796761141.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -897,8 +898,8 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 4,
-  "card-3460573186671699784": 4
+  "card-1082162428132852360": 5,
+  "card-3460573186671699784": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
