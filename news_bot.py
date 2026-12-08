@@ -247,6 +247,39 @@ def fix_wrong_model_photos(st):
     st["model_photo_fix_v1"] = True
 
 
+def restore_posts(st):
+    """One-time repair (8 Dec): undo the rival-photo clean-up mistake and fix the Innova post by hand."""
+    if st.get("restore_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    card = "https://cdn.jsdelivr.net/gh/" + _library_repo() + "@main/2026/12/italjet-dragster-459-silver-black-price-specs-card.jpg"
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 60})
+    for p in res.get("items", []):
+        url, content = p.get("url", ""), p.get("content", "")
+        new = None
+        if url.endswith("/tvs-x-electric-scooter-review-malayalam.html"):
+            new = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "restore", "tvs-x-drive-report.html"),
+                       encoding="utf-8").read()
+        elif "italjet-dragster-459" in url and "<img" not in content:
+            new = (f'<figure style="margin:0 0 16px"><img src="{card}" alt="Italjet Dragster 459" loading="lazy" '
+                   f'style="width:100%;height:auto"/></figure>') + content
+        elif "toyota-innova-hycross-facelift-reaches" in url:
+            soup = BeautifulSoup(content, "html.parser")
+            for f in soup.find_all("figure"):
+                im = f.find("img")
+                if im and any(x in im.get("src", "") for x in ("kia-carens-clavis", "BYD_eMAX", "20-years-ruling")):
+                    f.decompose()
+            for h in soup.find_all("h2"):
+                if h.get_text(strip=True) == "ചിത്രങ്ങൾ" and not h.find_next("figure"):
+                    h.decompose()
+            new = str(soup)
+        if new and new != content:
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": new})
+            log(f"🔧 Post repaired: {p.get('title', '')[:70]}")
+    st["restore_v1"] = True
+
+
 def strip_rival_photos(st):
     """One-time clean-up: single-model stories (e.g. Innova Hycross facelift) that got photos of their
     rivals (Kia Carens Clavis, BYD eMAX 7...) - those rival photos are removed. Comparisons/lists keep theirs.
@@ -2372,7 +2405,7 @@ def main():
     try:
         hide_off_topic(st)
         unpublish_listed(st)
-        strip_rival_photos(st)
+        restore_posts(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
     try:
