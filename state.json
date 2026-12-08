@@ -325,7 +325,9 @@
   "8b843c5bbe0df8cd",
   "58a8034def839a43",
   "78a903f3e5ff8a3c",
-  "52466ca5c52152d5"
+  "52466ca5c52152d5",
+  "0fb8bdd9cdc3b231",
+  "2b09da019a7878f0"
  ],
  "pairs": [],
  "recent_titles": [
@@ -548,14 +550,15 @@
   "Second Hand 2023 MG ZS EV Exclusive for sale at Rs. 14,85,000 in Mumbai.",
   "EVs account for 1 in every 10 vehicles sold in India, sales jump 50% in 2026",
   "Eicher Motors Target Price Hiked For Second Time In 10 Days Amid Royal Enfield's 250cc Bike, Export Push",
-  "autoX Best of 2026 Contender: Royal Enfield Himalayan 440"
+  "autoX Best of 2026 Contender: Royal Enfield Himalayan 440",
+  "Price rise, high interest rates to hit automobile sales in December: FADA"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 95,
+ "feed_turn": 96,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -635,7 +638,7 @@
   "heromotocorpmotorcyclesshowroomindia": 1796692195.0,
   "marutisuzukievitara": 1796670536.0,
   "marutidzire": 1796675135.0,
-  "royalenfieldhimalayan450": 1796675226.0,
+  "royalenfieldhimalayan450": 1796717672.0,
   "mghectortomahawkev": 1796676691.0,
   "marutivictoris": 1796683356.0,
   "triumphscrambler400x": 1796683316.0,
@@ -643,9 +646,9 @@
   "hyundaicreta": 1796685636.0,
   "italjetdragster459": 1796689376.0,
   "triumphbonnevillet100": 1796688253.0,
-  "electrictruckindia": 1796698342.0,
+  "electrictruckindia": 1796717802.0,
   "delhitrafficpoliceechallan": 1796716955.0,
-  "mgzsev": 1796697402.1402483,
+  "mgzsev": 1796717673.0,
   "royalenfieldhimalayan440": 1796697527.2037146
  },
  "pub_day": "2026-12-08",
@@ -693,10 +696,10 @@
   "19039016018114787": 5,
   "7787552631187207039": 5,
   "7430233775779168676": 5,
-  "card-4902756758991020796": 1,
+  "card-4902756758991020796": 2,
   "card-2802095145444127912": 1,
   "card-6533604592427518607": 1,
-  "card-2657569938320849144": 1
+  "card-2657569938320849144": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -818,7 +821,13 @@
   "https://www.tvsmotor.com/-/media/Motosoul/sdf/022A8564.jpg": "library/tvs-motosoul/official-2.jpg",
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa4de1cb1/images/TH5D/large/Thar_Roxx_602x339.png": "library/mahindra-thar-roxx/official-1.jpg",
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw3a9ff783/images/X7XO/large/AX7L_602x339_RubyVelvet.png": "library/mahindra-xuv-7xo/official-1.jpg",
-  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc4930484/images/X3XO/large/S220_602x339.png": "library/mahindra-xuv-3xo/official-1.jpg"
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc4930484/images/X3XO/large/S220_602x339.png": "library/mahindra-xuv-3xo/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc22e921e/images/THRN/large/ZXT_ArtemisSilver_602x339.png": "library/mahindra-thar/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw24e99287/images/NEO/large/BoleroNeo_602x339.png": "library/mahindra-bolero-neo/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc6625064/images/NEOP/large/BoleroNeoPlus_602x339.png": "library/mahindra-bolero-neo-plus/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dweb7ab251/images/X400/large/XUV400_602x339.png": "library/mahindra-xuv400/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa25a9899/images/X3XE/large/AX7L_602x339_DeepForest.png": "library/mahindra-xuv-3xo-ev/official-1.jpg",
+  "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber_turbo_kv_new2.jpg.ximg.small.webp/c32c36f866.webp": "library/renault/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -917,7 +926,9 @@
   "Suzuki Access": 1796668522.5366237,
   "KTM Duke 390": 1796677715.8803582,
   "KTM Duke 200": 1796677724.7719378,
-  "Ola S1 Pro": 1796697153.5879247
+  "Ola S1 Pro": 1796697153.5879247,
+  "Yamaha MT-15": 1796697886.3238761,
+  "Suzuki e Access": 1796697889.4489262
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
