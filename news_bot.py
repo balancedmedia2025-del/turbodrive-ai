@@ -2370,6 +2370,29 @@ def blogger(method, path, **kw):
     return r.json()
 
 
+def upsert_page(meta, body):
+    """Blogger static pages (/p/contact.html etc.). mode 'upsert' replaces the page if it exists;
+    'create_if_missing' never touches a page you already made."""
+    blog = ENV("BLOG_ID_ML")
+    path = f"/p/{meta['slug']}.html"
+    pages = []
+    for status in ("live", "draft"):
+        pages += blogger("GET", f"/blogs/{blog}/pages", params={"status": status, "view": "ADMIN"}).get("items", [])
+    old = next((p for p in pages if p.get("url", "").endswith(path)), None)
+    if old:
+        if meta.get("mode") == "create_if_missing":
+            log(f"📄 Page already exists, left as it is: {path}")
+            return old.get("url", "")
+        blogger("PATCH", f"/blogs/{blog}/pages/{old['id']}", json={"title": meta["title"], "content": body})
+        log(f"📄 Page updated: {meta['title']} → {old.get('url', '')}")
+        return old.get("url", "")
+    pg = blogger("POST", f"/blogs/{blog}/pages", params={"isDraft": "false"},
+                 json={"title": meta["slug"].replace("-", " "), "content": body})
+    blogger("PATCH", f"/blogs/{blog}/pages/{pg['id']}", json={"title": meta["title"]})
+    log(f"📄 Page created: {meta['title']} → {pg.get('url', '')}")
+    return pg.get("url", "")
+
+
 def queued_posts(st):
     """Posts Claude prepares for you (press releases, drive reports): queue/<name>.json + .html in this repo.
     Each is published once, with its clean English web address (slug)."""
@@ -2383,6 +2406,9 @@ def queued_posts(st):
         try:
             meta = json.load(open(os.path.join(folder, name), encoding="utf-8"))
             body = open(os.path.join(folder, meta["html"]), encoding="utf-8").read()
+            if meta.get("type") == "page":
+                done[name] = upsert_page(meta, body)
+                continue
             post = create_draft(ENV("BLOG_ID_ML"), meta["title"], body, meta.get("labels", ["വാർത്ത"]),
                                 draft=bool(meta.get("draft")), slug=meta.get("slug"))
             done[name] = post.get("url", "")

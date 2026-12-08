@@ -1,0 +1,7 @@
+{
+ "type": "page",
+ "title": "Privacy Policy",
+ "slug": "privacy-policy",
+ "mode": "create_if_missing",
+ "html": "page-privacy.html"
+}

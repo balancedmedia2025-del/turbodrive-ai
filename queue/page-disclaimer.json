@@ -1,0 +1,7 @@
+{
+ "type": "page",
+ "title": "Disclaimer",
+ "slug": "disclaimer",
+ "mode": "create_if_missing",
+ "html": "page-disclaimer.html"
+}

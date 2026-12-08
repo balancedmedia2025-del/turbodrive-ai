@@ -1,0 +1,7 @@
+{
+ "type": "page",
+ "title": "Contact",
+ "slug": "contact",
+ "mode": "upsert",
+ "html": "page-contact.html"
+}
