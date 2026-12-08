@@ -1,0 +1,192 @@
+<div id="tdadv">
+<style>
+#tdadv{font-family:'Rachana','Noto Serif Malayalam',Inter,sans-serif;--a:#C8102E;color:var(--ink,#141414)}
+#tdadv .bubble,#tdadv .card,#tdadv .advpick,#tdadv h3,#tdadv strong,#tdadv li,#tdadv p{color:var(--ink,#141414)}
+#tdadv *{box-sizing:border-box}
+#tdadv .advchat{display:flex;flex-direction:column;gap:1rem;max-width:56rem}
+#tdadv .msg{display:flex;gap:.6rem;align-items:flex-start}
+#tdadv .avatar{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:#C8102E!important;color:#fff!important;display:grid;place-items:center;font-family:Inter,sans-serif;font-weight:800;font-size:.8rem;font-style:italic}
+#tdadv .bubble{background:var(--card,#f4f2ee);border:1px solid var(--line,#ddd);border-radius:4px 14px 14px 14px;padding:.8rem 1rem;min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:.6rem;font-size:17px;line-height:1.7}
+#tdadv .bubble p{margin:0}
+#tdadv .card{border:1px solid var(--line,#ddd);border-radius:12px;padding:1rem;background:var(--card,#fff)}
+#tdadv .gfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.8rem 1rem}
+#tdadv .field{display:flex;flex-direction:column;gap:4px}
+#tdadv label{font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:var(--muted,#666)}
+#tdadv input,#tdadv select{height:44px;border:1px solid var(--line,#ccc);border-radius:8px;padding:0 10px;font:inherit;font-size:16px;background:var(--bg,#fff);color:var(--ink,#141414)}
+#tdadv select:disabled{opacity:.5}
+#tdadv .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:.9rem}
+#tdadv .btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--a);color:#fff!important;font-family:Inter,sans-serif;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+#tdadv .btn.small{height:36px;padding:0 14px;font-size:14px;background:transparent;border:1px solid var(--line,#ccc);color:var(--ink,#141414)!important}
+#tdadv .btn:disabled{opacity:.6}
+#tdadv .err{color:#FF5A6A;font-size:14px;margin:.6rem 0 0}
+#tdadv .sub{font-size:14px;color:var(--muted,#666)}
+#tdadv .advpick{display:flex;flex-direction:column;gap:.5rem;border:1px solid var(--line,#ddd);background:var(--bg,#fff);border-radius:12px;padding:.85rem 1rem}
+#tdadv .advpick h3{margin:0;font-size:19px}
+#tdadv .row{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;align-items:flex-start}
+#tdadv .advpick ul{margin:0;padding-left:1.1rem;font-size:15px}
+#tdadv .pill{font-family:Inter,sans-serif;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+#tdadv .pill.ok{background:rgba(27,122,58,.18);color:#3FBF6A}
+#tdadv .pill.warn{background:rgba(242,160,40,.18);color:#E9A23B}
+#tdadv .statline{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+#tdadv .statline div{display:flex;flex-direction:column}
+#tdadv .statline strong{font-family:Inter,sans-serif;font-size:18px}
+</style>
+
+<div class="advchat">
+  <div class="msg"><span class="avatar" aria-hidden="true">TD</span><div class="bubble">നമസ്കാരം! ഞാൻ TurboDrive കാർ അഡ്വൈസർ. നിങ്ങളുടെ മാസവരുമാനവും വാഹനം എങ്ങനെ ഉപയോഗിക്കുമെന്നും പറഞ്ഞാൽ, ബജറ്റ് കവിയാതെ വാങ്ങാവുന്ന വാഹനങ്ങൾ ഞാൻ നിർദേശിക്കാം. <span class="sub">(Tell me your income and how you'll use the vehicle, and I'll suggest ones you can afford.)</span></div></div>
+  <form class="card" id="advForm" novalidate>
+    <div class="gfgrid">
+      <div class="field"><label for="advInc">Monthly income (₹)</label><input id="advInc" type="number" inputmode="numeric" min="0" step="1000" placeholder="60000"></div>
+      <div class="field"><label for="advEmi">Existing loan EMIs a month (₹)</label><input id="advEmi" type="number" inputmode="numeric" min="0" step="500" placeholder="0"></div>
+      <div class="field"><label for="advSave">Savings for down payment (₹)</label><input id="advSave" type="number" inputmode="numeric" min="0" step="10000" placeholder="150000"></div>
+      <div class="field"><label for="advKm">How much will you drive?</label><select id="advKm"><option value="500">About 500 km a month</option><option value="1000" selected>About 1,000 km a month</option><option value="1500">About 1,500 km a month</option><option value="2500">About 2,500 km a month</option></select></div>
+      <div class="field"><label for="advKind">Looking for</label><select id="advKind"><option value="car">A car</option><option value="bike">A bike or scooter</option></select></div>
+      <div class="field"><label for="advSeats">People who ride with you</label><select id="advSeats"><option value="2">Just me, or one more</option><option value="5" selected>Up to 5 people</option><option value="7">6 or 7 people</option></select></div>
+      <div class="field"><label for="advType">Body type</label><select id="advType"></select></div>
+      <div class="field"><label for="advFuel">Fuel</label><select id="advFuel"><option value="">Any</option><option>Petrol</option><option>Diesel</option><option>Electric</option></select></div>
+    </div>
+    <p class="err" id="advErr" role="alert" hidden></p>
+    <div class="actions"><button type="submit" class="btn" id="advGo">Ask the advisor</button></div>
+  </form>
+  <div id="advOut" aria-live="polite"></div>
+</div>
+
+<script>
+//<![CDATA[
+(function(){
+  var R=document.getElementById('tdadv');if(!R)return;
+  var $=function(s){return R.querySelector(s)};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function nf(n){return Math.round(n).toLocaleString('en-IN')}
+  function rs(n){return '₹'+nf(n)}
+  /* Approximate starting ex-showroom prices (₹). Update these when prices change.
+     [brand, model, type, fuel, price, seats, mileage km/l (0 for EV), car/bike] */
+  var DATA=[
+    ['Maruti Suzuki','Alto K10','Hatchback','Petrol',369000,5,24],['Maruti Suzuki','Wagon R','Hatchback','Petrol',499000,5,24],
+    ['Maruti Suzuki','Swift','Hatchback','Petrol',649000,5,24],['Maruti Suzuki','Baleno','Hatchback','Petrol',670000,5,22],
+    ['Maruti Suzuki','Dzire','Sedan','Petrol',679000,5,24],['Maruti Suzuki','Fronx','Compact SUV','Petrol',754000,5,21],
+    ['Maruti Suzuki','Brezza','Compact SUV','Petrol',834000,5,17],['Maruti Suzuki','Ertiga','MPV','Petrol',884000,7,20],
+    ['Maruti Suzuki','Grand Vitara','SUV','Petrol',1100000,5,21],['Maruti Suzuki','XL6','MPV','Petrol',1161000,6,20],
+    ['Hyundai','Grand i10 Nios','Hatchback','Petrol',598000,5,18],['Hyundai','Exter','Compact SUV','Petrol',600000,5,19],
+    ['Hyundai','i20','Hatchback','Petrol',704000,5,20],['Hyundai','Venue','Compact SUV','Petrol',794000,5,18],
+    ['Hyundai','Creta','SUV','Petrol',1100000,5,17],['Hyundai','Verna','Sedan','Petrol',1107000,5,18],
+    ['Hyundai','Alcazar','SUV','Diesel',1499000,7,18],['Hyundai','Creta Electric','SUV','Electric',1799000,5,0],
+    ['Tata','Tiago','Hatchback','Petrol',499000,5,19],['Tata','Punch','Compact SUV','Petrol',600000,5,18],
+    ['Tata','Altroz','Hatchback','Petrol',689000,5,19],['Tata','Nexon','Compact SUV','Petrol',800000,5,17],
+    ['Tata','Harrier','SUV','Diesel',1500000,5,16],['Tata','Safari','SUV','Diesel',1550000,7,16],
+    ['Tata','Tiago EV','Hatchback','Electric',799000,5,0],['Tata','Punch EV','Compact SUV','Electric',999000,5,0],
+    ['Tata','Nexon EV','Compact SUV','Electric',1249000,5,0],
+    ['Mahindra','XUV 3XO','Compact SUV','Petrol',799000,5,18],['Mahindra','Bolero Neo','SUV','Diesel',995000,7,17],
+    ['Mahindra','Thar','SUV','Diesel',1200000,4,15],['Mahindra','Scorpio-N','SUV','Diesel',1399000,7,15],
+    ['Mahindra','XUV 7XO','SUV','Diesel',1399000,7,16],['Mahindra','BE 6','SUV','Electric',1890000,5,0],
+    ['Kia','Sonet','Compact SUV','Petrol',800000,5,18],['Kia','Seltos','SUV','Petrol',1100000,5,17],
+    ['Kia','Carens Clavis','MPV','Petrol',1100000,7,16],
+    ['Toyota','Urban Cruiser Hyryder','SUV','Petrol',1114000,5,21],['Toyota','Innova Hycross','MPV','Petrol',1966000,7,21],
+    ['Toyota','Innova Crysta','MPV','Diesel',1999000,7,11],['Toyota','Fortuner','SUV','Diesel',3394000,7,10],
+    ['Honda','Amaze','Sedan','Petrol',800000,5,18],['Honda','Elevate','SUV','Petrol',1191000,5,16],['Honda','City','Sedan','Petrol',1200000,5,18],
+    ['MG','Comet EV','Hatchback','Electric',699000,4,0],['MG','Windsor EV','MPV','Electric',1399000,5,0],
+    ['Skoda','Kylaq','Compact SUV','Petrol',789000,5,19],['Volkswagen','Virtus','Sedan','Petrol',1150000,5,18],
+    ['Renault','Kiger','Compact SUV','Petrol',615000,5,19],['Renault','Triber','MPV','Petrol',615000,7,18],
+    ['Honda','Activa 110','Scooter','Petrol',78000,2,50,1],['TVS','Jupiter','Scooter','Petrol',75000,2,50,1],
+    ['Suzuki','Access 125','Scooter','Petrol',82000,2,45,1],['TVS','Ntorq 125','Scooter','Petrol',87000,2,45,1],
+    ['Hero','Splendor Plus','Commuter','Petrol',75000,2,65,1],['Honda','Shine 100','Commuter','Petrol',66000,2,60,1],
+    ['Honda','SP 125','Commuter','Petrol',90000,2,60,1],['TVS','Raider 125','Commuter','Petrol',86000,2,55,1],
+    ['Bajaj','Pulsar 150','Motorcycle','Petrol',113000,2,45,1],['Yamaha','FZ-S Fi','Motorcycle','Petrol',120000,2,45,1],
+    ['Bajaj','Pulsar NS200','Motorcycle','Petrol',155000,2,35,1],['Yamaha','R15 V4','Sports','Petrol',175000,2,40,1],
+    ['KTM','200 Duke','Sports','Petrol',200000,2,35,1],['Royal Enfield','Hunter 350','Cruiser','Petrol',150000,2,36,1],
+    ['Royal Enfield','Classic 350','Cruiser','Petrol',194000,2,35,1],['Royal Enfield','Meteor 350','Cruiser','Petrol',210000,2,35,1],
+    ['TVS','iQube','Scooter','Electric',95000,2,0,1],['Ather','Rizta','Scooter','Electric',110000,2,0,1],
+    ['Bajaj','Chetak','Scooter','Electric',100000,2,0,1],['Ola','S1 X','Scooter','Electric',75000,2,0,1]
+  ];
+  var VEHICLES=DATA.map(function(d,i){return {id:i,brand:d[0],model:d[1],type:d[2],fuel:d[3],price:d[4],seats:d[5],eff:d[6],bike:!!d[7]}});
+  function vname(v){return v.brand+' '+v.model}
+  var state={};try{state=JSON.parse(localStorage.getItem('td_adv')||'{}')}catch(x){}
+  function save(){try{localStorage.setItem('td_adv',JSON.stringify(state))}catch(x){}}
+  /* Kerala on-road estimate: road tax + registration + insurance + handling */
+  function onRoad(v){
+    var two=v.bike,ex=v.price;
+    var rate=v.fuel==='Electric'?0.05:two?(ex<=100000?0.10:ex<=200000?0.12:0.21):ex<=500000?0.09:ex<=1000000?0.11:ex<=1500000?0.13:ex<=2000000?0.16:0.21;
+    return ex+Math.round(ex*rate)+(two?2500:8000)+Math.round(ex*(two?0.025:0.035))+(two?1500:6500)+(ex>1000000?Math.round(ex*0.01):0);
+  }
+  function emi(P,rate,n){var r=rate/1200;if(!P||!n)return 0;if(!r)return P/n;var k=Math.pow(1+r,n);return P*r*k/(k-1)}
+  function runCost(v,km){
+    var ev=v.fuel==='Electric',two=v.bike;
+    var perKm=ev?(two?0.35:1.2):(v.fuel==='Diesel'?95:105)/v.eff;
+    var svc=two?(ev?150:200):(ev?400:700);
+    return {fuel:Math.round(perKm*km),svc:svc,total:Math.round(perKm*km)+svc};
+  }
+  function fillTypes(){
+    var kind=$('#advKind').value,cur=$('#advType').value,seen=[];
+    VEHICLES.forEach(function(v){if(v.bike===(kind==='bike')&&seen.indexOf(v.type)<0)seen.push(v.type)});
+    $('#advType').innerHTML='<option value="">Any</option>'+seen.map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
+    if(seen.indexOf(cur)>-1)$('#advType').value=cur;
+    $('#advSeats').disabled=kind==='bike';
+  }
+  var timer=0;
+  function run(){
+    var inc=Number($('#advInc').value),ex=Number($('#advEmi').value)||0,sav=Number($('#advSave').value)||0;
+    var err=$('#advErr');
+    if(!(inc>=10000)){err.textContent='Enter your monthly income, at least ₹10,000.';err.hidden=false;return}
+    err.hidden=true;
+    state={inc:inc,ex:ex,sav:sav,km:Number($('#advKm').value),kind:$('#advKind').value,seats:Number($('#advSeats').value),type:$('#advType').value,fuel:$('#advFuel').value};save();
+    $('#advGo').disabled=true;
+    $('#advOut').innerHTML='<div class="msg"><span class="avatar" aria-hidden="true">TD</span><div class="bubble"><p class="sub">Checking the vehicles against your budget…</p></div></div>';
+    clearTimeout(timer);timer=setTimeout(function(){show(state);$('#advGo').disabled=false},500);
+  }
+  function show(q){
+    var room=Math.max(0,q.inc*0.40-q.ex);
+    var comfy=Math.min(q.inc*0.15,room),stretch=Math.min(q.inc*0.25,room);
+    var RATE=q.kind==='bike'?11.5:9.5,TEN=60;
+    var pv=function(e){var r=RATE/1200,k=Math.pow(1+r,TEN);return e*(k-1)/(r*k)};
+    var list=VEHICLES.filter(function(v){
+      return v.bike===(q.kind==='bike')&&(!q.type||v.type===q.type)&&(!q.fuel||v.fuel===q.fuel)&&(q.kind==='bike'||v.seats>=q.seats);
+    }).map(function(v){
+      var on=onRoad(v),down=Math.min(q.sav,on),loan=on-down,e=emi(loan,RATE,TEN),rc=runCost(v,q.km);
+      var total=e+rc.total,share=total/q.inc*100,st;
+      if(down<on*0.10)st='short';else if(e<=comfy&&share<=30)st='ok';else if(e<=stretch&&share<=40)st='stretch';else st='over';
+      return {v:v,on:on,down:down,emi:e,run:rc,total:total,share:share,st:st,need:Math.max(0,on*0.10-down)};
+    });
+    var by=function(st){return list.filter(function(x){return x.st===st})};
+    var picks=by('ok').sort(function(a,b){return b.on-a.on}).slice(0,3),label='Comfortable',pcl='ok';
+    if(!picks.length){picks=by('stretch').sort(function(a,b){return a.total-b.total}).slice(0,3);label='A stretch';pcl='warn'}
+    var cheap=by('ok').concat(by('stretch')).sort(function(a,b){return a.run.total-b.run.total})[0];
+    var maxPrice=q.sav+pv(comfy);
+    var head='<p>Your monthly income is <strong>'+rs(q.inc)+'</strong>'+(q.ex?' and you already pay <strong>'+rs(q.ex)+'</strong> in EMIs':'')+'. A comfortable EMI for you is about <strong>'+rs(comfy)+'</strong> a month (15% of income), and I would not go above <strong>'+rs(stretch)+'</strong>.</p>'+
+      (comfy>0?'<p>With your savings of '+rs(q.sav)+' and a '+(TEN/12)+' year loan at about '+RATE+'%, that is a comfortable Kerala on-road price of up to <strong>'+rs(maxPrice)+'</strong>.</p>':'<p>Your existing EMIs already use most of what a lender would allow, so I would pay those down before taking a new loan.</p>');
+    var body='';
+    if(picks.length){
+      body+='<p><strong>'+(pcl==='ok'?'Here is what I would look at, best fit first.':'Nothing fits comfortably, so these are the closest, and they will be tight.')+'</strong></p>'+picks.map(function(x,i){
+        var why=[];
+        if(x.st==='ok')why.push('EMI '+rs(x.emi)+' is within your comfortable limit.');
+        if(x.st==='stretch')why.push('EMI '+rs(x.emi)+' is above the comfortable limit of '+rs(comfy)+'. Budget carefully.');
+        why.push('Running cost is about '+rs(x.run.total)+' a month for '+nf(q.km)+' km (fuel or charging '+rs(x.run.fuel)+', service '+rs(x.run.svc)+').');
+        why.push('EMI plus running cost is '+Math.round(x.share)+'% of your income.');
+        if(q.kind==='car')why.push('Seats '+x.v.seats+'.');
+        if(cheap&&cheap.v.id===x.v.id)why.push('Cheapest of all your options to run.');
+        return '<div class="advpick"><div class="row"><div><h3>'+(i+1)+'. '+esc(vname(x.v))+'</h3><span class="sub">'+esc(x.v.type)+' · '+esc(x.v.fuel)+' · from '+rs(x.v.price)+' ex-showroom</span></div><span class="pill '+pcl+'">'+label+'</span></div>'+
+          '<div class="statline"><div><strong>'+rs(x.on)+'</strong><span class="sub">Kochi on-road (approx.)</span></div><div><strong>'+rs(x.emi)+'</strong><span class="sub">EMI a month</span></div><div><strong>'+rs(x.down)+'</strong><span class="sub">down payment</span></div></div>'+
+          '<ul>'+why.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>'+
+          '<div class="actions" style="margin-top:.2rem"><a class="btn small" href="/search?q='+encodeURIComponent(x.v.model)+'">'+esc(x.v.model)+' news and reviews</a></div></div>';
+      }).join('');
+    }else{
+      var near=list.slice().sort(function(a,b){return a.total-b.total})[0];
+      if(near){
+        var needInc=Math.ceil(Math.max(near.emi/0.15,(near.emi+q.ex)/0.4)/1000)*1000;
+        body+='<p>I could not find a fit for that budget. The closest is the <strong>'+esc(vname(near.v))+'</strong> at '+rs(near.on)+' on-road, with an EMI of '+rs(near.emi)+(near.need?' and a down payment of at least '+rs(near.on*0.10)+' (you are '+rs(near.need)+' short of the 10% minimum)':'')+'. To afford it comfortably you would need an income of about '+rs(needInc)+' a month, or a bigger down payment.</p>';
+      }else body+='<p>No vehicle matches those choices. Try setting body type or fuel to Any.</p>';
+    }
+    var skip=list.filter(function(x){return x.st==='short'&&picks.indexOf(x)<0});
+    if(picks.length&&skip.length)body+='<p class="sub">Not shown: '+skip.slice(0,6).map(function(x){return esc(vname(x.v))}).join(', ')+(skip.length>6?' and others':'')+'. Your savings are under the 10% down payment a lender usually asks for.</p>';
+    body+='<p class="sub">ഇത് ഏകദേശ കണക്കാണ്: approximate starting prices, a Kerala on-road estimate, a '+(TEN/12)+'-year loan, and all EMIs together kept under 40% of income. Before buying, confirm the price with a dealer and the loan with your bank.</p>';
+    $('#advOut').innerHTML='<div class="msg"><span class="avatar" aria-hidden="true">TD</span><div class="bubble">'+head+body+'</div></div>';
+  }
+  $('#advKind').addEventListener('change',fillTypes);
+  $('#advForm').addEventListener('submit',function(e){e.preventDefault();run()});
+  var a=state;
+  if(a&&a.inc){$('#advInc').value=a.inc;$('#advEmi').value=a.ex;$('#advSave').value=a.sav;$('#advKm').value=a.km;$('#advKind').value=a.kind;$('#advSeats').value=a.seats;$('#advFuel').value=a.fuel}
+  fillTypes();
+  if(a&&a.type)$('#advType').value=a.type;
+})();
+//]]>
+</script>
+</div>

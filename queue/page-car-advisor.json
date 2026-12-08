@@ -1,0 +1,7 @@
+{
+ "type": "page",
+ "title": "Car Advisor",
+ "slug": "car-advisor",
+ "mode": "create_if_missing",
+ "html": "page-car-advisor.html"
+}
