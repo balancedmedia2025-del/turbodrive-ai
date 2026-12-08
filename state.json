@@ -423,7 +423,10 @@
   "36bcceb14da3e728",
   "20f2664bdd42c66d",
   "59b913dea26c2d82",
-  "87bb4e75e04de29a"
+  "87bb4e75e04de29a",
+  "e5c74ea08ce6da3a",
+  "18f3fd95537f46c5",
+  "ed6d6f02e82b6863"
  ],
  "pairs": [],
  "recent_titles": [
@@ -701,14 +704,17 @@
   "Renault, Nissan, Jeep, Citroen To Hike Prices In January 2027",
   "Ferrari CEO admits wrong colour used for launch of Luce EV model",
   "Goa grants one-year relaxation to private bus operators under Mhaji Bus Scheme",
-  "GK: Which City Is Known As India's 'No-Honking City'?"
+  "GK: Which City Is Known As India's 'No-Honking City'?",
+  "Honda partners with EV charging networks across India",
+  "Electric two-wheeler sales jump 79% YoY to 2.23 lakh units in November 2026",
+  "Upcoming Cars In December 2026 - Alpha, Combat, XEV 9e Stiluxe & Virtus"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 121,
+ "feed_turn": 122,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -730,7 +736,7 @@
   "mahindraxev9e": 1796465227.5491843,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
-  "hondaalphaev": 1796469203.4297552,
+  "hondaalphaev": 1796741363.868682,
   "hondarebel300": 1796492119.0,
   "hondaelevate": 1796501137.0,
   "bmwix4": 1796507940.0,
@@ -827,7 +833,9 @@
   "mercedesbenzsclassmaybach": 1796752301.0,
   "traffictrainingparkdelhi": 1796756818.0,
   "mercedesbenz": 1796757010.0,
-  "renaultandcitroencarsindia": 1796757142.0
+  "renaultandcitroencarsindia": 1796757142.0,
+  "hondaalphaevchargingstation": 1796741289.133389,
+  "electricscooterchargingindia": 1796741332.2068348
  },
  "pub_day": "2026-12-08",
  "pub_count": 30,
@@ -889,8 +897,8 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 3,
-  "card-3460573186671699784": 3
+  "card-1082162428132852360": 4,
+  "card-3460573186671699784": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
