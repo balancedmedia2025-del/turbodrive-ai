@@ -327,7 +327,11 @@
   "78a903f3e5ff8a3c",
   "52466ca5c52152d5",
   "0fb8bdd9cdc3b231",
-  "2b09da019a7878f0"
+  "2b09da019a7878f0",
+  "ebc7e7d1a5a82e63",
+  "62943aef566b0706",
+  "8540c968fa37d85a",
+  "f541621eae62fe3b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -551,14 +555,17 @@
   "EVs account for 1 in every 10 vehicles sold in India, sales jump 50% in 2026",
   "Eicher Motors Target Price Hiked For Second Time In 10 Days Amid Royal Enfield's 250cc Bike, Export Push",
   "autoX Best of 2026 Contender: Royal Enfield Himalayan 440",
-  "Price rise, high interest rates to hit automobile sales in December: FADA"
+  "Price rise, high interest rates to hit automobile sales in December: FADA",
+  "EV sales grow faster riding on festive boost",
+  "Hyundai+motor+india+price+increase",
+  "Toyota Innova Hycross Facelift Reaches Dealerships, Deliveries Begin Soon"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 96,
+ "feed_turn": 97,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -649,10 +656,13 @@
   "electrictruckindia": 1796717802.0,
   "delhitrafficpoliceechallan": 1796716955.0,
   "mgzsev": 1796717673.0,
-  "royalenfieldhimalayan440": 1796697527.2037146
+  "royalenfieldhimalayan440": 1796697527.2037146,
+  "tatanexonevcharging": 1796699539.3014333,
+  "hyundaiindiacars": 1796699591.6288753,
+  "toyotainnovahycross": 1796699635.71098
  },
  "pub_day": "2026-12-08",
- "pub_count": 5,
+ "pub_count": 7,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -696,7 +706,7 @@
   "19039016018114787": 5,
   "7787552631187207039": 5,
   "7430233775779168676": 5,
-  "card-4902756758991020796": 2,
+  "card-4902756758991020796": 3,
   "card-2802095145444127912": 1,
   "card-6533604592427518607": 1,
   "card-2657569938320849144": 2
@@ -932,5 +942,5 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 2
+ "_cards_tried": 1
 }
