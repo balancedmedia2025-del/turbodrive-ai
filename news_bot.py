@@ -1009,6 +1009,10 @@ def press_releases(st):
             break
         except Exception as e:
             log(f"❌ Press release '{subject[:60]}' failed (retry next run): {str(e)[:200]}")
+            try:   # 'TD-Wait': the Gmail watcher stops re-starting the bot for it; the 11 AM / 7 PM runs retry it
+                gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [_label_id("TD-Wait", create=True)]})
+            except Exception:
+                pass
             continue
         if not a:
             gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
