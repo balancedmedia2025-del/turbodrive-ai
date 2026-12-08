@@ -2687,5 +2687,6 @@
     "contact@turbodrive.in"
   ],
   "notify_email": "contact.kevindrives@gmail.com",
-  "notify_until": "2026-12-11"
+  "notify_until": "2026-12-11",
+  "pr_fast": true
 }

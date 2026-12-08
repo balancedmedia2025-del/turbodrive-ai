@@ -2635,10 +2635,11 @@ def main():
         log(f"❌ Label merge failed (will retry next run): {str(e)[:200]}")
     publish_ready()
     queued_posts(st)
-    try:
-        press_releases(st)
-    except Exception as e:
-        log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
+    if not CONFIG.get("pr_fast"):      # with pr_fast on, the 5-minute press-release run handles them
+        try:
+            press_releases(st)
+        except Exception as e:
+            log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
     st["feed_turn"] = st.get("feed_turn", 0) + 1
     items = blogger_notes() + ev_first(fetch_feed_items(st["feed_turn"]))
     made = errors = skipped = 0
@@ -2793,5 +2794,17 @@ def main():
     log(f"Done: {made} article(s) this run. Drafts are waiting in Blogger → Posts → Drafts.")
 
 
+def pr_only():
+    """Quick run (every 5 minutes): only forwarded press releases. Exits in seconds when there is no new mail."""
+    st = load_state()
+    try:
+        n = press_releases(st)
+    except Exception as e:
+        log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
+        n = 0
+    print(f"Press-release check done: {n} published")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(pr_only() if "--pr-only" in sys.argv else main())
