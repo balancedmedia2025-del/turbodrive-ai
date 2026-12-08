@@ -903,7 +903,7 @@ def press_releases(st):
             continue
         if not a:
             gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
-            log(f"⏭ Press release skipped (not automotive): {subject[:80]}")
+            log(f"⏭ Press release skipped: {subject[:80]} (remove the TD-Published label from that email to try again)")
             continue
         a["needs_check"] = []
         hosted = []
@@ -2207,7 +2207,12 @@ def write_article(item, source_text, style, lang):
     guide = CONFIG.get("label_rules_ml" if lang == "ml" else "label_rules_en", "")
     system = style + extra + "\n\nAllowed labels (pick exactly one): " + ", ".join(labels) + \
         ("\nHow to choose the label (follow strictly, check in this order):\n" + guide if guide else "")
+    if item.get("source") == "Official press release":
+        system += ("\n\nEDITOR'S CHOICE: the editor forwarded this press release to be published. Never return skip - "
+                   "always write the article (automotive technology, EV, powertrain, mobility, brand and business news all count).")
     out = parse_json(gemini(system, material, search=False))
+    if out.get("skip") and item.get("source") == "Official press release":
+        out = parse_json(gemini(system + "\nYou MUST write it. Do not skip.", material, search=False))
     if out.get("skip"):
         return None
     out["label"] = CONFIG.get("label_merge", {}).get(out.get("label"), out.get("label"))
