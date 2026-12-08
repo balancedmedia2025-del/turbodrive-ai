@@ -2688,5 +2688,7 @@
   ],
   "notify_email": "contact.kevindrives@gmail.com",
   "notify_until": "2026-12-11",
-  "pr_fast": true
+  "pr_fast": true,
+  "usage_alert_email": "contact.kevindrives@gmail.com",
+  "actions_free_minutes": 2000
 }

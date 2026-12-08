@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write               # lets the bot save state.json (what it has already covered)
+  actions: read                 # lets the bot count its own GitHub minutes
 
 concurrency:
   group: news-bot
@@ -37,6 +38,7 @@ jobs:
           BLOG_ID_ML: ${{ secrets.BLOG_ID_ML }}
           BLOG_ID_EN: ${{ secrets.BLOG_ID_EN }}
           IMAGES_TOKEN: ${{ secrets.IMAGES_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python news_bot.py
       - name: Save state
         run: |

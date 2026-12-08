@@ -887,6 +887,58 @@ def ev_relabel(st):
     st["ev_relabel_v1"] = True
 
 
+def send_mail(to, subject, body):
+    import base64
+    from email.mime.text import MIMEText
+    msg = MIMEText(body, "plain", "utf-8")
+    msg["To"], msg["Subject"] = to, subject
+    gmail("POST", "/messages/send", json={"raw": base64.urlsafe_b64encode(msg.as_bytes()).decode()})
+
+
+def usage_check(st):
+    """Once a day: count this month's GitHub Actions minutes (private repo: 2,000 free) and email a warning
+    at 1,500 / 1,800 / 1,950 minutes, before the bot stops."""
+    token, repo, to = ENV("GITHUB_TOKEN"), ENV("GITHUB_REPOSITORY"), CONFIG.get("usage_alert_email", "")
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800))
+    if not token or not repo or not to or st.get("usage_day") == today:
+        return
+    import math, datetime
+    month = today[:7]
+    mins, page = 0, 1
+    while page <= 20:
+        r = requests.get(f"https://api.github.com/repos/{repo}/actions/runs",
+                         params={"created": f">={month}-01", "per_page": 100, "page": page},
+                         headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"}, timeout=30)
+        runs = r.json().get("workflow_runs", []) if r.ok else []
+        for x in runs:
+            if x.get("run_started_at") and x.get("status") == "completed":
+                a = datetime.datetime.fromisoformat(x["run_started_at"].replace("Z", "+00:00"))
+                b = datetime.datetime.fromisoformat(x["updated_at"].replace("Z", "+00:00"))
+                mins += max(1, math.ceil((b - a).total_seconds() / 60))
+        if len(runs) < 100:
+            break
+        page += 1
+    st["usage_day"] = today
+    st["usage_minutes"] = mins
+    limit = CONFIG.get("actions_free_minutes", 2000)
+    sent = st.setdefault("usage_alerts", {}).setdefault(month, [])
+    print(f"⏱ GitHub minutes used this month: about {mins} of {limit}")
+    for level in (1500, 1800, 1950):
+        if mins >= level and level not in sent:
+            left = max(0, limit - mins)
+            try:
+                send_mail(to, f"TurboDrive bot: {mins} of {limit} free GitHub minutes used",
+                          f"This month the bot has used about {mins} of its {limit} free GitHub Actions minutes "
+                          f"({left} left).\n\nWhen they run out, GitHub stops ALL bot runs (news and press releases) "
+                          f"until your next billing month.\n\nTo keep it running free: make the turbodrive-ai repo public "
+                          f"(Settings > Danger Zone > Change visibility), or ask Claude to reduce the number of runs.\n\n- TurboDrive bot")
+                sent.append(level)
+                log(f"📧 Minutes warning emailed ({mins} used)")
+            except Exception as e:
+                print("Minutes warning email failed:", str(e)[:150])
+            break
+
+
 def notify_published(title, url, subject=""):
     """Email you when a forwarded press release goes live (config notify_email, until notify_until)."""
     to, until = CONFIG.get("notify_email", ""), CONFIG.get("notify_until", "")
@@ -2613,6 +2665,10 @@ def main():
     ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
+    try:
+        usage_check(st)
+    except Exception as e:
+        print("minutes check failed:", str(e)[:150])
     try:
         hide_off_topic(st)
         unpublish_listed(st)
