@@ -413,7 +413,11 @@
   "6e78c8f8757f4642",
   "4c74ccff2533e295",
   "ba6789860ced5736",
-  "ae7dcbf69d6ec5a7"
+  "ae7dcbf69d6ec5a7",
+  "356593e5923bd701",
+  "75c5d670d1c0f81a",
+  "b8541592f4feca36",
+  "9161128b6d939298"
  ],
  "pairs": [],
  "recent_titles": [
@@ -684,14 +688,18 @@
   "Ride Sharing Market Size, Share & Forecast 2036",
   "EVs cross 10% of India's auto retail as sales surge nearly 50% in Jan-Nov",
   "Second Hand 2023 Mahindra XUV400 EL 39.4 KWH for sale at Rs. 11,49,000 in Mumbai.",
-  "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more"
+  "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more",
+  "Delhi L-G inaugurates traffic training park, calls for more such facilities",
+  "Assam's Dhubri launches ‘Zero Fatality Week’ campaign to prevent road accidents ahead of New Year",
+  "US Chinese car ban could also hit Mercedes-Benz, Volvo and other western brands",
+  "Renault, Nissan, Jeep, Citroen To Hike Prices In January 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 117,
+ "feed_turn": 118,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -806,11 +814,14 @@
   "citroenjeepcarsindia": 1796743253.0,
   "tataelectriccarsindia": 1796748211.0,
   "skodakylaqkushaqslavia": 1796748330.0,
-  "electricvehiclesindiacharging": 1796732242.5964737,
-  "mercedesbenzsclassmaybach": 1796732476.4376929
+  "electricvehiclesindiacharging": 1796752045.0,
+  "mercedesbenzsclassmaybach": 1796752301.0,
+  "traffictrainingparkdelhi": 1796737009.3562884,
+  "mercedesbenz": 1796737063.5436437,
+  "renaultandcitroencarsindia": 1796737289.344865
  },
  "pub_day": "2026-12-08",
- "pub_count": 27,
+ "pub_count": 30,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -867,7 +878,8 @@
   "card-157906499026967336": 6,
   "card-6700751848547102383": 8,
   "card-1198112412988944882": 4,
-  "card-7647082366212875749": 7
+  "card-7647082366212875749": 8,
+  "card-4779799286738702905": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
