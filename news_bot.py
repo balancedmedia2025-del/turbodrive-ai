@@ -2341,6 +2341,27 @@ def blogger(method, path, **kw):
     return r.json()
 
 
+def queued_posts(st):
+    """Posts Claude prepares for you (press releases, drive reports): queue/<name>.json + .html in this repo.
+    Each is published once, with its clean English web address (slug)."""
+    folder = os.path.join(os.path.dirname(os.path.abspath(__file__)), "queue")
+    if not os.path.isdir(folder) or not ENV("BLOG_ID_ML"):
+        return
+    done = st.setdefault("queued_done", {})
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(".json") or name in done:
+            continue
+        try:
+            meta = json.load(open(os.path.join(folder, name), encoding="utf-8"))
+            body = open(os.path.join(folder, meta["html"]), encoding="utf-8").read()
+            post = create_draft(ENV("BLOG_ID_ML"), meta["title"], body, meta.get("labels", ["വാർത്ത"]),
+                                draft=bool(meta.get("draft")), slug=meta.get("slug"))
+            done[name] = post.get("url", "")
+            log(f"📮 Published from queue: {meta['title'][:70]}\n🔗 {post.get('url', '')}")
+        except Exception as e:
+            log(f"❌ Queued post failed ({name}): {str(e)[:200]}")
+
+
 def create_draft(blog_id, title, content, label, draft=True, slug=None):
     labels = label if isinstance(label, list) else [label]
     if DRY_RUN:
@@ -2435,6 +2456,7 @@ def main():
     except Exception as e:
         log(f"❌ Label merge failed (will retry next run): {str(e)[:200]}")
     publish_ready()
+    queued_posts(st)
     try:
         press_releases(st)
     except Exception as e:
