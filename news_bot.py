@@ -934,6 +934,14 @@ def press_releases(st):
     for m in res.get("messages", []):
         msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
         heads = {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
+        if lid not in (msg.get("labelIds") or []):
+            # picked up by sender address only: accept it only if Gmail confirms it really came from that address
+            auth = " ".join(h["value"] for h in msg.get("payload", {}).get("headers", [])
+                            if h["name"].lower() == "authentication-results").lower()
+            if "dmarc=pass" not in auth and not ("spf=pass" in auth and "dkim=pass" in auth):
+                gmail("POST", f"/messages/{m['id']}/modify", json={"addLabelIds": [done]})
+                log(f"🛡 Press release ignored - sender could not be verified: {heads.get('from', '')[:60]}")
+                continue
         parts, photos = [], []
         _mail_text(m["id"], msg.get("payload", {}), parts, photos)
         text = "\n\n".join(p for p in parts if p.strip())[:15000]
