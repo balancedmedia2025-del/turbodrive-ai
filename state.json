@@ -317,7 +317,15 @@
   "818819eed943ce9d",
   "ee9fea2b252661a7",
   "708eaefa10afed00",
-  "9672ee0c37b67eae"
+  "9672ee0c37b67eae",
+  "5021a81342151a9e",
+  "b93caaa4eb60e854",
+  "958d6c7e1af9f998",
+  "b1612b46b44b7212",
+  "8b843c5bbe0df8cd",
+  "58a8034def839a43",
+  "78a903f3e5ff8a3c",
+  "52466ca5c52152d5"
  ],
  "pairs": [],
  "recent_titles": [
@@ -535,20 +543,25 @@
   "Fire and Injury Risks Prompt Safety Alerts for Several Car Models in Cyprus",
   "India needs long-term plan to accelerate electric CVs, says Principal Scientific Advisor",
   "India Motorcycle Market 2026: Sales Surge 18.3% as Electric Two-Wheelers Exceed 2 Million Units",
-  "DHL Launches EV Battery Logistics Network in India"
+  "DHL Launches EV Battery Logistics Network in India",
+  "Sales of EVs and hybrids overtake diesel cars in November",
+  "Second Hand 2023 MG ZS EV Exclusive for sale at Rs. 14,85,000 in Mumbai.",
+  "EVs account for 1 in every 10 vehicles sold in India, sales jump 50% in 2026",
+  "Eicher Motors Target Price Hiked For Second Time In 10 Days Amid Royal Enfield's 250cc Bike, Export Push",
+  "autoX Best of 2026 Contender: Royal Enfield Himalayan 440"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 94,
+ "feed_turn": 95,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
   "royalenfieldhimalayan750": 1796424511.0,
   "italjetdragster": 1796424478.0,
-  "mahindrabe07": 1796678290.5409608,
+  "mahindrabe07": 1796698313.0,
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
@@ -630,10 +643,13 @@
   "hyundaicreta": 1796685636.0,
   "italjetdragster459": 1796689376.0,
   "triumphbonnevillet100": 1796688253.0,
-  "electrictruckindia": 1796678538.784687
+  "electrictruckindia": 1796698342.0,
+  "delhitrafficpoliceechallan": 1796716955.0,
+  "mgzsev": 1796697402.1402483,
+  "royalenfieldhimalayan440": 1796697527.2037146
  },
  "pub_day": "2026-12-08",
- "pub_count": 3,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -678,7 +694,9 @@
   "7787552631187207039": 5,
   "7430233775779168676": 5,
   "card-4902756758991020796": 1,
-  "card-2802095145444127912": 1
+  "card-2802095145444127912": 1,
+  "card-6533604592427518607": 1,
+  "card-2657569938320849144": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -782,7 +800,25 @@
   "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/city.png": "library/honda-city/official-1.jpg",
   "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/amaze.png": "library/honda-amaze/official-1.jpg",
   "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/elevate_oct2026_v2.png": "library/honda-elevate/official-1.jpg",
-  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/zr-v.png": "library/honda-zr-v/official-1.jpg"
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/zr-v.png": "library/honda-zr-v/official-1.jpg",
+  "https://www.hondacarindia.com/web-data/models/carModelImage/modelimages2026/alpha_v1.png": "library/honda-alpha/official-1.jpg",
+  "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/v3-design-kv1-front-v2-1920x1080.webp": "library/toyota-innova-hycross/official-1.jpg",
+  "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-blackish-ageha-1600x910.webp": "library/toyota-innova-hycross/official-2.jpg",
+  "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/new-fortuner.webp": "library/toyota-fortuner/official-1.jpg",
+  "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/power-to-overpower-car.webp": "library/toyota-fortuner/official-2.jpg",
+  "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:cf19fb2c-73b8-4a25-a8cb-70c1f97e6c63/as/Suzuki_Baleno_3-4th-(Co-Dr)-Low-Angle_left_CMYK.png?width=1200&id=1&preferwebp=true": "library/maruti-suzuki-baleno/official-1.jpg",
+  "https://www.marutisuzuki.com/adobe/dynamicmedia/deliver/dm-aid--f81c4477-05ea-4054-9bdd-e55512352e83/Navigation_1920x1080_Swift.jpg?preferwebp=true&quality=80": "library/maruti-suzuki-swift/official-1.jpg",
+  "https://www.skoda-storyboard.com/direct-download/2026/10/DSC_3046_70e9404e-1920x1280.jpg": "library/skoda-kodiaq/official-1.jpg",
+  "https://www.skoda-storyboard.com/direct-download/2026/10/DSC_4218n_dcc09f2b-1920x1280.jpg": "library/skoda-kodiaq/official-2.jpg",
+  "https://www.tata.com/content/dam/tata/images/newsroom/business/desktop/avinyax2_slideshow_desktop_1920x1080.jpg": "library/tata-avinya-x/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/neira/banner/hyundai-neira-main-banner-pc-1920x1080.jpeg": "library/hyundai-neira/official-1.jpg",
+  "https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/neira/highlights/neira-bose-550x530.jpg": "library/hyundai-neira/official-2.jpg",
+  "https://www.tata.com/content/dam/tata/images/newsroom/business/desktop/tata-motors-bharat-expo2025_banner2_desktop_1920x1080.jpg": "library/bharat-mobility-global-expo/official-1.jpg",
+  "https://www.tvsmotor.com/-/media/Motosoul2026/MotosoulUpdatedNew/WebsitePageAssets/gallery-compressed-new/gallery-compressed-new/TVSMotoSoulWebsiteAdapts_Gallery-1200x1200-01.webp": "library/tvs-motosoul/official-1.jpg",
+  "https://www.tvsmotor.com/-/media/Motosoul/sdf/022A8564.jpg": "library/tvs-motosoul/official-2.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa4de1cb1/images/TH5D/large/Thar_Roxx_602x339.png": "library/mahindra-thar-roxx/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw3a9ff783/images/X7XO/large/AX7L_602x339_RubyVelvet.png": "library/mahindra-xuv-7xo/official-1.jpg",
+  "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc4930484/images/X3XO/large/S220_602x339.png": "library/mahindra-xuv-3xo/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -880,8 +916,10 @@
   "Yamaha FZ": 1796668519.558761,
   "Suzuki Access": 1796668522.5366237,
   "KTM Duke 390": 1796677715.8803582,
-  "KTM Duke 200": 1796677724.7719378
+  "KTM Duke 200": 1796677724.7719378,
+  "Ola S1 Pro": 1796697153.5879247
  },
  "off_topic_hidden_v1": true,
- "model_photo_fix_v1": true
+ "model_photo_fix_v1": true,
+ "_cards_tried": 2
 }
