@@ -388,7 +388,9 @@
   "a3934521bf42c3b0",
   "1c53d6d1f8a3d1b0",
   "a7343e2836996593",
-  "6f4be98434918e1e"
+  "6f4be98434918e1e",
+  "c01194d0efc89880",
+  "60f6cfb62e1e0e0c"
  ],
  "pairs": [],
  "recent_titles": [
@@ -646,14 +648,15 @@
   "India’s EV sales cross 10% of overall vehicle retail for first time in November",
   "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
   "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
-  "India EV Sales Soar 51% in Nov, Cross 10% Penetration"
+  "India EV Sales Soar 51% in Nov, Cross 10% Penetration",
+  "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 111,
+ "feed_turn": 112,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -823,8 +826,8 @@
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
   "card-6700751848547102383": 5,
-  "card-1198112412988944882": 1,
-  "card-7647082366212875749": 1
+  "card-1198112412988944882": 2,
+  "card-7647082366212875749": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1069,7 +1072,8 @@
   "page-contact.json": "https://www.turbodriveindia.com/p/contact.html",
   "page-disclaimer.json": "https://www.turbodriveindia.com/p/disclaimer.html",
   "page-privacy.json": "https://www.turbodriveindia.com/p/privacy-policy.html",
-  "page-contact-v2.json": "https://www.turbodriveindia.com/p/contact.html"
+  "page-contact-v2.json": "https://www.turbodriveindia.com/p/contact.html",
+  "page-contact-v3.json": "https://www.turbodriveindia.com/p/contact.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
