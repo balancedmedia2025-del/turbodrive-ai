@@ -1,9 +1,9 @@
-name: Press releases (weekdays, hourly 11 AM - 7 PM IST)
+name: Press releases (started by the Gmail watcher)
 
 on:
   schedule:
-    - cron: "30 5-13 * * 1-5"  # Mon-Fri, every hour 11:00 AM - 7:00 PM IST (no weekend runs)
-  workflow_dispatch: {}
+    - cron: "30 13 * * *"      # one safety check a day at 7:00 PM IST, in case the watcher missed a mail
+  workflow_dispatch: {}         # the Gmail watcher (Apps Script in turboprbot@gmail.com) starts this
 
 permissions:
   contents: read
