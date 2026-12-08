@@ -900,8 +900,14 @@ def press_releases(st):
             log(f"ℹ️ Press releases: Gmail label '{label}' not found in the press-release inbox - create it with exactly this name")
             return 0
         done = _label_id("TD-Published", create=True)
-        res = gmail("GET", "/messages", params={"labelIds": lid, "q": "-label:TD-Published newer_than:14d",
-                                                 "maxResults": CONFIG.get("pr_max_per_run", 3)})
+        senders = [x.strip() for x in CONFIG.get("pr_senders", []) if x.strip()]
+        if senders:   # no Gmail filter needed: mail from your own address(es) counts as a press release
+            who = " OR ".join(f"from:{x}" for x in senders)
+            res = gmail("GET", "/messages", params={"q": f'(label:"{label}" OR {who}) -label:TD-Published newer_than:14d',
+                                                     "maxResults": CONFIG.get("pr_max_per_run", 3)})
+        else:
+            res = gmail("GET", "/messages", params={"labelIds": lid, "q": "-label:TD-Published newer_than:14d",
+                                                     "maxResults": CONFIG.get("pr_max_per_run", 3)})
     except PermissionError:
         log("ℹ️ Press releases: the bot doesn't have Gmail permission yet (see setup step for press releases).")
         return 0
