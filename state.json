@@ -335,7 +335,11 @@
   "55d0a7c1b0e08476",
   "3e627f4d66cddf59",
   "905531f31c41c2ac",
-  "7f5ef99962feb9d5"
+  "7f5ef99962feb9d5",
+  "096b4ad289b34c87",
+  "e7e2507188a12da9",
+  "554a0cf7f676fbd1",
+  "bfab0b6a3e125067"
  ],
  "pairs": [],
  "recent_titles": [
@@ -565,14 +569,18 @@
   "Toyota Innova Hycross Facelift Reaches Dealerships, Deliveries Begin Soon",
   "5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457",
   "JSW Combat vs. Competition: How Does The New PHEV SUV Compare To Others In India",
-  "Kia India Announces Year-End Discounts Of Up To ₹1.70 Lakh On Select Models"
+  "Kia India Announces Year-End Discounts Of Up To ₹1.70 Lakh On Select Models",
+  "Two killed, multiple people injured in major collision in front of car wash",
+  "6 New 7 Seat SUVs Confirmed For 2027: Renault Boreal To Mahindra BE07",
+  "Interview: Nicael Designs Founders On Blending Automotive Engineering With Contemporary Furniture",
+  "Hyundai Bayon Gets Rs. 1.0 Lakh Year-End Discounts In Dec 2026"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 101,
+ "feed_turn": 102,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -722,7 +730,8 @@
   "card-2657569938320849144": 2,
   "6774801386261267238": 1,
   "4622918065018379932": 1,
-  "3255264235940817542": 4
+  "3255264235940817542": 4,
+  "card-3255264235940817542": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -955,7 +964,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 0,
+ "_cards_tried": 1,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true
