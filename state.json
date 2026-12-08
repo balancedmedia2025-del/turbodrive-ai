@@ -419,7 +419,11 @@
   "b8541592f4feca36",
   "9161128b6d939298",
   "69d1acd6ce9c3514",
-  "a9320d44789f9a28"
+  "a9320d44789f9a28",
+  "36bcceb14da3e728",
+  "20f2664bdd42c66d",
+  "59b913dea26c2d82",
+  "87bb4e75e04de29a"
  ],
  "pairs": [],
  "recent_titles": [
@@ -695,14 +699,16 @@
   "Assam's Dhubri launches ‘Zero Fatality Week’ campaign to prevent road accidents ahead of New Year",
   "US Chinese car ban could also hit Mercedes-Benz, Volvo and other western brands",
   "Renault, Nissan, Jeep, Citroen To Hike Prices In January 2027",
-  "Ferrari CEO admits wrong colour used for launch of Luce EV model"
+  "Ferrari CEO admits wrong colour used for launch of Luce EV model",
+  "Goa grants one-year relaxation to private bus operators under Mhaji Bus Scheme",
+  "GK: Which City Is Known As India's 'No-Honking City'?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 120,
+ "feed_turn": 121,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -883,8 +889,8 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 2,
-  "card-3460573186671699784": 2
+  "card-1082162428132852360": 3,
+  "card-3460573186671699784": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1134,7 +1140,8 @@
   "page-about-email.json": "https://www.turbodriveindia.com/p/about-us.html",
   "page-privacy-v2.json": "https://www.turbodriveindia.com/p/privacy-policy.html",
   "maruti-suzuki-app-6-million.json": "https://www.turbodriveindia.com/2026/12/maruti-suzuki-app-6-million-downloads.html",
-  "page-car-advisor.json": "https://www.turbodriveindia.com/p/car-advisor.html"
+  "page-car-advisor.json": "https://www.turbodriveindia.com/p/car-advisor.html",
+  "page-car-advisor-v2.json": "https://www.turbodriveindia.com/p/car-advisor.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
