@@ -814,6 +814,54 @@ def last_resort_photo(a, *texts):
     return None
 
 
+EV_RX = re.compile(r"(\belectric\b|\bev\b|\bevs\b|\be-|\bkwh\b|ather|ola s1|ola electric|iqube|chetak|vida|ultraviolette|"
+                   r"revolt|e vitara|xev|be 6|nexon ev|ev6|ev9|ioniq|byd|tesla|vinfast|windsor|comet ev|zs ev|tvs x\b|"
+                   r"ഇലക്ട്രിക്|ഇവി\b|ഇ-സ്കൂട്ടർ|ചാർജിങ്)", re.I)
+TWO_W_RX = re.compile(r"(scooter|motorcycle|\bbike|two-wheeler|2w\b|ather|ola s1|iqube|chetak|vida|ultraviolette|revolt|"
+                      r"e-access|tvs x\b|activa e|qc1|സ്കൂട്ടർ|ബൈക്ക്|ഇരുചക്ര)", re.I)
+
+
+def ev_labels(labels, *texts):
+    """Electric stories also go to 'ഇലക്ട്രിക് കാർ' or 'ഇലക്ട്രിക് ബൈക്ക്' (scooters + motorcycles)."""
+    t = " ".join(x for x in texts if x)
+    two_w = any(l in labels for l in ("ബൈക്ക്", "സ്കൂട്ടർ")) or bool(TWO_W_RX.search(t))
+    is_ev = "ഇലക്ട്രിക്" in labels or bool(EV_RX.search(t))
+    if not is_ev:
+        return labels
+    out = list(labels) + ["ഇലക്ട്രിക്", "ഇലക്ട്രിക് ബൈക്ക്" if two_w else "ഇലക്ട്രിക് കാർ"]
+    return list(dict.fromkeys(out))
+
+
+def ev_relabel(st):
+    """One-time: sort existing posts into the new Electric cars / Electric bikes sections, and video posts
+    into Car videos / Bike videos."""
+    if st.get("ev_relabel_v1") or DRY_RUN or not ENV("BLOG_ID_ML"):
+        return
+    blog = ENV("BLOG_ID_ML")
+    token, n = None, 0
+    while True:
+        params = {"status": "live", "view": "ADMIN", "maxResults": 100, "fetchBodies": "false"}
+        if token:
+            params["pageToken"] = token
+        res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+        for p in res.get("items", []):
+            labels = p.get("labels") or []
+            text = p.get("title", "") + " " + p.get("url", "").replace("-", " ")
+            new = labels
+            if any(l in labels for l in ("ഇലക്ട്രിക്", "ബൈക്ക്", "സ്കൂട്ടർ", "വാർത്ത", "വില", "വരാനിരിക്കുന്നവ")):
+                new = ev_labels(labels, text)
+            if "വീഡിയോ" in labels:
+                new = list(dict.fromkeys(new + ["ബൈക്ക് വീഡിയോ" if TWO_W_RX.search(text) else "കാർ വീഡിയോ"]))
+            if new != labels:
+                blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"labels": new})
+                n += 1
+        token = res.get("nextPageToken")
+        if not token:
+            break
+    log(f"⚡ Sorted {n} older posts into Electric cars / Electric bikes / Car videos / Bike videos")
+    st["ev_relabel_v1"] = True
+
+
 def press_releases(st):
     """Press releases you forward (Gmail label "TurboDrive PR") are rewritten in Malayalam and
     PUBLISHED straight away - no approval needed. Each email is marked "TD-Published" afterwards."""
@@ -2181,6 +2229,9 @@ def write_article(item, source_text, style, lang):
     out["models"] = [str(m).strip() for m in ms if str(m).strip()][:10]
     brand = out["brand"] = str(out.get("brand") or "").strip()
     out["labels"] = [out["label"]]
+    if lang == "ml":
+        out["labels"] = ev_labels(out["labels"], out.get("title", ""), out.get("image_query", ""),
+                                  " ".join(out["models"]), item.get("title", "") if isinstance(item, dict) else "")
     if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
         out["labels"].append(brand.title() if brand.islower() else brand)
     return out
@@ -2503,6 +2554,7 @@ def main():
         unpublish_listed(st)
         restore_posts(st)
         swap_photos(st)
+        ev_relabel(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
     try:
