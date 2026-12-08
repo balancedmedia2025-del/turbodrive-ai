@@ -732,7 +732,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 130,
+ "feed_turn": 131,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -923,9 +923,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 12,
+  "card-1082162428132852360": 13,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 3
+  "card-122738524695587231": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1177,7 +1177,8 @@
   "maruti-suzuki-app-6-million.json": "https://www.turbodriveindia.com/2026/12/maruti-suzuki-app-6-million-downloads.html",
   "page-car-advisor.json": "https://www.turbodriveindia.com/p/car-advisor.html",
   "page-car-advisor-v2.json": "https://www.turbodriveindia.com/p/car-advisor.html",
-  "page-kevin.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
+  "page-kevin.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
+  "page-kevin-v2.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
