@@ -626,8 +626,8 @@ def gmail_token():
     if _gtoken["v"] and time.time() - _gtoken["t"] < 3000:
         return _gtoken["v"]
     r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": (ENV("GOOGLE_CLIENT_ID") or "").strip(),
-        "client_secret": (ENV("GOOGLE_CLIENT_SECRET") or "").strip(),
+        "client_id": (ENV("GMAIL_CLIENT_ID") or ENV("GOOGLE_CLIENT_ID") or "").strip(),
+        "client_secret": (ENV("GMAIL_CLIENT_SECRET") or ENV("GOOGLE_CLIENT_SECRET") or "").strip(),
         "refresh_token": rt, "grant_type": "refresh_token"}, timeout=30)
     if r.status_code >= 400:
         log(f"❌ Press-release Gmail login failed ({r.status_code}): {r.text[:200]}\n"

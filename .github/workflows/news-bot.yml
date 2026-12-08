@@ -32,6 +32,8 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
           GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
           BLOG_ID_ML: ${{ secrets.BLOG_ID_ML }}
           BLOG_ID_EN: ${{ secrets.BLOG_ID_EN }}
           IMAGES_TOKEN: ${{ secrets.IMAGES_TOKEN }}
