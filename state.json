@@ -385,8 +385,9 @@
   "101f1874cf6e2f45",
   "e857f553fa95d2b8",
   "a558fc5ed2523ba8",
-  "fe8066e34fe7e50f",
-  "60f6cfb62e1e0e0c",
+  "a3934521bf42c3b0",
+  "1c53d6d1f8a3d1b0",
+  "a7343e2836996593",
   "6f4be98434918e1e"
  ],
  "pairs": [],
@@ -645,8 +646,7 @@
   "India’s EV sales cross 10% of overall vehicle retail for first time in November",
   "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
   "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
-  "Maruti Suzuki App Crosses 6 Million Downloads, Adds AI-Based Mobility Features",
-  "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut"
+  "India EV Sales Soar 51% in Nov, Cross 10% Penetration"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -764,7 +764,7 @@
   "tvsiqubeelectricscooter": 1796736515.0,
   "electricvehicleschargingstationindia": 1796740614.0,
   "renaultcarsindialineup": 1796741272.0,
-  "marutisuzukiapp": 1796721876.392143
+  "marutisuzukiapp": 1796741683.0
  },
  "pub_day": "2026-12-08",
  "pub_count": 23,
@@ -822,7 +822,8 @@
   "card-1652008707989230640": 24,
   "card-4622918065018379932": 24,
   "card-157906499026967336": 6,
-  "card-6700751848547102383": 6,
+  "card-6700751848547102383": 5,
+  "card-1198112412988944882": 1,
   "card-7647082366212875749": 1
  },
  "brand_photo_fix_v1": true,
@@ -1067,7 +1068,8 @@
   "mahindra-xev-9e-stiluxe-launch.json": "https://www.turbodriveindia.com/2026/12/mahindra-xev-9e-stiluxe-launched-price.html",
   "page-contact.json": "https://www.turbodriveindia.com/p/contact.html",
   "page-disclaimer.json": "https://www.turbodriveindia.com/p/disclaimer.html",
-  "page-privacy.json": "https://www.turbodriveindia.com/p/privacy-policy.html"
+  "page-privacy.json": "https://www.turbodriveindia.com/p/privacy-policy.html",
+  "page-contact-v2.json": "https://www.turbodriveindia.com/p/contact.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
