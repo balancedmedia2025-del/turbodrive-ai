@@ -292,19 +292,21 @@ def backfill_photos(st):
     if DRY_RUN or not blog:
         return
     tries = st.setdefault("photo_tries2", {})
+    st["_cards_tried"] = 0
     res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN", "fetchBodies": "true",
                                                          "maxResults": 25})
     done = 0
     for p in res.get("items", []):
-        if done >= CONFIG.get("backfill_per_run", 8):
+        if done >= CONFIG.get("backfill_per_run", 8) or time_left() < 7:   # keep time for today's news
             break
         content = p.get("content", "")
         card = re.search(r'<img[^>]+src="[^"]*-card\.(?:png|jpg)', content)
         if card:
             # title-card posts: keep looking for a real photo (up to 24 tries), then swap it in
             ck = "card-" + p["id"]
-            if tries.get(ck, 0) >= 24:
+            if tries.get(ck, 0) >= 24 or st.get("_cards_tried", 0) >= 2:
                 continue
+            st["_cards_tried"] = st.get("_cards_tried", 0) + 1
             tries[ck] = tries.get(ck, 0) + 1
             last_try = False
         else:
@@ -1517,6 +1519,10 @@ def verify_photo(url, query, scene=False):
     body = {"contents": [{"role": "user", "parts": [
         {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(raw).decode()}}, {"text": prompt}]}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 600}}
+    if time_left() < 0:
+        PHOTO_LOG.append("out of time")
+        return None
+    models = [m for m in (CONFIG.get("vision_models") or models) if m not in EXHAUSTED]
     for model in models:
         for attempt in range(2):
             try:
@@ -1524,8 +1530,14 @@ def verify_photo(url, query, scene=False):
                                   headers={"x-goog-api-key": key}, json=body, timeout=90)
             except Exception:
                 continue
-            if r.status_code in (429, 500, 502, 503, 504):
-                time.sleep(15 * (attempt + 1))
+            if r.status_code == 429:
+                if "PerDay" in r.text or attempt:
+                    EXHAUSTED.add(model)       # free daily limit used up: don't wait, use the next model
+                    break
+                time.sleep(8)
+                continue
+            if r.status_code in (500, 502, 503, 504):
+                time.sleep(8 * (attempt + 1))
                 continue
             if r.status_code >= 400:
                 PHOTO_LOG.append(f"AI check error {r.status_code} ({model})")
@@ -1786,6 +1798,15 @@ class QuotaReached(Exception):
     pass
 
 
+EXHAUSTED = set()          # Gemini models whose free limit ran out during this run: skip them, no waiting
+RUN_START = time.time()
+
+
+def time_left():
+    """Minutes left before GitHub stops the run (we stop extra photo work ~4 min before)."""
+    return CONFIG.get("run_budget_min", 11) - (time.time() - RUN_START) / 60
+
+
 def gemini(system, user, search=None):
     """Call Google Gemini (free tier). Key comes from the GEMINI_API_KEY secret.
     With search on, Gemini looks up prices and specs on Google Search (free daily allowance);
@@ -1809,6 +1830,8 @@ def gemini(system, user, search=None):
         return b
 
     for model in models:
+        if model in EXHAUSTED:
+            continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         attempt = 0
         while attempt < 2:
@@ -1823,6 +1846,8 @@ def gemini(system, user, search=None):
                 search = False
                 continue
             if r.status_code == 429:  # free limit for this model: try the next model
+                if "PerDay" in r.text:
+                    EXHAUSTED.add(model)
                 quota_hits += 1
                 last = f"{model} free limit reached"
                 break
@@ -1927,7 +1952,11 @@ def research(item, source_text):
            f"HEADLINE: {item['title']}\nSUMMARY: {item['summary'][:1500]}\nTEXT: {source_text[:3000]}")
     key = ENV("GEMINI_API_KEY", "").strip()
     models = [CONFIG["model"]] + [m for m in CONFIG.get("fallback_models", []) if m != CONFIG["model"]]
+    if CONFIG.get("_no_research"):
+        return web_research(item)
     for model in models:
+        if model in EXHAUSTED:
+            continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(2):
             try:
@@ -1953,6 +1982,7 @@ def research(item, source_text):
             break
     if not _research_note["said"]:
         _research_note["said"] = True
+        CONFIG["_no_research"] = True   # don't spend more calls on it this run
         log("ℹ️ Gemini's Google Search isn't available on this key - reading trusted auto websites directly instead.")
     return web_research(item)
 
@@ -2323,6 +2353,9 @@ def main():
     log(f"Found {len(items)} news item(s) to look at.")
     for item in items:
         if made >= CONFIG["max_drafts_per_run"]:
+            break
+        if time_left() < 1.5:
+            log("⏱ Time is up for this run - the remaining news will be looked at next run.")
             break
         if not item["is_note"]:
             k = key_for(item["link"] or item["title"])
