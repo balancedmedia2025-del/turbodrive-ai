@@ -733,6 +733,11 @@ def host_photo(raw, name, slug, n):
     try:
         import io, base64
         from PIL import Image
+        try:   # iPhone photos (.HEIC)
+            from pillow_heif import register_heif_opener
+            register_heif_opener()
+        except Exception:
+            pass
         im = Image.open(io.BytesIO(raw))
         if im.width < 500 or im.height < 300:          # logos, signatures, icons
             return None
@@ -751,6 +756,55 @@ def host_photo(raw, name, slug, n):
     except Exception as e:
         print("photo skipped:", name, e)
         return None
+
+
+def pr_photo_fix(st):
+    """Press photos that were missed (e.g. iPhone .HEIC files): config.json -> pr_photo_fix
+    [{"subject": "word in the email subject", "post": "part of the post address"}].
+    Puts the email's photos into the post in place of the title card. Only touches posts still showing a card."""
+    fixes = [f for f in CONFIG.get("pr_photo_fix", []) if f.get("subject") and f.get("post")]
+    blog = ENV("BLOG_ID_ML")
+    if not fixes or DRY_RUN or not blog:
+        return
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 100})
+    for f in fixes:
+        p = next((x for x in res.get("items", []) if f["post"] in x.get("url", "")), None)
+        if not p:
+            continue
+        soup = BeautifulSoup(p.get("content", ""), "html.parser")
+        first = soup.find("img")
+        if not first or "card" not in first.get("src", ""):
+            continue   # already fixed
+        try:
+            found = gmail("GET", "/messages", params={"q": f'subject:({f["subject"]}) newer_than:30d', "maxResults": 5})
+        except Exception as e:
+            log(f"❌ Photo fix: Gmail search failed: {str(e)[:150]}")
+            continue
+        photos = []
+        for m in found.get("messages", []):
+            msg = gmail("GET", f"/messages/{m['id']}", params={"format": "full"})
+            _mail_text(m["id"], msg.get("payload", {}), [], photos)
+            if photos:
+                break
+        slug = f["post"].rstrip("/").split("/")[-1].replace(".html", "") + "-pr"
+        hosted = [h for h in (host_photo(raw, n, slug, i) for i, (n, raw) in
+                              enumerate(photos[:CONFIG.get("pr_max_images", 4)], 1)) if h]
+        if not hosted:
+            log(f"🖼 Photo fix: no usable photo found in the email for {f['post']}")
+            continue
+        first["src"] = hosted[0]["url"]
+        first["width"], first["height"] = str(hosted[0]["w"]), str(hosted[0]["h"])
+        if "srcset" in first.attrs:
+            del first["srcset"]
+        if len(hosted) > 1:
+            alt = html.escape(p.get("title", ""))
+            extra = "<h2>ചിത്രങ്ങൾ</h2>" + "".join(
+                f'<figure style="margin:0 0 14px"><img src="{h["url"]}" alt="{alt}" width="{h["w"]}" '
+                f'height="{h["h"]}" loading="lazy" style="width:100%;height:auto"/></figure>' for h in hosted[1:])
+            soup.append(BeautifulSoup(extra, "html.parser"))
+        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+        log(f"🖼 Press photos added ({len(hosted)}): {p.get('title', '')[:70]}\n🔗 {p.get('url', '')}")
 
 
 LABEL_EN = {"വാർത്ത": "NEWS", "വരാനിരിക്കുന്നവ": "UPCOMING", "ഇലക്ട്രിക്": "ELECTRIC", "ബൈക്ക്": "BIKES",
@@ -2865,6 +2919,10 @@ def main():
 def pr_only():
     """Quick run (every 5 minutes): only forwarded press releases. Exits in seconds when there is no new mail."""
     st = load_state()
+    try:
+        pr_photo_fix(st)
+    except Exception as e:
+        log(f"❌ Photo fix failed: {str(e)[:200]}")
     try:
         n = press_releases(st)
     except Exception as e:

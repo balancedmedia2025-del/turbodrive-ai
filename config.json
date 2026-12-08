@@ -2690,5 +2690,11 @@
   "notify_until": "2026-12-11",
   "pr_fast": true,
   "usage_alert_email": "contact.kevindrives@gmail.com",
-  "actions_free_minutes": 2000
+  "actions_free_minutes": 2000,
+  "pr_photo_fix": [
+    {
+      "subject": "Axor",
+      "post": "axor-helmets-riding-gear-motoverse-2026"
+    }
+  ]
 }

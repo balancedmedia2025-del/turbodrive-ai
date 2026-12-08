@@ -3,3 +3,4 @@ requests
 beautifulsoup4
 pypdf>=4.0
 Pillow
+pillow-heif
