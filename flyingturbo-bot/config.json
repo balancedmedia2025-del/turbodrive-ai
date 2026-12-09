@@ -1,0 +1,22 @@
+{
+  "site_name": "Flying Turbo",
+  "site_url": "https://www.flyingturbo.com",
+  "max_drafts_per_run": 4,
+  "max_age_hours": 30,
+  "auto_publish": false,
+  "model": "gemini-flash-latest",
+  "fallback_models": ["gemini-flash-lite-latest", "gemini-2.5-flash"],
+  "pause_seconds": 15,
+  "labels": ["News", "Airlines", "Airports", "Routes", "Aircraft", "Reviews", "Defence", "Air Shows"],
+  "feeds": [
+    "https://news.google.com/rss/search?q=(Kochi+OR+Cochin)+airport+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=(Thiruvananthapuram+OR+Kozhikode+OR+Calicut+OR+Kannur)+airport+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=Kerala+Gulf+flights+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=(%22Air+India+Express%22+OR+IndiGo+OR+%22Akasa+Air%22+OR+%22Air+India%22)+new+route+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=DGCA+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=(Boeing+OR+Airbus)+India+aircraft+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=(Emirates+OR+%22Qatar+Airways%22+OR+Etihad+OR+%22Saudia%22)+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=(%22Indian+Air+Force%22+OR+Tejas+OR+HAL)+aircraft+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=India+airfare+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  ]
+}
