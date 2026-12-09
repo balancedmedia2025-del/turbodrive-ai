@@ -499,7 +499,16 @@
   "ee72dd30d717873d",
   "05029bfb5ccf04d9",
   "d3f3922df4308fcf",
-  "7155d507d2c816e5"
+  "7155d507d2c816e5",
+  "948da2a95ec01909",
+  "6cf9139b065fa6e6",
+  "8d9247311bcd94c4",
+  "6dbb04673b015849",
+  "ae4311e6758085a1",
+  "26f6b5a232e4ecc0",
+  "37c448f86609dd5d",
+  "61bdc59ec5e1a358",
+  "85f71795b7cb65af"
  ],
  "pairs": [],
  "recent_titles": [
@@ -823,14 +832,21 @@
   "KTM Adventure Rally Kerala Dates Announced",
   "More sprints and engine tweaks - what's new in F1 in 2027?",
   "Car hits pilgrim bus in Pala, two killed",
-  "2026 Volkswagen Virtus Facelift - Top 7 Confirmed And Expected Changes"
+  "2026 Volkswagen Virtus Facelift - Top 7 Confirmed And Expected Changes",
+  "Less than 10 percent of our EV buyers opt for BaaS: Mahindra CEO",
+  "Updated Hyundai Santa Fe Revealed With New Design And 17-Inch Touchscreen",
+  "Red Bull's Frenchman ends F1 season fastest after 113 laps",
+  "1st Car Treasure Trail Made Grand Debut in Kolkata",
+  "Mahindra Vision S Could Get Factory-Fitted CNG Option Like XUV 3XO ZNG",
+  "Royal Enfield Interceptor 650 Twins Get Rally-Ready Custom Builds for Great Malle Rally",
+  "Kia Sorento secures 5-star Bharat NCAP rating, scores 30.29 in adult occupant protection"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 150,
+ "feed_turn": 151,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -849,7 +865,7 @@
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796831433.0,
   "mghectortomahawkphev": 1796465173.8075705,
-  "mahindraxev9e": 1796465227.5491843,
+  "mahindraxev9e": 1796836633.8875625,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
@@ -983,10 +999,11 @@
   "yamahar15v4": 1796849865.0,
   "ktm160duke": 1796850036.0,
   "bmwixelectricsuv": 1796850219.0,
-  "volkswagenvirtusfacelift": 1796832513.7935443
+  "volkswagenvirtusfacelift": 1796852315.0,
+  "hyundaisantafefacelift": 1796836668.0066583
  },
  "pub_day": "2026-12-09",
- "pub_count": 20,
+ "pub_count": 22,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1054,8 +1071,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 1,
-  "card-7932886838216807015": 1
+  "card-5093040973248492469": 2,
+  "card-7932886838216807015": 1,
+  "card-893514610402098222": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
