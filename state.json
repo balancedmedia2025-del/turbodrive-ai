@@ -487,7 +487,11 @@
   "6e383a4efe1b441e",
   "4d1fc9b1d999d6cc",
   "9988cd772aa99838",
-  "3ef6caeb3c9a1fe3"
+  "3ef6caeb3c9a1fe3",
+  "d787bfd69c68ea69",
+  "dfe41ee7265c1013",
+  "3209788e3165e980",
+  "d629863f9a205110"
  ],
  "pairs": [],
  "recent_titles": [
@@ -803,14 +807,17 @@
   "When is the earliest Antonelli could win the title?",
   "ഹായിലിലെ മണലാരണ്യത്തിലൂടെ സൗദി നിർമ്മിത ഇലക്ട്രിക് കാർ ഓടിച്ച് ടൂറിസം മന്ത്രി",
   "Scrambler 400 X spy shots: what the T40 TFT update brings",
-  "Exploring North Kerala on two wheels: A weekend in the western ghats"
+  "Exploring North Kerala on two wheels: A weekend in the western ghats",
+  "Yamaha R15 V4 Metallic Red Colour Discontinued",
+  "Updated KTM 160 Duke Spotted Ahead of Launch: Likely to Get Quickshifter and Traction Control",
+  "BMW iX production to end in December 2026 after five years"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 148,
+ "feed_turn": 149,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -957,10 +964,15 @@
   "royalenfieldhimalayan750": 1796802769.3359966,
   "citroenbasalt": 1796824496.0,
   "nissan7seatsuv": 1796837452.0,
-  "nissanskyline": 1796837487.0
+  "nissanskyline": 1796837487.0,
+  "ds3dsperformanceline": 1796846806.0,
+  "leapmotorb03x": 1796846731.0,
+  "yamahar15v4": 1796830064.5798779,
+  "ktm160duke": 1796830211.9216359,
+  "bmwixelectricsuv": 1796830282.10483
  },
  "pub_day": "2026-12-09",
- "pub_count": 15,
+ "pub_count": 18,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1026,7 +1038,8 @@
   "card-5795716453459859217": 1,
   "card-5310151317387896387": 7,
   "card-4412489850949946702": 6,
-  "card-8581601231201806976": 1
+  "card-8581601231201806976": 2,
+  "card-2409101498102216760": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
