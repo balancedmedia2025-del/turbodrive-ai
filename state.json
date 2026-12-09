@@ -455,7 +455,13 @@
   "67165187d1ba4df3",
   "b5d1fcdf3c3d2222",
   "9be26d87d44b47ea",
-  "b34e9dbc96fb9a44"
+  "b34e9dbc96fb9a44",
+  "17e828b505a6f370",
+  "62e67e51a35d8b9f",
+  "b3a32335d5581f3e",
+  "a9b6d57632342ef8",
+  "d5fc4e34ea9111e3",
+  "97a25af8b9c86153"
  ],
  "pairs": [],
  "recent_titles": [
@@ -753,14 +759,16 @@
   "Merely 23 Flex Fuel cars sold in India since June '26 launch",
   "Kerala's Underage Driving Problem Is Getting Harder To Ignore",
   "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross",
-  "Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share"
+  "Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share",
+  "India EV penetration crosses 10% in CY2026, grows 50% YoY",
+  "JSW Eco Mobility woos private equity to fund its electric bus fleet"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 141,
+ "feed_turn": 142,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -897,7 +905,10 @@
   "tatatiagoev": 1796804685.0,
   "marutiwagonrbioflex": 1796807012.0,
   "keralapolicetrafficinspection": 1796807038.0,
-  "toyotafortunersuv": 1796807082.0
+  "toyotafortunersuv": 1796807082.0,
+  "citroeneloconceptcar": 1796812192.0,
+  "marutisuzukidrivingtesttrack": 1796811319.0,
+  "triumphtf450x": 1796811291.0
  },
  "pub_day": "2026-12-09",
  "pub_count": 6,
@@ -963,7 +974,9 @@
   "card-3460573186671699784": 9,
   "card-122738524695587231": 14,
   "card-7792736542005588033": 3,
-  "card-5795716453459859217": 1
+  "card-5795716453459859217": 1,
+  "card-5310151317387896387": 1,
+  "card-4412489850949946702": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
