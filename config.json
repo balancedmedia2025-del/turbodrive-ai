@@ -2415,6 +2415,25 @@
   ],
   "max_news_age_hours": 24,
   "topic_photos": {
+    "flex-fuel": [
+      "flex fuel",
+      "flex-fuel",
+      "flexfuel",
+      "ethanol",
+      "E20",
+      "E27",
+      "E85",
+      "E100",
+      "biofuel",
+      "bio-fuel",
+      "ethanol blending",
+      "ethanol-blended",
+      "FFV",
+      "എഥനോൾ",
+      "ഫ്ലെക്സ് ഫ്യൂവൽ",
+      "ഫ്ലക്സ് ഫ്യൂവൽ",
+      "ജൈവ ഇന്ധന"
+    ],
     "car-modification": [
       "modified car",
       "modified cars",
