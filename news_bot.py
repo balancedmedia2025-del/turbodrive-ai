@@ -276,6 +276,54 @@ def swap_photos(st):
         done.append(json.dumps(w, sort_keys=True))
 
 
+def topic_backfill(st):
+    """Old posts that only have a TurboDrive title card get a matching photo from your library
+    (toll plaza, road safety, car modification, traffic police ...: config.json -> topic_photos).
+    Matching uses the headline only. Up to 'topic_backfill_per_run' posts per run (default 20)."""
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog or not CONFIG.get("topic_photos"):
+        return
+    done = st.setdefault("topic_backfill_done", [])
+    limit, changed, page, seen = CONFIG.get("topic_backfill_per_run", 20), 0, None, 0
+    lib = _library_files()
+    while changed < limit and seen < 600:
+        params = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+        if page:
+            params["pageToken"] = page
+        res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+        for p in res.get("items", []):
+            seen += 1
+            if p["id"] in done or changed >= limit:
+                continue
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            img = soup.find("img")
+            if not img or "-card" not in img.get("src", ""):
+                continue
+            title = p.get("title", "")
+            pic = None
+            for folder, words in CONFIG["topic_photos"].items():
+                if any(_has_word(title, w) for w in words):
+                    pics = sorted(f for f in lib if f.lower().startswith(f"library/{folder}/"))
+                    if pics:
+                        pic = pics[int(p["id"][-6:]) % len(pics)]
+                        break
+            if not pic:
+                continue
+            img["src"] = f"https://cdn.jsdelivr.net/gh/{_library_repo()}@main/{pic}"
+            for a in ("srcset", "width", "height"):
+                if a in img.attrs:
+                    del img[a]
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+            done.append(p["id"])
+            changed += 1
+            log(f"🗂 Title card replaced with library photo ({pic.split('/')[1]}): {title[:70]}")
+        page = res.get("nextPageToken")
+        if not page:
+            break
+    if changed:
+        print(f"topic backfill: {changed} post(s) updated")
+
+
 def restore_posts(st):
     """One-time repairs (8 Dec): wrong photos that replaced title cards (building, other scooters) -> card back."""
     if st.get("restore_v3") or DRY_RUN or not ENV("BLOG_ID_ML"):
@@ -2732,6 +2780,7 @@ def main():
         unpublish_listed(st)
         restore_posts(st)
         swap_photos(st)
+        topic_backfill(st)
         ev_relabel(st)
     except Exception as e:
         log(f"🚫 off-topic check failed: {str(e)[:150]}")
