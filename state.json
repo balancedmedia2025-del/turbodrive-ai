@@ -452,7 +452,10 @@
   "75f67216476f851a",
   "b0ee1684e8ef964d",
   "ffc19b01d5d66041",
-  "67165187d1ba4df3"
+  "67165187d1ba4df3",
+  "b5d1fcdf3c3d2222",
+  "9be26d87d44b47ea",
+  "b34e9dbc96fb9a44"
  ],
  "pairs": [],
  "recent_titles": [
@@ -749,14 +752,15 @@
   "A pioneer in heavy vehicle driving, Suja to lead Volvo's 'Iron Women'",
   "Merely 23 Flex Fuel cars sold in India since June '26 launch",
   "Kerala's Underage Driving Problem Is Getting Harder To Ignore",
-  "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross"
+  "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross",
+  "Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 140,
+ "feed_turn": 141,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -892,8 +896,8 @@
   "carmodificationsafety": 1796805921.0,
   "tatatiagoev": 1796804685.0,
   "marutiwagonrbioflex": 1796807012.0,
-  "keralapolicetrafficinspection": 1796787234.762169,
-  "toyotafortunersuv": 1796787260.9303732
+  "keralapolicetrafficinspection": 1796807038.0,
+  "toyotafortunersuv": 1796807082.0
  },
  "pub_day": "2026-12-09",
  "pub_count": 6,
@@ -957,8 +961,9 @@
   "card-4779799286738702905": 1,
   "card-1082162428132852360": 19,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 13,
-  "card-7792736542005588033": 3
+  "card-122738524695587231": 14,
+  "card-7792736542005588033": 3,
+  "card-5795716453459859217": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
