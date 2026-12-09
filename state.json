@@ -448,7 +448,9 @@
   "4361640af64fbd0b",
   "3764264be52273d2",
   "0dd51fbda9fe833d",
-  "17bcc2defa1698ab"
+  "17bcc2defa1698ab",
+  "75f67216476f851a",
+  "b0ee1684e8ef964d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -750,7 +752,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 138,
+ "feed_turn": 139,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -885,7 +887,7 @@
   "tollplazaindiafastag": 1796805923.0,
   "carmodificationsafety": 1796805921.0,
   "tatatiagoev": 1796804685.0,
-  "marutiwagonrbioflex": 1796786151.324931
+  "marutiwagonrbioflex": 1796805958.0
  },
  "pub_day": "2026-12-09",
  "pub_count": 4,
@@ -947,9 +949,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 17,
+  "card-1082162428132852360": 18,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 11,
+  "card-122738524695587231": 12,
   "card-7792736542005588033": 3
  },
  "brand_photo_fix_v1": true,
