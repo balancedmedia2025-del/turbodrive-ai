@@ -464,7 +464,12 @@
   "97a25af8b9c86153",
   "4245b37b1f95510c",
   "4e646e5917406db0",
-  "693e8fc922315b28"
+  "693e8fc922315b28",
+  "6590e86cf0c7ccd2",
+  "e1e7d6dc3fcc5d50",
+  "40423e84b711b893",
+  "38219ca1b3ad8047",
+  "0eded06982a544c1"
  ],
  "pairs": [],
  "recent_titles": [
@@ -764,14 +769,17 @@
   "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross",
   "Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share",
   "India EV penetration crosses 10% in CY2026, grows 50% YoY",
-  "JSW Eco Mobility woos private equity to fund its electric bus fleet"
+  "JSW Eco Mobility woos private equity to fund its electric bus fleet",
+  "January 2027 Car Price Hikes – Complete Manufacturer-Wise List",
+  "BMW Opens Bookings For All-New 7 Series In India.",
+  "Royal Enfield Himalayan 750: Which Variant Should You Be Getting"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 143,
+ "feed_turn": 144,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -911,10 +919,14 @@
   "toyotafortunersuv": 1796807082.0,
   "citroeneloconceptcar": 1796812192.0,
   "marutisuzukidrivingtesttrack": 1796811319.0,
-  "triumphtf450x": 1796811291.0
+  "triumphtf450x": 1796811291.0,
+  "vegahelmetsnewmodels": 1796821197.0,
+  "renaultkwid": 1796802639.0029938,
+  "bmw7seriesfacelift": 1796802679.6818469,
+  "royalenfieldhimalayan750": 1796802769.3359966
  },
  "pub_day": "2026-12-09",
- "pub_count": 6,
+ "pub_count": 9,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -978,8 +990,8 @@
   "card-122738524695587231": 14,
   "card-7792736542005588033": 3,
   "card-5795716453459859217": 1,
-  "card-5310151317387896387": 2,
-  "card-4412489850949946702": 2
+  "card-5310151317387896387": 3,
+  "card-4412489850949946702": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1237,7 +1249,8 @@
   "page-kevin-v4.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v5.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
   "page-kevin-v6.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
-  "page-kevin-v7.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
+  "page-kevin-v7.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html",
+  "air-india-a350-1000-arrives.json": "https://www.turbodriveindia.com/2026/12/air-india-airbus-a350-1000-first-delhi.html"
  },
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}",
