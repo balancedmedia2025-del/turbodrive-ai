@@ -479,7 +479,15 @@
   "6b8c8696f0a9d193",
   "706b92fa1a65856b",
   "5f9abaf87cfeb2d3",
-  "8bf37d9be3df344d"
+  "8bf37d9be3df344d",
+  "568bda0c6ac29bdd",
+  "e7d38a3c0f3e89fe",
+  "e4ff4c5ac10896bb",
+  "5af2228a01bb8d9a",
+  "6e383a4efe1b441e",
+  "4d1fc9b1d999d6cc",
+  "9988cd772aa99838",
+  "3ef6caeb3c9a1fe3"
  ],
  "pairs": [],
  "recent_titles": [
@@ -790,14 +798,19 @@
   "Nissan Tekton 7-seater Launch Date, Expected Price, Specs",
   "Next-gen Nissan Skyline unveil set for December 14",
   "Honda QC3 full specifications revealed",
-  "Tata Safari EV Launch Expected in India in January 2027; Here's the Expected Details and Specifications"
+  "Tata Safari EV Launch Expected in India in January 2027; Here's the Expected Details and Specifications",
+  "Surat sets new benchmark with solar-powered electric bus depot and second-life battery technology",
+  "When is the earliest Antonelli could win the title?",
+  "ഹായിലിലെ മണലാരണ്യത്തിലൂടെ സൗദി നിർമ്മിത ഇലക്ട്രിക് കാർ ഓടിച്ച് ടൂറിസം മന്ത്രി",
+  "Scrambler 400 X spy shots: what the T40 TFT update brings",
+  "Exploring North Kerala on two wheels: A weekend in the western ghats"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 147,
+ "feed_turn": 148,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -943,8 +956,8 @@
   "bmw7seriesfacelift": 1796822543.0,
   "royalenfieldhimalayan750": 1796802769.3359966,
   "citroenbasalt": 1796824496.0,
-  "nissan7seatsuv": 1796817620.801631,
-  "nissanskyline": 1796817677.219719
+  "nissan7seatsuv": 1796837452.0,
+  "nissanskyline": 1796837487.0
  },
  "pub_day": "2026-12-09",
  "pub_count": 15,
@@ -1011,8 +1024,9 @@
   "card-122738524695587231": 14,
   "card-7792736542005588033": 3,
   "card-5795716453459859217": 1,
-  "card-5310151317387896387": 6,
-  "card-4412489850949946702": 6
+  "card-5310151317387896387": 7,
+  "card-4412489850949946702": 6,
+  "card-8581601231201806976": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
