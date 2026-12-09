@@ -508,7 +508,11 @@
   "26f6b5a232e4ecc0",
   "37c448f86609dd5d",
   "61bdc59ec5e1a358",
-  "85f71795b7cb65af"
+  "85f71795b7cb65af",
+  "8ec45d4f49e2272b",
+  "7c44c2e4bab7438e",
+  "f5f7e7069a949ce2",
+  "85d302ae3593b6bb"
  ],
  "pairs": [],
  "recent_titles": [
@@ -839,14 +843,17 @@
   "1st Car Treasure Trail Made Grand Debut in Kolkata",
   "Mahindra Vision S Could Get Factory-Fitted CNG Option Like XUV 3XO ZNG",
   "Royal Enfield Interceptor 650 Twins Get Rally-Ready Custom Builds for Great Malle Rally",
-  "Kia Sorento secures 5-star Bharat NCAP rating, scores 30.29 in adult occupant protection"
+  "Kia Sorento secures 5-star Bharat NCAP rating, scores 30.29 in adult occupant protection",
+  "Honda QC3 Electric Scooter Brochure Released, New Info Out",
+  "E-Went plans Rs 40 cr equity raise for EV expansion, targets fully made-in-India e-scooter by 2030",
+  "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 151,
+ "feed_turn": 152,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -865,7 +872,7 @@
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796831433.0,
   "mghectortomahawkphev": 1796465173.8075705,
-  "mahindraxev9e": 1796836633.8875625,
+  "mahindraxev9e": 1796856441.0,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
@@ -1000,10 +1007,11 @@
   "ktm160duke": 1796850036.0,
   "bmwixelectricsuv": 1796850219.0,
   "volkswagenvirtusfacelift": 1796852315.0,
-  "hyundaisantafefacelift": 1796836668.0066583
+  "hyundaisantafefacelift": 1796856527.0,
+  "hondaqc3": 1796838561.98247
  },
  "pub_day": "2026-12-09",
- "pub_count": 22,
+ "pub_count": 23,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1071,9 +1079,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 2,
+  "card-5093040973248492469": 3,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 1
+  "card-893514610402098222": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
