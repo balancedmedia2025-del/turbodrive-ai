@@ -450,7 +450,9 @@
   "0dd51fbda9fe833d",
   "17bcc2defa1698ab",
   "75f67216476f851a",
-  "b0ee1684e8ef964d"
+  "b0ee1684e8ef964d",
+  "ffc19b01d5d66041",
+  "67165187d1ba4df3"
  ],
  "pairs": [],
  "recent_titles": [
@@ -745,14 +747,16 @@
   "Owners illegally modifying vehicles should be prepared to face consequences: Kerala High Court",
   "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price",
   "A pioneer in heavy vehicle driving, Suja to lead Volvo's 'Iron Women'",
-  "Merely 23 Flex Fuel cars sold in India since June '26 launch"
+  "Merely 23 Flex Fuel cars sold in India since June '26 launch",
+  "Kerala's Underage Driving Problem Is Getting Harder To Ignore",
+  "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 139,
+ "feed_turn": 140,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -887,10 +891,12 @@
   "tollplazaindiafastag": 1796805923.0,
   "carmodificationsafety": 1796805921.0,
   "tatatiagoev": 1796804685.0,
-  "marutiwagonrbioflex": 1796805958.0
+  "marutiwagonrbioflex": 1796807012.0,
+  "keralapolicetrafficinspection": 1796787234.762169,
+  "toyotafortunersuv": 1796787260.9303732
  },
  "pub_day": "2026-12-09",
- "pub_count": 4,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -949,9 +955,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 18,
+  "card-1082162428132852360": 19,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 12,
+  "card-122738524695587231": 13,
   "card-7792736542005588033": 3
  },
  "brand_photo_fix_v1": true,
@@ -1215,7 +1221,8 @@
  "photo_swaps_done": [
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/toll-plaza/toll-plaza-fastag-lanes.jpg\", \"old\": \"high-traffic-toll-plazas-priority-barrierless-tolling-india-card.jpg\", \"post\": \"barrierless-tolling\"}",
-  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}"
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}",
+  "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-09",
