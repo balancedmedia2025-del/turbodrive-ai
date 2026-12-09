@@ -461,7 +461,10 @@
   "b3a32335d5581f3e",
   "a9b6d57632342ef8",
   "d5fc4e34ea9111e3",
-  "97a25af8b9c86153"
+  "97a25af8b9c86153",
+  "4245b37b1f95510c",
+  "4e646e5917406db0",
+  "693e8fc922315b28"
  ],
  "pairs": [],
  "recent_titles": [
@@ -768,7 +771,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 142,
+ "feed_turn": 143,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -975,8 +978,8 @@
   "card-122738524695587231": 14,
   "card-7792736542005588033": 3,
   "card-5795716453459859217": 1,
-  "card-5310151317387896387": 1,
-  "card-4412489850949946702": 1
+  "card-5310151317387896387": 2,
+  "card-4412489850949946702": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
