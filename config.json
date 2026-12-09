@@ -2415,6 +2415,18 @@
   ],
   "max_news_age_hours": 24,
   "topic_photos": {
+    "road-safety": [
+      "road safety",
+      "safe driving",
+      "drive safe",
+      "awareness campaign",
+      "safety campaign",
+      "road safety week",
+      "road safety month",
+      "റോഡ് സുരക്ഷ",
+      "സുരക്ഷിത ഡ്രൈവിംഗ്",
+      "ബോധവൽക്കരണ"
+    ],
     "electric-bus": [
       "electric bus",
       "electric buses",
@@ -2685,6 +2697,11 @@
       "post": "barrierless-tolling",
       "old": "high-traffic-toll-plazas-priority-barrierless-tolling-india-card.jpg",
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/toll-plaza/toll-plaza-fastag-lanes.jpg"
+    },
+    {
+      "post": "delhi-traffic-training-park",
+      "old": "delhi-traffic-training-park-inaugurated-road-safety-card.jpg",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg"
     }
   ],
   "pr_senders": [
