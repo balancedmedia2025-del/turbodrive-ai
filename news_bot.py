@@ -270,6 +270,12 @@ def swap_photos(st):
                 for a in ("srcset", "width", "height"):
                     if a in imgs[0].attrs:
                         del imgs[0][a]
+                if w.get("caption"):   # also fix the caption under the photo
+                    imgs[0]["alt"] = imgs[0]["title"] = w["caption"]
+                    fig = imgs[0].find_parent("figure")
+                    cap = fig.find("figcaption") if fig else None
+                    if cap:
+                        cap.string = w["caption"]
                 blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
                 log(f"🖼 Photo changed as asked: {p.get('title', '')[:70]}")
             break
