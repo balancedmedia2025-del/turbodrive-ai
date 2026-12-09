@@ -439,7 +439,13 @@
   "36706c7e1b2c68b0",
   "68abf2abf61cd266",
   "fc8a0c9d50fdfcde",
-  "4adbfaef648cd4cf"
+  "4adbfaef648cd4cf",
+  "e01a772aec5a66d1",
+  "220a3a9bc4eba9d8",
+  "6679eea62a3ddd89",
+  "960b49577ff8fc28",
+  "5f04b0ff6d1005cd",
+  "4361640af64fbd0b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -728,14 +734,18 @@
   "Delhi’s New Policy: Get ₹10,000 For Scrapping Old Car",
   "Transport dept tightens traffic challan rules",
   "India EV retail sales jump 50% to 32 lakh units in January-November",
-  "One In Ten New Vehicles Sold In India Is An EV- We Explain"
+  "One In Ten New Vehicles Sold In India Is An EV- We Explain",
+  "Hyundai Bayon Gets Rs 80,000 Discount – Check Variant-Wise Offers",
+  "High-traffic toll plazas to get priority for barrierless tolling",
+  "Owners illegally modifying vehicles should be prepared to face consequences: Kerala High Court",
+  "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 136,
+ "feed_turn": 137,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -865,11 +875,14 @@
   "dhlelectricvehiclebatterylogisticscenterindia": 1796769072.0,
   "skodaoctavia": 1796767204.0,
   "trafficpoliceechallanindia": 1796769818.0,
-  "axorhelmetmotoverse": 1796772307.0,
-  "hondaelectricsuvindia": 1796772950.0
+  "axorhelmetmotoverse": 1796773194.0,
+  "hondaelectricsuvindia": 1796772950.0,
+  "tollplazaindiafastag": 1796784821.0316858,
+  "carmodificationsafety": 1796784845.205663,
+  "tatatiagoev": 1796784870.3375347
  },
- "pub_day": "2026-12-08",
- "pub_count": 30,
+ "pub_day": "2026-12-09",
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -928,9 +941,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 15,
+  "card-1082162428132852360": 16,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 9,
+  "card-122738524695587231": 10,
   "card-7792736542005588033": 3
  },
  "brand_photo_fix_v1": true,
@@ -1195,8 +1208,8 @@
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-08",
- "usage_minutes": 812,
+ "usage_day": "2026-12-09",
+ "usage_minutes": 846,
  "usage_alerts": {
   "2026-12": []
  }
