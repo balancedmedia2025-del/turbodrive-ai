@@ -30,6 +30,26 @@
   ],
   "feeds": [
     {
+      "name": "Model-wise car sales India",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=%28%22sales+breakup%22+OR+%22best+selling+cars%22+OR+%22top+10+cars%22+OR+%22model-wise+sales%22+OR+%22sales+figures%22%29+%28WagonR+OR+Alto+OR+Baleno+OR+Brezza+OR+Creta+OR+Punch+OR+Sierra+OR+Nexon+OR+Swift+OR+Dzire+OR+Ertiga+OR+Scorpio%29+when%3A3d",
+      "max_items": 3
+    },
+    {
+      "name": "Vahan registrations",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Vahan+registrations+OR+%22Vahan+data%22+cars+OR+SUVs+OR+EV+when%3A3d",
+      "max_items": 2
+    },
+    {
+      "name": "Kerala MVD",
+      "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=%22Kerala+MVD%22+OR+%22Motor+Vehicles+Department%22+Kerala+OR+Kerala+traffic+checking+OR+Kerala+vehicle+inspection+when%3A2d",
+      "max_items": 3
+    },
+    {
+      "name": "Kerala MVD (Malayalam)",
+      "url": "https://news.google.com/rss/search?hl=ml&gl=IN&ceid=IN:ml&q=%E0%B4%AE%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8B%E0%B5%BC+%E0%B4%B5%E0%B4%BE%E0%B4%B9%E0%B4%A8+%E0%B4%B5%E0%B4%95%E0%B5%81%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8D+OR+%E0%B4%8E%E0%B4%82%E0%B4%B5%E0%B4%BF%E0%B4%A1%E0%B4%BF+OR+%E0%B4%B5%E0%B4%BE%E0%B4%B9%E0%B4%A8+%E0%B4%AA%E0%B4%B0%E0%B4%BF%E0%B4%B6%E0%B5%8B%E0%B4%A7%E0%B4%A8+OR+%E0%B4%9F%E0%B5%8D%E0%B4%B0%E0%B4%BE%E0%B4%AB%E0%B4%BF%E0%B4%95%E0%B5%8D+%E0%B4%AA%E0%B4%B0%E0%B4%BF%E0%B4%B6%E0%B5%8B%E0%B4%A7%E0%B4%A8+when%3A2d",
+      "max_items": 3
+    },
+    {
       "name": "Electric two-wheelers India",
       "url": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q=Ather+OR+Ola+Electric+OR+TVS+iQube+OR+Bajaj+Chetak+OR+Hero+Vida+OR+electric+scooter+OR+electric+motorcycle+India+when:2d",
       "max_items": 4

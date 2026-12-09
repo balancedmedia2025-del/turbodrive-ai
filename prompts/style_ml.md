@@ -54,3 +54,8 @@ Return ONLY a JSON object, no other text, no markdown:
   "needs_check": ["short notes for the editor, in English, only for genuinely uncertain figures"]
 }
 Use only these HTML tags in body_html: p, h2, h3, ul, li, table, tr, th, td, strong, em.
+
+## Sales and registration numbers
+- For car/bike sales or Vahan registration news, add an HTML table (<table>) of model-wise units: model, units this month, and last month or same month last year if the source gives them. Copy every number exactly from the source; never estimate or round.
+- Name the popular models in the first paragraph (WagonR, Alto, Baleno, Brezza, Creta, Punch, Sierra, Nexon, Swift, Dzire...) when they appear in the data, and say which model is number one.
+- Give the data source (company sales report, SIAM, FADA or Vahan) and the month in the text.
