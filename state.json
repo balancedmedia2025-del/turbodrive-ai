@@ -473,7 +473,13 @@
   "3cf320789e0a809c",
   "360ffc2b460358f5",
   "f3212edd571b79ff",
-  "e2196cc6577c330a"
+  "e2196cc6577c330a",
+  "7e4f165e31a01deb",
+  "9c9acdf854c4cf9a",
+  "6b8c8696f0a9d193",
+  "706b92fa1a65856b",
+  "5f9abaf87cfeb2d3",
+  "8bf37d9be3df344d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -779,14 +785,19 @@
   "Royal Enfield Himalayan 750: Which Variant Should You Be Getting",
   "Citroën and Jeep models in India to be pricier by up to 3% from January 1, 2027",
   "India EV Sales Cross 10% Milestone in 2024 with Strong Growth",
-  "Honda Avancier SUV: Top 5 Things to Know Ahead of Its India Arrival in 2027"
+  "Honda Avancier SUV: Top 5 Things to Know Ahead of Its India Arrival in 2027",
+  "FIA pushing for General Motors to take Cadillac F1 majority share",
+  "Nissan Tekton 7-seater Launch Date, Expected Price, Specs",
+  "Next-gen Nissan Skyline unveil set for December 14",
+  "Honda QC3 full specifications revealed",
+  "Tata Safari EV Launch Expected in India in January 2027; Here's the Expected Details and Specifications"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 146,
+ "feed_turn": 147,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -803,7 +814,7 @@
   "electrictruckcommercialvehicleindia": 1796555727.0,
   "hondaalpha": 1796759207.0,
   "evchargingstationindia": 1796759210.0,
-  "hondaavancier": 1796811334.207393,
+  "hondaavancier": 1796831433.0,
   "mghectortomahawkphev": 1796465173.8075705,
   "mahindraxev9e": 1796465227.5491843,
   "ather450x": 1796468723.4675846,
@@ -823,7 +834,7 @@
   "skodakodiaq": 1796547736.0,
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796721082.0,
-  "tatasafariev": 1796528063.0171313,
+  "tatasafariev": 1796817725.8271387,
   "tatasafari": 1796759198.0,
   "autoexponewdelhi": 1796555033.0,
   "kiaseltosindia": 1796721080.0,
@@ -931,10 +942,12 @@
   "renaultkwid": 1796822440.0,
   "bmw7seriesfacelift": 1796822543.0,
   "royalenfieldhimalayan750": 1796802769.3359966,
-  "citroenbasalt": 1796824496.0
+  "citroenbasalt": 1796824496.0,
+  "nissan7seatsuv": 1796817620.801631,
+  "nissanskyline": 1796817677.219719
  },
  "pub_day": "2026-12-09",
- "pub_count": 12,
+ "pub_count": 15,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -998,8 +1011,8 @@
   "card-122738524695587231": 14,
   "card-7792736542005588033": 3,
   "card-5795716453459859217": 1,
-  "card-5310151317387896387": 5,
-  "card-4412489850949946702": 5
+  "card-5310151317387896387": 6,
+  "card-4412489850949946702": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
