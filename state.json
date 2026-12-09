@@ -445,7 +445,10 @@
   "6679eea62a3ddd89",
   "960b49577ff8fc28",
   "5f04b0ff6d1005cd",
-  "4361640af64fbd0b"
+  "4361640af64fbd0b",
+  "3764264be52273d2",
+  "0dd51fbda9fe833d",
+  "17bcc2defa1698ab"
  ],
  "pairs": [],
  "recent_titles": [
@@ -738,14 +741,16 @@
   "Hyundai Bayon Gets Rs 80,000 Discount – Check Variant-Wise Offers",
   "High-traffic toll plazas to get priority for barrierless tolling",
   "Owners illegally modifying vehicles should be prepared to face consequences: Kerala High Court",
-  "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price"
+  "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price",
+  "A pioneer in heavy vehicle driving, Suja to lead Volvo's 'Iron Women'",
+  "Merely 23 Flex Fuel cars sold in India since June '26 launch"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 137,
+ "feed_turn": 138,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -851,18 +856,18 @@
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1796732569.0,
   "bmwalpinab7": 1796732791.0,
-  "ashokleylandcommercialtruckindia": 1796732828.0,
+  "ashokleylandcommercialtruckindia": 1796805928.0,
   "hondacompactsuv": 1796734951.0,
   "tvsiqubeelectricscooter": 1796759169.0,
-  "electricvehicleschargingstationindia": 1796759167.0,
+  "electricvehicleschargingstationindia": 1796805926.0,
   "renaultcarsindialineup": 1796741272.0,
   "marutisuzukiapp": 1796743213.0,
   "citroenjeepcarsindia": 1796743253.0,
   "tataelectriccarsindia": 1796759166.0,
   "skodakylaqkushaqslavia": 1796748330.0,
-  "electricvehiclesindiacharging": 1796759164.0,
+  "electricvehiclesindiacharging": 1796805925.0,
   "mercedesbenzsclassmaybach": 1796752301.0,
-  "traffictrainingparkdelhi": 1796756818.0,
+  "traffictrainingparkdelhi": 1796805919.0,
   "mercedesbenz": 1796757010.0,
   "renaultandcitroencarsindia": 1796757142.0,
   "hondaalphaevchargingstation": 1796741289.133389,
@@ -877,12 +882,13 @@
   "trafficpoliceechallanindia": 1796769818.0,
   "axorhelmetmotoverse": 1796773194.0,
   "hondaelectricsuvindia": 1796772950.0,
-  "tollplazaindiafastag": 1796784821.0316858,
-  "carmodificationsafety": 1796784845.205663,
-  "tatatiagoev": 1796784870.3375347
+  "tollplazaindiafastag": 1796805923.0,
+  "carmodificationsafety": 1796805921.0,
+  "tatatiagoev": 1796804685.0,
+  "marutiwagonrbioflex": 1796786151.324931
  },
  "pub_day": "2026-12-09",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -941,9 +947,9 @@
   "card-1198112412988944882": 4,
   "card-7647082366212875749": 8,
   "card-4779799286738702905": 1,
-  "card-1082162428132852360": 16,
+  "card-1082162428132852360": 17,
   "card-3460573186671699784": 9,
-  "card-122738524695587231": 10,
+  "card-122738524695587231": 11,
   "card-7792736542005588033": 3
  },
  "brand_photo_fix_v1": true,
@@ -1205,12 +1211,21 @@
   "page-kevin-v7.json": "https://www.turbodriveindia.com/p/kevin-abraham-thomas.html"
  },
  "photo_swaps_done": [
-  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}"
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}",
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/toll-plaza/toll-plaza-fastag-lanes.jpg\", \"old\": \"high-traffic-toll-plazas-priority-barrierless-tolling-india-card.jpg\", \"post\": \"barrierless-tolling\"}",
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-09",
  "usage_minutes": 846,
  "usage_alerts": {
   "2026-12": []
- }
+ },
+ "topic_backfill_done": [
+  "4111195393928641401",
+  "1730339905979812741",
+  "4779799286738702905",
+  "7647082366212875749",
+  "6700751848547102383"
+ ]
 }
