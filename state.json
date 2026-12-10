@@ -549,7 +549,19 @@
   "d2f189364f3bc634",
   "b071439ddd270500",
   "7fd385cc78d955b7",
-  "0ae33e9e1ee4ee35"
+  "0ae33e9e1ee4ee35",
+  "ff4b9bc6b93164fb",
+  "6f901c452e34cb04",
+  "c8342ab0b816a7f4",
+  "da7d8a7c3cca3c85",
+  "aa3eddd07a6ec0ae",
+  "feb07cafc4a2a865",
+  "cab90012dc52ee7b",
+  "c0759b7cf4d4be16",
+  "3cc986fa2d41ab79",
+  "5e46c601d3cdb13e",
+  "27a397fa78bbfeba",
+  "abaec6f9df675ceb"
  ],
  "pairs": [],
  "recent_titles": [
@@ -907,14 +919,24 @@
   "Indian Motorcycle Of The Year 2027: Final Contenders Are Here!",
   "SWITCH Mobility Secures 593 Electric Bus Order Under PM-eBus Sewa Tender 3",
   "Illegal vehicle modifications can nullify insurance claims: Kerala HC",
-  "Best Performance And Maxi-Style Scooters Under ₹1.60 Lakh"
+  "Best Performance And Maxi-Style Scooters Under ₹1.60 Lakh",
+  "Global EV sales hit 2026 high in November as Europe offsets China weakness",
+  "ആഘോഷങ്ങൾ അരികെ; ‘മൂന്നാം കണ്ണു’മായി എക്സൈസ് | Madhyamam",
+  "How India's CAFE 3 Rules (2027 to 2032) Will Impact Car Prices",
+  "Royal Enfield Flying Flea S6 India Launch Likely in Q2 2027",
+  "2026 Honda Alpha Ultra Top Variant Explained: Most Tech-Loaded Honda SUV",
+  "Honda WR-V Could Return to India in 2028: Expected Price and Details",
+  "Car Sales November 2026 – Maruti Suzuki Dominates, Tata Retains No. 2 as Industry Grows 6% YoY",
+  "Electric BMW M3 Touring spied testing",
+  "BMW iX Production to End on December 31 – Electric SUV Delisted in India",
+  "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 158,
+ "feed_turn": 159,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -958,7 +980,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1796891519.355245,
+  "electriccarchargingstationindia": 1796920083.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1796556045.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -1073,11 +1095,14 @@
   "maruti800heritage": 1796890953.0,
   "suzukimotorcycleindia": 1796893017.0,
   "hyundai7seatersuvtestmule": 1796902252.0,
-  "bajajpulsarns160": 1796891183.1462183,
-  "maxistylescooterindia": 1796891590.1979978
+  "bajajpulsarns160": 1796911064.0,
+  "maxistylescooterindia": 1796911393.0,
+  "skodamotorsportrallycar": 1796919348.0,
+  "royalenfieldflyingfleas6": 1796900462.8077989,
+  "marutisuzukicarsindiashowroom": 1796900626.0392091
  },
  "pub_day": "2026-12-10",
- "pub_count": 6,
+ "pub_count": 7,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1147,7 +1172,9 @@
   "card-2409101498102216760": 1,
   "card-5093040973248492469": 9,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 8
+  "card-893514610402098222": 8,
+  "card-7194496876376368682": 1,
+  "card-8177415483646199238": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1425,6 +1452,7 @@
   "1730339905979812741",
   "4779799286738702905",
   "7647082366212875749",
-  "6700751848547102383"
+  "6700751848547102383",
+  "2566616546424214925"
  ]
 }
