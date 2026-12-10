@@ -536,7 +536,12 @@
   "549510eace116e67",
   "135efd6f81a0ffb3",
   "c6cc78d26b8a7ad6",
-  "4b674c27bbb293e6"
+  "4b674c27bbb293e6",
+  "1da5656dc3282a9e",
+  "2ecd3529377bda45",
+  "4280df9337b20d3a",
+  "4622dd229403eb53",
+  "326d74d9e1b3c179"
  ],
  "pairs": [],
  "recent_titles": [
@@ -885,14 +890,17 @@
   "Sleduj Motorsport Online | Live Stream | DAZN SK",
   "MotoHaus To Launch 'Tromox' Electric Dirt Bike In India On December 11",
   "Chinese brands take aim at Australia's beloved 'ute' trucks",
-  "e-Sprinto Appoints Praveen Nagpal As Senior Vice President To Lead B2C Expansion"
+  "e-Sprinto Appoints Praveen Nagpal As Senior Vice President To Lead B2C Expansion",
+  "Casino Sponsorship in Formula 1: From Early Partnerships to Modern Racing",
+  "Hyundai Ni1i 7-Seater SUV Expected Launch Timeline, Hybrid and Diesel Details",
+  "Toyota Innova Hycross Facelift Top ZX Variant Explained: Should You Go All Out To Get All The Gizmos On Offer?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 156,
+ "feed_turn": 157,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1049,10 +1057,11 @@
   "hyundaisantafefacelift": 1796890860.0,
   "hondaqc3": 1796858365.0,
   "maruti800heritage": 1796890953.0,
-  "suzukimotorcycleindia": 1796893017.0
+  "suzukimotorcycleindia": 1796893017.0,
+  "hyundai7seatersuvtestmule": 1796882443.5171654
  },
  "pub_day": "2026-12-10",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1120,9 +1129,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 7,
+  "card-5093040973248492469": 8,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 6
+  "card-893514610402098222": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
