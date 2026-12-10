@@ -523,7 +523,11 @@
   "6868e2cd62470ab4",
   "fc50fbedf51aa0c0",
   "8a416c923578291b",
-  "780ca3e2b34c864f"
+  "780ca3e2b34c864f",
+  "cc964abdfc42b30f",
+  "20ceaf16321abcf1",
+  "34f4b5b4ebeb4763",
+  "21b38e89f964af5e"
  ],
  "pairs": [],
  "recent_titles": [
@@ -865,14 +869,16 @@
   "Kia Sorento Becomes First SUV in Its Segment to Get 5-Star BCNAP Rating",
   "Why McLaren is fighting Lando Norris’ Abu Dhabi penalty, and what happens next",
   "JLR India Conclude Nationwide Holiday Service Clinic 2026",
-  "KYT Helmets Launches Trailmaster And NM-1 In India"
+  "KYT Helmets Launches Trailmaster And NM-1 In India",
+  "Verstappen Racing unveils Red Bull livery for 2027 Daytona 24 Hours GT3 entry",
+  "Suzuki Motorcycle India launches customer app for vehicle purchase, servicing"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 153,
+ "feed_turn": 154,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1028,10 +1034,11 @@
   "volkswagenvirtusfacelift": 1796890860.0,
   "hyundaisantafefacelift": 1796890860.0,
   "hondaqc3": 1796858365.0,
-  "maruti800heritage": 1796871145.744255
+  "maruti800heritage": 1796890953.0,
+  "suzukimotorcycleindia": 1796873203.4251423
  },
  "pub_day": "2026-12-10",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1099,9 +1106,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 4,
+  "card-5093040973248492469": 5,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 3
+  "card-893514610402098222": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
