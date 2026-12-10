@@ -565,7 +565,11 @@
   "4434623773ea6dbd",
   "7a859a02bbc89dcb",
   "997ddd269b4e355e",
-  "f5c9ff3e71af612d"
+  "f5c9ff3e71af612d",
+  "a1406661072dcd2b",
+  "cc6bc1de443c6c61",
+  "ab5f4794f5582613",
+  "520be10ae01ca458"
  ],
  "pairs": [],
  "recent_titles": [
@@ -937,14 +941,18 @@
   "2027 Maruti Fronx Facelift – Top 10 Questions Answered",
   "Best Bikes Under Rs. 2.5 Lakh: From Royal Enfield Classic 350 To Bajaj Pulsar NS200",
   "India’s EV revolution gathers pace; time for ecosystem to catch up | Policy Circle",
-  "Luminous forays into EV charging market with EDGE FLO series launch"
+  "Luminous forays into EV charging market with EDGE FLO series launch",
+  "Ola Electric Shares Rise 12% in Two Sessions After Mukul Agrawal Discloses 1.09% Stake in the Company",
+  "Gurugram Traffic Police issues 18,174 challans, impounds 180 vehicles without number plates",
+  "Heyerdahl wins maiden Indian Racing League race as Navi Mumbai hosts season finale",
+  "BMW cars to cost more in India from New Year, company announces up to 3% price hike citing rising costs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 160,
+ "feed_turn": 161,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1001,7 +1009,6 @@
   "hondacityehev": 1796721077.0,
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
-  "trafficpolicecheckingvehiclesindia": 1796582555.0,
   "tvselectricscooterbike": 1796759187.0,
   "maxverstappenabudhabigp": 1796597956.0,
   "tatacarslineup": 1796721076.0,
@@ -1108,12 +1115,15 @@
   "skodamotorsportrallycar": 1796919348.0,
   "royalenfieldflyingfleas6": 1796920286.0,
   "marutisuzukicarsindiashowroom": 1796926830.0,
-  "marutifronxfacelift": 1796907100.2002149,
-  "royalenfieldclassic350": 1796907168.9315245,
-  "luminousedgefloevcharger": 1796907271.6940358
+  "marutifronxfacelift": 1796926902.0,
+  "royalenfieldclassic350": 1796927042.0,
+  "luminousedgefloevcharger": 1796927075.0,
+  "olaelectricscooter": 1796915409.0281022,
+  "indianracingleaguecarsstreetcircuit": 1796915485.5937243,
+  "bmwcarindia": 1796915589.8961484
  },
  "pub_day": "2026-12-10",
- "pub_count": 10,
+ "pub_count": 13,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1184,8 +1194,9 @@
   "card-5093040973248492469": 9,
   "card-7932886838216807015": 1,
   "card-893514610402098222": 8,
-  "card-7194496876376368682": 2,
-  "card-8177415483646199238": 2
+  "card-7194496876376368682": 3,
+  "card-8177415483646199238": 2,
+  "card-356247017223484513": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
