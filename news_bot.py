@@ -330,6 +330,46 @@ def topic_backfill(st):
         print(f"topic backfill: {changed} post(s) updated")
 
 
+def caption_attr_backfill(st):
+    """One-time: move photo captions in published posts into data-cap (see _caption)."""
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog or not CONFIG.get("caption_attr") or st.get("caption_attr_done"):
+        return
+    page, n = None, 0
+    while True:
+        params = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+        if page:
+            params["pageToken"] = page
+        res = blogger("GET", f"/blogs/{blog}/posts", params=params)
+        for p in res.get("items", []):
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            changed = False
+            for fc in soup.find_all("figcaption"):
+                txt = fc.get_text(" ", strip=True)
+                if txt and not fc.get("data-cap"):
+                    fc["data-cap"] = txt
+                    fc.clear()
+                    changed = True
+            fig = soup.find("figure")   # posts written by hand: <p><small>caption</small></p> right after the photo
+            nxt = fig.find_next_sibling() if fig else None
+            if nxt is not None and nxt.name == "p" and nxt.find("small") and len(nxt.get_text(strip=True)) < 160 \
+                    and not fig.find("figcaption"):
+                cap = soup.new_tag("figcaption", attrs={"class": "td-cap", "data-cap": nxt.get_text(" ", strip=True),
+                                                        "style": "font-size:12px;color:#888;margin-top:4px;text-align:center"})
+                fig.append(cap)
+                nxt.decompose()
+                changed = True
+            if changed:
+                blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                n += 1
+        page = res.get("nextPageToken")
+        if not page or time_left() < 120:
+            break
+    if not page:
+        st["caption_attr_done"] = True
+    log(f"🏷 Photo captions moved out of Google descriptions in {n} posts" + ("" if not page else " (continuing next run)"))
+
+
 def restore_posts(st):
     """One-time repairs (8 Dec): wrong photos that replaced title cards (building, other scooters) -> card back."""
     if st.get("restore_v3") or DRY_RUN or not ENV("BLOG_ID_ML"):
@@ -2058,8 +2098,16 @@ def _figure(img, alt, lang="ml"):
     small = ' class="td-small"' if img.get("small") else ""
     return (f'<figure style="margin:16px 0"><img{small} src="{html.escape(img["url"])}" alt="{html.escape(alt)}" loading="lazy" '
             f'width="{img.get("w") or 1200}" height="{img.get("h") or 675}" style="width:100%;height:auto" '
-            f'title="{cap}"/><figcaption class="td-cap" style="font-size:12px;color:#888;margin-top:4px">'
-            f'{html.escape(alt)}</figcaption></figure>')   # photo name only; source kept only as a hover tooltip
+            f'title="{cap}"/>' + _caption(alt) + '</figure>')   # photo name only; source kept only as a hover tooltip
+
+
+def _caption(text):
+    """Photo caption. With config caption_attr the text sits in data-cap and the theme shows it,
+    so Google's post description starts with the news instead of the caption."""
+    t = html.escape(text)
+    if CONFIG.get("caption_attr"):
+        return f'<figcaption class="td-cap" data-cap="{t}" style="font-size:12px;color:#888;margin-top:4px"></figcaption>'
+    return f'<figcaption class="td-cap" style="font-size:12px;color:#888;margin-top:4px">{t}</figcaption>'
 
 
 def _brand_of(model):
@@ -2786,6 +2834,7 @@ def main():
         unpublish_listed(st)
         restore_posts(st)
         swap_photos(st)
+        caption_attr_backfill(st)
         topic_backfill(st)
         ev_relabel(st)
     except Exception as e:
