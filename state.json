@@ -585,7 +585,18 @@
   "23ca2a02849899fa",
   "228bb3db61254937",
   "be1648a408668ea5",
-  "86ce012249854266"
+  "86ce012249854266",
+  "92ba78330a848654",
+  "c2f72e1138924a47",
+  "72b8c5b9c3b6580d",
+  "4e9e9b43a8daf62a",
+  "e9b2e3899aee2f65",
+  "1a5b6f6f03f992f3",
+  "ec77b6d30b711b30",
+  "2796dcf2c08dd56e",
+  "325fb6652fbeba60",
+  "94165a8dbb431349",
+  "dc98b4da4b38b383"
  ],
  "pairs": [],
  "recent_titles": [
@@ -969,14 +980,21 @@
   "India records highest monthly EV sales in July 2026, up 66% YoY: FADA",
   "Tata Avinya Electric SUV Coming in 2027 – New Details Out",
   "Volkswagen Virtus Facelift Launch Tomorrow: Expected Price, Features and Engine Details",
-  "ആന വണ്ടികൾക്കെല്ലാം തട്ടിക്കൂട്ട് ഫിറ്റ്നസ് ടെസ്റ്റ് - LOCAL - KOLLAM"
+  "ആന വണ്ടികൾക്കെല്ലാം തട്ടിക്കൂട്ട് ഫിറ്റ്നസ് ടെസ്റ്റ് - LOCAL - KOLLAM",
+  "JSW to raise stake in MG Motor India to 47.5%, overtake China's SAIC Motor",
+  "Govt unveils new highway PPP model for projects with low traffic density",
+  "EV demand exceeds supply, limiting electric vehicle penetration: Report",
+  "Indian Racing Festival draws over 18,000 spectators at Navi Mumbai Street Circuit debut",
+  "Mahindra expands premium in-car entertainment features in XEV 9e",
+  "TVS Motor Company Launches New Jupiter 125",
+  "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 162,
+ "feed_turn": 163,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1145,11 +1163,14 @@
   "olaelectricscooter": 1796935229.0,
   "indianracingleaguecarsstreetcircuit": 1796935320.0,
   "bmwcarindia": 1796935453.0,
-  "electriccarsindia": 1796916650.667654,
-  "tataavinyaconceptev": 1796916735.1932678
+  "electriccarsindia": 1796941421.0,
+  "tataavinyaconceptev": 1796916735.1932678,
+  "fiattopolinodolcevitacorallo": 1796938314.0,
+  "tataavinyax": 1796936539.0,
+  "jswmgmotorindia": 1796921657.154719
  },
  "pub_day": "2026-12-10",
- "pub_count": 15,
+ "pub_count": 17,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1223,8 +1244,9 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 1,
-  "card-8965607666575437705": 1
+  "card-4118848177782957385": 2,
+  "card-8965607666575437705": 1,
+  "card-6775503679203579768": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1503,6 +1525,7 @@
   "4779799286738702905",
   "7647082366212875749",
   "6700751848547102383",
-  "2566616546424214925"
+  "2566616546424214925",
+  "7168602152102725415"
  ]
 }
