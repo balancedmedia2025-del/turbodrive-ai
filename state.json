@@ -599,7 +599,12 @@
   "dc98b4da4b38b383",
   "de02dcb7fa571ab0",
   "d1d85aa95245c16c",
-  "a61ef3a6851c87e5"
+  "a61ef3a6851c87e5",
+  "e8cf8df12cc2b4cb",
+  "3921b59ae7fffbcc",
+  "d6618e8d2d28c53b",
+  "c1bb68d81ebc1e57",
+  "6cede9ea24cabcd3"
  ],
  "pairs": [],
  "recent_titles": [
@@ -990,14 +995,16 @@
   "Indian Racing Festival draws over 18,000 spectators at Navi Mumbai Street Circuit debut",
   "Mahindra expands premium in-car entertainment features in XEV 9e",
   "TVS Motor Company Launches New Jupiter 125",
-  "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip"
+  "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip",
+  "വലുപ്പം കൂടുന്തോറും ഫീസും കൂടും; പരസ്യവണ്ടിക്ക് രണ്ടുലക്ഷത്തിന്റെ പിഴയുമായി എം.വി.ഡി. | വാഹനങ്ങളിൽ പരസ്യം പതിക്കാൻ സർക്കാർ ഫീസ് നിർബന്ധം; പിഴ ചുമത്തി എംവിഡി",
+  "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 164,
+ "feed_turn": 165,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1170,10 +1177,11 @@
   "tataavinyaconceptev": 1796916735.1932678,
   "fiattopolinodolcevitacorallo": 1796938314.0,
   "tataavinyax": 1796936539.0,
-  "jswmgmotorindia": 1796941458.0
+  "jswmgmotorindia": 1796941458.0,
+  "jswcombat": 1796928272.8176913
  },
- "pub_day": "2026-12-10",
- "pub_count": 17,
+ "pub_day": "2026-12-11",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1247,9 +1255,9 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 3,
+  "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 2
+  "card-6775503679203579768": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1517,8 +1525,8 @@
   "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-10",
- "usage_minutes": 948,
+ "usage_day": "2026-12-11",
+ "usage_minutes": 1016,
  "usage_alerts": {
   "2026-12": []
  },
