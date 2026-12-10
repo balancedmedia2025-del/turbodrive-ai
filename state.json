@@ -527,7 +527,10 @@
   "cc964abdfc42b30f",
   "20ceaf16321abcf1",
   "34f4b5b4ebeb4763",
-  "21b38e89f964af5e"
+  "21b38e89f964af5e",
+  "223a81fa015e8093",
+  "3a74bb91f261aa71",
+  "b600cf9df34c5794"
  ],
  "pairs": [],
  "recent_titles": [
@@ -871,14 +874,16 @@
   "JLR India Conclude Nationwide Holiday Service Clinic 2026",
   "KYT Helmets Launches Trailmaster And NM-1 In India",
   "Verstappen Racing unveils Red Bull livery for 2027 Daytona 24 Hours GT3 entry",
-  "Suzuki Motorcycle India launches customer app for vehicle purchase, servicing"
+  "Suzuki Motorcycle India launches customer app for vehicle purchase, servicing",
+  "All you need to know about Volkswagen Virtus facelift ahead of launch",
+  "Sleduj Motorsport Online | Live Stream | DAZN SK"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 154,
+ "feed_turn": 155,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1035,7 +1040,7 @@
   "hyundaisantafefacelift": 1796890860.0,
   "hondaqc3": 1796858365.0,
   "maruti800heritage": 1796890953.0,
-  "suzukimotorcycleindia": 1796873203.4251423
+  "suzukimotorcycleindia": 1796893017.0
  },
  "pub_day": "2026-12-10",
  "pub_count": 2,
@@ -1106,9 +1111,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 5,
+  "card-5093040973248492469": 6,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 4
+  "card-893514610402098222": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
