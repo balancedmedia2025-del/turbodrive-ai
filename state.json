@@ -561,7 +561,11 @@
   "3cc986fa2d41ab79",
   "5e46c601d3cdb13e",
   "27a397fa78bbfeba",
-  "abaec6f9df675ceb"
+  "abaec6f9df675ceb",
+  "4434623773ea6dbd",
+  "7a859a02bbc89dcb",
+  "997ddd269b4e355e",
+  "f5c9ff3e71af612d"
  ],
  "pairs": [],
  "recent_titles": [
@@ -929,14 +933,18 @@
   "Car Sales November 2026 – Maruti Suzuki Dominates, Tata Retains No. 2 as Industry Grows 6% YoY",
   "Electric BMW M3 Touring spied testing",
   "BMW iX Production to End on December 31 – Electric SUV Delisted in India",
-  "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November"
+  "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November",
+  "2027 Maruti Fronx Facelift – Top 10 Questions Answered",
+  "Best Bikes Under Rs. 2.5 Lakh: From Royal Enfield Classic 350 To Bajaj Pulsar NS200",
+  "India’s EV revolution gathers pace; time for ecosystem to catch up | Policy Circle",
+  "Luminous forays into EV charging market with EDGE FLO series launch"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 159,
+ "feed_turn": 160,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1098,11 +1106,14 @@
   "bajajpulsarns160": 1796911064.0,
   "maxistylescooterindia": 1796911393.0,
   "skodamotorsportrallycar": 1796919348.0,
-  "royalenfieldflyingfleas6": 1796900462.8077989,
-  "marutisuzukicarsindiashowroom": 1796900626.0392091
+  "royalenfieldflyingfleas6": 1796920286.0,
+  "marutisuzukicarsindiashowroom": 1796926830.0,
+  "marutifronxfacelift": 1796907100.2002149,
+  "royalenfieldclassic350": 1796907168.9315245,
+  "luminousedgefloevcharger": 1796907271.6940358
  },
  "pub_day": "2026-12-10",
- "pub_count": 7,
+ "pub_count": 10,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1173,8 +1184,8 @@
   "card-5093040973248492469": 9,
   "card-7932886838216807015": 1,
   "card-893514610402098222": 8,
-  "card-7194496876376368682": 1,
-  "card-8177415483646199238": 1
+  "card-7194496876376368682": 2,
+  "card-8177415483646199238": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
