@@ -569,7 +569,23 @@
   "a1406661072dcd2b",
   "cc6bc1de443c6c61",
   "ab5f4794f5582613",
-  "520be10ae01ca458"
+  "520be10ae01ca458",
+  "4df568de4301a2c7",
+  "3e2135f3af40201c",
+  "171ae15a68e3a60c",
+  "b75310d975fba619",
+  "f6ebb6730a7e09c9",
+  "c5f1c592d19d5476",
+  "aafed9fcf4313739",
+  "dd231ad9643900aa",
+  "33791061843898bf",
+  "21f390b0c8be484a",
+  "0dd8b630333934c9",
+  "e5845d2e0432b338",
+  "23ca2a02849899fa",
+  "228bb3db61254937",
+  "be1648a408668ea5",
+  "86ce012249854266"
  ],
  "pairs": [],
  "recent_titles": [
@@ -945,14 +961,22 @@
   "Ola Electric Shares Rise 12% in Two Sessions After Mukul Agrawal Discloses 1.09% Stake in the Company",
   "Gurugram Traffic Police issues 18,174 challans, impounds 180 vehicles without number plates",
   "Heyerdahl wins maiden Indian Racing League race as Navi Mumbai hosts season finale",
-  "BMW cars to cost more in India from New Year, company announces up to 3% price hike citing rising costs"
+  "BMW cars to cost more in India from New Year, company announces up to 3% price hike citing rising costs",
+  "US House Passes Bill To Ban Chinese Cars For 15 Years; BYD And Geely Face Market Exclusion",
+  "BMW iX Production Ends In 2026; Delisted From India Website",
+  "‘Find the bus, win a gift’: Residents mock authorities over missing services",
+  "Onam Accounts for 35%–45% of Kerala Digital-Device Sales Value",
+  "India records highest monthly EV sales in July 2026, up 66% YoY: FADA",
+  "Tata Avinya Electric SUV Coming in 2027 – New Details Out",
+  "Volkswagen Virtus Facelift Launch Tomorrow: Expected Price, Features and Engine Details",
+  "ആന വണ്ടികൾക്കെല്ലാം തട്ടിക്കൂട്ട് ഫിറ്റ്നസ് ടെസ്റ്റ് - LOCAL - KOLLAM"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 161,
+ "feed_turn": 162,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1118,12 +1142,14 @@
   "marutifronxfacelift": 1796926902.0,
   "royalenfieldclassic350": 1796927042.0,
   "luminousedgefloevcharger": 1796927075.0,
-  "olaelectricscooter": 1796915409.0281022,
-  "indianracingleaguecarsstreetcircuit": 1796915485.5937243,
-  "bmwcarindia": 1796915589.8961484
+  "olaelectricscooter": 1796935229.0,
+  "indianracingleaguecarsstreetcircuit": 1796935320.0,
+  "bmwcarindia": 1796935453.0,
+  "electriccarsindia": 1796916650.667654,
+  "tataavinyaconceptev": 1796916735.1932678
  },
  "pub_day": "2026-12-10",
- "pub_count": 13,
+ "pub_count": 15,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1196,7 +1222,9 @@
   "card-893514610402098222": 8,
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
-  "card-356247017223484513": 1
+  "card-356247017223484513": 1,
+  "card-4118848177782957385": 1,
+  "card-8965607666575437705": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
