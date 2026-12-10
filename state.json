@@ -541,7 +541,15 @@
   "2ecd3529377bda45",
   "4280df9337b20d3a",
   "4622dd229403eb53",
-  "326d74d9e1b3c179"
+  "326d74d9e1b3c179",
+  "1f093067fd5a963e",
+  "ddff7a84fb8e6c76",
+  "a538a205cba15dfd",
+  "7660d63ab38e6bf9",
+  "d2f189364f3bc634",
+  "b071439ddd270500",
+  "7fd385cc78d955b7",
+  "0ae33e9e1ee4ee35"
  ],
  "pairs": [],
  "recent_titles": [
@@ -893,14 +901,20 @@
   "e-Sprinto Appoints Praveen Nagpal As Senior Vice President To Lead B2C Expansion",
   "Casino Sponsorship in Formula 1: From Early Partnerships to Modern Racing",
   "Hyundai Ni1i 7-Seater SUV Expected Launch Timeline, Hybrid and Diesel Details",
-  "Toyota Innova Hycross Facelift Top ZX Variant Explained: Should You Go All Out To Get All The Gizmos On Offer?"
+  "Toyota Innova Hycross Facelift Top ZX Variant Explained: Should You Go All Out To Get All The Gizmos On Offer?",
+  "Updated Bajaj Pulsar NS160 reached dealerships ahead of launch",
+  "Ford to Mahindra XUV 7XO: Bought in Kerala, registered in Bangalore",
+  "Indian Motorcycle Of The Year 2027: Final Contenders Are Here!",
+  "SWITCH Mobility Secures 593 Electric Bus Order Under PM-eBus Sewa Tender 3",
+  "Illegal vehicle modifications can nullify insurance claims: Kerala HC",
+  "Best Performance And Maxi-Style Scooters Under ₹1.60 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 157,
+ "feed_turn": 158,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -915,7 +929,7 @@
   "jswcombatsuv": 1796482672.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
-  "hondaalpha": 1796759207.0,
+  "hondaalpha": 1796762508.0,
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
@@ -944,7 +958,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1796535941.721835,
+  "electriccarchargingstationindia": 1796891519.355245,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1796556045.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -1058,10 +1072,12 @@
   "hondaqc3": 1796858365.0,
   "maruti800heritage": 1796890953.0,
   "suzukimotorcycleindia": 1796893017.0,
-  "hyundai7seatersuvtestmule": 1796882443.5171654
+  "hyundai7seatersuvtestmule": 1796902252.0,
+  "bajajpulsarns160": 1796891183.1462183,
+  "maxistylescooterindia": 1796891590.1979978
  },
  "pub_day": "2026-12-10",
- "pub_count": 3,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1129,9 +1145,9 @@
   "card-4412489850949946702": 6,
   "card-8581601231201806976": 2,
   "card-2409101498102216760": 1,
-  "card-5093040973248492469": 8,
+  "card-5093040973248492469": 9,
   "card-7932886838216807015": 1,
-  "card-893514610402098222": 7
+  "card-893514610402098222": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
