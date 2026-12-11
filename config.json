@@ -1,8 +1,8 @@
 {
   "model": "gemini-flash-latest",
-  "max_drafts_per_run": 3,
+  "max_drafts_per_run": 2,
   "auto_publish": true,
-  "auto_publish_max_per_day": 30,
+  "auto_publish_max_per_day": 20,
   "make_english": false,
   "labels_ml": [
     "വാർത്ത",
@@ -278,7 +278,7 @@
   "title_cards": true,
   "verify_photos": true,
   "photo_min_confidence": 80,
-  "max_photo_checks": 8,
+  "max_photo_checks": 4,
   "max_model_photos": 6,
   "max_photo_checks_per_model": 4,
   "photo_library_repo": "balancedmedia2025-del/turbodrive-images",
@@ -2148,7 +2148,7 @@
       "motor racing circuit"
     ]
   },
-  "max_scene_checks": 8,
+  "max_scene_checks": 4,
   "brand_grid_photos": 4,
   "place_photos": {
     "Paliyekkara toll plaza": {
