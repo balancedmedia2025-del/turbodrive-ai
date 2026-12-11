@@ -146,7 +146,7 @@ def remove_old_sources(st):
     (published and drafts). Photo credits are kept - the photo licences require them."""
     if st.get("sources_removed") or CONFIG.get("show_source", False):
         return
-    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    blogs = [b for b in (ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))) if b]
     if DRY_RUN or not blogs:
         return
     fixed = 0
@@ -578,7 +578,7 @@ def fix_old_photos(st):
     exact model if one can be found (otherwise the post simply has no photo - never a wrong one)."""
     if st.get("old_photos_fixed_v2"):
         return
-    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    blogs = [b for b in (ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))) if b]
     if DRY_RUN or not blogs:
         return
     removed = replaced = 0
@@ -623,7 +623,7 @@ def fix_old_photos(st):
                         print("photo search failed:", e)
                     html_out = str(soup)
                     if img:
-                        lang = "en" if blog == ENV("BLOG_ID_EN") else "ml"
+                        lang = "en" if blog == (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) else "ml"
                         html_out = _figure(img, q, lang).replace('margin:16px 0', 'margin:0 0 16px') + html_out
                         replaced += 1
                     blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": html_out})
@@ -679,7 +679,7 @@ def merge_labels(st):
     merge = CONFIG.get("label_merge", {})
     done = st.setdefault("merged_labels", [])
     todo = {a: b for a, b in merge.items() if a not in done}
-    blogs = [b for b in (ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")) if b]
+    blogs = [b for b in (ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))) if b]
     if not todo or DRY_RUN or not blogs:
         return
     moved = 0
@@ -3014,7 +3014,7 @@ def can_auto_publish(st, article):
 def link_published_pairs(st):
     """When both the Malayalam and English versions are live, add the hidden
     language link to the Malayalam post so the theme shows 'Read in English'."""
-    ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
     if DRY_RUN or not en_blog:
         return
     keep = []
@@ -3039,7 +3039,7 @@ def main():
     st = load_state()
     st["_refused_run"] = 0
     st.pop("_draft_fallback_failed", None)
-    ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
     try:
