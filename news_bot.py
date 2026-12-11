@@ -2956,7 +2956,7 @@ def blogger(method, path, **kw):
     if r.status_code >= 400:
         print(f"Blogger {method} {path.split('?')[0]} -> {r.status_code}: {r.text[:400]}")
     r.raise_for_status()
-    return r.json()
+    return r.json() if r.content else {}
 
 
 def upsert_page(meta, body):
