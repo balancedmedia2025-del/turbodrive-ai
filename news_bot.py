@@ -2946,6 +2946,7 @@ def link_published_pairs(st):
 # ---------------------------------------------------------------- main
 def main():
     st = load_state()
+    st["_refused_run"] = 0
     ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
@@ -3116,10 +3117,18 @@ def main():
                                     draft=not publish, slug=a["slug"])
             except requests.HTTPError as ex:
                 if ex.response is not None and ex.response.status_code in (403, 429):
-                    log(f"⛔ Blogger refused new posts ({ex.response.status_code}) - usually its daily posting limit. "
-                        f"Stopping new posts this run; the next run tries again.\n{ex.response.text[:200]}")
-                    break
+                    refused = st.get("_refused_run", 0) + 1
+                    st["_refused_run"] = refused
+                    k = key_for(item["link"] or item["title"])
+                    if k not in st["seen"]:
+                        st["seen"].append(k)          # don't retry this one story every run
+                    log(f"⛔ Blogger refused this post ({ex.response.status_code}) - skipped: {a['title'][:80]}")
+                    if refused >= 2:
+                        log("⛔ Blogger refused 2 posts in a row - stopping new posts this run; next run tries again.")
+                        break
+                    continue
                 raise
+            st["_refused_run"] = 0
         if publish:
             st["pub_count"] += 1
             line = f"✅ Published automatically: {a['title']}\n🏷 {a['label']}\n🔗 {post.get('url', '')}"
