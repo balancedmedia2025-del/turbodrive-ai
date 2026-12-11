@@ -3084,6 +3084,24 @@ def link_published_pairs(st):
     st["pairs"] = keep
 
 
+def blogger_can_post(blog_id):
+    """Cheap check (no Gemini request): can we create a post on this blog right now?
+    Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
+    try:
+        p = blogger("POST", f"/blogs/{blog_id}/posts", params={"isDraft": "true"},
+                    json={"title": "TurboDrive bot check (auto-deleted)", "content": "<p>check</p>"})
+    except requests.HTTPError as ex:
+        code = ex.response.status_code if ex.response is not None else 0
+        return False if code in (403, 429) else None
+    except Exception:
+        return None
+    try:
+        blogger("DELETE", f"/blogs/{blog_id}/posts/{p['id']}")
+    except Exception as ex:
+        print("could not delete check draft:", ex)
+    return True
+
+
 # ---------------------------------------------------------------- main
 def main():
     st = load_state()
@@ -3146,6 +3164,16 @@ def main():
         if ts > st.setdefault("models", {}).get(k, 0):
             st["models"][k] = ts
     log(f"Found {len(items)} news item(s) to look at.")
+    if not DRY_RUN and time.time() - st.get("blogger_blocked_at", 0) < 3 * 86400:
+        ok = blogger_can_post(ml_blog)
+        if ok is False:
+            en_ok = blogger_can_post(en_blog) if en_blog else None
+            log("⛔ Blogger is still refusing new posts - no articles written this run (saves the free AI quota)."
+                + (" English blog: " + ("accepts posts" if en_ok else "refused too") if en_blog else ""))
+            items = []
+        elif ok:
+            st.pop("blogger_blocked_at", None)
+            log("✅ Blogger accepts new posts again.")
     for item in items:
         if made >= CONFIG["max_drafts_per_run"]:
             break
@@ -3272,6 +3300,7 @@ def main():
                     if ex.response is not None and ex.response.status_code in (403, 429):
                         refused = st.get("_refused_run", 0) + 1
                         st["_refused_run"] = refused
+                        st["blogger_blocked_at"] = time.time()
                         k = key_for(item["link"] or item["title"])
                         st["seen"] = [x for x in st["seen"] if x != k]   # keep the story: try again next run
                         log(f"⛔ Blogger refused this post ({ex.response.status_code}), will retry next run: {a['title'][:80]}")
