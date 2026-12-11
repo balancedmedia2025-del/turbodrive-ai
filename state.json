@@ -628,12 +628,14 @@
   "8467eecf1988acba",
   "45384454260bcbfc",
   "ab21cb7405217a7f",
-  "979e86590faf29d9"
+  "979e86590faf29d9",
+  "4b696060f2488860",
+  "1f105fb6bc60208b",
+  "d95f99cfd8fe7a12",
+  "20e8a8339d09914d"
  ],
  "pairs": [],
  "recent_titles": [
-  "India's JSW launches own-brand car leveraging Chinese technology",
-  "JSW Combat Plug-In Hybrid SUV Launched In India With 1,100km Range",
   "TVS Motor launches iQube electric scooter in Sierra Leone, marks West Africa entry",
   "Suzuki e-Access Becomes More Affordable, Now Starts at Rs 1.75 Lakh - Details!",
   "Suzuki e-Access Gets A Big Price Cut",
@@ -1031,14 +1033,16 @@
   "Mahindra believes autorickshaws in India will see 100% EV penetration in 3-5 years",
   "Looking to buy a new EV: Confused between e-Vitara and XEV 9S",
   "Royal Enfield Himalayan 450 Slate Himalayan Salt Colour Discontinued",
-  "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh"
+  "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
+  "Manufacturing Momentum:Building a Self-Reliant India",
+  "Cops step up drive against traffic rule violators"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 186,
+ "feed_turn": 187,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1220,10 +1224,12 @@
   "mahindraelectricautorickshawindia": 1796971255.803474,
   "mercedesbenzglb": 1797032807.0,
   "volkswagenvirtus": 1797032776.0,
-  "tromoxmc10electricmotorcycle": 1797013065.4035013
+  "tromoxmc10electricmotorcycle": 1797033073.0,
+  "tatamotorscommercialvehiclestrucks": 1797033078.0,
+  "keralapolicetrafficcheck": 1797013300.7621186
  },
  "pub_day": "2026-12-11",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1297,10 +1303,11 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 4,
+  "card-4118848177782957385": 5,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
-  "card-6874643879954062596": 21
+  "card-6874643879954062596": 22,
+  "375586763705916069": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1592,6 +1599,6 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-11",
- "en_count": 1,
+ "en_count": 2,
  "en_done": []
 }
