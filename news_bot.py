@@ -2115,6 +2115,128 @@ def _brand_of(model):
     return next((k for k in sorted(sites, key=len, reverse=True) if k.lower() in model.lower()), "")
 
 
+VS_RX = re.compile(r"([A-Za-z0-9][A-Za-z0-9 .\-+&']{1,40}?)\s+(?:vs\.?|versus)\s+([A-Za-z0-9][A-Za-z0-9 .\-+&']{1,40}?)(?=\s*(?::|,|\||-\s|\s[^\x00-\x7F]|$))", re.I)
+
+
+def comparison_models(*texts):
+    """'JSW Combat vs Kia Sorento: ...' -> ('JSW Combat', 'Kia Sorento')."""
+    for t in texts:
+        m = VS_RX.search(t or "")
+        if m:
+            a, b = m.group(1).strip(" -"), m.group(2).strip(" -")
+            if _model_tokens(a) and _model_tokens(b):
+                return a, b
+    return None
+
+
+def _font(size):
+    from PIL import ImageFont
+    for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+              "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+        try:
+            return ImageFont.truetype(f, size)
+        except Exception:
+            pass
+    try:
+        return ImageFont.load_default(size)
+    except Exception:
+        return ImageFont.load_default()
+
+
+def comparison_photo(a_name, b_name, slug):
+    """Comparison stories: the exact photo of BOTH vehicles (library first, then official/AI-checked),
+    joined side by side into one picture with a red 'VS' badge and the model names. Hosted in your
+    images repo. Returns None unless both photos are found (never a look-alike)."""
+    imgs = []
+    for name in (a_name, b_name):
+        img = find_image(name, brand=_brand_of(name), max_checks=CONFIG.get("max_photo_checks_per_model", 4))
+        if not img:
+            print("comparison photo: no verified photo of", name)
+            return None
+        imgs.append(img)
+    try:
+        import io
+        from PIL import Image, ImageDraw
+        W, H = 1600, 900
+        canvas = Image.new("RGB", (W, H), (12, 12, 12))
+        half = W // 2
+        for i, img in enumerate(imgs):
+            raw, _, _ = _photo_bytes(img["url"], max_side=1600)
+            im = Image.open(io.BytesIO(raw)).convert("RGB")
+            s = max((half - 4) / im.width, H / im.height)          # cover-crop each half
+            im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.LANCZOS)
+            l, t = (im.width - (half - 4)) // 2, (im.height - H) // 2
+            canvas.paste(im.crop((l, t, l + half - 4, t + H)), (i * (half + 4), 0))
+        d = ImageDraw.Draw(canvas, "RGBA")
+        d.rectangle((half - 4, 0, half + 4, H), fill=(200, 16, 46, 255))   # red divider
+        bar = 110
+        d.rectangle((0, H - bar, W, H), fill=(0, 0, 0, 165))
+        for i, name in enumerate((a_name, b_name)):
+            cx, size = half // 2 + i * half, 46
+            f = _font(size)
+            while size > 24 and d.textlength(name.upper(), font=f) > half - 60:   # long names: smaller text
+                size -= 2
+                f = _font(size)
+            d.text((cx, H - bar // 2), name.upper(), font=f, fill=(255, 255, 255), anchor="mm")
+        r = 92
+        d.ellipse((half - r, H // 2 - r, half + r, H // 2 + r), fill=(200, 16, 46), outline=(255, 255, 255), width=8)
+        d.text((half, H // 2), "VS", font=_font(78), fill=(255, 255, 255), anchor="mm")
+        buf = io.BytesIO()
+        canvas.save(buf, "JPEG", quality=88)
+        hosted = host_photo(buf.getvalue(), "comparison", slug or "comparison", int(time.time()) % 100000)
+    except Exception as e:
+        print("comparison photo failed:", e)
+        return None
+    if not hosted:
+        return None
+    creds = " / ".join(dict.fromkeys(i.get("credit", "").replace(" (official website)", "") for i in imgs if i.get("credit")))
+    print("🆚 comparison photo made:", a_name, "vs", b_name)
+    return {"url": hosted["url"], "page": hosted["url"], "w": hosted["w"], "h": hosted["h"],
+            "credit": creds or "TurboDrive India", "official": all(i.get("official") for i in imgs), "comparison": True}
+
+
+def comparison_backfill(st):
+    """Published 'X vs Y' posts whose top photo shows only one vehicle get the joined comparison photo."""
+    blog = ENV("BLOG_ID_ML")
+    if DRY_RUN or not blog or not CONFIG.get("comparison_photos", True):
+        return
+    done = st.setdefault("comparison_done", [])
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN", "fetchBodies": "true",
+                                                         "maxResults": 100})
+    n = 0
+    for p in res.get("items", []):
+        if p["id"] in done or n >= CONFIG.get("comparison_backfill_per_run", 3) or time_left() < 180:
+            continue
+        pair = comparison_models(p.get("title", ""))
+        if not pair:
+            continue
+        done.append(p["id"])
+        soup = BeautifulSoup(p.get("content", ""), "html.parser")
+        img = soup.find("img")
+        if not img:
+            continue
+        slug = p.get("url", "").rstrip("/").split("/")[-1].replace(".html", "") + "-vs"
+        c = comparison_photo(pair[0], pair[1], slug)
+        if not c:
+            continue
+        img["src"] = c["url"]
+        img["alt"] = f"{pair[0]} vs {pair[1]}"
+        for k in ("srcset", "width", "height"):
+            if k in img.attrs:
+                del img[k]
+        img["width"], img["height"] = str(c["w"]), str(c["h"])
+        fig = img.find_parent("figure")
+        cap = fig.find("figcaption") if fig else None
+        if cap is not None:
+            if cap.get("data-cap") is not None:
+                cap["data-cap"] = f"{pair[0]} vs {pair[1]}"
+            else:
+                cap.string = f"{pair[0]} vs {pair[1]}"
+        blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+        n += 1
+        log(f"🆚 Comparison photo added: {p.get('title', '')[:70]}\n🔗 {p.get('url', '')}")
+
+
 MULTI_WORDS = re.compile(r"\b(vs|versus|rivals?|compared?|comparison|top \d+|best|upcoming|list|\d+ (new|cars|bikes|scooters|suvs|evs|models))\b", re.I)
 
 
@@ -2835,6 +2957,7 @@ def main():
         restore_posts(st)
         swap_photos(st)
         caption_attr_backfill(st)
+        comparison_backfill(st)
         topic_backfill(st)
         ev_relabel(st)
     except Exception as e:
@@ -2947,7 +3070,10 @@ def main():
             listed = model_from_text(a.get("image_query"), item.get("title", ""))
             if listed:
                 a["image_query"] = listed
-        a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
+        pair = comparison_models(a.get("title", ""), item.get("title", "")) if CONFIG.get("comparison_photos", True) else None
+        a["image"] = comparison_photo(pair[0], pair[1], a.get("slug") or "") if pair else None
+        if not a["image"]:
+            a["image"] = find_image(a.get("image_query"), a.get("label", ""), a.get("brand", ""))
         racing = a.get("label") in CONFIG.get("scene_labels", ["മോട്ടോർസ്പോർട്സ്"])
         if not a["image"] and (racing or not _model_tokens(a.get("image_query") or "")):
             a["image"] = place_photo(item.get("title", ""), a.get("title", ""))
