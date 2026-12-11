@@ -624,13 +624,14 @@
   "7223aea423d7a672",
   "0846030ead2ccf87",
   "fd7851bf36918fc5",
-  "738d0f7736c21ced"
+  "738d0f7736c21ced",
+  "8467eecf1988acba",
+  "45384454260bcbfc",
+  "ab21cb7405217a7f",
+  "979e86590faf29d9"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Combat SUV Launched In India At Rs 40.99 Lakh; Rivals Toyota Fortuner",
-  "Maruti Suzuki announces winter service campaign for customers across India",
-  "2026 Toyota Fortuner Legender Limited Edition Launched At Rs 43.35 Lakh: Gets New All-black Look!",
   "India's JSW launches own-brand car leveraging Chinese technology",
   "JSW Combat Plug-In Hybrid SUV Launched In India With 1,100km Range",
   "TVS Motor launches iQube electric scooter in Sierra Leone, marks West Africa entry",
@@ -1027,14 +1028,17 @@
   "BMW Cars to Become Costlier by Up to 3% From January 2027",
   "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
   "TVS Motor Enters Moto2 World Championship with 50% Stake in REDS Racing",
-  "Mahindra believes autorickshaws in India will see 100% EV penetration in 3-5 years"
+  "Mahindra believes autorickshaws in India will see 100% EV penetration in 3-5 years",
+  "Looking to buy a new EV: Confused between e-Vitara and XEV 9S",
+  "Royal Enfield Himalayan 450 Slate Himalayan Salt Colour Discontinued",
+  "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 185,
+ "feed_turn": 186,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1213,10 +1217,13 @@
   "luminousevhomechargeredgeflo": 1796958916.9236004,
   "bmwluxurycarindia": 1796970962.5253067,
   "tvsracingmotorcycle": 1796971160.107991,
-  "mahindraelectricautorickshawindia": 1796971255.803474
+  "mahindraelectricautorickshawindia": 1796971255.803474,
+  "mercedesbenzglb": 1797032807.0,
+  "volkswagenvirtus": 1797032776.0,
+  "tromoxmc10electricmotorcycle": 1797013065.4035013
  },
  "pub_day": "2026-12-11",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1292,8 +1299,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 23,
-  "card-6874643879954062596": 20
+  "card-6775503679203579768": 24,
+  "card-6874643879954062596": 21
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1585,7 +1592,6 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-11",
- "en_count": 0,
- "blogger_blocked_at": 1796971259.6441402,
+ "en_count": 1,
  "en_done": []
 }
