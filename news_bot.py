@@ -2947,6 +2947,7 @@ def link_published_pairs(st):
 def main():
     st = load_state()
     st["_refused_run"] = 0
+    st.pop("_draft_fallback_failed", None)
     ml_blog, en_blog = ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN")
     make_en = CONFIG.get("make_english", False) and bool(en_blog)
 
@@ -3116,17 +3117,25 @@ def main():
                 post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["labels"],
                                     draft=not publish, slug=a["slug"])
             except requests.HTTPError as ex:
-                if ex.response is not None and ex.response.status_code in (403, 429):
-                    refused = st.get("_refused_run", 0) + 1
-                    st["_refused_run"] = refused
-                    k = key_for(item["link"] or item["title"])
-                    st["seen"] = [x for x in st["seen"] if x != k]   # keep the story: try again next run
-                    log(f"⛔ Blogger refused this post ({ex.response.status_code}), will retry next run: {a['title'][:80]}")
-                    if refused >= 1:
+                if ex.response is not None and ex.response.status_code in (403, 429) and not st.get("_draft_fallback_failed"):
+                    try:      # can't publish? save it as a draft so you can publish it from Blogger
+                        post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", True), a["labels"],
+                                            draft=True, slug=a["slug"])
+                        publish = False
+                        log(f"📝 Blogger refused to publish - saved as DRAFT instead: {a['title'][:80]}")
+                        ex = None
+                    except requests.HTTPError:
+                        st["_draft_fallback_failed"] = True
+                if ex is not None:
+                    if ex.response is not None and ex.response.status_code in (403, 429):
+                        refused = st.get("_refused_run", 0) + 1
+                        st["_refused_run"] = refused
+                        k = key_for(item["link"] or item["title"])
+                        st["seen"] = [x for x in st["seen"] if x != k]   # keep the story: try again next run
+                        log(f"⛔ Blogger refused this post ({ex.response.status_code}), will retry next run: {a['title'][:80]}")
                         log("⛔ Stopping new posts this run - Blogger is refusing new posts (check the Blogger dashboard).")
                         break
-                    continue
-                raise
+                    raise
             st["_refused_run"] = 0
         if publish:
             st["pub_count"] += 1
