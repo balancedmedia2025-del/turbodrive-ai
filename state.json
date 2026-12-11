@@ -610,7 +610,9 @@
   "81c9f2b524fdd599",
   "2459b94733f95a54",
   "19e2491bba6f863d",
-  "f66dbb95598a74e3"
+  "f66dbb95598a74e3",
+  "e0e25591af41205a",
+  "5bf9b05fea62f8d1"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1006,14 +1008,16 @@
   "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?",
   "New KSRTC bus donated by industrialist to connect Alappuzha and Athirappilly",
   "India’s shift to electric mobility a strategic imperative for Viksit Bharat: Rajiv Gauba",
-  "Luminous launches EV home charger range"
+  "Luminous launches EV home charger range",
+  "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
+  "കൗമാരക്കൈകളിലെ സ്റ്റിയറിംഗ്: പൊലിയുന്ന ജീവനുകളും തകരുന്ന കുടുംബങ്ങളും"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 167,
+ "feed_turn": 168,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1268,8 +1272,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 5,
-  "card-6874643879954062596": 2
+  "card-6775503679203579768": 6,
+  "card-6874643879954062596": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1555,5 +1559,5 @@
  "comparison_done": [
   "1861385694349068717"
  ],
- "_refused_run": 1
+ "_refused_run": 0
 }
