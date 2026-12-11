@@ -363,7 +363,7 @@ def caption_attr_backfill(st):
                 blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
                 n += 1
         page = res.get("nextPageToken")
-        if not page or time_left() < 120:
+        if not page or time_left() < 2:
             break
     if not page:
         st["caption_attr_done"] = True
@@ -2205,7 +2205,7 @@ def comparison_backfill(st):
                                                          "maxResults": 100})
     n = 0
     for p in res.get("items", []):
-        if p["id"] in done or n >= CONFIG.get("comparison_backfill_per_run", 3) or time_left() < 180:
+        if p["id"] in done or n >= CONFIG.get("comparison_backfill_per_run", 3) or time_left() < 3:
             continue
         pair = comparison_models(p.get("title", ""))
         if not pair:
@@ -2815,6 +2815,8 @@ def g_token():
 def blogger(method, path, **kw):
     r = requests.request(method, "https://www.googleapis.com/blogger/v3" + path,
                          headers={"Authorization": "Bearer " + g_token()}, timeout=30, **kw)
+    if r.status_code >= 400:
+        print(f"Blogger {method} {path.split('?')[0]} -> {r.status_code}: {r.text[:400]}")
     r.raise_for_status()
     return r.json()
 
@@ -3109,8 +3111,15 @@ def main():
             post = blogger("PATCH", f"/blogs/{ml_blog}/posts/{item['note_post_id']}",
                            json={"title": a["title"], "content": build_html(a, item, "ml", True), "labels": a["labels"]})
         else:
-            post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["labels"],
-                                draft=not publish, slug=a["slug"])
+            try:
+                post = create_draft(ml_blog, a["title"], build_html(a, item, "ml", not publish), a["labels"],
+                                    draft=not publish, slug=a["slug"])
+            except requests.HTTPError as ex:
+                if ex.response is not None and ex.response.status_code in (403, 429):
+                    log(f"⛔ Blogger refused new posts ({ex.response.status_code}) - usually its daily posting limit. "
+                        f"Stopping new posts this run; the next run tries again.\n{ex.response.text[:200]}")
+                    break
+                raise
         if publish:
             st["pub_count"] += 1
             line = f"✅ Published automatically: {a['title']}\n🏷 {a['label']}\n🔗 {post.get('url', '')}"
