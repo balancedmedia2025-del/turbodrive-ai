@@ -3275,6 +3275,19 @@ def main():
                         k = key_for(item["link"] or item["title"])
                         st["seen"] = [x for x in st["seen"] if x != k]   # keep the story: try again next run
                         log(f"⛔ Blogger refused this post ({ex.response.status_code}), will retry next run: {a['title'][:80]}")
+                        if make_en and a.get("_en") and k not in st.setdefault("en_done", []):
+                            try:   # the English blog may still accept posts
+                                e = a["_en"]
+                                e["image"] = a.get("image")
+                                en_post = create_draft(en_blog, e["title"], build_html(e, item, "en", not publish),
+                                                       e["labels"], draft=not publish, slug=e["slug"])
+                                st["en_done"] = (st["en_done"] + [k])[-300:]
+                                st["en_count"] = st.get("en_count", 0) + 1
+                                st["_en_orphans"] = (st.get("_en_orphans", []) + [{"k": k, "en": en_post["id"]}])[-100:]
+                                log(f"🇬🇧 English blog still accepts posts - English edition live: {en_post.get('url', '')}")
+                            except requests.HTTPError as ex2:
+                                log(f"🇬🇧 English blog refused too ({ex2.response.status_code if ex2.response is not None else '?'})"
+                                    " - Blogger is blocking new posts for the whole account")
                         log("⛔ Stopping new posts this run - Blogger is refusing new posts (check the Blogger dashboard).")
                         break
                     raise
@@ -3292,7 +3305,12 @@ def main():
             if a.get("needs_check"):
                 line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
 
-        if make_en and a.get("_en"):
+        _k = key_for(item["link"] or item["title"])
+        _orph = [o for o in st.get("_en_orphans", []) if o["k"] == _k]
+        if make_en and _orph:
+            st.setdefault("pairs", []).append({"ml": post["id"], "en": _orph[0]["en"], "t": time.time()})
+            st["_en_orphans"] = [o for o in st["_en_orphans"] if o["k"] != _k]
+        elif make_en and a.get("_en"):
             try:
                 e = a["_en"]
                 e["image"] = a.get("image")
