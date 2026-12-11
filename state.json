@@ -618,12 +618,11 @@
   "5106a6aa7f14a955",
   "21e5623476faf56c",
   "28ff0648856cc1a1",
-  "e51db5614ee7372b"
+  "e51db5614ee7372b",
+  "fef3ff6e7f9fcab7"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Combat Launched At Rs 40.99 Lakh! Price, Variants And Features Explained!",
-  "Toyota Innova Hycross Flex Hybrid Electric Launched in India at ₹19.99 Lakh: E20-E85 Compliant Strong Hybrid",
   "JSW Combat PHEV Launched - Variant-Wise Prices, Range And Features",
   "New Hyundai Creta Hybrid & Ioniq P Coming Soon – What to Expect?",
   "December 2026 Car Discount Battle: Year-End Benefits Touch ₹6 Lakh as Carmakers Push Inventory Clearance",
@@ -1021,14 +1020,16 @@
   "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
   "Maserati Tridente concept previews upcoming V8-powered GT",
   "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
-  "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi"
+  "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi",
+  "97 e-buses to hit Jalandhar roads soon",
+  "BMW Cars to Become Costlier by Up to 3% From January 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 173,
+ "feed_turn": 174,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1106,7 +1107,7 @@
   "heromotocorpmotorcyclesshowroomindia": 1796978487.0,
   "marutisuzukievitara": 1796721073.0,
   "marutidzire": 1796721072.0,
-  "royalenfieldhimalayan450": 1796717672.0,
+  "royalenfieldhimalayan450": 1796890867.0,
   "mghectortomahawkev": 1796978486.0,
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
@@ -1204,7 +1205,8 @@
   "jswmgmotorindia": 1796941458.0,
   "jswcombat": 1796979526.0,
   "ksrtcbuskerala": 1796958745.6428401,
-  "luminousevhomechargeredgeflo": 1796958916.9236004
+  "luminousevhomechargeredgeflo": 1796958916.9236004,
+  "bmwluxurycarindia": 1796970962.5253067
  },
  "pub_day": "2026-12-11",
  "pub_count": 1,
@@ -1283,8 +1285,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 11,
-  "card-6874643879954062596": 8
+  "card-6775503679203579768": 12,
+  "card-6874643879954062596": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1575,5 +1577,7 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
+ "en_day": "2026-12-11",
+ "en_count": 0,
  "_draft_fallback_failed": true
 }
