@@ -32,6 +32,38 @@ STATE_PATH = os.path.join(HERE, "state.json")
 STYLE_ML = open(os.path.join(HERE, "prompts", "style_ml.md"), encoding="utf-8").read()
 STYLE_EN = open(os.path.join(HERE, "prompts", "style_en.md"), encoding="utf-8").read()
 
+def _en_rules():
+    t = STYLE_EN
+    t = re.sub(r"RESEARCH\n.*?\n\n", "", t, flags=re.S)
+    return t.split("OUTPUT")[0].strip()
+
+
+# Malayalam label -> English-edition label (same names the English theme menu uses)
+EN_EDITION_LABEL = {"ഡ്രൈവ് റിപ്പോർട്ട്": "Drive Report", "ഇലക്ട്രിക് ബൈക്ക്": "Electric Bike",
+                    "ഇലക്ട്രിക് കാർ": "Electric Car", "മോട്ടോർസ്പോർട്സ്": "Motorsport", "വരാനിരിക്കുന്നവ": "Upcoming",
+                    "ഉടമസ്ഥ അനുഭവം": "Ownership", "ബൈക്ക് വീഡിയോ": "Bike Video", "കാർ വീഡിയോ": "Car Video",
+                    "ഇവന്റ്സ്": "Events", "താരതമ്യം": "Comparison", "സ്കൂട്ടർ": "Scooters", "വീഡിയോ": "Video",
+                    "ഇലക്ട്രിക്": "Electric", "വാർത്ത": "News", "ബൈക്ക്": "Bikes", "നിയമം": "Road Rules",
+                    "ഗൈഡ്": "Guide", "വില": "Prices", "ലോഞ്ച്": "News"}
+EN_IMPORTANT = re.compile(r"\b(launch|launched|launches|unveil|unveiled|debut|price|prices|priced|vs\.?|versus|"
+                          r"review|drive|first look|sales|sold|bookings?|facelift|new|electric|ev|recall|"
+                          r"rules?|toll|fastag|licen[cs]e|mvd|kerala)\b", re.I)
+
+
+def want_english(item, st):
+    """Pick the stories that also get an English edition (written in the SAME Gemini request)."""
+    if not (CONFIG.get("make_english") and (ENV("BLOG_ID_EN") or CONFIG.get("blog_id_en"))):
+        return False
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 19800))
+    if st.get("en_day") != today:
+        st["en_day"], st["en_count"] = today, 0
+    if st.get("en_count", 0) >= CONFIG.get("english_max_per_day", 10):
+        return False
+    if item.get("source") == "Official press release" or item.get("is_note"):
+        return True
+    return bool(EN_IMPORTANT.search(item.get("title", "") + " " + (item.get("summary") or "")[:300]))
+
+
 ENV = os.environ.get
 DRY_RUN = ENV("DRY_RUN", "0") == "1"
 UA = {"User-Agent": "TurboDriveIndiaBot/1.1 (https://turbodriveindia.com) python-requests"}
@@ -2693,6 +2725,12 @@ def write_article(item, source_text, style, lang):
     if item.get("source") == "Official press release":
         system += ("\n\nEDITOR'S CHOICE: the editor forwarded this press release to be published. Never return skip - "
                    "always write the article (automotive technology, EV, powertrain, mobility, brand and business news all count).")
+    if lang == "ml" and item.get("_want_en"):
+        system += ('\n\nENGLISH EDITION (same request): ALSO add to the JSON a key "en": an object with "title", '
+                   '"body_html" and "needs_check" for the English edition of the SAME article, written for '
+                   'en.turbodriveindia.com. It must carry exactly the same facts, figures, tables and sections as the '
+                   'Malayalam body_html (not a word-by-word translation - natural Indian English). Write model names '
+                   'once in plain English (no brackets). Follow these English rules:\n' + _en_rules())
     out = parse_json(gemini(system, material, search=False))
     if out.get("skip") and item.get("source") == "Official press release":
         out = parse_json(gemini(system + "\nYou MUST write it. Do not skip.", material, search=False))
@@ -2723,6 +2761,15 @@ def write_article(item, source_text, style, lang):
                                   " ".join(out["models"]), item.get("title", "") if isinstance(item, dict) else "")
     if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
         out["labels"].append(brand.title() if brand.islower() else brand)
+    en = out.pop("en", None)
+    if lang == "ml" and isinstance(en, dict) and en.get("title") and len(en.get("body_html") or "") > 400:
+        lab = [EN_EDITION_LABEL[l] for l in out["labels"] if l in EN_EDITION_LABEL] or ["News"]
+        lab += [l for l in out["labels"] if l not in EN_EDITION_LABEL and re.fullmatch(r"[A-Za-z0-9 .&-]+", l)]
+        lab = list(dict.fromkeys(lab))
+        out["_en"] = {"title": str(en["title"]).strip()[:150], "body_html": en["body_html"],
+                      "needs_check": list(en.get("needs_check") or []), "label": lab[0], "labels": lab,
+                      "slug": out["slug"], "image_query": out.get("image_query"), "brand": brand,
+                      "models": out["models"], "photo_scene": out.get("photo_scene")}
     return out
 
 
@@ -3029,6 +3076,9 @@ def link_published_pairs(st):
             if "td-alt" not in ml.get("content", ""):
                 blogger("PATCH", f"/blogs/{ml_blog}/posts/{p['ml']}", json={"content": ml["content"] + tag})
                 log(f"🔗 Linked Malayalam ↔ English: {ml['title']}")
+            if "td-alt" not in en.get("content", ""):
+                back = f'<span class="td-alt" data-lang="ml" data-url="{ml["url"]}">ml</span>'
+                blogger("PATCH", f"/blogs/{en_blog}/posts/{p['en']}", json={"content": en["content"] + back})
         elif time.time() - p.get("t", 0) < 30 * 86400:
             keep.append(p)  # keep waiting up to 30 days
     st["pairs"] = keep
@@ -3123,6 +3173,7 @@ def main():
             print("skipped (not about vehicles):", item["title"])
             continue
         text = "" if item["is_note"] else fetch_page_text(item["link"])
+        item["_want_en"] = want_english(item, st)
         try:
             a = write_article(item, text, STYLE_ML, "ml")
         except QuotaReached as e:
@@ -3241,17 +3292,18 @@ def main():
             if a.get("needs_check"):
                 line += "\n⚠️ Check: " + "; ".join(a["needs_check"])
 
-        if make_en:
+        if make_en and a.get("_en"):
             try:
-                e = write_article(item, text, STYLE_EN, "en")
-                if e:
-                    en_live = publish and not e.get("needs_check")
-                    en_post = create_draft(en_blog, e["title"], build_html(e, item, "en", not en_live), e["label"],
-                                           draft=not en_live, slug=e["slug"])
-                    st["pairs"].append({"ml": post["id"], "en": en_post["id"], "t": time.time()})
-                    line += "\n🇬🇧 English draft ready too"
+                e = a["_en"]
+                e["image"] = a.get("image")
+                en_live = publish and not (CONFIG.get("english_hold_if_unsure", False) and e.get("needs_check"))
+                en_post = create_draft(en_blog, e["title"], build_html(e, item, "en", not en_live), e["labels"],
+                                       draft=not en_live, slug=e["slug"])
+                st.setdefault("pairs", []).append({"ml": post["id"], "en": en_post["id"], "t": time.time()})
+                st["en_count"] = st.get("en_count", 0) + 1
+                line += f"\n🇬🇧 English edition {'published' if en_live else 'saved as draft'}: {en_post.get('url', '')}"
             except Exception as ex:
-                print("English draft failed:", ex)
+                log(f"🇬🇧 English edition failed: {str(ex)[:200]}")
 
         log(line)
         made += 1
