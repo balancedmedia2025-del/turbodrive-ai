@@ -3120,11 +3120,10 @@ def main():
                     refused = st.get("_refused_run", 0) + 1
                     st["_refused_run"] = refused
                     k = key_for(item["link"] or item["title"])
-                    if k not in st["seen"]:
-                        st["seen"].append(k)          # don't retry this one story every run
-                    log(f"⛔ Blogger refused this post ({ex.response.status_code}) - skipped: {a['title'][:80]}")
-                    if refused >= 2:
-                        log("⛔ Blogger refused 2 posts in a row - stopping new posts this run; next run tries again.")
+                    st["seen"] = [x for x in st["seen"] if x != k]   # keep the story: try again next run
+                    log(f"⛔ Blogger refused this post ({ex.response.status_code}), will retry next run: {a['title'][:80]}")
+                    if refused >= 1:
+                        log("⛔ Stopping new posts this run - Blogger is refusing new posts (check the Blogger dashboard).")
                         break
                     continue
                 raise
