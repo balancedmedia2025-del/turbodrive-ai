@@ -619,12 +619,13 @@
   "21e5623476faf56c",
   "28ff0648856cc1a1",
   "e51db5614ee7372b",
-  "fef3ff6e7f9fcab7"
+  "fef3ff6e7f9fcab7",
+  "2ac42c7ac6644cc2",
+  "7223aea423d7a672",
+  "0846030ead2ccf87"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Combat PHEV Launched - Variant-Wise Prices, Range And Features",
-  "New Hyundai Creta Hybrid & Ioniq P Coming Soon – What to Expect?",
   "December 2026 Car Discount Battle: Year-End Benefits Touch ₹6 Lakh as Carmakers Push Inventory Clearance",
   "JSW Combat SUV Launched In India At Rs 40.99 Lakh; Rivals Toyota Fortuner",
   "Maruti Suzuki announces winter service campaign for customers across India",
@@ -1022,14 +1023,16 @@
   "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
   "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi",
   "97 e-buses to hit Jalandhar roads soon",
-  "BMW Cars to Become Costlier by Up to 3% From January 2027"
+  "BMW Cars to Become Costlier by Up to 3% From January 2027",
+  "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
+  "TVS Motor Enters Moto2 World Championship with 50% Stake in REDS Racing"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 174,
+ "feed_turn": 175,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1206,7 +1209,8 @@
   "jswcombat": 1796979526.0,
   "ksrtcbuskerala": 1796958745.6428401,
   "luminousevhomechargeredgeflo": 1796958916.9236004,
-  "bmwluxurycarindia": 1796970962.5253067
+  "bmwluxurycarindia": 1796970962.5253067,
+  "tvsracingmotorcycle": 1796971160.107991
  },
  "pub_day": "2026-12-11",
  "pub_count": 1,
@@ -1285,8 +1289,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 12,
-  "card-6874643879954062596": 9
+  "card-6775503679203579768": 13,
+  "card-6874643879954062596": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
