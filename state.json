@@ -1017,7 +1017,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 169,
+ "feed_turn": 170,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1191,7 +1191,7 @@
   "fiattopolinodolcevitacorallo": 1796938314.0,
   "tataavinyax": 1796936539.0,
   "jswmgmotorindia": 1796941458.0,
-  "jswcombat": 1796978523.0,
+  "jswcombat": 1796979526.0,
   "ksrtcbuskerala": 1796958745.6428401,
   "luminousevhomechargeredgeflo": 1796958916.9236004
  },
@@ -1272,8 +1272,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 7,
-  "card-6874643879954062596": 4
+  "card-6775503679203579768": 8,
+  "card-6874643879954062596": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1538,7 +1538,8 @@
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/grand-vitara-blue.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-discounts-december\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/toll-plaza/toll-plaza-fastag-lanes.jpg\", \"old\": \"high-traffic-toll-plazas-priority-barrierless-tolling-india-card.jpg\", \"post\": \"barrierless-tolling\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}",
-  "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}"
+  "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}",
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-11",
@@ -1559,5 +1560,8 @@
  "comparison_done": [
   "1861385694349068717"
  ],
- "_refused_run": 0
+ "_refused_run": 0,
+ "comparison_redone": [
+  "1861385694349068717jsw-combat-vs-kia-sorento"
+ ]
 }
