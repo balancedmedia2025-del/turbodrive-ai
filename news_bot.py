@@ -3084,6 +3084,47 @@ def link_published_pairs(st):
     st["pairs"] = keep
 
 
+_LIVE_TITLES = None
+_TOK_STOP = {"the", "and", "for", "with", "from", "new", "launched", "launch", "launches", "india", "indian", "price",
+             "prices", "priced", "lakh", "unveiled", "revealed", "spotted", "ahead", "into", "gets", "get", "its", "all",
+             "what", "how", "why", "you", "now", "more", "first", "look", "review", "officially", "here", "check", "out",
+             "details", "specs", "features", "variant", "variants", "edition", "today", "this", "that", "will", "has",
+             "have", "are", "was", "can", "bike", "car", "suv", "electric", "turbodrive",
+             # brand names alone don't make two stories the same
+             "maruti", "suzuki", "tata", "mahindra", "hyundai", "kia", "toyota", "honda", "royal", "enfield", "bajaj",
+             "tvs", "hero", "volkswagen", "skoda", "mercedes", "benz", "bmw", "audi", "renault", "nissan", "jsw",
+             "ola", "ather", "yamaha", "motors", "motor", "motocorp", "citroen", "jeep", "byd", "vinfast", "lexus"}
+
+
+def _toks(t):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", (t or "").lower()) if w not in _TOK_STOP}
+
+
+def already_on_blog(item, blog_id):
+    """True if a post from the last 3 days (incl. ones Kevin posted by hand) already covers this story."""
+    global _LIVE_TITLES
+    if _LIVE_TITLES is None:
+        _LIVE_TITLES = []
+        try:
+            d = blogger("GET", f"/blogs/{blog_id}/posts", params={"maxResults": 40, "fetchBodies": "false",
+                                                                     "status": "live"})
+            cut = time.time() - 3 * 86400
+            for p in d.get("items", []):
+                try:
+                    ts = time.mktime(time.strptime(p["published"][:19], "%Y-%m-%dT%H:%M:%S"))
+                except Exception:
+                    ts = time.time()
+                if ts >= cut:
+                    _LIVE_TITLES.append(p.get("title", ""))
+        except Exception as ex:
+            print("could not read recent posts:", ex)
+    mine = _toks(item.get("title"))
+    for t in _LIVE_TITLES:
+        if len(mine & _toks(t)) >= 2:
+            return t
+    return None
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3199,6 +3240,11 @@ def main():
         if not item["is_note"] and not looks_auto(item["title"], item.get("summary", "")):
             skipped += 1
             print("skipped (not about vehicles):", item["title"])
+            continue
+        dup = None if item["is_note"] else already_on_blog(item, ml_blog)
+        if dup:
+            skipped += 1
+            log(f"⏭ Already on the site, skipped: {item['title'][:70]}  (= {dup[:60]})")
             continue
         text = "" if item["is_note"] else fetch_page_text(item["link"])
         item["_want_en"] = want_english(item, st)
