@@ -29,3 +29,5 @@ for blog in [os.environ.get("BLOG_ID_ML"), "5462924928753133459"]:
             if not page: break
 json.dump(out, open("audit.json", "w"), ensure_ascii=False, indent=1)
 print(len(out), "posts")
+for x in out:
+    print("AUD\t" + json.dumps(x, ensure_ascii=False))
