@@ -606,7 +606,11 @@
   "c1bb68d81ebc1e57",
   "6cede9ea24cabcd3",
   "4ff53d60ab52dc54",
-  "b3e14020c8670baa"
+  "b3e14020c8670baa",
+  "81c9f2b524fdd599",
+  "2459b94733f95a54",
+  "19e2491bba6f863d",
+  "f66dbb95598a74e3"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1000,14 +1004,16 @@
   "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip",
   "വലുപ്പം കൂടുന്തോറും ഫീസും കൂടും; പരസ്യവണ്ടിക്ക് രണ്ടുലക്ഷത്തിന്റെ പിഴയുമായി എം.വി.ഡി. | വാഹനങ്ങളിൽ പരസ്യം പതിക്കാൻ സർക്കാർ ഫീസ് നിർബന്ധം; പിഴ ചുമത്തി എംവിഡി",
   "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?",
-  "New KSRTC bus donated by industrialist to connect Alappuzha and Athirappilly"
+  "New KSRTC bus donated by industrialist to connect Alappuzha and Athirappilly",
+  "India’s shift to electric mobility a strategic imperative for Viksit Bharat: Rajiv Gauba",
+  "Luminous launches EV home charger range"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 166,
+ "feed_turn": 167,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1182,7 +1188,8 @@
   "tataavinyax": 1796936539.0,
   "jswmgmotorindia": 1796941458.0,
   "jswcombat": 1796978523.0,
-  "ksrtcbuskerala": 1796958745.6428401
+  "ksrtcbuskerala": 1796958745.6428401,
+  "luminousevhomechargeredgeflo": 1796958916.9236004
  },
  "pub_day": "2026-12-11",
  "pub_count": 1,
@@ -1261,8 +1268,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 4,
-  "card-6874643879954062596": 1
+  "card-6775503679203579768": 5,
+  "card-6874643879954062596": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1547,5 +1554,6 @@
  "caption_attr_done": true,
  "comparison_done": [
   "1861385694349068717"
- ]
+ ],
+ "_refused_run": 1
 }
