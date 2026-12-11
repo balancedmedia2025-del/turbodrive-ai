@@ -613,7 +613,12 @@
   "f66dbb95598a74e3",
   "e0e25591af41205a",
   "5bf9b05fea62f8d1",
-  "1f6f98f26573d9a9"
+  "1f6f98f26573d9a9",
+  "4813dc58fd90a176",
+  "5106a6aa7f14a955",
+  "21e5623476faf56c",
+  "28ff0648856cc1a1",
+  "e51db5614ee7372b"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1012,14 +1017,18 @@
   "Luminous launches EV home charger range",
   "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
   "കൗമാരക്കൈകളിലെ സ്റ്റിയറിംഗ്: പൊലിയുന്ന ജീവനുകളും തകരുന്ന കുടുംബങ്ങളും",
-  "FASTag queues at busy toll plazas could become a thing of the past; Centre prioritises barrier-free tolling at Bengaluru’s Electronic City and Attibele to tackle peak-hour and holiday congestion"
+  "FASTag queues at busy toll plazas could become a thing of the past; Centre prioritises barrier-free tolling at Bengaluru’s Electronic City and Attibele to tackle peak-hour and holiday congestion",
+  "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
+  "Maserati Tridente concept previews upcoming V8-powered GT",
+  "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
+  "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 172,
+ "feed_turn": 173,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1065,7 +1074,7 @@
   "mahindrasuvlineup": 1796759195.0,
   "electriccarchargingstationindia": 1796920083.0,
   "hondacity": 1796759194.0,
-  "tollplazaindia": 1796556045.0,
+  "tollplazaindia": 1796968666.058367,
   "kiaelectricsuv": 1796536327.544871,
   "hyundaicretaelectric": 1796978497.0,
   "hondaavanciersuv": 1796721080.0,
@@ -1274,8 +1283,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 10,
-  "card-6874643879954062596": 7
+  "card-6775503679203579768": 11,
+  "card-6874643879954062596": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
