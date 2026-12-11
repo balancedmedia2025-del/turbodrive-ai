@@ -3125,6 +3125,49 @@ def already_on_blog(item, blog_id):
     return None
 
 
+def english_from_urls(st):
+    """Make English editions of chosen Malayalam posts: config.json -> english_from_urls (post addresses).
+    One Gemini request per post; the English post keeps the same photo and web address and is linked both ways."""
+    want = [u for u in CONFIG.get("english_from_urls", []) if u]
+    en_blog = ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))
+    ml_blog = ENV("BLOG_ID_ML")
+    if not want or DRY_RUN or not (en_blog and ml_blog):
+        return
+    done = st.setdefault("en_from_done", [])
+    for u in want:
+        path = "/" + re.sub(r"^https?://[^/]+/", "", u.strip()).split("?")[0].lstrip("/")
+        if path in done:
+            continue
+        p = blogger("GET", f"/blogs/{ml_blog}/posts/bypath", params={"path": path, "view": "ADMIN"})
+        body = p.get("content", "")
+        soup = BeautifulSoup(body, "html.parser")
+        fig = soup.find("figure") or (soup.find("img").find_parent("p") if soup.find("img") else None)
+        fig_html = str(fig) if fig else ""
+        if fig:
+            fig.decompose()
+        for sp in soup.select("span.td-key, span.td-alt, span.td-slug"):
+            sp.decompose()
+        system = ("You are the English editor of TurboDrive India (en.turbodriveindia.com). Rewrite the Malayalam "
+                  "article below as a natural Indian-English news article with exactly the same facts, figures, "
+                  "tables and sections - add nothing, drop nothing. Keep the HTML structure (h2, p, ul, table). "
+                  'Return only JSON: {"title": "...", "body_html": "..."}.\n\nEnglish rules:\n' + _en_rules())
+        out = parse_json(gemini(system, "TITLE: " + p.get("title", "") + "\n\nARTICLE HTML:\n" + str(soup),
+                                search=False))
+        if not out.get("title") or len(out.get("body_html") or "") < 300:
+            log(f"🇬🇧 English edition not made (empty answer): {p.get('title', '')[:60]}")
+            continue
+        labels = [EN_EDITION_LABEL[l] for l in p.get("labels", []) if l in EN_EDITION_LABEL] or ["News"]
+        labels += [l for l in p.get("labels", []) if l not in EN_EDITION_LABEL and re.fullmatch(r"[A-Za-z0-9 .&-]+", l)]
+        e = {"title": str(out["title"]).strip()[:150], "body_html": out["body_html"], "slug": path.rsplit("/", 1)[-1][:-5]}
+        content = (fig_html.replace("ചിത്രം", "Image").replace("(ഔദ്യോഗികം)", "(official)") + "\n" if fig_html else "") \
+            + build_html(e, {"title": e["title"]}, "en", False)
+        en_post = create_draft(en_blog, e["title"], content, list(dict.fromkeys(labels)), draft=False, slug=e["slug"])
+        st.setdefault("pairs", []).append({"ml": p["id"], "en": en_post["id"], "t": time.time()})
+        done.append(path)
+        st["en_count"] = st.get("en_count", 0) + 1
+        log(f"🇬🇧 English edition published (asked for): {en_post.get('url', '')}")
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3158,6 +3201,10 @@ def main():
     try:
         hide_off_topic(st)
         unpublish_listed(st)
+        try:
+            english_from_urls(st)
+        except Exception as ex:
+            log(f"🇬🇧 English edition (asked for) failed: {str(ex)[:150]}")
         restore_posts(st)
         swap_photos(st)
         caption_attr_backfill(st)

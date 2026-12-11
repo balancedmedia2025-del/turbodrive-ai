@@ -2799,5 +2799,8 @@
   ],
   "blog_id_en": "5462924928753133459",
   "english_max_per_day": 5,
-  "english_hold_if_unsure": false
+  "english_hold_if_unsure": false,
+  "english_from_urls": [
+    "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
+  ]
 }
