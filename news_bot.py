@@ -2129,10 +2129,13 @@ def comparison_models(*texts):
     return None
 
 
-def _font(size):
+def _font(size, heavy=False):
     from PIL import ImageFont
-    for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-              "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+    here = os.path.dirname(os.path.abspath(__file__))
+    paths = ([os.path.join(here, "fonts", "Anton-Regular.ttf")] if heavy else []) + [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
+    for f in paths:
         try:
             return ImageFont.truetype(f, size)
         except Exception:
@@ -2143,10 +2146,117 @@ def _font(size):
         return ImageFont.load_default()
 
 
+def _split_name(name):
+    """'Kia Sorento' -> ('KIA', 'SORENTO'); 'Maruti Suzuki Fronx' -> ('MARUTI SUZUKI', 'FRONX')."""
+    two = ("maruti suzuki", "mercedes benz", "mercedes-benz", "land rover", "royal enfield", "aston martin",
+           "harley davidson", "harley-davidson", "rolls royce", "rolls-royce", "mini cooper", "great wall")
+    low = name.lower()
+    for t in two:
+        if low.startswith(t + " "):
+            return name[:len(t)].upper(), name[len(t):].strip().upper()
+    parts = name.split(" ", 1)
+    return (parts[0].upper(), parts[1].upper()) if len(parts) == 2 else ("", name.upper())
+
+
+def render_comparison(paths, names):
+    """Thumbnail-style comparison poster (1600x900): both cars on a diagonal split, big model names on
+    top, a yellow VS with a light streak, and a 'DETAILED COMPARISON' banner. Returns JPEG bytes."""
+    import io
+    from PIL import Image, ImageDraw, ImageFilter
+    W, H = 1600, 900
+    canvas = Image.new("RGB", (W, H), (14, 20, 32))
+    shift = 110                                    # diagonal: top of the split is right of the bottom
+    for i, raw in enumerate(paths):
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        bw = W // 2 + shift + 20
+        s = max(bw / im.width, H / im.height)
+        im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.LANCZOS)
+        l, t = (im.width - bw) // 2, (im.height - H) // 2
+        im = im.crop((l, t, l + bw, t + H))
+        mask = Image.new("L", (W, H), 0)
+        md = ImageDraw.Draw(mask)
+        if i == 0:
+            md.polygon([(0, 0), (W // 2 + shift, 0), (W // 2 - shift, H), (0, H)], fill=255)
+            canvas.paste(im, (0, 0), mask.crop((0, 0, bw, H)))
+        else:
+            md.polygon([(W // 2 + shift, 0), (W, 0), (W, H), (W // 2 - shift, H)], fill=255)
+            x0 = W - bw
+            canvas.paste(im, (x0, 0), mask.crop((x0, 0, W, H)))
+    # dark fades top and bottom so the text reads on any photo
+    fade = Image.new("L", (1, H))
+    for y in range(H):
+        a = 0
+        if y < 360:
+            a = int(215 * (1 - y / 360) ** 1.3)
+        elif y > 560:
+            a = int(235 * ((y - 560) / 340) ** 1.2)
+        fade.putpixel((0, y), a)
+    canvas = Image.composite(Image.new("RGB", (W, H), (6, 8, 14)), canvas, fade.resize((W, H)))
+    # glowing split line
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.line([(W // 2 + shift, 0), (W // 2 - shift, H)], fill=(255, 120, 0, 255), width=26)
+    glow = glow.filter(ImageFilter.GaussianBlur(14))
+    canvas.paste(glow, (0, 0), glow)
+    d = ImageDraw.Draw(canvas, "RGBA")
+    d.line([(W // 2 + shift, 0), (W // 2 - shift, H)], fill=(255, 214, 0), width=6)
+
+    def text_fit(txt, size, maxw):
+        f = _font(size, heavy=True)
+        while size > 28 and d.textlength(txt, font=f) > maxw:
+            size -= 4
+            f = _font(size, heavy=True)
+        return f
+
+    def shadowed(xy, txt, f, fill, anchor="mm", sh=5):
+        d.text((xy[0] + sh, xy[1] + sh), txt, font=f, fill=(0, 0, 0, 200), anchor=anchor)
+        d.text(xy, txt, font=f, fill=fill, anchor=anchor)
+
+    for i, name in enumerate(names):
+        brand, model = _split_name(name)
+        cx = W // 4 - 30 if i == 0 else 3 * W // 4 + 30
+        if brand:
+            shadowed((cx, 70), brand, text_fit(brand, 58, 520), (255, 255, 255), sh=3)
+        fm = text_fit(model, 150, 600)
+        shadowed((cx, 185), model, fm, (255, 255, 255), sh=6)
+        wl = min(560, int(d.textlength(model, font=fm)))
+        d.rectangle((cx - wl // 2, 272, cx + wl // 2, 280), fill=(255, 214, 0))
+    # VS: yellow, slanted, with a dark red outline and glow
+    vs = Image.new("RGBA", (520, 400), (0, 0, 0, 0))
+    vd = ImageDraw.Draw(vs)
+    fv = _font(300, heavy=True)
+    vd.text((260, 200), "VS", font=fv, fill=(255, 214, 0), anchor="mm", stroke_width=10, stroke_fill=(150, 20, 10))
+    vs = vs.transform(vs.size, Image.AFFINE, (1, 0.22, -45, 0, 1, 0), Image.BICUBIC)
+    halo = vs.filter(ImageFilter.GaussianBlur(18))
+    canvas.paste((255, 90, 0), (W // 2 - 260, H // 2 - 230), halo.split()[-1].point(lambda v: int(v * 0.8)))
+    canvas.paste(vs, (W // 2 - 260, H // 2 - 230), vs)
+    # yellow brush banner
+    d = ImageDraw.Draw(canvas, "RGBA")
+    by = 760
+    d.polygon([(W // 2 - 470, by - 52), (W // 2 + 490, by - 62), (W // 2 + 470, by + 50), (W // 2 - 490, by + 58)],
+              fill=(255, 212, 0))
+    d.line([(W // 2 - 420, by + 58), (W // 2 + 380, by + 50)], fill=(200, 16, 46), width=6)
+    d.text((W // 2, by), "DETAILED COMPARISON", font=text_fit("DETAILED COMPARISON", 92, 900), fill=(10, 10, 10), anchor="mm")
+    items = ["DESIGN", "FEATURES", "PERFORMANCE", "PRICE"]
+    fs = _font(46, heavy=True)
+    gap = 70
+    widths = [d.textlength(t, font=fs) for t in items]
+    x = (W - (sum(widths) + gap * (len(items) - 1))) / 2
+    for k, t in enumerate(items):
+        d.text((x, 862), t, font=fs, fill=(255, 255, 255), anchor="lm")
+        x += widths[k]
+        if k < len(items) - 1:
+            d.rectangle((x + gap / 2 - 2, 842, x + gap / 2 + 2, 882), fill=(255, 212, 0))
+            x += gap
+    buf = io.BytesIO()
+    canvas.save(buf, "JPEG", quality=88)
+    return buf.getvalue()
+
+
 def comparison_photo(a_name, b_name, slug):
     """Comparison stories: the exact photo of BOTH vehicles (library first, then official/AI-checked),
-    joined side by side into one picture with a red 'VS' badge and the model names. Hosted in your
-    images repo. Returns None unless both photos are found (never a look-alike)."""
+    made into one thumbnail-style 'X VS Y' picture. Hosted in your images repo.
+    Returns None unless both photos are found (never a look-alike)."""
     imgs = []
     for name in (a_name, b_name):
         img = find_image(name, brand=_brand_of(name), max_checks=CONFIG.get("max_photo_checks_per_model", 4))
@@ -2155,35 +2265,9 @@ def comparison_photo(a_name, b_name, slug):
             return None
         imgs.append(img)
     try:
-        import io
-        from PIL import Image, ImageDraw
-        W, H = 1600, 900
-        canvas = Image.new("RGB", (W, H), (12, 12, 12))
-        half = W // 2
-        for i, img in enumerate(imgs):
-            raw, _, _ = _photo_bytes(img["url"], max_side=1600)
-            im = Image.open(io.BytesIO(raw)).convert("RGB")
-            s = max((half - 4) / im.width, H / im.height)          # cover-crop each half
-            im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.LANCZOS)
-            l, t = (im.width - (half - 4)) // 2, (im.height - H) // 2
-            canvas.paste(im.crop((l, t, l + half - 4, t + H)), (i * (half + 4), 0))
-        d = ImageDraw.Draw(canvas, "RGBA")
-        d.rectangle((half - 4, 0, half + 4, H), fill=(200, 16, 46, 255))   # red divider
-        bar = 110
-        d.rectangle((0, H - bar, W, H), fill=(0, 0, 0, 165))
-        for i, name in enumerate((a_name, b_name)):
-            cx, size = half // 2 + i * half, 46
-            f = _font(size)
-            while size > 24 and d.textlength(name.upper(), font=f) > half - 60:   # long names: smaller text
-                size -= 2
-                f = _font(size)
-            d.text((cx, H - bar // 2), name.upper(), font=f, fill=(255, 255, 255), anchor="mm")
-        r = 92
-        d.ellipse((half - r, H // 2 - r, half + r, H // 2 + r), fill=(200, 16, 46), outline=(255, 255, 255), width=8)
-        d.text((half, H // 2), "VS", font=_font(78), fill=(255, 255, 255), anchor="mm")
-        buf = io.BytesIO()
-        canvas.save(buf, "JPEG", quality=88)
-        hosted = host_photo(buf.getvalue(), "comparison", slug or "comparison", int(time.time()) % 100000)
+        raws = [_photo_bytes(img["url"], max_side=1600)[0] for img in imgs]
+        hosted = host_photo(render_comparison(raws, (a_name, b_name)), "comparison", slug or "comparison",
+                            int(time.time()) % 100000)
     except Exception as e:
         print("comparison photo failed:", e)
         return None
@@ -2205,12 +2289,17 @@ def comparison_backfill(st):
                                                          "maxResults": 100})
     n = 0
     for p in res.get("items", []):
-        if p["id"] in done or n >= CONFIG.get("comparison_backfill_per_run", 3) or time_left() < 3:
+        redo = [r for r in CONFIG.get("comparison_redo", []) if r and r in p.get("url", "")]
+        redone = st.setdefault("comparison_redone", [])
+        if redo and p["id"] + redo[0] not in redone:
+            pass                       # listed in config.json -> comparison_redo: make it again (new style/photo)
+        elif p["id"] in done or n >= CONFIG.get("comparison_backfill_per_run", 3) or time_left() < 3:
             continue
         pair = comparison_models(p.get("title", ""))
         if not pair:
             continue
-        done.append(p["id"])
+        if p["id"] not in done:
+            done.append(p["id"])
         soup = BeautifulSoup(p.get("content", ""), "html.parser")
         img = soup.find("img")
         if not img:
@@ -2233,6 +2322,8 @@ def comparison_backfill(st):
             else:
                 cap.string = f"{pair[0]} vs {pair[1]}"
         blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+        if redo:
+            redone.append(p["id"] + redo[0])
         n += 1
         log(f"🆚 Comparison photo added: {p.get('title', '')[:70]}\n🔗 {p.get('url', '')}")
 
