@@ -1,8 +1,8 @@
 {
   "model": "gemini-flash-latest",
-  "max_drafts_per_run": 2,
+  "max_drafts_per_run": 1,
   "auto_publish": true,
-  "auto_publish_max_per_day": 20,
+  "auto_publish_max_per_day": 10,
   "make_english": true,
   "labels_ml": [
     "വാർത്ത",
@@ -264,7 +264,7 @@
   "press_releases": true,
   "pr_label": "TurboDrive PR",
   "pr_auto_publish": true,
-  "pr_max_per_run": 3,
+  "pr_max_per_run": 1,
   "label_merge": {
     "ലോഞ്ച്": "വാർത്ത",
     "Launch": "News"
@@ -2794,6 +2794,6 @@
     "jsw-combat-vs-kia-sorento"
   ],
   "blog_id_en": "5462924928753133459",
-  "english_max_per_day": 10,
+  "english_max_per_day": 5,
   "english_hold_if_unsure": false
 }
