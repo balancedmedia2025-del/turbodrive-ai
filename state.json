@@ -1034,7 +1034,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 176,
+ "feed_turn": 177,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1292,8 +1292,8 @@
   "card-356247017223484513": 1,
   "card-4118848177782957385": 4,
   "card-8965607666575437705": 1,
-  "card-6775503679203579768": 14,
-  "card-6874643879954062596": 11
+  "card-6775503679203579768": 15,
+  "card-6874643879954062596": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1580,13 +1580,12 @@
  "comparison_done": [
   "1861385694349068717"
  ],
- "_refused_run": 1,
+ "_refused_run": 0,
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-11",
  "en_count": 0,
- "_draft_fallback_failed": true,
  "blogger_blocked_at": 1796971259.6441402,
  "en_done": []
 }
