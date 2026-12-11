@@ -632,11 +632,19 @@
   "4b696060f2488860",
   "1f105fb6bc60208b",
   "d95f99cfd8fe7a12",
-  "20e8a8339d09914d"
+  "20e8a8339d09914d",
+  "737aa826df459e7f",
+  "9bf0d287fcf28858",
+  "24c8e66232bbfe46"
  ],
- "pairs": [],
+ "pairs": [
+  {
+   "ml": "6292764409840171473",
+   "en": "6729238428628984235",
+   "t": 1797013697.452013
+  }
+ ],
  "recent_titles": [
-  "TVS Motor launches iQube electric scooter in Sierra Leone, marks West Africa entry",
   "Suzuki e-Access Becomes More Affordable, Now Starts at Rs 1.75 Lakh - Details!",
   "Suzuki e-Access Gets A Big Price Cut",
   "India Bike Week 2026 schedule: Day 1 and Day 2",
@@ -1035,14 +1043,15 @@
   "Royal Enfield Himalayan 450 Slate Himalayan Salt Colour Discontinued",
   "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
   "Manufacturing Momentum:Building a Self-Reliant India",
-  "Cops step up drive against traffic rule violators"
+  "Cops step up drive against traffic rule violators",
+  "TVS Ronin And Apache RTX Get New Colour Options; Prices Start From Rs. 1.66 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 187,
+ "feed_turn": 188,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1095,7 +1104,7 @@
   "tatacurvvev": 1796759191.0,
   "bharatmobilityglobalexpo": 1796759188.0,
   "switchmobilityelectricbus": 1796759190.0,
-  "tvsronin": 1796721078.0,
+  "tvsronin": 1797013672.4633417,
   "hondacityehev": 1796721077.0,
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
@@ -1226,7 +1235,7 @@
   "volkswagenvirtus": 1797032776.0,
   "tromoxmc10electricmotorcycle": 1797033073.0,
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
-  "keralapolicetrafficcheck": 1797013300.7621186
+  "keralapolicetrafficcheck": 1797033121.0
  },
  "pub_day": "2026-12-11",
  "pub_count": 3,
@@ -1306,8 +1315,9 @@
   "card-4118848177782957385": 5,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
-  "card-6874643879954062596": 22,
-  "375586763705916069": 1
+  "card-6874643879954062596": 23,
+  "375586763705916069": 1,
+  "card-3868533918178224022": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1599,6 +1609,9 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-11",
- "en_count": 2,
- "en_done": []
+ "en_count": 4,
+ "en_done": [],
+ "en_from_done": [
+  "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
+ ]
 }
