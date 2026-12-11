@@ -3159,6 +3159,7 @@ def english_from_urls(st):
         labels = [EN_EDITION_LABEL[l] for l in p.get("labels", []) if l in EN_EDITION_LABEL] or ["News"]
         labels += [l for l in p.get("labels", []) if l not in EN_EDITION_LABEL and re.fullmatch(r"[A-Za-z0-9 .&-]+", l)]
         e = {"title": str(out["title"]).strip()[:150], "body_html": out["body_html"], "slug": path.rsplit("/", 1)[-1][:-5]}
+        fig_html = re.sub(r'alt="[^"]*"', 'alt="' + html.escape(str(out["title"]).strip()[:150]) + '"', fig_html)
         content = (fig_html.replace("ചിത്രം", "Image").replace("(ഔദ്യോഗികം)", "(official)") + "\n" if fig_html else "") \
             + build_html(e, {"title": e["title"]}, "en", False)
         en_post = create_draft(en_blog, e["title"], content, list(dict.fromkeys(labels)), draft=False, slug=e["slug"])
