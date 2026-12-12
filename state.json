@@ -648,7 +648,23 @@
   "c2d327284f7560de",
   "3d5cc7d00d905b5e",
   "17f9ef00e7ef7b10",
-  "061c8625a0099b9f"
+  "061c8625a0099b9f",
+  "2b5934891490a27d",
+  "42dc3083499f1008",
+  "70d72630ff5c8915",
+  "96ed724156b8ca02",
+  "7baefa29018ca890",
+  "dfd97c448053a10f",
+  "3965536ae1c410d3",
+  "9a43270cf1937768",
+  "b83cb1caec0b4e27",
+  "c200f92dbe660138",
+  "fe312a1f65919b2c",
+  "00820f1b757b1eea",
+  "e1950768440e82f9",
+  "4331234679923aac",
+  "caaa1d99d86d3a3b",
+  "5ac3228af8679bd8"
  ],
  "pairs": [
   {
@@ -658,12 +674,6 @@
   }
  ],
  "recent_titles": [
-  "Delhi HC agrees to hear lawyer association's plea challenging traffic-challan rules | Latest News Delhi",
-  "India-US air traffic dips to decade low as visa uncertainty mounts",
-  "Navi Mumbai’s Palm Beach Road goes full throttle for F4 Race, residents hit the brakes",
-  "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-  "JSW Combat Launched: Top Dates to Remember",
-  "Triumph Bonneville T40 First Ride Review: Is The Baby Bonnie Worth It?",
   "Honda Alpha EV Launches in India With 502 km Range and Affordable Pricing",
   "Maruti Suzuki Rolls Out Nationwide Winter Wellness Campaign",
   "Mahindra BE 07 Interior Spied – Triple Screens, Floating Console & More",
@@ -1057,14 +1067,20 @@
   "Top 12 Upcoming EVs Launching In 2027: Exciting Cars Worth Waiting For!",
   "Production-spec Norton Atlas spotted ahead of India launch",
   "Second-gen Mercedes-Benz GLB India launch in Q1 2027",
-  "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch"
+  "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch",
+  "Formula 1 News: Lambiase apologized to Verstappen before Abu Dhabi farewell win",
+  "Protests over controversial Sita-Ravana ad: Kerala HC directs police to maintain law and order on the pre",
+  "Mumbai Traffic Police launch drive to mark arterial roads to ensure lane discipline, will enforce rules",
+  "ZigOpinion: The New Norton Manx Will Be The Usable 200 BHP Super Naked For India",
+  "Volkswagen Virtus Facelift Unveiled – Gets Level 2 ADAS, 8-Speed AT and Rear Seat Massage",
+  "TVS Motor Aims for 40% International Sales by 2030"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 189,
+ "feed_turn": 190,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1174,7 +1190,7 @@
   "tvsiqubeelectricscooter": 1796759169.0,
   "electricvehicleschargingstationindia": 1796805926.0,
   "renaultcarsindialineup": 1796741272.0,
-  "marutisuzukiapp": 1797045257.43059,
+  "marutisuzukiapp": 1797067060.0,
   "citroenjeepcarsindia": 1796743253.0,
   "tataelectriccarsindia": 1796759166.0,
   "skodakylaqkushaqslavia": 1796890873.0,
@@ -1249,10 +1265,11 @@
   "tromoxmc10electricmotorcycle": 1797033073.0,
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
   "keralapolicetrafficcheck": 1797033121.0,
-  "mgwindsorev": 1797033607.0
+  "mgwindsorev": 1797033607.0,
+  "tvsapachemotorcycleindia": 1797047284.51391
  },
  "pub_day": "2026-12-12",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1326,12 +1343,12 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 5,
+  "card-4118848177782957385": 6,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 2
+  "card-3868533918178224022": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1623,7 +1640,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-12",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
