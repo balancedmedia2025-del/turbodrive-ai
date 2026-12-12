@@ -705,12 +705,12 @@
   "bf18677b6e0fd4b7",
   "d4051c20ca4f4121",
   "1e953ebafc5705dd",
-  "83a5a39bb8fdfe4e"
+  "83a5a39bb8fdfe4e",
+  "c03b18f05a8f8853",
+  "c90d8a19dd5f65f0"
  ],
  "pairs": [],
  "recent_titles": [
-  "BMW iX3 LWB previewed ahead of Auto Expo debut",
-  "NHAI expands digital FASTag Local Pass facility to 121 toll plazas nationwide",
   "Honda Cars India Begin Production Of Honda Alpha Electric SUV",
   "Toyota Innova Hycross 2022-2026 On Road Price Karaikudi Dec 2026 - ₹23.31L",
   "Why The Toyota Fortuner's Global Unveil Got Delayed: New Timeline Revealed",
@@ -1108,14 +1108,16 @@
   "Suresh Gopi brings a touch of cinema to politics with his new 17-seater mobile office in Kerala",
   "Dubai's Lab of Future Makes Its Mumbai Debut with New Centres in Andheri and Navi Mumbai",
   "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
-  "4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23"
+  "4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23",
+  "TVS Motor unveils new Ronin, Apache RTX colours, expands racing initiatives at MotoSoul 6.0",
+  "Toyota Glanza Facelift Vs Maruti Baleno Vs Tata Altroz: Is the Glanza Worth the Premium?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 201,
+ "feed_turn": 202,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1312,7 +1314,8 @@
   "hyundai7seatersuv": 1797107015.0,
   "kimiantonellif1": 1797113905.0,
   "bmw7series": 1797116152.0,
-  "icaurv23": 1797096378.5890808
+  "icaurv23": 1797116213.0,
+  "toyotaglanza": 1797097669.4042163
  },
  "pub_day": "2026-12-12",
  "pub_count": 10,
@@ -1394,9 +1397,9 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 14,
-  "card-449652064808720347": 9,
-  "2904868244553845618": 2
+  "card-3868533918178224022": 15,
+  "card-449652064808720347": 10,
+  "2904868244553845618": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
