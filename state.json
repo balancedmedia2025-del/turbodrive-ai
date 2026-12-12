@@ -664,7 +664,8 @@
   "e1950768440e82f9",
   "4331234679923aac",
   "caaa1d99d86d3a3b",
-  "5ac3228af8679bd8"
+  "5ac3228af8679bd8",
+  "eb1189de54a5d965"
  ],
  "pairs": [
   {
@@ -674,7 +675,6 @@
   }
  ],
  "recent_titles": [
-  "Honda Alpha EV Launches in India With 502 km Range and Affordable Pricing",
   "Maruti Suzuki Rolls Out Nationwide Winter Wellness Campaign",
   "Mahindra BE 07 Interior Spied – Triple Screens, Floating Console & More",
   "Italjet Dragster Range Launched In India, Prices Start At Rs 5.99 Lakh",
@@ -1073,14 +1073,15 @@
   "Mumbai Traffic Police launch drive to mark arterial roads to ensure lane discipline, will enforce rules",
   "ZigOpinion: The New Norton Manx Will Be The Usable 200 BHP Super Naked For India",
   "Volkswagen Virtus Facelift Unveiled – Gets Level 2 ADAS, 8-Speed AT and Rear Seat Massage",
-  "TVS Motor Aims for 40% International Sales by 2030"
+  "TVS Motor Aims for 40% International Sales by 2030",
+  "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 190,
+ "feed_turn": 191,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1104,7 +1105,7 @@
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
   "hondarebel300": 1796492119.0,
-  "hondaelevate": 1796501137.0,
+  "hondaelevate": 1797051898.7097857,
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
@@ -1266,10 +1267,10 @@
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
   "keralapolicetrafficcheck": 1797033121.0,
   "mgwindsorev": 1797033607.0,
-  "tvsapachemotorcycleindia": 1797047284.51391
+  "tvsapachemotorcycleindia": 1797071674.0
  },
  "pub_day": "2026-12-12",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1343,12 +1344,12 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 6,
+  "card-4118848177782957385": 7,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 3
+  "card-3868533918178224022": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1629,7 +1630,8 @@
   "7647082366212875749",
   "6700751848547102383",
   "2566616546424214925",
-  "7168602152102725415"
+  "7168602152102725415",
+  "9054178026671920236"
  ],
  "caption_attr_done": true,
  "comparison_done": [
@@ -1640,7 +1642,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-12",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
