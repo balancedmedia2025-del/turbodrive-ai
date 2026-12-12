@@ -684,14 +684,15 @@
   "6e1efd729a494403",
   "a85aacd72c39ce01",
   "fbdc0654a7d0b22e",
-  "ec9e6db5074a66b6"
+  "ec9e6db5074a66b6",
+  "c927979902a3485e",
+  "23d47f6a7c8385d5",
+  "f3a6eb3053138fdc",
+  "73e669b9bcad280b",
+  "781d1b1055267c5b"
  ],
  "pairs": [],
  "recent_titles": [
-  "Pune men place bench sideways on moving scooter, sit on it for bizarre road stunt",
-  "Booked Himalayan 750 after taking back-to-back test rides with the 450",
-  "JSW Group stake in MG to rise to 45 percent by end 2026",
-  "Kia, Mahindra, Audi to ring in New Year with price hikes",
   "Fernando Alonso to Take Aston Martin’s Call of Duty Dreadnought to the Dakar Rally 2027",
   "Mahindra to hike SUV and EV prices by up to 3.5% starting 2027",
   "JSW Motors unveils JSW Combat phev at Rs 40.99 lakh onwards",
@@ -1087,14 +1088,18 @@
   "McLaren responds to Formula 1 World Championship decision: Two questions remain unanswered",
   "India's Truck Industry: Beyond Tata and Ashok Leyland",
   "Punalur police station crippled by severe vehicle shortage",
-  "3 Upcoming Royal Enfield Bikes Launch Confirmed in 2027"
+  "3 Upcoming Royal Enfield Bikes Launch Confirmed in 2027",
+  "6 Touring Bikes Under Rs. 3.5 Lakh With Over 14-Litre Fuel Tanks: Meteor 350, Himalayan 450, 390 Adventure &…",
+  "സൈറണ്‍ മുഴക്കിയിട്ടും വഴിമാറിയില്ല; തെറ്റായ ദിശയില്‍ ബസ് ഓടിച്ചുകയറ്റി; ആംബുലന്‍സില്‍ രോഗിയുമായി പത്തുമിനിറ്റ് കാത്തുനില്‍പ്പ്; സ്വകാര്യ ബസിനെതിരെ നടപടി",
+  "Adris Electric Develops Swappable-Battery Motorcycles in India",
+  "Hyundai New 7-Seater SUV Spied Testing In India For The First Time"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 197,
+ "feed_turn": 198,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1287,10 +1292,11 @@
   "tvstr300rrallybike": 1797062634.674174,
   "tvsmotosoul": 1797082552.0,
   "tatanexon": 1797094559.0,
-  "royalenfieldscram450": 1797083130.4512167
+  "royalenfieldscram450": 1797103092.0,
+  "hyundai7seatersuv": 1797087208.508936
  },
  "pub_day": "2026-12-12",
- "pub_count": 8,
+ "pub_count": 9,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1369,8 +1375,8 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 10,
-  "card-449652064808720347": 5
+  "card-3868533918178224022": 11,
+  "card-449652064808720347": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
