@@ -699,15 +699,16 @@
   "5dfcaa6ff27df913",
   "657fa7d4605941a2",
   "d4b05a1a260947b5",
-  "53a6df4c95879704"
+  "53a6df4c95879704",
+  "6ba848473cfd7c27",
+  "6610b3a3aacdeef1",
+  "bf18677b6e0fd4b7",
+  "d4051c20ca4f4121",
+  "1e953ebafc5705dd",
+  "83a5a39bb8fdfe4e"
  ],
  "pairs": [],
  "recent_titles": [
-  "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L",
-  "Top 10 Car Brands Nov 2026 – Maruti Suzuki, Tata, Mahindra, Hyundai, Kia",
-  "Introducing the new Hyundai i20 N Rally2 EVO: built for customers, ready for 2027",
-  "Delhi HC declines stay on 50% traffic challan deposit rule, seeks Centre’s response | India News",
-  "India-spec BMW iX3 LWB Revealed; India Launch in February 2027",
   "BMW iX3 LWB previewed ahead of Auto Expo debut",
   "NHAI expands digital FASTag Local Pass facility to 121 toll plazas nationwide",
   "Honda Cars India Begin Production Of Honda Alpha Electric SUV",
@@ -1102,14 +1103,19 @@
   "Why there’s still a long way to go to realise F1’s return to Africa",
   "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
   "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
-  "BMW 7 Series First Drive Review: Petrol 740 Keeps Classic BMW Soul Alive"
+  "BMW 7 Series First Drive Review: Petrol 740 Keeps Classic BMW Soul Alive",
+  "How to watch Racing Santander vs. Real Betis in the U.S.: TV channel and streaming options for December 12",
+  "Suresh Gopi brings a touch of cinema to politics with his new 17-seater mobile office in Kerala",
+  "Dubai's Lab of Future Makes Its Mumbai Debut with New Centres in Andheri and Navi Mumbai",
+  "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
+  "4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 200,
+ "feed_turn": 201,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1305,7 +1311,8 @@
   "royalenfieldscram450": 1797103092.0,
   "hyundai7seatersuv": 1797107015.0,
   "kimiantonellif1": 1797113905.0,
-  "bmw7series": 1797094203.92015
+  "bmw7series": 1797116152.0,
+  "icaurv23": 1797096378.5890808
  },
  "pub_day": "2026-12-12",
  "pub_count": 10,
@@ -1387,9 +1394,9 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 13,
-  "card-449652064808720347": 8,
-  "2904868244553845618": 1
+  "card-3868533918178224022": 14,
+  "card-449652064808720347": 9,
+  "2904868244553845618": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
