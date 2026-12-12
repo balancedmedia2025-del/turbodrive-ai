@@ -2761,6 +2761,9 @@ def write_article(item, source_text, style, lang):
                                   " ".join(out["models"]), item.get("title", "") if isinstance(item, dict) else "")
     if brand and len(brand) <= 25 and re.fullmatch(r"[A-Za-z0-9 .&-]+", brand) and CONFIG.get("brand_labels", True):
         out["labels"].append(brand.title() if brand.islower() else brand)
+    if lang == "ml" and any(all(w in out["title"] for w in r) for r in CONFIG.get("unpublish_titles", []) if r):
+        print("matches a take-down rule, not posted:", out["title"])
+        return None
     en = out.pop("en", None)
     if lang == "ml" and isinstance(en, dict) and en.get("title") and len(en.get("body_html") or "") > 400:
         lab = [EN_EDITION_LABEL[l] for l in out["labels"] if l in EN_EDITION_LABEL] or ["News"]
