@@ -3083,6 +3083,24 @@ def link_published_pairs(st):
             if "td-alt" not in en.get("content", ""):
                 back = f'<span class="td-alt" data-lang="ml" data-url="{ml["url"]}">ml</span>'
                 blogger("PATCH", f"/blogs/{en_blog}/posts/{p['en']}", json={"content": en["content"] + back})
+        elif ml.get("status") == "LIVE" and en.get("status") == "DRAFT" and CONFIG.get("auto_publish"):
+            # the Malayalam post went live later (e.g. you published the draft): publish the English one too
+            try:
+                soup = BeautifulSoup(en.get("content", ""), "html.parser")
+                for box in soup.find_all("p"):
+                    if "BEFORE PUBLISHING" in box.get_text():
+                        box.decompose()
+                slug = ml.get("url", "").rsplit("/", 1)[-1].replace(".html", "")
+                body = {"content": str(soup)}
+                if slug:
+                    body["title"] = slug.replace("-", " ")
+                blogger("PATCH", f"/blogs/{en_blog}/posts/{p['en']}", json=body)
+                blogger("POST", f"/blogs/{en_blog}/posts/{p['en']}/publish")
+                blogger("PATCH", f"/blogs/{en_blog}/posts/{p['en']}", json={"title": en["title"]})
+                log(f"🇬🇧 English edition published (Malayalam is live): {en['title'][:70]}")
+            except Exception as ex:
+                log(f"🇬🇧 could not publish English draft: {str(ex)[:150]}")
+            keep.append(p)  # linked on the next run
         elif time.time() - p.get("t", 0) < 30 * 86400:
             keep.append(p)  # keep waiting up to 30 days
     st["pairs"] = keep
