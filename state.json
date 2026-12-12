@@ -676,22 +676,11 @@
   "87de9ceb219baf17",
   "189a9fb1a28efb3c",
   "ecabd5a310b9ed32",
-  "f346ba986be5a654"
+  "f346ba986be5a654",
+  "fea851d42c2a8d69"
  ],
- "pairs": [
-  {
-   "ml": "6292764409840171473",
-   "en": "6729238428628984235",
-   "t": 1797013697.452013
-  },
-  {
-   "ml": "8834980125416164176",
-   "en": "5486764583817271696",
-   "t": 1797054690.408375
-  }
- ],
+ "pairs": [],
  "recent_titles": [
-  "Rising costs force Kerala's Milma to reduce milk quantity",
   "Navi Mumbai Lights Up: Indian Racing Festival Set For Maharashtra's First-Ever Night Street Race",
   "KTM PowerWear Launches in India",
   "JSW Jaecoo J5-Based SUV Spied Undisguised; Hybrid Version",
@@ -1090,14 +1079,15 @@
   "5 Reasons Why The Maruti Suzuki e Vitara Is The Best First Electric SUV You Can Buy Today",
   "Five-time World Chess Champion Viswanathan Anand Takes Delivery Of Volvo EX90",
   "TVS TR300R Unveiled: Apache RTX 300’s Rally-Ready Avatar",
-  "TVS TR300R Rally Bike Showcased at MotoSoul 2026"
+  "TVS TR300R Rally Bike Showcased at MotoSoul 2026",
+  "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH | India News"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 194,
+ "feed_turn": 195,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1287,10 +1277,11 @@
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
   "hondaactivae": 1797082005.0,
-  "tvstr300rrallybike": 1797062634.674174
+  "tvstr300rrallybike": 1797062634.674174,
+  "tvsmotosoul": 1797082552.0
  },
  "pub_day": "2026-12-12",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1369,8 +1360,8 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 7,
-  "card-449652064808720347": 2
+  "card-3868533918178224022": 8,
+  "card-449652064808720347": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
