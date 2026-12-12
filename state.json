@@ -635,7 +635,20 @@
   "20e8a8339d09914d",
   "737aa826df459e7f",
   "9bf0d287fcf28858",
-  "24c8e66232bbfe46"
+  "24c8e66232bbfe46",
+  "fdb2c35a5f161594",
+  "88f1b1c33f20ed4b",
+  "7f1d45485f9b5494",
+  "be48af804bee991b",
+  "3ee9edfb0319a4a3",
+  "0a8c859b442e7dce",
+  "56699d2d2eade988",
+  "fcc6ae7fba7864ad",
+  "c2e79088499c2288",
+  "c2d327284f7560de",
+  "3d5cc7d00d905b5e",
+  "17f9ef00e7ef7b10",
+  "061c8625a0099b9f"
  ],
  "pairs": [
   {
@@ -645,15 +658,6 @@
   }
  ],
  "recent_titles": [
-  "Suzuki e-Access Becomes More Affordable, Now Starts at Rs 1.75 Lakh - Details!",
-  "Suzuki e-Access Gets A Big Price Cut",
-  "India Bike Week 2026 schedule: Day 1 and Day 2",
-  "2027 Indian PowerPlus bagger and touring range revealed",
-  "Royal Enfield Himalayan 750 On Road Price Dakshina Kannada Dec 2026 - ₹6.13L",
-  "JSW Combat Vs Toyota Fortuner: Specifications Compared",
-  "MV Agusta Turns To American Suitors Amidst Financial Woes",
-  "Silver Rate Today in Kerala (03 Dec 2026)",
-  "Backwaters, hills & ghats: 4,000 km Kerala drive in a Mahindra XUV 700",
   "Delhi HC agrees to hear lawyer association's plea challenging traffic-challan rules | Latest News Delhi",
   "India-US air traffic dips to decade low as visa uncertainty mounts",
   "Navi Mumbai’s Palm Beach Road goes full throttle for F4 Race, residents hit the brakes",
@@ -1044,14 +1048,23 @@
   "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
   "Manufacturing Momentum:Building a Self-Reliant India",
   "Cops step up drive against traffic rule violators",
-  "TVS Ronin And Apache RTX Get New Colour Options; Prices Start From Rs. 1.66 Lakh"
+  "TVS Ronin And Apache RTX Get New Colour Options; Prices Start From Rs. 1.66 Lakh",
+  "The Moon Needs Traffic Rules Before It Needs Roads – Analysis",
+  "Cadillac F1 reserve role “wasn’t super-appetising” to Herta",
+  "From WB to PB-G: Bengal’s proposed number plate drives social media into meme mode",
+  "Child drivers on the loose",
+  "വൻ മാറ്റങ്ങൾക്കൊരുങ്ങി നേമം ജങ്ഷൻ; കാമറകൾ ഉൾപ്പെടെ സ്ഥാപിക്കും, എൻഎച്ച്എഐയുടെ അംഗീകാരം ലഭിച്ചാലുടൻ നടപടികൾ",
+  "Top 12 Upcoming EVs Launching In 2027: Exciting Cars Worth Waiting For!",
+  "Production-spec Norton Atlas spotted ahead of India launch",
+  "Second-gen Mercedes-Benz GLB India launch in Q1 2027",
+  "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 188,
+ "feed_turn": 189,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1066,7 +1079,7 @@
   "jswcombatsuv": 1796482672.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
-  "hondaalpha": 1796762508.0,
+  "hondaalpha": 1796979520.0,
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
@@ -1104,7 +1117,7 @@
   "tatacurvvev": 1796759191.0,
   "bharatmobilityglobalexpo": 1796759188.0,
   "switchmobilityelectricbus": 1796759190.0,
-  "tvsronin": 1797013672.4633417,
+  "tvsronin": 1797064998.0,
   "hondacityehev": 1796721077.0,
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
@@ -1161,7 +1174,7 @@
   "tvsiqubeelectricscooter": 1796759169.0,
   "electricvehicleschargingstationindia": 1796805926.0,
   "renaultcarsindialineup": 1796741272.0,
-  "marutisuzukiapp": 1796743213.0,
+  "marutisuzukiapp": 1797045257.43059,
   "citroenjeepcarsindia": 1796743253.0,
   "tataelectriccarsindia": 1796759166.0,
   "skodakylaqkushaqslavia": 1796890873.0,
@@ -1231,14 +1244,15 @@
   "bmwluxurycarindia": 1796970962.5253067,
   "tvsracingmotorcycle": 1796971160.107991,
   "mahindraelectricautorickshawindia": 1796971255.803474,
-  "mercedesbenzglb": 1797032807.0,
+  "mercedesbenzglb": 1797033514.0,
   "volkswagenvirtus": 1797032776.0,
   "tromoxmc10electricmotorcycle": 1797033073.0,
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
-  "keralapolicetrafficcheck": 1797033121.0
+  "keralapolicetrafficcheck": 1797033121.0,
+  "mgwindsorev": 1797033607.0
  },
- "pub_day": "2026-12-11",
- "pub_count": 3,
+ "pub_day": "2026-12-12",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1315,9 +1329,9 @@
   "card-4118848177782957385": 5,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
-  "card-6874643879954062596": 23,
+  "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 1
+  "card-3868533918178224022": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1586,8 +1600,8 @@
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-11",
- "usage_minutes": 1016,
+ "usage_day": "2026-12-12",
+ "usage_minutes": 1149,
  "usage_alerts": {
   "2026-12": []
  },
@@ -1608,8 +1622,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-11",
- "en_count": 4,
+ "en_day": "2026-12-12",
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
