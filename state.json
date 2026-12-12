@@ -693,15 +693,16 @@
   "38579446795386fa",
   "7263303950845060",
   "778bb45363a95302",
+  "a447779aa863dd8b",
   "98aa8c75661eec5f",
-  "385eccf90fa7fb68"
+  "90d1672d71b48168",
+  "5dfcaa6ff27df913",
+  "657fa7d4605941a2",
+  "d4b05a1a260947b5",
+  "53a6df4c95879704"
  ],
  "pairs": [],
  "recent_titles": [
-  "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch",
-  "INTERVIEW | ‘Deep tech Keralam’s next big startup opportunity’",
-  "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway",
-  "Italjet Dragster 300 Launched in India at Rs. 5.99 Lakh Ex-showroom",
   "Mahindra XUV 3XO On Road Price Neyyattinkara Dec 2026 - ₹9.37L",
   "Top 10 Car Brands Nov 2026 – Maruti Suzuki, Tata, Mahindra, Hyundai, Kia",
   "Introducing the new Hyundai i20 N Rally2 EVO: built for customers, ready for 2027",
@@ -1096,8 +1097,12 @@
   "Hyundai New 7-Seater SUV Spied Testing In India For The First Time",
   "4 students killed as car loses control, crosses divider, hits Karnataka state bus",
   "West Bengal proposes 'PB-G' vehicle registration code after renaming move",
+  "Creta Electric vs XEV 9e STILUXE: Price, Range & Verdict",
   "TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates",
-  "Formula 1 News: World Champ Antonelli must pay $1,200,555 to race in F1 in 2027"
+  "Why there’s still a long way to go to realise F1’s return to Africa",
+  "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
+  "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
+  "BMW 7 Series First Drive Review: Petrol 740 Keeps Classic BMW Soul Alive"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -1299,7 +1304,8 @@
   "tatanexon": 1797094559.0,
   "royalenfieldscram450": 1797103092.0,
   "hyundai7seatersuv": 1797107015.0,
-  "kimiantonellif1": 1797094096.644016
+  "kimiantonellif1": 1797113905.0,
+  "bmw7series": 1797094203.92015
  },
  "pub_day": "2026-12-12",
  "pub_count": 10,
@@ -1382,7 +1388,8 @@
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
   "card-3868533918178224022": 13,
-  "card-449652064808720347": 8
+  "card-449652064808720347": 8,
+  "2904868244553845618": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1675,9 +1682,13 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-12",
- "en_count": 5,
+ "en_count": 6,
  "en_done": [],
  "en_from_done": [
-  "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
+  "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
+  "/2026/12/etihad-mclaren-papaya-boeing-787-livery.html"
+ ],
+ "custom_done": [
+  "etihad-mclaren-787"
  ]
 }
