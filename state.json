@@ -692,12 +692,12 @@
   "781d1b1055267c5b",
   "38579446795386fa",
   "7263303950845060",
-  "778bb45363a95302"
+  "778bb45363a95302",
+  "98aa8c75661eec5f",
+  "385eccf90fa7fb68"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Motors unveils JSW Combat phev at Rs 40.99 lakh onwards",
-  "Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh",
   "Indian Motorcycle 2027 PowerPlus unveiled: 131hp engine, 12.3-inch screen, features and India launch",
   "INTERVIEW | ‘Deep tech Keralam’s next big startup opportunity’",
   "NHAI introduces barrier-free tolling at Shahjahanpur Plaza on Delhi–Jaipur Highway",
@@ -1095,14 +1095,16 @@
   "Adris Electric Develops Swappable-Battery Motorcycles in India",
   "Hyundai New 7-Seater SUV Spied Testing In India For The First Time",
   "4 students killed as car loses control, crosses divider, hits Karnataka state bus",
-  "West Bengal proposes 'PB-G' vehicle registration code after renaming move"
+  "West Bengal proposes 'PB-G' vehicle registration code after renaming move",
+  "TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates",
+  "Formula 1 News: World Champ Antonelli must pay $1,200,555 to race in F1 in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 199,
+ "feed_turn": 200,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1296,7 +1298,8 @@
   "tvsmotosoul": 1797082552.0,
   "tatanexon": 1797094559.0,
   "royalenfieldscram450": 1797103092.0,
-  "hyundai7seatersuv": 1797107015.0
+  "hyundai7seatersuv": 1797107015.0,
+  "kimiantonellif1": 1797094096.644016
  },
  "pub_day": "2026-12-12",
  "pub_count": 10,
@@ -1378,8 +1381,8 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 12,
-  "card-449652064808720347": 7
+  "card-3868533918178224022": 13,
+  "card-449652064808720347": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
