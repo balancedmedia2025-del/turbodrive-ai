@@ -2806,5 +2806,16 @@
   "english_hold_if_unsure": false,
   "english_from_urls": [
     "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
+  ],
+  "auto_publish_unchecked": true,
+  "publish_draft_titles": [
+    [
+      "Hero Vida V2",
+      "₹96,000"
+    ],
+    [
+      "TVS Ronin And Apache RTX",
+      "പുതിയ നിറങ്ങൾ"
+    ]
   ]
 }

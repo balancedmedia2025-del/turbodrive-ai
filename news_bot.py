@@ -126,7 +126,8 @@ def publish_ready():
     for p in res.get("items", []):
         labels = p.get("labels") or []
         title, content = p.get("title", ""), p.get("content", "")
-        if not any(l.strip().lower() == "publish" for l in labels):
+        asked = any(all(w in title for w in r) for r in CONFIG.get("publish_draft_titles", []) if r)
+        if not asked and not any(l.strip().lower() == "publish" for l in labels):
             # drafts that were held ONLY because no photo was found: publish them now (photo added later)
             box = next((b for b in BeautifulSoup(content, "html.parser").find_all("p")
                         if "BEFORE PUBLISHING" in b.get_text()), None)
@@ -3048,7 +3049,7 @@ def can_auto_publish(st, article):
         return False
     if CONFIG.get("publish_policy", "researched") == "strict" and article.get("needs_check"):
         return False
-    if not article.get("researched") and article.get("needs_check"):
+    if not article.get("researched") and article.get("needs_check") and not CONFIG.get("auto_publish_unchecked"):
         return False
     # a photo is required only when the story is about a specific vehicle model;
     # policy / scheme / industry stories (e.g. PM E-DRIVE) can go live without one
@@ -3372,7 +3373,8 @@ def main():
             if extra:
                 place_section_photos(a, extra, "ml")
         publish = can_auto_publish(st, a) and not item["is_note"]
-        if publish and LAUNCH_CLAIM.search(a.get("title", "")) and not LAUNCH_SRC.search(item["title"]):
+        if publish and LAUNCH_CLAIM.search(a.get("title", "")) and not LAUNCH_SRC.search(item["title"]) \
+                and not CONFIG.get("auto_publish_unchecked"):
             publish = False   # headline says "launched" but the source didn't: keep for you to check
             log(f"✋ Kept as draft - headline says launched, the source headline doesn't: {item['title'][:80]}")
         if item["is_note"]:
