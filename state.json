@@ -669,7 +669,8 @@
   "441b6cdb8e5b9736",
   "d2d7a47655d54c43",
   "66ea826525f7bd67",
-  "423b6d72f3f10648"
+  "423b6d72f3f10648",
+  "970711f2b6a13f58"
  ],
  "pairs": [
   {
@@ -684,7 +685,6 @@
   }
  ],
  "recent_titles": [
-  "Planning to buy Royal Enfield Himalayan 750? Here is a complete genuine accessory list with prices",
   "Tata & Mahindra Dominate Electric Car Sales – Here’s Why",
   "Bus Transport Economic Freedom: Kerala, Tamil Nadu & Karnataka",
   "Starlink says it has met India's security rules and awaits spectrum",
@@ -1083,14 +1083,15 @@
   "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth",
   "What would different Man City punishments do to the table, title race and relegation battle?",
   "TVS Apache RTX Dolomite Beige Released at Rs. 2.22 Lakh",
-  "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More"
+  "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More",
+  "Kinetic Engineering eyes Nepal for first overseas electric scooter foray"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 192,
+ "feed_turn": 193,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1277,10 +1278,12 @@
   "keralapolicetrafficcheck": 1797033121.0,
   "mgwindsorev": 1797033607.0,
   "tvsapachemotorcycleindia": 1797071674.0,
-  "herovidav2electricscooter": 1797054663.5227456
+  "herovidav2electricscooter": 1797054663.5227456,
+  "hondaactivae": 1797082005.0,
+  "kineticdxelectricscooter": 1797062229.6840084
  },
  "pub_day": "2026-12-12",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1354,12 +1357,12 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 8,
+  "card-4118848177782957385": 9,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 5
+  "card-3868533918178224022": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1652,7 +1655,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-12",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
