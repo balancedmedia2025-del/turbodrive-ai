@@ -2805,7 +2805,20 @@
   "english_max_per_day": 5,
   "english_hold_if_unsure": false,
   "english_from_urls": [
-    "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
+    "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
+    "/2026/12/etihad-mclaren-papaya-boeing-787-livery.html"
   ],
-  "auto_publish_unchecked": true
+  "auto_publish_unchecked": true,
+  "custom_posts": [
+    {
+      "key": "etihad-mclaren-787",
+      "title": "Etihad McLaren 787: മക്ലാരൻ 'പപ്പായ' നിറത്തിൽ എത്തിഹാദിന്റെ ബോയിംഗ് ഡ്രീംലൈനർ",
+      "slug": "etihad-mclaren-papaya-boeing-787-livery",
+      "labels": [
+        "മോട്ടോർസ്പോർട്സ്",
+        "McLaren"
+      ],
+      "html": "<p>ഫോർമുല 1 ടീമായ മക്ലാരൻ റേസിംഗിന്റെ (McLaren Racing) പ്രശസ്തമായ 'പപ്പായ' ഓറഞ്ച് നിറത്തിൽ ഒരു യാത്രാവിമാനം. അബുദാബി ഗ്രാൻഡ് പ്രിക്സിന്റെ ടൈറ്റിൽ സ്പോൺസറായ എത്തിഹാദ് എയർവേസ് (Etihad Airways) ആണ് തങ്ങളുടെ ബോയിംഗ് 787-10 ഡ്രീംലൈനറിനെ മക്ലാരൻ നിറങ്ങളിൽ അണിയിച്ചത്. ഒരു F1 ടീമിന്റെ ബ്രാൻഡിംഗ് വൈഡ്-ബോഡി യാത്രാവിമാനത്തിൽ എത്തുന്നത് ആദ്യമായാണ്.</p>\n\n<h2>പ്രധാന വിവരങ്ങൾ</h2>\n<table>\n<tr><td>വിമാനം</td><td>ബോയിംഗ് 787-10 ഡ്രീംലൈനർ (A6-BMI)</td></tr>\n<tr><td>അവതരണം</td><td>2026 നവംബർ 9, എത്തിഹാദ് എഞ്ചിനീയറിംഗ്, അബുദാബി</td></tr>\n<tr><td>ആദ്യ യാത്ര</td><td>നവംബർ 10, അബുദാബി–മാഡ്രിഡ് (EY103)</td></tr>\n<tr><td>നിറം</td><td>മക്ലാരൻ പപ്പായ ഓറഞ്ച്, കോക്ക്പിറ്റിന് ചുറ്റും കറുത്ത 'മാസ്ക്', എത്തിഹാദിന്റെ തനത് ടെയിൽ ഡിസൈൻ</td></tr>\n</table>\n\n<h2>F1 ട്രാക്കിൽ നിന്ന് ആകാശത്തേക്ക്</h2>\n<p>എത്തിഹാദ് എഞ്ചിനീയറിംഗിലെ ഹാംഗറിൽ നടന്ന ചടങ്ങിൽ ഒരു മക്ലാരൻ F1 ഷോ കാറിനൊപ്പമാണ് വിമാനം അവതരിപ്പിച്ചത്. അബുദാബി ഗ്രാൻഡ് പ്രിക്സിന് (ഡിസംബർ 3–6) മുന്നോടിയായാണ് ഈ പ്രത്യേക ലിവറി ഒരുക്കിയത്. 2009 മുതൽ അബുദാബി ഗ്രാൻഡ് പ്രിക്സിന്റെ ടൈറ്റിൽ സ്പോൺസറാണ് എത്തിഹാദ്.</p>\n\n<h2>യാത്രക്കാർക്കും കാണാം</h2>\n<p>ഇതൊരു പ്രദർശന വിമാനം മാത്രമല്ല. എത്തിഹാദിന്റെ സാധാരണ യാത്രാ സർവീസുകളിൽ യൂറോപ്പിലെയും ഏഷ്യയിലെയും റൂട്ടുകളിൽ ഈ പപ്പായ ഡ്രീംലൈനർ പറക്കുന്നു. ഭാഗ്യമുണ്ടെങ്കിൽ നിങ്ങളുടെ അടുത്ത അബുദാബി യാത്ര ഈ 'മക്ലാരൻ' വിമാനത്തിലാകാം.</p>\n\n<h2>വീഡിയോ</h2>\n<p>അബുദാബി ഗ്രാൻഡ് പ്രിക്സ് വേളയിൽ പകർത്തിയ ദൃശ്യങ്ങൾ (വീഡിയോ: @malvin_vlogs, Instagram):</p>\n<blockquote class=\"instagram-media\" data-instgrm-permalink=\"https://www.instagram.com/reel/Dfzrtogz1Sz/\" data-instgrm-version=\"14\" style=\"max-width:540px;width:100%;margin:0 auto\"><a href=\"https://www.instagram.com/reel/Dfzrtogz1Sz/\" rel=\"noopener\" target=\"_blank\">Instagram-ൽ വീഡിയോ കാണുക</a></blockquote>\n<script async src=\"https://www.instagram.com/embed.js\"></script>\n<p class=\"td-src\">വിവരങ്ങൾ: Etihad Airways, The National, Gulf News</p>"
+    }
+  ]
 }

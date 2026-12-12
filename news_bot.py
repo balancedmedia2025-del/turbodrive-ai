@@ -3191,6 +3191,18 @@ def english_from_urls(st):
         log(f"🇬🇧 English edition published (asked for): {en_post.get('url', '')}")
 
 
+def custom_posts(st):
+    """Articles Kevin asks for in chat: config.json -> custom_posts, each posted once (live)."""
+    ml_blog = ENV("BLOG_ID_ML")
+    done = st.setdefault("custom_done", [])
+    for c in CONFIG.get("custom_posts", []):
+        if DRY_RUN or not ml_blog or c.get("key") in done:
+            continue
+        post = create_draft(ml_blog, c["title"], c["html"], c.get("labels", []), draft=False, slug=c.get("slug"))
+        done.append(c.get("key"))
+        log(f"✅ Published (asked for): {c['title']}\n🔗 {post.get('url', '')}")
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3224,6 +3236,10 @@ def main():
     try:
         hide_off_topic(st)
         unpublish_listed(st)
+        try:
+            custom_posts(st)
+        except Exception as ex:
+            log(f"❌ Asked-for article failed: {str(ex)[:150]}")
         try:
             english_from_urls(st)
         except Exception as ex:
