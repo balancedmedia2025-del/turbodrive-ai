@@ -670,7 +670,13 @@
   "d2d7a47655d54c43",
   "66ea826525f7bd67",
   "423b6d72f3f10648",
-  "777442f4f29244f0"
+  "777442f4f29244f0",
+  "26566617c9aab2a3",
+  "7085b96704f80736",
+  "87de9ceb219baf17",
+  "189a9fb1a28efb3c",
+  "ecabd5a310b9ed32",
+  "f346ba986be5a654"
  ],
  "pairs": [
   {
@@ -685,9 +691,6 @@
   }
  ],
  "recent_titles": [
-  "Tata & Mahindra Dominate Electric Car Sales – Here’s Why",
-  "Bus Transport Economic Freedom: Kerala, Tamil Nadu & Karnataka",
-  "Starlink says it has met India's security rules and awaits spectrum",
   "Rising costs force Kerala's Milma to reduce milk quantity",
   "Navi Mumbai Lights Up: Indian Racing Festival Set For Maharashtra's First-Ever Night Street Race",
   "KTM PowerWear Launches in India",
@@ -1084,14 +1087,17 @@
   "What would different Man City punishments do to the table, title race and relegation battle?",
   "TVS Apache RTX Dolomite Beige Released at Rs. 2.22 Lakh",
   "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More",
-  "5 Reasons Why The Maruti Suzuki e Vitara Is The Best First Electric SUV You Can Buy Today"
+  "5 Reasons Why The Maruti Suzuki e Vitara Is The Best First Electric SUV You Can Buy Today",
+  "Five-time World Chess Champion Viswanathan Anand Takes Delivery Of Volvo EX90",
+  "TVS TR300R Unveiled: Apache RTX 300’s Rally-Ready Avatar",
+  "TVS TR300R Rally Bike Showcased at MotoSoul 2026"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 193,
+ "feed_turn": 194,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1167,7 +1173,7 @@
   "marutisuzukigrandvitarahybrid": 1796634083.2803817,
   "marutisuzukigrandvitara": 1796653895.0,
   "heromotocorpmotorcyclesshowroomindia": 1796978487.0,
-  "marutisuzukievitara": 1797062337.98507,
+  "marutisuzukievitara": 1797082157.0,
   "marutidzire": 1796721072.0,
   "royalenfieldhimalayan450": 1796890867.0,
   "mghectortomahawkev": 1796978486.0,
@@ -1280,10 +1286,11 @@
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
-  "hondaactivae": 1797082005.0
+  "hondaactivae": 1797082005.0,
+  "tvstr300rrallybike": 1797062634.674174
  },
  "pub_day": "2026-12-12",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1362,8 +1369,8 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 6,
-  "card-449652064808720347": 1
+  "card-3868533918178224022": 7,
+  "card-449652064808720347": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
