@@ -677,11 +677,11 @@
   "189a9fb1a28efb3c",
   "ecabd5a310b9ed32",
   "f346ba986be5a654",
-  "fea851d42c2a8d69"
+  "fea851d42c2a8d69",
+  "27a093c453b9fb9d"
  ],
  "pairs": [],
  "recent_titles": [
-  "Navi Mumbai Lights Up: Indian Racing Festival Set For Maharashtra's First-Ever Night Street Race",
   "KTM PowerWear Launches in India",
   "JSW Jaecoo J5-Based SUV Spied Undisguised; Hybrid Version",
   "Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",
@@ -1080,14 +1080,15 @@
   "Five-time World Chess Champion Viswanathan Anand Takes Delivery Of Volvo EX90",
   "TVS TR300R Unveiled: Apache RTX 300’s Rally-Ready Avatar",
   "TVS TR300R Rally Bike Showcased at MotoSoul 2026",
-  "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH | India News"
+  "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH | India News",
+  "Upcoming compact SUV launches and debuts in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 195,
+ "feed_turn": 196,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1140,7 +1141,7 @@
   "tatacurvvev": 1796759191.0,
   "bharatmobilityglobalexpo": 1796759188.0,
   "switchmobilityelectricbus": 1796759190.0,
-  "tvsronin": 1797064998.0,
+  "tvsronin": 1797088538.0,
   "hondacityehev": 1796721077.0,
   "bajajadventuremotorcycletestmule": 1796578266.0,
   "f1abudhabigrandprixlandonorris": 1796578498.0,
@@ -1276,12 +1277,13 @@
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
-  "hondaactivae": 1797082005.0,
+  "hondaactivae": 1797088541.0,
   "tvstr300rrallybike": 1797062634.674174,
-  "tvsmotosoul": 1797082552.0
+  "tvsmotosoul": 1797082552.0,
+  "tatanexon": 1797074751.4547896
  },
  "pub_day": "2026-12-12",
- "pub_count": 6,
+ "pub_count": 7,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1360,8 +1362,8 @@
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 8,
-  "card-449652064808720347": 3
+  "card-3868533918178224022": 9,
+  "card-449652064808720347": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
