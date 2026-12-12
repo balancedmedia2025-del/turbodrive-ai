@@ -665,19 +665,25 @@
   "4331234679923aac",
   "caaa1d99d86d3a3b",
   "5ac3228af8679bd8",
-  "eb1189de54a5d965"
+  "eb1189de54a5d965",
+  "441b6cdb8e5b9736",
+  "d2d7a47655d54c43",
+  "66ea826525f7bd67",
+  "423b6d72f3f10648"
  ],
  "pairs": [
   {
    "ml": "6292764409840171473",
    "en": "6729238428628984235",
    "t": 1797013697.452013
+  },
+  {
+   "ml": "8834980125416164176",
+   "en": "5486764583817271696",
+   "t": 1797054690.408375
   }
  ],
  "recent_titles": [
-  "Maruti Suzuki Rolls Out Nationwide Winter Wellness Campaign",
-  "Mahindra BE 07 Interior Spied – Triple Screens, Floating Console & More",
-  "Italjet Dragster Range Launched In India, Prices Start At Rs 5.99 Lakh",
   "Planning to buy Royal Enfield Himalayan 750? Here is a complete genuine accessory list with prices",
   "Tata & Mahindra Dominate Electric Car Sales – Here’s Why",
   "Bus Transport Economic Freedom: Kerala, Tamil Nadu & Karnataka",
@@ -1074,14 +1080,17 @@
   "ZigOpinion: The New Norton Manx Will Be The Usable 200 BHP Super Naked For India",
   "Volkswagen Virtus Facelift Unveiled – Gets Level 2 ADAS, 8-Speed AT and Rear Seat Massage",
   "TVS Motor Aims for 40% International Sales by 2030",
-  "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth"
+  "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth",
+  "What would different Man City punishments do to the table, title race and relegation battle?",
+  "TVS Apache RTX Dolomite Beige Released at Rs. 2.22 Lakh",
+  "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 191,
+ "feed_turn": 192,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1105,7 +1114,7 @@
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
   "hondarebel300": 1796492119.0,
-  "hondaelevate": 1797051898.7097857,
+  "hondaelevate": 1797071721.0,
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
@@ -1267,7 +1276,8 @@
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
   "keralapolicetrafficcheck": 1797033121.0,
   "mgwindsorev": 1797033607.0,
-  "tvsapachemotorcycleindia": 1797071674.0
+  "tvsapachemotorcycleindia": 1797071674.0,
+  "herovidav2electricscooter": 1797054663.5227456
  },
  "pub_day": "2026-12-12",
  "pub_count": 3,
@@ -1344,12 +1354,12 @@
   "card-7194496876376368682": 3,
   "card-8177415483646199238": 2,
   "card-356247017223484513": 1,
-  "card-4118848177782957385": 7,
+  "card-4118848177782957385": 8,
   "card-8965607666575437705": 1,
   "card-6775503679203579768": 24,
   "card-6874643879954062596": 24,
   "375586763705916069": 1,
-  "card-3868533918178224022": 4
+  "card-3868533918178224022": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1642,7 +1652,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-12",
- "en_count": 3,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html"
