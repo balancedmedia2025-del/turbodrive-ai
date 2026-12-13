@@ -3337,6 +3337,48 @@ def repair_json_posts(st):
     log(f"🛠 Repair done: {fixed} fixed, {failed} need a manual look.")
 
 
+def _unwrap_html(c):
+    """'{"content": "<p>..."}', '["{\\"output\\": ...}"]' etc. -> the HTML inside, or None."""
+    try:
+        v = json.loads(c)
+    except Exception:
+        return None
+    for _ in range(4):
+        if isinstance(v, list) and v:
+            v = v[0]
+        elif isinstance(v, dict):
+            v = next((x for x in v.values() if isinstance(x, (str, list, dict))), None)
+        elif isinstance(v, str) and v.lstrip()[:1] in "[{":
+            try:
+                v = json.loads(v)
+            except Exception:
+                break
+        else:
+            break
+    return v if isinstance(v, str) and "<" in v[:300] else None
+
+
+def repair_json_posts_v2(st):
+    if st.get("json_repair_v2") or DRY_RUN:
+        return
+    blog = ENV("BLOG_ID_ML")
+    for pid in list(st.get("names_done", [])):
+        try:
+            post = blogger("GET", f"/blogs/{blog}/posts/{pid}", params={"view": "ADMIN"})
+        except Exception:
+            continue
+        c = post.get("content", "")
+        if c.lstrip()[:1] not in "[{":
+            continue
+        h = _unwrap_html(c)
+        if h:
+            blogger("PATCH", f"/blogs/{blog}/posts/{pid}", json={"content": h})
+            log(f"🛠 Repaired post text: {post.get('title', '')[:70]}")
+        else:
+            log(f"⚠️ Could not repair automatically: {post.get('title', '')[:60]} {post.get('url', '')}")
+    st["json_repair_v2"] = True
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3374,6 +3416,10 @@ def main():
             custom_posts(st)
         except Exception as ex:
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
+        try:
+            repair_json_posts_v2(st)
+        except Exception as ex:
+            log(f"❌ Repair v2 failed: {str(ex)[:150]}")
         try:
             repair_json_posts(st)
         except Exception as ex:
