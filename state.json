@@ -715,12 +715,12 @@
   "b490df1637e273bd",
   "977e8a5edf2363c3",
   "cb1c425e4b7d52e4",
-  "a42d8633085fbc2b"
+  "a42d8633085fbc2b",
+  "e22c42a2da12d543",
+  "29b1bbf820539e38"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Combat First Impressions – Impressive Product But Overpriced For India",
-  "2026 Honda Alpha Variants Explained: Core, Pro And Ultra Compared",
   "PM E-DRIVE Scheme",
   "Honda Alpha vs Rivals",
   "India’s EV ecosystem expands with over 46 lakh vehicles supported under MHI schemes",
@@ -1118,14 +1118,16 @@
   "Indian Motorsports Costs: Navi Mumbai Street Circuit Highlights Funding Strain from Karting to Formula 4",
   "Volvo commences deliveries of EX90 SUV in India",
   "Royal Enfield Flying Flea C6 real-world range tested and explained",
-  "VW India: CNG Priority, BEVs Later, New SUV Planned"
+  "VW India: CNG Priority, BEVs Later, New SUV Planned",
+  "Volkswagen India plans sub-4-metre SUV next year, eyes EV entry as market matures",
+  "All Car Launches Of The Past 6 Months, & How They're Doing: From Maruti Baleno Facelift To Hyundai Bayon"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 206,
+ "feed_turn": 207,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1328,10 +1330,11 @@
   "roadsafetytrafficindia": 1797152344.0,
   "volvoex90": 1797152483.0,
   "royalenfieldflyingfleac6": 1797154178.0,
-  "volkswagentaigun": 1797141061.3818872
+  "volkswagentaigun": 1797160880.0,
+  "marutibaleno": 1797143033.4779732
  },
  "pub_day": "2026-12-13",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1413,9 +1416,9 @@
   "card-3868533918178224022": 16,
   "card-449652064808720347": 11,
   "2904868244553845618": 4,
-  "card-6485833972233271812": 3,
+  "card-6485833972233271812": 4,
   "card-2904868244553845618": 2,
-  "card-917360501148127147": 1
+  "card-917360501148127147": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1557,7 +1560,7 @@
   "Maruti Suzuki Grand Vitara": 1796536290.9390805,
   "Maruti Suzuki Victoris": 1796536293.9091742,
   "Maruti Suzuki e Vitara": 1796536686.8369832,
-  "Maruti Suzuki Wagon R": 1796536691.0116398,
+  "Maruti Suzuki Wagon R": 1797142848.94206,
   "Maruti Suzuki Jimny": 1796541837.7653615,
   "Maruti Suzuki Invicto": 1796541841.712867,
   "Hyundai Creta": 1796551322.380825,
@@ -1709,7 +1712,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-13",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
