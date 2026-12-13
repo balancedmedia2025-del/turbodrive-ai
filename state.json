@@ -724,11 +724,12 @@
   "12632ea64a5bcea6",
   "c1b18f40b3e3e235",
   "1042cd8bb2c5c610",
-  "57c76826d42d9c51"
+  "57c76826d42d9c51",
+  "28f42ad93548a139",
+  "c486455d0f54bbc2"
  ],
  "pairs": [],
  "recent_titles": [
-  "Honda Avancier 7-Seater Hybrid SUV Likely to Launch in India in 2027; Toyota Fortuner Rival",
   "MG Hector Tomahawk PHEV Power in Thin Himalayan Air: Scales Over 5,400 Metres",
   "Mahindra XEV 9e Fresh Teaser Shows More Ahead Of 8th December Launch",
   "Top 5 Features We Wish Honda Offered On The Alpha Electric SUV",
@@ -1127,14 +1128,15 @@
   "Volkswagen weighs CNG entry in India before EV push, plans new compact SUV for 2027",
   "Royal Enfield Dirt Track Challenge: How I Bagged The Holeshot And Won the Race",
   "Mizoram Police adds 25 Ather 450 Apex electric scooters to patrolling fleet",
-  "Plea filed before Kerala HC against illegal parking near the court"
+  "Plea filed before Kerala HC against illegal parking near the court",
+  "Eicher Motors stock hits new highs as capacity expansion boosts outlook"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 209,
+ "feed_turn": 210,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1333,17 +1335,18 @@
   "bmw7series": 1797116152.0,
   "icaurv23": 1797116213.0,
   "toyotaglanza": 1797097669.4042163,
-  "tataaltroz": 1797152428.0,
-  "roadsafetytrafficindia": 1797152344.0,
+  "tataaltroz": 1797165508.0,
+  "roadsafetytrafficindia": 1797165507.0,
   "volvoex90": 1797152483.0,
   "royalenfieldflyingfleac6": 1797154178.0,
-  "volkswagentaigun": 1797160880.0,
-  "marutibaleno": 1797162852.0,
+  "volkswagentaigun": 1797165505.0,
+  "marutibaleno": 1797165504.0,
   "mercedesbenzglbelectric": 1797163544.0,
-  "keralahighcourtkochi": 1797144546.9667227
+  "keralahighcourtkochi": 1797165506.0,
+  "royalenfieldhunter350": 1797145754.1133063
  },
  "pub_day": "2026-12-13",
- "pub_count": 7,
+ "pub_count": 8,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1428,7 +1431,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 1
+  "card-1043131915395636206": 2,
+  "card-981324774638863697": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1722,7 +1726,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-13",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -1743,5 +1747,6 @@
  ],
  "inserts_done": [
   "six-months-best-sellers"
- ]
+ ],
+ "json_repair_v1": true
 }
