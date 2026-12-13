@@ -743,12 +743,13 @@
   "79cc10e53cb366e8",
   "bb7738c8fd91b911",
   "f51abe9ac6fd6785",
-  "1ea757cb3f689cb4"
+  "1ea757cb3f689cb4",
+  "42b8515240d4b3a0",
+  "94470158e286ce80",
+  "4be9f5127adb4488"
  ],
  "pairs": [],
  "recent_titles": [
-  "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
-  "How Maruti’s small car base is fuelling its SUV sales",
   "Yamaha FZ-S Fi Ver 4.0 variants discontinued",
   "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits",
   "Elite Developers: Ultra-luxury projects in prime locations across Thrissur and Thiruvananthapuram",
@@ -1146,14 +1147,16 @@
   "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
   "New Triumph Tiger 900 Debuts on 15 December 2026",
   "Second Hand 2026 Maruti Suzuki e Vitara Alpha 61.0 kWh for sale at Rs. 19,25,000 in Mumbai.",
-  "Ultraviolette Tesseract Electric Scooter India Launch Next Month"
+  "Ultraviolette Tesseract Electric Scooter India Launch Next Month",
+  "Road accidents in India claimed 1.85 lakh lives in 2025: MoRTH",
+  "Police, MVD yet to take action over reel stunt in CM’s convoy"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 215,
+ "feed_turn": 216,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1364,7 +1367,7 @@
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
   "triumphtiger900": 1797184380.0,
-  "ultraviolettetesseract": 1797172626.8736477
+  "ultraviolettetesseract": 1797192429.0
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1452,8 +1455,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 7,
-  "card-981324774638863697": 6
+  "card-1043131915395636206": 8,
+  "card-981324774638863697": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
