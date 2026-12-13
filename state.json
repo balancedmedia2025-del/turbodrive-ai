@@ -710,12 +710,13 @@
   "c90d8a19dd5f65f0",
   "008c16952354302d",
   "3a974d7ae8c02c16",
-  "f90ca369553e9cec"
+  "f90ca369553e9cec",
+  "e1e59bb894198436",
+  "b490df1637e273bd",
+  "977e8a5edf2363c3"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kia Cars to get Expensive From January 2027",
-  "Upcoming MPVs in India: Maruti, Toyota, Hyundai, Kia and Renault Gear Up for the Next Big Battle",
   "India-Spec BMW iX3 Long-Wheelbase First Impressions; Launch At Bharat Mobility Expo 2027",
   "Navi Mumbai to host Maharashtra's first Formula 4 night street race on 3.73-km Palm Beach Road circuit",
   "JSW Combat First Impressions – Impressive Product But Overpriced For India",
@@ -1113,14 +1114,16 @@
   "Toyota Glanza Facelift Vs Maruti Baleno Vs Tata Altroz: Is the Glanza Worth the Premium?",
   "e-Sprinto G1 vs TVS iQube: Price, Range & Verdict",
   "Who Decides What Powers Your Car?",
-  "Car deaths decline for first time; biker and pedestrian fatalities rise to 68% of total fatalities"
+  "Car deaths decline for first time; biker and pedestrian fatalities rise to 68% of total fatalities",
+  "Indian Motorsports Costs: Navi Mumbai Street Circuit Highlights Funding Strain from Karting to Formula 4",
+  "Volvo commences deliveries of EX90 SUV in India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 203,
+ "feed_turn": 204,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1319,11 +1322,12 @@
   "bmw7series": 1797116152.0,
   "icaurv23": 1797116213.0,
   "toyotaglanza": 1797097669.4042163,
-  "tataaltroz": 1797152303.0,
-  "roadsafetytrafficindia": 1797132526.8613164
+  "tataaltroz": 1797152428.0,
+  "roadsafetytrafficindia": 1797152344.0,
+  "volvoex90": 1797132674.731975
  },
  "pub_day": "2026-12-13",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1404,7 +1408,9 @@
   "375586763705916069": 1,
   "card-3868533918178224022": 16,
   "card-449652064808720347": 11,
-  "2904868244553845618": 4
+  "2904868244553845618": 4,
+  "card-6485833972233271812": 1,
+  "card-2904868244553845618": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1670,7 +1676,8 @@
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/toll-plaza/toll-plaza-fastag-lanes.jpg\", \"old\": \"high-traffic-toll-plazas-priority-barrierless-tolling-india-card.jpg\", \"post\": \"barrierless-tolling\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}",
   "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}",
-  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}"
+  "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}",
+  "{\"old\": \"tata-altroz/\", \"post\": \"toyota-glanza-facelift-price-specs\", \"remove\": true}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-13",
