@@ -3257,6 +3257,35 @@ def english_names_backfill(st):
             break
 
 
+def post_inserts(st):
+    """Additions Kevin asks for to an existing post: config.json -> post_inserts
+    [{"key", "post": part of the address, "html": what to add}] - added after the post's first table
+    (or at the end if it has none). Each once."""
+    blog = ENV("BLOG_ID_ML")
+    done = st.setdefault("inserts_done", [])
+    todo = [w for w in CONFIG.get("post_inserts", []) if w.get("key") not in done]
+    if not todo or DRY_RUN or not blog:
+        return
+    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                         "fetchBodies": "true", "maxResults": 60})
+    for w in todo:
+        for p in res.get("items", []):
+            if w["post"] not in p.get("url", ""):
+                continue
+            body = p.get("content", "")
+            i = body.find("</table>")
+            if i != -1:
+                end = body.find("</div>", i) if body.rfind("<div", 0, i) > body.rfind("</div>", 0, i) else -1
+                cut = (end + 6) if end != -1 and end - i < 40 else i + 8
+                body = body[:cut] + "\n" + w["html"] + body[cut:]
+            else:
+                body += "\n" + w["html"]
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": body})
+            done.append(w["key"])
+            log(f"➕ Added to post as asked: {p.get('title', '')[:70]}")
+            break
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3294,6 +3323,10 @@ def main():
             custom_posts(st)
         except Exception as ex:
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
+        try:
+            post_inserts(st)
+        except Exception as ex:
+            log(f"❌ Adding to post failed: {str(ex)[:150]}")
         try:
             english_from_urls(st)
         except Exception as ex:
