@@ -2780,6 +2780,11 @@
       "post": "december-2026-upcoming-cars-honda-alpha",
       "old": "library/jsw-combat/official-1.jpg",
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg"
+    },
+    {
+      "post": "toyota-glanza-facelift-price-specs",
+      "old": "tata-altroz/",
+      "remove": true
     }
   ],
   "pr_senders": [

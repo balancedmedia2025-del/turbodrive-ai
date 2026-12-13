@@ -284,7 +284,7 @@ def swap_photos(st):
     """Photo changes you ask Claude for: config.json -> photo_swaps
     [{"post": "part of the post address", "old": "part of the old photo address", "new": "full new photo URL"}].
     Each is done once."""
-    swaps = [w for w in CONFIG.get("photo_swaps", []) if w.get("post") and w.get("new")]
+    swaps = [w for w in CONFIG.get("photo_swaps", []) if w.get("post") and (w.get("new") or w.get("remove"))]
     done = st.setdefault("photo_swaps_done", [])
     todo = [w for w in swaps if json.dumps(w, sort_keys=True) not in done]
     if not todo or DRY_RUN or not ENV("BLOG_ID_ML"):
@@ -298,7 +298,11 @@ def swap_photos(st):
                 continue
             soup = BeautifulSoup(p.get("content", ""), "html.parser")
             imgs = [i for i in soup.find_all("img") if not w.get("old") or w["old"] in i.get("src", "")]
-            if imgs:
+            if imgs and w.get("remove"):   # wrong photo and no right one yet: take it out
+                (imgs[0].find_parent("figure") or imgs[0]).decompose()
+                blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                log(f"🖼 Wrong photo removed as asked: {p.get('title', '')[:70]}")
+            elif imgs:
                 imgs[0]["src"] = w["new"]
                 for a in ("srcset", "width", "height"):
                     if a in imgs[0].attrs:
