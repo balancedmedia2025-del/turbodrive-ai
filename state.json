@@ -741,12 +741,12 @@
   "b273204734862ad7",
   "ea204c9b674f15ed",
   "79cc10e53cb366e8",
-  "bb7738c8fd91b911"
+  "bb7738c8fd91b911",
+  "f51abe9ac6fd6785",
+  "1ea757cb3f689cb4"
  ],
  "pairs": [],
  "recent_titles": [
-  "Formula 4 racing spectacle thrills Navi Mumbaikars",
-  "MG Hector Tomahawk Features: EV and PHEV Variants Explained",
   "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
   "How Maruti’s small car base is fuelling its SUV sales",
   "Yamaha FZ-S Fi Ver 4.0 variants discontinued",
@@ -1144,14 +1144,16 @@
   "Will December Car Discounts Offset Automakers’ Price Hikes? BofA Weighs In",
   "Best Selling Sedans in November 2026 – Dzire Dominates, Tata Aeris Takes Third Spot",
   "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
-  "New Triumph Tiger 900 Debuts on 15 December 2026"
+  "New Triumph Tiger 900 Debuts on 15 December 2026",
+  "Second Hand 2026 Maruti Suzuki e Vitara Alpha 61.0 kWh for sale at Rs. 19,25,000 in Mumbai.",
+  "Ultraviolette Tesseract Electric Scooter India Launch Next Month"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 214,
+ "feed_turn": 215,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1361,7 +1363,8 @@
   "royalenfieldhunter350": 1797165597.0,
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
-  "triumphtiger900": 1797164526.492919
+  "triumphtiger900": 1797184380.0,
+  "ultraviolettetesseract": 1797172626.8736477
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1449,8 +1452,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 6,
-  "card-981324774638863697": 5
+  "card-1043131915395636206": 7,
+  "card-981324774638863697": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
