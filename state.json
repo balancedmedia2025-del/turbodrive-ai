@@ -717,11 +717,11 @@
   "cb1c425e4b7d52e4",
   "a42d8633085fbc2b",
   "e22c42a2da12d543",
-  "29b1bbf820539e38"
+  "29b1bbf820539e38",
+  "ac79df6745d7eb99"
  ],
  "pairs": [],
  "recent_titles": [
-  "PM E-DRIVE Scheme",
   "Honda Alpha vs Rivals",
   "India’s EV ecosystem expands with over 46 lakh vehicles supported under MHI schemes",
   "Hyundai Creta Electric On Road Price Akashiganga Dec 2026 - ₹19.41L",
@@ -1120,14 +1120,15 @@
   "Royal Enfield Flying Flea C6 real-world range tested and explained",
   "VW India: CNG Priority, BEVs Later, New SUV Planned",
   "Volkswagen India plans sub-4-metre SUV next year, eyes EV entry as market matures",
-  "All Car Launches Of The Past 6 Months, & How They're Doing: From Maruti Baleno Facelift To Hyundai Bayon"
+  "All Car Launches Of The Past 6 Months, & How They're Doing: From Maruti Baleno Facelift To Hyundai Bayon",
+  "Mercedes-Benz GLB Electric India Launch Date – 631km Range, 7-Seats & More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 207,
+ "feed_turn": 208,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1331,10 +1332,11 @@
   "volvoex90": 1797152483.0,
   "royalenfieldflyingfleac6": 1797154178.0,
   "volkswagentaigun": 1797160880.0,
-  "marutibaleno": 1797143033.4779732
+  "marutibaleno": 1797162852.0,
+  "mercedesbenzglbelectric": 1797143715.605183
  },
  "pub_day": "2026-12-13",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1416,9 +1418,9 @@
   "card-3868533918178224022": 16,
   "card-449652064808720347": 11,
   "2904868244553845618": 4,
-  "card-6485833972233271812": 4,
+  "card-6485833972233271812": 5,
   "card-2904868244553845618": 2,
-  "card-917360501148127147": 2
+  "card-917360501148127147": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1712,7 +1714,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-13",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -1720,5 +1722,11 @@
  ],
  "custom_done": [
   "etihad-mclaren-787"
+ ],
+ "names_done": [
+  "1043131915395636206",
+  "3462932598803948455",
+  "5914003845534299169",
+  "917360501148127147"
  ]
 }
