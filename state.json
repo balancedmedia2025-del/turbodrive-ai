@@ -732,13 +732,14 @@
   "dec5116a7dab4edb",
   "46609c7889191a81",
   "13ac7ddf9ca6356c",
-  "4a4849ea3d72cd76"
+  "4a4849ea3d72cd76",
+  "4ef915eebe5480d7",
+  "6bd29e6c63563fc8",
+  "9e0d20a60c1d7b48",
+  "a6299eabd9cb3162"
  ],
  "pairs": [],
  "recent_titles": [
-  "Honda Alpha electric SUV makes global debut in India",
-  "How a car becomes Indian Car of the Year: The rules explained",
-  "Videos of 2026 HONDA REBEL 300 E-CLUTCH REVIEW - WORTH THE WAIT?, news & updates",
   "Bi-Weekly Two-Wheeler News: TVS, Italjet, Bajaj and Kawasaki Launch New Models and Updates",
   "Rajasthan Wildlife Census 2026: State Records 2.73 Lakh Wild Animals; Udaipur District Has 10,070",
   "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
@@ -1135,14 +1136,17 @@
   "Mahindra SUVs Now Available With Massive Year-End Discounts",
   "Quite a ‘bash’ on India debut: Ashton Turner stars as Big Bash lights up Chennai",
   "India plans new two-wheeler safety rules, proposes two helmets at purchase from 2028",
-  "Hyundai and Kia's annual sales in India reach a record 900,245 units"
+  "Hyundai and Kia's annual sales in India reach a record 900,245 units",
+  "Volkswagen weighs CNG entry in India, keeps EVs on longer-term roadmap",
+  "Honda Activa e vs Bajaj Chetak: Which Electric Scooter Is Better for Daily City Use?",
+  "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 212,
+ "feed_turn": 213,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1225,7 +1229,7 @@
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
   "royalenfieldhimalayan": 1796683570.0,
-  "hyundaicreta": 1797152981.0836508,
+  "hyundaicreta": 1797172782.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796978483.0,
@@ -1350,7 +1354,8 @@
   "mercedesbenzglbelectric": 1797163544.0,
   "keralahighcourtkochi": 1797165506.0,
   "royalenfieldhunter350": 1797165597.0,
-  "mahindrasuvs": 1797165767.0
+  "mahindrasuvs": 1797165767.0,
+  "marutisuzukifactory": 1797158756.269023
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1438,8 +1443,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 4,
-  "card-981324774638863697": 3
+  "card-1043131915395636206": 5,
+  "card-981324774638863697": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
