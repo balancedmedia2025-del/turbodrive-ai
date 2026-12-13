@@ -3207,6 +3207,56 @@ def custom_posts(st):
         log(f"✅ Published (asked for): {c['title']}\n🔗 {post.get('url', '')}")
 
 
+def english_names_backfill(st):
+    """Older Malayalam posts: rewrite car / bike / brand names written in Malayalam script into English
+    (e.g. മാരുതി സുസുക്കി ബലേനോ -> Maruti Suzuki Baleno). A few posts per run, newest first, only
+    with time to spare after the news. Nothing else in the post is changed."""
+    n_max = CONFIG.get("names_backfill_per_run", 4)
+    if DRY_RUN or not n_max or time_left() < 4:
+        return
+    blog = ENV("BLOG_ID_ML")
+    done = st.setdefault("names_done", [])
+    page, fixed, looked = None, 0, 0
+    system = ("You edit Malayalam car/bike news HTML for TurboDrive India. Rewrite ONLY the names of vehicles, "
+              "vehicle brands and car/bike companies that are written in Malayalam script into their official "
+              "English names in Latin letters (e.g. മാരുതി സുസുക്കി ബലേനോ -> Maruti Suzuki Baleno, ടാറ്റ സിയറ ഇവി -> "
+              "Tata Sierra EV, കിയ -> Kia, റോയൽ എൻഫീൽഡ് -> Royal Enfield). Where a Malayalam name is followed by the "
+              "English name in brackets, keep just the English name once. Keep Malayalam case endings by attaching "
+              "them after a hyphen if needed (ക്രെറ്റയുടെ -> Creta-യുടെ). Change NOTHING else: same words, numbers, "
+              "HTML tags, attributes, links, images and order. People, places and organisations that are not "
+              "vehicle companies stay as they are. Return only the full HTML, no explanation.")
+    while fixed < n_max and looked < 60 and time_left() > 3:
+        p = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 20}
+        if page:
+            p["pageToken"] = page
+        res = blogger("GET", f"/blogs/{blog}/posts", params=p)
+        for post in res.get("items", []):
+            looked += 1
+            if post["id"] in done:
+                continue
+            if fixed >= n_max or time_left() < 3:
+                break
+            body = post.get("content", "")
+            try:
+                out = gemini(system, body, search=False).strip()
+            except Exception as ex:
+                log(f"🔤 names: AI not available now ({str(ex)[:80]})")
+                return
+            out = re.sub(r"^```(?:html)?\s*|\s*```$", "", out)
+            ok = (abs(len(out) - len(body)) < 0.2 * len(body) and out.count("<img") == body.count("<img")
+                  and out.count("<table") == body.count("<table") and out.count("<a ") == body.count("<a ")
+                  and out.count("td-key") == body.count("td-key"))
+            if ok and out != body:
+                blogger("PATCH", f"/blogs/{blog}/posts/{post['id']}", json={"content": out})
+                log(f"🔤 Names now in English: {post.get('title', '')[:70]}")
+                fixed += 1
+            done.append(post["id"])
+            time.sleep(4)
+        page = res.get("nextPageToken")
+        if not page:
+            break
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3494,6 +3544,10 @@ def main():
         time.sleep(CONFIG.get("pause_seconds", 15))  # stay under free-tier per-minute limits
 
     link_published_pairs(st)
+    try:
+        english_names_backfill(st)
+    except Exception as ex:
+        log(f"🔤 names backfill stopped: {str(ex)[:150]}")
     save_state(st)
     log(f"Skipped as not relevant: {skipped}. AI errors: {errors}.")
     log(f"Done: {made} article(s) this run. Drafts are waiting in Blogger → Posts → Drafts.")
