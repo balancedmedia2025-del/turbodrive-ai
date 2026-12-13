@@ -755,11 +755,12 @@
   "1ae615fb259ee378",
   "6311540bb314b730",
   "3c3a1225cb006227",
-  "106830db14765bf0"
+  "106830db14765bf0",
+  "734f3e388ff110a0",
+  "af0c066f056e4722"
  ],
  "pairs": [],
  "recent_titles": [
-  "JSW Combat Bookings Open Today: Here’s A Guide For Delivery Timelines, Booking Process And Booking Amount",
   "BRICS Summit: Delhi Police issues traffic advisory amid VVIP movement",
   "Toyota Has 6 New Models Coming In 2026. Here's All Of Them",
   "Skoda Kodiaq RS Real-world Mileage Tested",
@@ -1158,14 +1159,15 @@
   "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
   "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
   "Keralam health minister urges doctors to call off proposed strike from December 18",
-  "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India"
+  "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India",
+  "Why Hero MotoCorp Lost Its Motorcycle Crown?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 219,
+ "feed_turn": 220,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1323,7 +1325,7 @@
   "maruti800heritage": 1796890953.0,
   "suzukimotorcycleindia": 1796893017.0,
   "hyundai7seatersuvtestmule": 1796902252.0,
-  "bajajpulsarns160": 1797183969.1094894,
+  "bajajpulsarns160": 1797203820.0,
   "maxistylescooterindia": 1796911393.0,
   "skodamotorsportrallycar": 1796919348.0,
   "royalenfieldflyingfleas6": 1796920286.0,
@@ -1377,7 +1379,8 @@
   "marutisuzukifactory": 1797178563.0,
   "triumphtiger900": 1797184380.0,
   "ultraviolettetesseract": 1797192429.0,
-  "electricvehiclebatterychargingindia": 1797200214.0
+  "electricvehiclebatterychargingindia": 1797200214.0,
+  "herovidaubex": 1797185763.0160618
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1465,8 +1468,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 11,
-  "card-981324774638863697": 10
+  "card-1043131915395636206": 12,
+  "card-981324774638863697": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
