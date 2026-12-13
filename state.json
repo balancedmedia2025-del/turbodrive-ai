@@ -729,13 +729,13 @@
   "c486455d0f54bbc2",
   "22f88d95a3052170",
   "926467dd9dce9cf0",
-  "dec5116a7dab4edb"
+  "dec5116a7dab4edb",
+  "46609c7889191a81",
+  "13ac7ddf9ca6356c",
+  "4a4849ea3d72cd76"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kawasaki KLE500 S launched at Rs 6.70 lakh",
-  "Ather Energy FY26 Results: Net Loss Narrows to ₹517 Cr, Revenue Jumps 66%",
-  "7 Best Electric SUVs Under 25 Lakh in India",
   "Honda Alpha electric SUV makes global debut in India",
   "How a car becomes Indian Car of the Year: The rules explained",
   "Videos of 2026 HONDA REBEL 300 E-CLUTCH REVIEW - WORTH THE WAIT?, news & updates",
@@ -1132,14 +1132,17 @@
   "Eicher Motors stock hits new highs as capacity expansion boosts outlook",
   "EV charging stations planned at eight tourist destinations",
   "ഫോട്ടോ​​ഗ്രാഫറെ കടലിൽ കാണാതായിട്ട് മൂന്ന് ദിവസം ; തിരുവല്ലത്ത് തെരച്ചിൽ തുടരുന്നു; നാവികസേനയും തെരച്ചിലിന്",
-  "Mahindra SUVs Now Available With Massive Year-End Discounts"
+  "Mahindra SUVs Now Available With Massive Year-End Discounts",
+  "Quite a ‘bash’ on India debut: Ashton Turner stars as Big Bash lights up Chennai",
+  "India plans new two-wheeler safety rules, proposes two helmets at purchase from 2028",
+  "Hyundai and Kia's annual sales in India reach a record 900,245 units"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 211,
+ "feed_turn": 212,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1222,7 +1225,7 @@
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
   "royalenfieldhimalayan": 1796683570.0,
-  "hyundaicreta": 1796721070.0,
+  "hyundaicreta": 1797152981.0836508,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796978483.0,
@@ -1347,10 +1350,10 @@
   "mercedesbenzglbelectric": 1797163544.0,
   "keralahighcourtkochi": 1797165506.0,
   "royalenfieldhunter350": 1797165597.0,
-  "mahindrasuvs": 1797145953.7870314
+  "mahindrasuvs": 1797165767.0
  },
  "pub_day": "2026-12-13",
- "pub_count": 9,
+ "pub_count": 10,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1435,8 +1438,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 3,
-  "card-981324774638863697": 2
+  "card-1043131915395636206": 4,
+  "card-981324774638863697": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
