@@ -726,13 +726,13 @@
   "1042cd8bb2c5c610",
   "57c76826d42d9c51",
   "28f42ad93548a139",
-  "c486455d0f54bbc2"
+  "c486455d0f54bbc2",
+  "22f88d95a3052170",
+  "926467dd9dce9cf0",
+  "dec5116a7dab4edb"
  ],
  "pairs": [],
  "recent_titles": [
-  "MG Hector Tomahawk PHEV Power in Thin Himalayan Air: Scales Over 5,400 Metres",
-  "Mahindra XEV 9e Fresh Teaser Shows More Ahead Of 8th December Launch",
-  "Top 5 Features We Wish Honda Offered On The Alpha Electric SUV",
   "Kawasaki KLE500 S launched at Rs 6.70 lakh",
   "Ather Energy FY26 Results: Net Loss Narrows to ₹517 Cr, Revenue Jumps 66%",
   "7 Best Electric SUVs Under 25 Lakh in India",
@@ -1129,14 +1129,17 @@
   "Royal Enfield Dirt Track Challenge: How I Bagged The Holeshot And Won the Race",
   "Mizoram Police adds 25 Ather 450 Apex electric scooters to patrolling fleet",
   "Plea filed before Kerala HC against illegal parking near the court",
-  "Eicher Motors stock hits new highs as capacity expansion boosts outlook"
+  "Eicher Motors stock hits new highs as capacity expansion boosts outlook",
+  "EV charging stations planned at eight tourist destinations",
+  "ഫോട്ടോ​​ഗ്രാഫറെ കടലിൽ കാണാതായിട്ട് മൂന്ന് ദിവസം ; തിരുവല്ലത്ത് തെരച്ചിൽ തുടരുന്നു; നാവികസേനയും തെരച്ചിലിന്",
+  "Mahindra SUVs Now Available With Massive Year-End Discounts"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 210,
+ "feed_turn": 211,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1337,16 +1340,17 @@
   "toyotaglanza": 1797097669.4042163,
   "tataaltroz": 1797165508.0,
   "roadsafetytrafficindia": 1797165507.0,
-  "volvoex90": 1797152483.0,
-  "royalenfieldflyingfleac6": 1797154178.0,
+  "volvoex90": 1797165706.0,
+  "royalenfieldflyingfleac6": 1797165704.0,
   "volkswagentaigun": 1797165505.0,
   "marutibaleno": 1797165504.0,
   "mercedesbenzglbelectric": 1797163544.0,
   "keralahighcourtkochi": 1797165506.0,
-  "royalenfieldhunter350": 1797145754.1133063
+  "royalenfieldhunter350": 1797165597.0,
+  "mahindrasuvs": 1797145953.7870314
  },
  "pub_day": "2026-12-13",
- "pub_count": 8,
+ "pub_count": 9,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1431,8 +1435,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 2,
-  "card-981324774638863697": 1
+  "card-1043131915395636206": 3,
+  "card-981324774638863697": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1748,5 +1752,6 @@
  "inserts_done": [
   "six-months-best-sellers"
  ],
- "json_repair_v1": true
+ "json_repair_v1": true,
+ "json_repair_v2": true
 }
