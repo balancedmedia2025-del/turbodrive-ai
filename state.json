@@ -752,13 +752,13 @@
   "dfa4653824b4a8e5",
   "99e9d3edfb2cdd6a",
   "2c155b89239b674c",
-  "1ae615fb259ee378"
+  "1ae615fb259ee378",
+  "6311540bb314b730",
+  "3c3a1225cb006227",
+  "106830db14765bf0"
  ],
  "pairs": [],
  "recent_titles": [
-  "Why is JSW betting on hybrid cars to drive India's electric mobility shift?",
-  "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies",
-  "Can BaaS and 2-wheelers lift Honda’s Alpha in the EV race?",
   "JSW Combat Bookings Open Today: Here’s A Guide For Delivery Timelines, Booking Process And Booking Amount",
   "BRICS Summit: Delhi Police issues traffic advisory amid VVIP movement",
   "Toyota Has 6 New Models Coming In 2026. Here's All Of Them",
@@ -1155,14 +1155,17 @@
   "Police, MVD yet to take action over reel stunt in CM’s convoy",
   "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases",
   "Opinion: Why EVs Are Ready for the Mainstream but India's Charging Network Isn't",
-  "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition"
+  "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
+  "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
+  "Keralam health minister urges doctors to call off proposed strike from December 18",
+  "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 218,
+ "feed_turn": 219,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1320,7 +1323,7 @@
   "maruti800heritage": 1796890953.0,
   "suzukimotorcycleindia": 1796893017.0,
   "hyundai7seatersuvtestmule": 1796902252.0,
-  "bajajpulsarns160": 1796911064.0,
+  "bajajpulsarns160": 1797183969.1094894,
   "maxistylescooterindia": 1796911393.0,
   "skodamotorsportrallycar": 1796919348.0,
   "royalenfieldflyingfleas6": 1796920286.0,
@@ -1374,7 +1377,7 @@
   "marutisuzukifactory": 1797178563.0,
   "triumphtiger900": 1797184380.0,
   "ultraviolettetesseract": 1797192429.0,
-  "electricvehiclebatterychargingindia": 1797180412.1813111
+  "electricvehiclebatterychargingindia": 1797200214.0
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1462,8 +1465,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 10,
-  "card-981324774638863697": 9
+  "card-1043131915395636206": 11,
+  "card-981324774638863697": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
