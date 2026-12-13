@@ -3224,7 +3224,7 @@ def english_names_backfill(st):
               "English name in brackets, keep just the English name once. Keep Malayalam case endings by attaching "
               "them after a hyphen if needed (ക്രെറ്റയുടെ -> Creta-യുടെ). Change NOTHING else: same words, numbers, "
               "HTML tags, attributes, links, images and order. People, places and organisations that are not "
-              "vehicle companies stay as they are. Return only the full HTML, no explanation.")
+              "vehicle companies stay as they are. Return JSON: {\"html\": \"<the full edited HTML>\"}.")
     while fixed < n_max and looked < 60 and time_left() > 3:
         p = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 20}
         if page:
@@ -3242,8 +3242,12 @@ def english_names_backfill(st):
             except Exception as ex:
                 log(f"🔤 names: AI not available now ({str(ex)[:80]})")
                 return
-            out = re.sub(r"^```(?:html)?\s*|\s*```$", "", out)
-            ok = (abs(len(out) - len(body)) < 0.2 * len(body) and out.count("<img") == body.count("<img")
+            try:
+                out = str(json.loads(out).get("html") or "")
+            except Exception:
+                out = ""
+            ok = (out and not out.lstrip().startswith("{") and "<" in out[:200]
+                  and abs(len(out) - len(body)) < 0.2 * len(body) and out.count("<img") == body.count("<img")
                   and out.count("<table") == body.count("<table") and out.count("<a ") == body.count("<a ")
                   and out.count("td-key") == body.count("td-key"))
             if ok and out != body:
@@ -3286,6 +3290,53 @@ def post_inserts(st):
             break
 
 
+def repair_json_posts(st):
+    """Undo the names-backfill mistake of 13 Dec: some posts were saved as '{"html": "..."}' text.
+    Take the HTML back out of that wrapper and save it properly."""
+    if st.get("json_repair_v1") or DRY_RUN:
+        return
+    blog = ENV("BLOG_ID_ML")
+    bad_insert = [w.get("html", "") for w in CONFIG.get("post_inserts", [])]
+    fixed = failed = 0
+    for pid in list(st.get("names_done", [])):
+        try:
+            post = blogger("GET", f"/blogs/{blog}/posts/{pid}", params={"view": "ADMIN"})
+        except Exception:
+            continue
+        c = post.get("content", "")
+        if not c.lstrip().startswith("{") or '"html"' not in c[:40]:
+            continue
+        extra = ""
+        for h in bad_insert:          # an addition made after the damage: lift it out first
+            if h and h in c:
+                c = c.replace("\n" + h, "").replace(h, "")
+                extra = h
+        html_out = None
+        try:
+            html_out = json.loads(c).get("html")
+        except Exception:
+            m = re.search(r'"html"\s*:\s*"', c)
+            if m:
+                tail = c[m.end():].rstrip().rstrip("}").rstrip()
+                tail = tail[:-1] if tail.endswith('"') else tail
+                try:
+                    html_out = json.loads('"' + tail + '"')
+                except Exception:
+                    html_out = None
+        if not html_out or "<" not in html_out:
+            failed += 1
+            log(f"⚠️ Could not repair automatically: {post.get('title', '')[:60]} {post.get('url', '')}")
+            continue
+        if extra:
+            i = html_out.find("</table>")
+            html_out = (html_out[:i + 8] + "\n" + extra + html_out[i + 8:]) if i != -1 else html_out + "\n" + extra
+        blogger("PATCH", f"/blogs/{blog}/posts/{pid}", json={"content": html_out})
+        fixed += 1
+        log(f"🛠 Repaired post text: {post.get('title', '')[:70]}")
+    st["json_repair_v1"] = True
+    log(f"🛠 Repair done: {fixed} fixed, {failed} need a manual look.")
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3323,6 +3374,10 @@ def main():
             custom_posts(st)
         except Exception as ex:
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
+        try:
+            repair_json_posts(st)
+        except Exception as ex:
+            log(f"❌ Repair failed: {str(ex)[:150]}")
         try:
             post_inserts(st)
         except Exception as ex:
