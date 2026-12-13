@@ -24,7 +24,7 @@ for blog in [os.environ.get("BLOG_ID_ML"), "5462924928753133459"]:
                             "title": it.get("title", ""), "url": it.get("url", ""), "published": it.get("published", ""),
                             "labels": it.get("labels", []), "words": len(text.split()),
                             "imgs": body.count("<img"), "beforebox": "BEFORE PUBLISHING" in body,
-                            "src": (re.search(r'data-src="([^"]*)"', body) or [None, ""])[1]})
+                            "start": body.lstrip()[:30], "src": (re.search(r'data-src="([^"]*)"', body) or [None, ""])[1]})
             page = d.get("nextPageToken")
             if not page: break
 json.dump(out, open("audit.json", "w"), ensure_ascii=False, indent=1)
