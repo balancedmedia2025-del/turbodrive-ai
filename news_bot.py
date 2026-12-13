@@ -2397,7 +2397,7 @@ def add_model_photos(a, lang="ml", src_title=""):
             continue       # never the same photo twice in one story
         used.add(img.get("url"))
         fig = _figure(img, model, lang)
-        # find where the article first names this model (English names are written in brackets)
+        # find where the article first names this model (model names are written in English)
         toks = _model_tokens(model)
         pos = -1
         for m in re.finditer(r"<(p|h2|h3|li)\b[^>]*>(.*?)</\1>", body, re.S | re.I):
@@ -2708,7 +2708,7 @@ def write_article(item, source_text, style, lang):
              'Also add "brand": the main vehicle brand in English (e.g. "Toyota", "Royal Enfield"), or "" if none. '
              'Also add "models": a list of EVERY specific vehicle model discussed in the article, in the order they '
              'appear, brand + model in English (e.g. ["Kia Carnival", "Maruti Suzuki Ertiga", "Renault Triber"]); '
-             '[] if none. Use the exact names as written in brackets in the article. '
+             '[] if none. Use the exact English names as written in the article. '
              'Also add "prices": ONLY if the article states an OFFICIAL India ex-showroom price, a list of '
              '{"variant": "variant name in English", "ex_showroom": price in rupees as a plain number (e.g. 1188490), '
              '"fuel": "petrol"|"diesel"|"cng"|"electric"|"hybrid"|"phev", "vehicle": "car"|"two_wheeler", '
