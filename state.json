@@ -747,12 +747,15 @@
   "42b8515240d4b3a0",
   "94470158e286ce80",
   "4be9f5127adb4488",
-  "be7d2ca3eb752e06"
+  "be7d2ca3eb752e06",
+  "4832c5918fda67bc",
+  "dfa4653824b4a8e5",
+  "99e9d3edfb2cdd6a",
+  "2c155b89239b674c",
+  "1ae615fb259ee378"
  ],
  "pairs": [],
  "recent_titles": [
-  "UP Traffic Sub-Inspector Afaq Khan Stops GST Commissioner’s Car to Test Driver’s Awareness of New Speed Limits",
-  "Elite Developers: Ultra-luxury projects in prime locations across Thrissur and Thiruvananthapuram",
   "Why is JSW betting on hybrid cars to drive India's electric mobility shift?",
   "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies",
   "Can BaaS and 2-wheelers lift Honda’s Alpha in the EV race?",
@@ -1150,14 +1153,16 @@
   "Ultraviolette Tesseract Electric Scooter India Launch Next Month",
   "Road accidents in India claimed 1.85 lakh lives in 2025: MoRTH",
   "Police, MVD yet to take action over reel stunt in CM’s convoy",
-  "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases"
+  "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases",
+  "Opinion: Why EVs Are Ready for the Mainstream but India's Charging Network Isn't",
+  "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 217,
+ "feed_turn": 218,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1368,7 +1373,8 @@
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
   "triumphtiger900": 1797184380.0,
-  "ultraviolettetesseract": 1797192429.0
+  "ultraviolettetesseract": 1797192429.0,
+  "electricvehiclebatterychargingindia": 1797180412.1813111
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1456,8 +1462,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 9,
-  "card-981324774638863697": 8
+  "card-1043131915395636206": 10,
+  "card-981324774638863697": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
