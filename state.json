@@ -736,15 +736,15 @@
   "4ef915eebe5480d7",
   "6bd29e6c63563fc8",
   "9e0d20a60c1d7b48",
-  "a6299eabd9cb3162"
+  "a6299eabd9cb3162",
+  "6c9ba4dbad2ca2f1",
+  "b273204734862ad7",
+  "ea204c9b674f15ed",
+  "79cc10e53cb366e8",
+  "bb7738c8fd91b911"
  ],
  "pairs": [],
  "recent_titles": [
-  "Bi-Weekly Two-Wheeler News: TVS, Italjet, Bajaj and Kawasaki Launch New Models and Updates",
-  "Rajasthan Wildlife Census 2026: State Records 2.73 Lakh Wild Animals; Udaipur District Has 10,070",
-  "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
-  "Gurugram bans two-wheelers, three-wheelers on national highways, expressways",
-  "BMW iX4 Patented in India: Launch on the Cards Soon?",
   "Formula 4 racing spectacle thrills Navi Mumbaikars",
   "MG Hector Tomahawk Features: EV and PHEV Variants Explained",
   "Navi Mumbai is set to host the Indian Racing Festival finale on December 5-6, featuring F4 and Indian Rac",
@@ -1139,14 +1139,19 @@
   "Hyundai and Kia's annual sales in India reach a record 900,245 units",
   "Volkswagen weighs CNG entry in India, keeps EVs on longer-term roadmap",
   "Honda Activa e vs Bajaj Chetak: Which Electric Scooter Is Better for Daily City Use?",
-  "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog"
+  "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog",
+  "All-New Tata Nexon Coming Sooner Than Expected – Launch Timeline",
+  "Will December Car Discounts Offset Automakers’ Price Hikes? BofA Weighs In",
+  "Best Selling Sedans in November 2026 – Dzire Dominates, Tata Aeris Takes Third Spot",
+  "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
+  "New Triumph Tiger 900 Debuts on 15 December 2026"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 213,
+ "feed_turn": 214,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1355,7 +1360,8 @@
   "keralahighcourtkochi": 1797165506.0,
   "royalenfieldhunter350": 1797165597.0,
   "mahindrasuvs": 1797165767.0,
-  "marutisuzukifactory": 1797158756.269023
+  "marutisuzukifactory": 1797178563.0,
+  "triumphtiger900": 1797164526.492919
  },
  "pub_day": "2026-12-13",
  "pub_count": 10,
@@ -1443,8 +1449,8 @@
   "card-6485833972233271812": 6,
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
-  "card-1043131915395636206": 5,
-  "card-981324774638863697": 4
+  "card-1043131915395636206": 6,
+  "card-981324774638863697": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
