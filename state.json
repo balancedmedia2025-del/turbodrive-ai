@@ -789,12 +789,15 @@
   "6b39a089394d5105",
   "8fd0060f11d8bf50",
   "410ca1cde529ee0c",
-  "88df01eac2da6e93"
+  "88df01eac2da6e93",
+  "e97c39e571fe704f",
+  "96090cfda9914ef3",
+  "0af96f4ec9e4b5d1",
+  "73d7c30b7c9a5039",
+  "6d8826513b5b56ec"
  ],
  "pairs": [],
  "recent_titles": [
-  "F1 free live stream: How to watch Formula 1 2026 Abu Dhabi Grand Prix without cable",
-  "Tata Cars Get Up To Rs 1.70 Lakh Discounts – Sierra, Nexon & More",
   "Honda Avancier India Launch in 2027 – 7-Seats, New Hybrid Tech & More",
   "Tata Curvv EV Prices Hiked by Rs. 10,000",
   "41 seconds upon starting the powertrain of a BEV, HEV, PHEV and an ICE-powered vehicle, what happens?",
@@ -1192,14 +1195,16 @@
   "25 New AMA Bus E-Buses Roll Out in Baripada to Ease Commutes to PRM Medical College",
   "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
   "Mahindra BE 07 and Tata Safari EV: Electric SUVs Expected in Q1, 2027",
-  "MG Windsor EV facelift spotted testing for the first time"
+  "MG Windsor EV facelift spotted testing for the first time",
+  "India’s EV growth depends on expanding charging infrastructure beyond cities",
+  "Beyond FASTag. Can barrier-free tolling end India’s toll plaza nightmares?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 231,
+ "feed_turn": 232,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1245,7 +1250,7 @@
   "mahindrasuvlineup": 1796759195.0,
   "electriccarchargingstationindia": 1797249677.0,
   "hondacity": 1796759194.0,
-  "tollplazaindia": 1796968666.058367,
+  "tollplazaindia": 1797267663.0996737,
   "kiaelectricsuv": 1796536327.544871,
   "hyundaicretaelectric": 1796978497.0,
   "hondaavanciersuv": 1796721080.0,
@@ -1422,7 +1427,7 @@
   "mercedesbenzs680guard": 1797272872.0,
   "yamahaaerox155": 1797273578.0,
   "jeeprecon": 1797280579.0,
-  "mgwindsorevfacelift": 1797262828.5999432
+  "mgwindsorevfacelift": 1797282647.0
  },
  "pub_day": "2026-12-14",
  "pub_count": 10,
@@ -1517,8 +1522,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 3,
-  "card-5249479977352571330": 2
+  "card-3259571297809480319": 4,
+  "card-5249479977352571330": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1732,8 +1737,8 @@
   "TVS Jupiter": 1796655059.0658069,
   "TVS Apache RTR 160": 1797262741.2114313,
   "TVS Raider": 1796656767.2334037,
-  "TVS Ntorq": 1796661808.4673052,
-  "TVS iQube": 1796661820.7673745,
+  "TVS Ntorq": 1797267433.520423,
+  "TVS iQube": 1797267556.7396176,
   "Bajaj Pulsar NS200": 1796663696.648361,
   "Bajaj Pulsar N160": 1796663703.2143888,
   "Bajaj Chetak": 1796665988.3396978,
