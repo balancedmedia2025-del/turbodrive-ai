@@ -624,27 +624,12 @@
         ]
       ]
     },
-    "JSW Combat": {
-      "credit": "JSW Motors",
-      "photos": [
-        [
-          "https://www.jswmotors.com/media_19c3f9463262255c167a0a9792ab779c729d43deb.jpg?width=1200&format=pjpg&optimize=medium",
-          "JSW Combat",
-          "exterior"
-        ]
-      ]
-    },
     "Maruti Suzuki Grand Vitara": {
       "aliases": [
         "Grand Vitara"
       ],
       "credit": "Maruti Suzuki",
       "photos": [
-        [
-          "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:43746077-9a6c-4716-9d32-65c114476b83/as/Nexa_GV_white_15_05.png?width=1200&id=1&preferwebp=true",
-          "ഗ്രാൻഡ് വിറ്റാര",
-          "exterior"
-        ],
         [
           "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:cbb6284a-c9eb-4acb-bb1d-ed61e4b4a778/as/Ar_Vk_Maruti_Grand-Vitara_Rear-3-4th-Forest-Shot_Nexa-Blue_V1_mob.jpg?height=540&width=750&id=1&preferwebp=true",
           "പിൻഭാഗം",
@@ -1746,6 +1731,14 @@
           "exterior"
         ]
       ]
+    },
+    "JSW Combat": {
+      "photos": [
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/jsw-combat-green.jpg",
+          "JSW Combat"
+        ]
+      ]
     }
   },
   "gallery_photos": 6,
@@ -1759,10 +1752,6 @@
       ],
       "credit": "Maruti Suzuki",
       "photos": [
-        [
-          "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:43746077-9a6c-4716-9d32-65c114476b83/as/Nexa_GV_white_15_05.png?width=1200&id=1&preferwebp=true",
-          "മാരുതി സുസുക്കി ഗ്രാൻഡ് വിറ്റാര"
-        ],
         [
           "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0bdddd09-19ac-49a4-bbd3-0a51654e51ca/as/fronx_white-09-08.png?width=1200&id=1&preferwebp=true",
           "മാരുതി സുസുക്കി ഫ്രോങ്ക്സ്"
@@ -1811,19 +1800,6 @@
         [
           "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber_turbo_kv_new2.jpg.ximg.small.webp/c32c36f866.webp",
           "റെനോ ട്രൈബർ"
-        ]
-      ]
-    },
-    "JSW Motors": {
-      "aliases": [
-        "JSW Combat",
-        "ജെഎസ്ഡബ്ല്യു"
-      ],
-      "credit": "JSW Motors",
-      "photos": [
-        [
-          "https://www.jswmotors.com/media_19c3f9463262255c167a0a9792ab779c729d43deb.jpg?width=1200&format=pjpg&optimize=medium",
-          "ജെഎസ്ഡബ്ല്യു കോംബാറ്റ്"
         ]
       ]
     },
@@ -2803,6 +2779,19 @@
       "post": "kochi-ai-bus-scheduling-system-reckless",
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/private-bus/kochi-private-buses.jpg",
       "caption": "കൊച്ചിയിലെ സ്വകാര്യ ബസുകൾ (ചിത്രം: TurboDrive India)"
+    },
+    {
+      "post": "maruti-grand-vitara-facelift-launch-q1",
+      "old": "maruti-suzuki-grand-vitara/official-1.jpg",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/official-2.jpg",
+      "caption": "Maruti Suzuki Grand Vitara (ചിത്രം: Maruti Suzuki)"
+    },
+    {
+      "post": "jsw-chery-q-electric-hatchback-india",
+      "old": "library/jsw-combat/official-1.jpg",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg",
+      "caption": "JSW Chery Q (ചിത്രം: Chery)",
+      "drop_later_copies": true
     }
   ],
   "pr_senders": [

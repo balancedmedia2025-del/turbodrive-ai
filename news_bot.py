@@ -307,6 +307,10 @@ def swap_photos(st):
                 for a in ("srcset", "width", "height"):
                     if a in imgs[0].attrs:
                         del imgs[0][a]
+                if w.get("drop_later_copies"):   # the same photo also stuck lower in the post: remove that copy
+                    for extra in soup.find_all("img")[1:]:
+                        if extra.get("src") == w["new"]:
+                            (extra.find_parent("figure") or extra).decompose()
                 if w.get("caption"):   # also fix the caption under the photo
                     imgs[0]["alt"] = imgs[0]["title"] = w["caption"]
                     fig = imgs[0].find_parent("figure")
@@ -1679,6 +1683,8 @@ def mirror_curated(st):
 def _mirrored(url):
     """Your library copy of an official photo, if it has been copied already."""
     path = MIRROR.get(url)
+    if path and _library_files() and path not in _library_files():   # copy was deleted (e.g. a wrong photo)
+        return url
     return f"https://cdn.jsdelivr.net/gh/{_library_repo()}@main/{path}" if path else url
 
 
