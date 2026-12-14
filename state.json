@@ -769,11 +769,11 @@
   "2f85630f6847be3a",
   "caa9658d0bcfe2b5",
   "ea6417a63a55310a",
-  "2efa06f59bd21b6a"
+  "2efa06f59bd21b6a",
+  "ab339c44c8bf4b97"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kia Announces Price Hike Of Up To 2% From January 2027",
   "India Loves Cheap Scooters. So Naturally Italjet Is Bringing Its Expensive Ones",
   "Gujarat plans to deploy 750 electric buses across eight cities under PM-eBus Sewa",
   "Passengers decry inadequate SWTD ferry services in Ernakulam-West Kochi corridor",
@@ -1172,14 +1172,15 @@
   "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
   "Maruti Grand Vitara Facelift Launching in Q1, 2027",
   "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules",
-  "Road Accident Deaths 2025: Speed, Helmets Are the Fix"
+  "Road Accident Deaths 2025: Speed, Helmets Are the Fix",
+  "Harley-Davidson’s Electric Motorcycle Business LiveWire Files For Bankruptcy"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 226,
+ "feed_turn": 227,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1223,7 +1224,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1797229874.4167988,
+  "electriccarchargingstationindia": 1797249677.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1796968666.058367,
   "kiaelectricsuv": 1796536327.544871,
@@ -1396,10 +1397,11 @@
   "skodaoctaviahybrid": 1797238360.0,
   "ducatidesertxv2": 1797238404.0,
   "kochicitybuses": 1797242836.0,
-  "cheryqev": 1797249644.0
+  "cheryqev": 1797249644.0,
+  "livewireelectricmotorcycle": 1797238276.6045873
  },
  "pub_day": "2026-12-14",
- "pub_count": 6,
+ "pub_count": 7,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1488,7 +1490,8 @@
   "card-981324774638863697": 16,
   "card-8905366365374144847": 1,
   "card-2751010795841070862": 5,
-  "card-6588158384559031517": 1
+  "card-6588158384559031517": 2,
+  "card-2910611793147198038": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1786,7 +1789,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-14",
- "en_count": 3,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
