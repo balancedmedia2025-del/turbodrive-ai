@@ -762,11 +762,11 @@
   "010be3d8faa643db",
   "d19d51ba5d9ff702",
   "ae44d259ebbc2d1b",
-  "ed2e8559adf7401a"
+  "ed2e8559adf7401a",
+  "01e0fcd77d97eca2"
  ],
  "pairs": [],
  "recent_titles": [
-  "Vidyasagar Setu accidents in Kolkata claim 2 lives ahead of Sunday bridge closure",
   "Honda CB350: Mileage Tested and explained",
   "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira",
   "Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027",
@@ -1165,14 +1165,15 @@
   "India Proposes ABS for L2 Two-Wheelers From April 2028, Along With Two Helmets at Purchase",
   "Formula 1 to headline 2027 LEGO League STEM season | ETIH EdTech News",
   "GST relief wears thin as car prices increase again",
-  "7 things to know about the Ducati DesertX V2"
+  "7 things to know about the Ducati DesertX V2",
+  "AI-based dynamic bus scheduling system proposed to check reckless driving in city"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 221,
+ "feed_turn": 222,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1387,10 +1388,11 @@
   "electricvehiclebatterychargingindia": 1797200214.0,
   "herovidaubex": 1797205632.0,
   "skodaoctaviahybrid": 1797238360.0,
-  "ducatidesertxv2": 1797218601.3395884
+  "ducatidesertxv2": 1797238404.0,
+  "kochicitybuses": 1797220714.482462
  },
  "pub_day": "2026-12-14",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1476,8 +1478,9 @@
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
   "card-1043131915395636206": 12,
-  "card-981324774638863697": 12,
-  "card-8905366365374144847": 1
+  "card-981324774638863697": 13,
+  "card-8905366365374144847": 1,
+  "card-2751010795841070862": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1653,7 +1656,7 @@
   "Toyota Glanza": 1796581604.8136835,
   "Toyota Rumion": 1797218527.88758,
   "Toyota Taisor": 1797218553.497501,
-  "Kia Seltos": 1796583768.7438185,
+  "Kia Seltos": 1797220686.3895237,
   "Kia Sonet": 1796587363.3028343,
   "Kia Syros": 1796587365.4821055,
   "Kia Carens Clavis": 1796590702.1061387,
@@ -1662,7 +1665,7 @@
   "Honda Amaze": 1796594248.35754,
   "Honda Elevate": 1796597773.1718714,
   "MG Windsor": 1796597778.775127,
-  "MG Hector": 1796601289.3212934,
+  "MG Hector": 1797220690.566525,
   "MG Comet": 1796601292.1505654,
   "MG ZS EV": 1796606842.0922825,
   "Skoda Kylaq": 1796606844.2201455,
