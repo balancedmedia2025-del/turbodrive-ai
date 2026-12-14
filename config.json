@@ -2435,6 +2435,19 @@
   ],
   "max_news_age_hours": 24,
   "topic_photos": {
+    "private-bus": [
+      "private bus",
+      "private buses",
+      "Kochi bus",
+      "സ്വകാര്യ ബസ്",
+      "സ്വകാര്യ ബസുകൾ",
+      "സ്വകാര്യ ബസ്സ്",
+      "സ്വകാര്യ ബസുകളുടെ",
+      "പ്രൈവറ്റ് ബസ്",
+      "ബസ് സമരം",
+      "ബസ് ചാർജ്",
+      "ബസ് ഉടമ"
+    ],
     "flex-fuel": [
       "flex fuel",
       "flex-fuel",
@@ -2785,6 +2798,11 @@
       "post": "toyota-glanza-facelift-price-specs",
       "old": "tata-altroz/",
       "remove": true
+    },
+    {
+      "post": "kochi-ai-bus-scheduling-system-reckless",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/private-bus/kochi-private-buses.jpg",
+      "caption": "കൊച്ചിയിലെ സ്വകാര്യ ബസുകൾ (ചിത്രം: TurboDrive India)"
     }
   ],
   "pr_senders": [
