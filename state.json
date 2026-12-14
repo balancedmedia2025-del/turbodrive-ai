@@ -768,11 +768,11 @@
   "14a7a3b33ced23dd",
   "2f85630f6847be3a",
   "caa9658d0bcfe2b5",
-  "ea6417a63a55310a"
+  "ea6417a63a55310a",
+  "2efa06f59bd21b6a"
  ],
  "pairs": [],
  "recent_titles": [
-  "Auto Expo 2027 Tickets, Public Timings And Exhibitor List",
   "Kia Announces Price Hike Of Up To 2% From January 2027",
   "India Loves Cheap Scooters. So Naturally Italjet Is Bringing Its Expensive Ones",
   "Gujarat plans to deploy 750 electric buses across eight cities under PM-eBus Sewa",
@@ -1171,14 +1171,15 @@
   "JSW Chery Q Electric Hatchback Coming to India in 2027",
   "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
   "Maruti Grand Vitara Facelift Launching in Q1, 2027",
-  "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules"
+  "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules",
+  "Road Accident Deaths 2025: Speed, Helmets Are the Fix"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 225,
+ "feed_turn": 226,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1222,7 +1223,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1796920083.0,
+  "electriccarchargingstationindia": 1797229874.4167988,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1796968666.058367,
   "kiaelectricsuv": 1796536327.544871,
@@ -1271,7 +1272,7 @@
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
   "toyotainnovahycross": 1796721066.0,
-  "marutigrandvitara": 1797246204.0,
+  "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
   "tatanexonev": 1796978481.0,
@@ -1395,10 +1396,10 @@
   "skodaoctaviahybrid": 1797238360.0,
   "ducatidesertxv2": 1797238404.0,
   "kochicitybuses": 1797242836.0,
-  "cheryqev": 1797242909.0
+  "cheryqev": 1797249644.0
  },
  "pub_day": "2026-12-14",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1486,7 +1487,8 @@
   "card-1043131915395636206": 12,
   "card-981324774638863697": 16,
   "card-8905366365374144847": 1,
-  "card-2751010795841070862": 4
+  "card-2751010795841070862": 5,
+  "card-6588158384559031517": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1614,7 +1616,8 @@
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc6625064/images/NEOP/large/BoleroNeoPlus_602x339.png": "library/mahindra-bolero-neo-plus/official-1.jpg",
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dweb7ab251/images/X400/large/XUV400_602x339.png": "library/mahindra-xuv400/official-1.jpg",
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa25a9899/images/X3XE/large/AX7L_602x339_DeepForest.png": "library/mahindra-xuv-3xo-ev/official-1.jpg",
-  "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber_turbo_kv_new2.jpg.ximg.small.webp/c32c36f866.webp": "library/renault/official-1.jpg"
+  "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber_turbo_kv_new2.jpg.ximg.small.webp/c32c36f866.webp": "library/renault/official-1.jpg",
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/jsw-combat-green.jpg": "library/jsw-combat/official-1.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -1685,7 +1688,7 @@
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
   "BYD Sealion 7": 1797228670.0713272,
-  "Jeep Compass": 1796624935.3184726,
+  "Jeep Compass": 1797229851.4967391,
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
   "Royal Enfield Bullet 350": 1796633705.6271667,
@@ -1754,7 +1757,9 @@
   "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}",
   "{\"old\": \"tata-altroz/\", \"post\": \"toyota-glanza-facelift-price-specs\", \"remove\": true}",
-  "{\"caption\": \"\\u0d15\\u0d4a\\u0d1a\\u0d4d\\u0d1a\\u0d3f\\u0d2f\\u0d3f\\u0d32\\u0d46 \\u0d38\\u0d4d\\u0d35\\u0d15\\u0d3e\\u0d30\\u0d4d\\u0d2f \\u0d2c\\u0d38\\u0d41\\u0d15\\u0d7e (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/private-bus/kochi-private-buses.jpg\", \"post\": \"kochi-ai-bus-scheduling-system-reckless\"}"
+  "{\"caption\": \"\\u0d15\\u0d4a\\u0d1a\\u0d4d\\u0d1a\\u0d3f\\u0d2f\\u0d3f\\u0d32\\u0d46 \\u0d38\\u0d4d\\u0d35\\u0d15\\u0d3e\\u0d30\\u0d4d\\u0d2f \\u0d2c\\u0d38\\u0d41\\u0d15\\u0d7e (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/private-bus/kochi-private-buses.jpg\", \"post\": \"kochi-ai-bus-scheduling-system-reckless\"}",
+  "{\"caption\": \"Maruti Suzuki Grand Vitara (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-grand-vitara/official-2.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"maruti-grand-vitara-facelift-launch-q1\"}",
+  "{\"caption\": \"JSW Chery Q (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Chery)\", \"drop_later_copies\": true, \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"jsw-chery-q-electric-hatchback-india\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-14",
