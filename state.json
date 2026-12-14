@@ -767,11 +767,11 @@
   "0dbd47c3a0e7de0a",
   "14a7a3b33ced23dd",
   "2f85630f6847be3a",
-  "caa9658d0bcfe2b5"
+  "caa9658d0bcfe2b5",
+  "ea6417a63a55310a"
  ],
  "pairs": [],
  "recent_titles": [
-  "BLive eyes to deploy 100 public EV charging stations by ’27",
   "Auto Expo 2027 Tickets, Public Timings And Exhibitor List",
   "Kia Announces Price Hike Of Up To 2% From January 2027",
   "India Loves Cheap Scooters. So Naturally Italjet Is Bringing Its Expensive Ones",
@@ -1170,14 +1170,15 @@
   "AI-based dynamic bus scheduling system proposed to check reckless driving in city",
   "JSW Chery Q Electric Hatchback Coming to India in 2027",
   "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
-  "Maruti Grand Vitara Facelift Launching in Q1, 2027"
+  "Maruti Grand Vitara Facelift Launching in Q1, 2027",
+  "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 224,
+ "feed_turn": 225,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1270,7 +1271,7 @@
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
   "toyotainnovahycross": 1796721066.0,
-  "marutigrandvitara": 1797226386.0108984,
+  "marutigrandvitara": 1797246204.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
   "tatanexonev": 1796978481.0,
@@ -1397,7 +1398,7 @@
   "cheryqev": 1797242909.0
  },
  "pub_day": "2026-12-14",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1483,9 +1484,9 @@
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
   "card-1043131915395636206": 12,
-  "card-981324774638863697": 15,
+  "card-981324774638863697": 16,
   "card-8905366365374144847": 1,
-  "card-2751010795841070862": 3
+  "card-2751010795841070862": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1683,7 +1684,7 @@
   "Nissan Magnite": 1797223040.6585224,
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
-  "BYD Sealion 7": 1796622879.6066265,
+  "BYD Sealion 7": 1797228670.0713272,
   "Jeep Compass": 1796624935.3184726,
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
@@ -1780,7 +1781,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-14",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
