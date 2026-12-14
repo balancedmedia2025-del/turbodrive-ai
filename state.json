@@ -764,12 +764,13 @@
   "ae44d259ebbc2d1b",
   "ed2e8559adf7401a",
   "01e0fcd77d97eca2",
-  "0dbd47c3a0e7de0a"
+  "0dbd47c3a0e7de0a",
+  "14a7a3b33ced23dd",
+  "2f85630f6847be3a",
+  "caa9658d0bcfe2b5"
  ],
  "pairs": [],
  "recent_titles": [
-  "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira",
-  "Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027",
   "BLive eyes to deploy 100 public EV charging stations by ’27",
   "Auto Expo 2027 Tickets, Public Timings And Exhibitor List",
   "Kia Announces Price Hike Of Up To 2% From January 2027",
@@ -1167,14 +1168,16 @@
   "GST relief wears thin as car prices increase again",
   "7 things to know about the Ducati DesertX V2",
   "AI-based dynamic bus scheduling system proposed to check reckless driving in city",
-  "JSW Chery Q Electric Hatchback Coming to India in 2027"
+  "JSW Chery Q Electric Hatchback Coming to India in 2027",
+  "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
+  "Maruti Grand Vitara Facelift Launching in Q1, 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 223,
+ "feed_turn": 224,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1267,7 +1270,7 @@
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
   "toyotainnovahycross": 1796721066.0,
-  "marutigrandvitara": 1796736510.0,
+  "marutigrandvitara": 1797226386.0108984,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
   "tatanexonev": 1796978481.0,
@@ -1391,10 +1394,10 @@
   "skodaoctaviahybrid": 1797238360.0,
   "ducatidesertxv2": 1797238404.0,
   "kochicitybuses": 1797242836.0,
-  "cheryqev": 1797223089.106425
+  "cheryqev": 1797242909.0
  },
  "pub_day": "2026-12-14",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1480,9 +1483,9 @@
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
   "card-1043131915395636206": 12,
-  "card-981324774638863697": 14,
+  "card-981324774638863697": 15,
   "card-8905366365374144847": 1,
-  "card-2751010795841070862": 2
+  "card-2751010795841070862": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1777,7 +1780,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-14",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
