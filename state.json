@@ -770,15 +770,17 @@
   "caa9658d0bcfe2b5",
   "ea6417a63a55310a",
   "2efa06f59bd21b6a",
-  "ab339c44c8bf4b97"
+  "ab339c44c8bf4b97",
+  "a7f06d686e79b094",
+  "f7fa4c20ff285a98",
+  "1bc898f4e63432a5",
+  "b1b47ec354851c4a",
+  "2fdc35afc595ff03",
+  "97a84c898f082ced",
+  "9cf271e0e43aef65"
  ],
  "pairs": [],
  "recent_titles": [
-  "India Loves Cheap Scooters. So Naturally Italjet Is Bringing Its Expensive Ones",
-  "Gujarat plans to deploy 750 electric buses across eight cities under PM-eBus Sewa",
-  "Passengers decry inadequate SWTD ferry services in Ernakulam-West Kochi corridor",
-  "Odisha spurious liquor tragedy: Toll rises to 34; seven officials suspended",
-  "Honda Alpha Accessories Detailed With Prices",
   "November 2026 Auto Sales Decoded: Post-Festive Demand Holds, EVs Surge 95%",
   "Kerala HC mandates display of traffic helpline number on public and private buses in Kochi",
   "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models",
@@ -1173,14 +1175,19 @@
   "Maruti Grand Vitara Facelift Launching in Q1, 2027",
   "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules",
   "Road Accident Deaths 2025: Speed, Helmets Are the Fix",
-  "Harley-Davidson’s Electric Motorcycle Business LiveWire Files For Bankruptcy"
+  "Harley-Davidson’s Electric Motorcycle Business LiveWire Files For Bankruptcy",
+  "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
+  "PV sales cross 4.35 lakh, three-wheelers log record high in November: SIAM",
+  "Thodupuzha residents raise safety alarms over speeding quarry trucks",
+  "Tata Sales Breakup Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor",
+  "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 227,
+ "feed_turn": 228,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1398,10 +1405,11 @@
   "ducatidesertxv2": 1797238404.0,
   "kochicitybuses": 1797242836.0,
   "cheryqev": 1797249644.0,
-  "livewireelectricmotorcycle": 1797238276.6045873
+  "livewireelectricmotorcycle": 1797258101.0,
+  "tvsapacheflexfuel": 1797247081.432968
  },
  "pub_day": "2026-12-14",
- "pub_count": 7,
+ "pub_count": 8,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1491,7 +1499,8 @@
   "card-8905366365374144847": 1,
   "card-2751010795841070862": 5,
   "card-6588158384559031517": 2,
-  "card-2910611793147198038": 1
+  "card-2910611793147198038": 2,
+  "card-273025592058717638": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1695,7 +1704,7 @@
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
   "Royal Enfield Bullet 350": 1796633705.6271667,
-  "Royal Enfield Himalayan": 1796639418.2084196,
+  "Royal Enfield Himalayan": 1797246839.6058247,
   "Royal Enfield Meteor 350": 1796639429.045999,
   "Royal Enfield Interceptor 650": 1796645527.9886417,
   "Royal Enfield Guerrilla 450": 1796645537.6258237,
