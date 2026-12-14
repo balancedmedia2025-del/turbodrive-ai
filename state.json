@@ -782,13 +782,13 @@
   "3bc14ad0c184d29e",
   "c324bfd79e809866",
   "8c13a494db0391a4",
-  "78a3be807620e730"
+  "78a3be807620e730",
+  "8129d451db8fdf18",
+  "721441e8e1dc37e7",
+  "5890d47730870328"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kerala HC mandates display of traffic helpline number on public and private buses in Kochi",
-  "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models",
-  "TN petroleum dealers seek electricity tariff relief to expand EV charging network",
   "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends",
   "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur",
   "Kia’s New Electric SUV Coming in 2028 – Creta Electric & eVitara Rival",
@@ -1185,14 +1185,16 @@
   "Thodupuzha residents raise safety alarms over speeding quarry trucks",
   "Tata Sales Breakup Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor",
   "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28",
-  "Sporty Scooters Which Redefined The Segment In India"
+  "Sporty Scooters Which Redefined The Segment In India",
+  "DYFI Keralam secretariat member Arsho questions inaction over reel filmed from CM’s escort vehicle",
+  "''വാഷ്റൂമിൽ പോകണം, മനുഷ്യൻ്റെ പ്രാഥമിക ആവശ്യമാണ്''; വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ ബസിൽ നിന്ന്..."
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 229,
+ "feed_turn": 230,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1413,7 +1415,8 @@
   "livewireelectricmotorcycle": 1797258101.0,
   "tvsapacheflexfuel": 1797266931.0,
   "mercedesbenzs680guard": 1797272872.0,
-  "yamahaaerox155": 1797253706.9877048
+  "yamahaaerox155": 1797273578.0,
+  "jeeprecon": 1797280579.0
  },
  "pub_day": "2026-12-14",
  "pub_count": 9,
@@ -1508,7 +1511,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 1
+  "card-3259571297809480319": 2,
+  "card-5249479977352571330": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
