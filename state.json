@@ -777,11 +777,15 @@
   "b1b47ec354851c4a",
   "2fdc35afc595ff03",
   "97a84c898f082ced",
-  "9cf271e0e43aef65"
+  "9cf271e0e43aef65",
+  "f154bbf191b4aa6d",
+  "3bc14ad0c184d29e",
+  "c324bfd79e809866",
+  "8c13a494db0391a4",
+  "78a3be807620e730"
  ],
  "pairs": [],
  "recent_titles": [
-  "November 2026 Auto Sales Decoded: Post-Festive Demand Holds, EVs Surge 95%",
   "Kerala HC mandates display of traffic helpline number on public and private buses in Kochi",
   "Mahindra Announces Price Hike Of Up To 3.5% For SUV And Electric SUV Models",
   "TN petroleum dealers seek electricity tariff relief to expand EV charging network",
@@ -1180,14 +1184,15 @@
   "PV sales cross 4.35 lakh, three-wheelers log record high in November: SIAM",
   "Thodupuzha residents raise safety alarms over speeding quarry trucks",
   "Tata Sales Breakup Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor",
-  "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28"
+  "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28",
+  "Sporty Scooters Which Redefined The Segment In India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 228,
+ "feed_turn": 229,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1406,10 +1411,12 @@
   "kochicitybuses": 1797242836.0,
   "cheryqev": 1797249644.0,
   "livewireelectricmotorcycle": 1797258101.0,
-  "tvsapacheflexfuel": 1797247081.432968
+  "tvsapacheflexfuel": 1797266931.0,
+  "mercedesbenzs680guard": 1797272872.0,
+  "yamahaaerox155": 1797253706.9877048
  },
  "pub_day": "2026-12-14",
- "pub_count": 8,
+ "pub_count": 9,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1500,7 +1507,8 @@
   "card-2751010795841070862": 5,
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
-  "card-273025592058717638": 1
+  "card-273025592058717638": 2,
+  "card-3259571297809480319": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
