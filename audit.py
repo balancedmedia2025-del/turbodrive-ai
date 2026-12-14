@@ -31,3 +31,10 @@ json.dump(out, open("audit.json", "w"), ensure_ascii=False, indent=1)
 print(len(out), "posts")
 for x in out:
     print("AUD\t" + json.dumps(x, ensure_ascii=False))
+import os as _os
+for part in [p for p in _os.environ.get("SHOW", "").split(",") if p]:
+    for blog in [_os.environ.get("BLOG_ID_ML")]:
+        r = requests.get(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/search", headers=H,
+                         params={"q": part, "fetchBodies": "true"}, timeout=60).json()
+        for it in r.get("items", [])[:3]:
+            print("SHOW\t" + it["url"] + "\t" + json.dumps(it["content"], ensure_ascii=False))
