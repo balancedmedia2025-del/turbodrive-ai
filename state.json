@@ -763,11 +763,11 @@
   "d19d51ba5d9ff702",
   "ae44d259ebbc2d1b",
   "ed2e8559adf7401a",
-  "01e0fcd77d97eca2"
+  "01e0fcd77d97eca2",
+  "0dbd47c3a0e7de0a"
  ],
  "pairs": [],
  "recent_titles": [
-  "Honda CB350: Mileage Tested and explained",
   "6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira",
   "Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027",
   "BLive eyes to deploy 100 public EV charging stations by ’27",
@@ -1166,14 +1166,15 @@
   "Formula 1 to headline 2027 LEGO League STEM season | ETIH EdTech News",
   "GST relief wears thin as car prices increase again",
   "7 things to know about the Ducati DesertX V2",
-  "AI-based dynamic bus scheduling system proposed to check reckless driving in city"
+  "AI-based dynamic bus scheduling system proposed to check reckless driving in city",
+  "JSW Chery Q Electric Hatchback Coming to India in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 222,
+ "feed_turn": 223,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1389,10 +1390,11 @@
   "herovidaubex": 1797205632.0,
   "skodaoctaviahybrid": 1797238360.0,
   "ducatidesertxv2": 1797238404.0,
-  "kochicitybuses": 1797220714.482462
+  "kochicitybuses": 1797242836.0,
+  "cheryqev": 1797223089.106425
  },
  "pub_day": "2026-12-14",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1478,9 +1480,9 @@
   "card-2904868244553845618": 2,
   "card-917360501148127147": 3,
   "card-1043131915395636206": 12,
-  "card-981324774638863697": 13,
+  "card-981324774638863697": 14,
   "card-8905366365374144847": 1,
-  "card-2751010795841070862": 1
+  "card-2751010795841070862": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1675,7 +1677,7 @@
   "Volkswagen Taigun": 1796613028.6139805,
   "Renault Triber": 1796615434.326155,
   "Renault Kiger": 1796615434.5283477,
-  "Nissan Magnite": 1796617660.000078,
+  "Nissan Magnite": 1797223040.6585224,
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
   "BYD Sealion 7": 1796622879.6066265,
@@ -1747,7 +1749,8 @@
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/road-safety/road-safety-our-responsibility.jpg\", \"old\": \"delhi-traffic-training-park-inaugurated-road-safety-card.jpg\", \"post\": \"delhi-traffic-training-park\"}",
   "{\"caption\": \"Maruti Suzuki WagonR Flex Fuel (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Maruti Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/flex-fuel/maruti-suzuki-wagonr-flex-fuel.jpg\", \"old\": \"maruti-suzuki-grand-vitara/official-1.jpg\", \"post\": \"flex-fuel-cars-sales-india-vahan-data\"}",
   "{\"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/jsw-motors-driving-naya-bharat-teaser.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"december-2026-upcoming-cars-honda-alpha\"}",
-  "{\"old\": \"tata-altroz/\", \"post\": \"toyota-glanza-facelift-price-specs\", \"remove\": true}"
+  "{\"old\": \"tata-altroz/\", \"post\": \"toyota-glanza-facelift-price-specs\", \"remove\": true}",
+  "{\"caption\": \"\\u0d15\\u0d4a\\u0d1a\\u0d4d\\u0d1a\\u0d3f\\u0d2f\\u0d3f\\u0d32\\u0d46 \\u0d38\\u0d4d\\u0d35\\u0d15\\u0d3e\\u0d30\\u0d4d\\u0d2f \\u0d2c\\u0d38\\u0d41\\u0d15\\u0d7e (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/private-bus/kochi-private-buses.jpg\", \"post\": \"kochi-ai-bus-scheduling-system-reckless\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-14",
@@ -1774,7 +1777,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-14",
- "en_count": 0,
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
