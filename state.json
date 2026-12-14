@@ -798,11 +798,11 @@
   "be29fe5a9ae8a7c0",
   "6e3aecabfc8822c7",
   "da9c4e6e8957d304",
-  "7873313dc7dac538"
+  "7873313dc7dac538",
+  "94c2a5470496e2a9"
  ],
  "pairs": [],
  "recent_titles": [
-  "Tata Curvv EV Prices Hiked by Rs. 10,000",
   "41 seconds upon starting the powertrain of a BEV, HEV, PHEV and an ICE-powered vehicle, what happens?",
   "‘Justice for my father means ensuring no other family collapses like mine’, says Bhadrakeerthi",
   "The Alpha is wild, but can it revive Honda's future ambitions in India?",
@@ -1201,14 +1201,15 @@
   "MG Windsor EV facelift spotted testing for the first time",
   "India’s EV growth depends on expanding charging infrastructure beyond cities",
   "Beyond FASTag. Can barrier-free tolling end India’s toll plaza nightmares?",
-  "TVS TR 300R Revealed, Apache RTX 300 and Ronin get new colours"
+  "TVS TR 300R Revealed, Apache RTX 300 and Ronin get new colours",
+  "5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 233,
+ "feed_turn": 234,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1245,7 +1246,7 @@
   "skodakodiaq": 1796978501.0,
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796721082.0,
-  "tatasafariev": 1796817725.8271387,
+  "tatasafariev": 1797273756.9558916,
   "tatasafari": 1796978500.0,
   "autoexponewdelhi": 1796978498.0,
   "kiaseltosindia": 1796721080.0,
@@ -1432,10 +1433,10 @@
   "yamahaaerox155": 1797273578.0,
   "jeeprecon": 1797280579.0,
   "mgwindsorevfacelift": 1797282647.0,
-  "tvsapachertx300": 1797268879.950211
+  "tvsapachertx300": 1797288692.0
  },
- "pub_day": "2026-12-14",
- "pub_count": 10,
+ "pub_day": "2026-12-15",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1527,8 +1528,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 5,
-  "card-5249479977352571330": 4
+  "card-3259571297809480319": 6,
+  "card-5249479977352571330": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1746,8 +1747,8 @@
   "TVS iQube": 1797267556.7396176,
   "Bajaj Pulsar NS200": 1796663696.648361,
   "Bajaj Pulsar N160": 1796663703.2143888,
-  "Bajaj Chetak": 1796665988.3396978,
-  "Hero Splendor Plus": 1796665993.692259,
+  "Bajaj Chetak": 1797273676.5576222,
+  "Hero Splendor Plus": 1797273682.5766027,
   "Bajaj Platina": 1796666427.0091882,
   "Hero Xtreme 160R": 1796666606.3300889,
   "Hero Vida": 1796667276.8476505,
@@ -1802,8 +1803,8 @@
   "{\"caption\": \"JSW Chery Q (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Chery)\", \"drop_later_copies\": true, \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"jsw-chery-q-electric-hatchback-india\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-14",
- "usage_minutes": 1265,
+ "usage_day": "2026-12-15",
+ "usage_minutes": 1333,
  "usage_alerts": {
   "2026-12": []
  },
@@ -1825,8 +1826,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-14",
- "en_count": 5,
+ "en_day": "2026-12-15",
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
