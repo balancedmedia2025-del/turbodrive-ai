@@ -785,13 +785,14 @@
   "78a3be807620e730",
   "8129d451db8fdf18",
   "721441e8e1dc37e7",
-  "5890d47730870328"
+  "5890d47730870328",
+  "6b39a089394d5105",
+  "8fd0060f11d8bf50",
+  "410ca1cde529ee0c",
+  "88df01eac2da6e93"
  ],
  "pairs": [],
  "recent_titles": [
-  "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends",
-  "Illegal lane parking resurfaces at Paliyekkara Toll Plaza in Thrissur",
-  "Kia’s New Electric SUV Coming in 2028 – Creta Electric & eVitara Rival",
   "F1 free live stream: How to watch Formula 1 2026 Abu Dhabi Grand Prix without cable",
   "Tata Cars Get Up To Rs 1.70 Lakh Discounts – Sierra, Nexon & More",
   "Honda Avancier India Launch in 2027 – 7-Seats, New Hybrid Tech & More",
@@ -1187,14 +1188,18 @@
   "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28",
   "Sporty Scooters Which Redefined The Segment In India",
   "DYFI Keralam secretariat member Arsho questions inaction over reel filmed from CM’s escort vehicle",
-  "''വാഷ്റൂമിൽ പോകണം, മനുഷ്യൻ്റെ പ്രാഥമിക ആവശ്യമാണ്''; വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ ബസിൽ നിന്ന്..."
+  "''വാഷ്റൂമിൽ പോകണം, മനുഷ്യൻ്റെ പ്രാഥമിക ആവശ്യമാണ്''; വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ ബസിൽ നിന്ന്...",
+  "25 New AMA Bus E-Buses Roll Out in Baripada to Ease Commutes to PRM Medical College",
+  "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
+  "Mahindra BE 07 and Tata Safari EV: Electric SUVs Expected in Q1, 2027",
+  "MG Windsor EV facelift spotted testing for the first time"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 230,
+ "feed_turn": 231,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1416,10 +1421,11 @@
   "tvsapacheflexfuel": 1797266931.0,
   "mercedesbenzs680guard": 1797272872.0,
   "yamahaaerox155": 1797273578.0,
-  "jeeprecon": 1797280579.0
+  "jeeprecon": 1797280579.0,
+  "mgwindsorevfacelift": 1797262828.5999432
  },
  "pub_day": "2026-12-14",
- "pub_count": 9,
+ "pub_count": 10,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1511,8 +1517,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 2,
-  "card-5249479977352571330": 1
+  "card-3259571297809480319": 3,
+  "card-5249479977352571330": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1724,7 +1730,7 @@
   "Honda Shine": 1796650439.731787,
   "Honda SP 125": 1796655055.6516302,
   "TVS Jupiter": 1796655059.0658069,
-  "TVS Apache RTR 160": 1796656756.6441917,
+  "TVS Apache RTR 160": 1797262741.2114313,
   "TVS Raider": 1796656767.2334037,
   "TVS Ntorq": 1796661808.4673052,
   "TVS iQube": 1796661820.7673745,
@@ -1810,7 +1816,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-14",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
