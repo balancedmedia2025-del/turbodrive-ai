@@ -806,7 +806,19 @@
   "6c4f3bc86c752104",
   "924ae462d89fd531",
   "a4b7670d420bce5d",
-  "5d0c008bd6de941b"
+  "5d0c008bd6de941b",
+  "e0d1363ef196aa86",
+  "aeb324fecbbe4c9b",
+  "0f76c34fc78a76ff",
+  "799eb502f5b3f76a",
+  "205fc7a84a8abf81",
+  "63bcf63ba8023c3e",
+  "129ca57dbcab4851",
+  "bd416790c9967d25",
+  "47d00eae42d85482",
+  "2c1c5146553820a9",
+  "13a1c10134abf8df",
+  "9ffde837aae3665d"
  ],
  "pairs": [
   {
@@ -816,13 +828,6 @@
   }
  ],
  "recent_titles": [
-  "5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler",
-  "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Electric Car Sales Nearly Double",
-  "TVS Ronin price in Kolkata - December 2026 on road price of Ronin in Kolkata",
-  "Honda Cars India considers hybrid flex-fuel vehicles for Indian market",
-  "EVs hit record 38% share of new car registrations in Germany in November, Chinese automakers gain",
-  "Honda is bringing back its premium appeal in India: Prelude, Avancier SUVs to lead 2027 push",
-  "Bajaj Adventure Bike India Launch Likely in Q1 2027 – Details",
   "'Dirty Money' - McLaren joins Cadillac F1 sale talk criticism",
   "Discussion: F1 Abu Dhabi Grand Prix live updates: Follow today’s race with Isack Hadjar on pole, predictions, highlights",
   "Nashik traffic police challan 254 motorists, collect ₹1.82 lakh in four-day enforcement drive",
@@ -1215,14 +1220,21 @@
   "ഇലക്ട്രിക് വാഹന ബാറ്ററികൾക്ക് ഇനി 'ആധാർ' നമ്പർ; തട്ടിപ്പുകൾ തടയാൻ പുതിയ നിയമം വരുന്നു",
   "Videos of Kawasaki Versys 1100 2025 - 2026",
   "From Kerala to Los Angeles City Hall: Nithya Raman takes oath as city’s 44th mayor",
-  "CNG First, EV Later, Says Volkswagen India: Sub-4 Meter SUV Is The Big Bet"
+  "CNG First, EV Later, Says Volkswagen India: Sub-4 Meter SUV Is The Big Bet",
+  "European Carmakers Rethink EV Plans – Has India Taken The Right Approach?",
+  "Uno Minda launches premium car mats in India",
+  "Toyota Hyryder Facelift Launching in First Half of 2027",
+  "Editorial: India’s deadly roads — unsafe and unchecked",
+  "Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win",
+  "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
+  "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 235,
+ "feed_turn": 236,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1447,10 +1459,11 @@
   "jeeprecon": 1797280579.0,
   "mgwindsorevfacelift": 1797282647.0,
   "tvsapachertx300": 1797288692.0,
-  "volkswagencompactsuvindia": 1797302803.6562376
+  "volkswagencompactsuvindia": 1797324710.0,
+  "olectraelectricbus": 1797304946.0868766
  },
  "pub_day": "2026-12-15",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1542,8 +1555,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 7,
-  "card-5249479977352571330": 6
+  "card-3259571297809480319": 8,
+  "card-5249479977352571330": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1767,9 +1780,9 @@
   "Hero Xtreme 160R": 1796666606.3300889,
   "Hero Vida": 1797302664.2337315,
   "Yamaha R15": 1797302683.9490824,
-  "Yamaha FZ": 1796668519.558761,
+  "Yamaha FZ": 1797304900.0580318,
   "Suzuki Access": 1796668522.5366237,
-  "KTM Duke 390": 1796677715.8803582,
+  "KTM Duke 390": 1797304902.533773,
   "KTM Duke 200": 1796677724.7719378,
   "Ola S1 Pro": 1796697153.5879247,
   "Yamaha MT-15": 1796697886.3238761,
@@ -1841,7 +1854,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-15",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
