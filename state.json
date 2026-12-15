@@ -827,11 +827,12 @@
   "409976a9690585f5",
   "1a1820de5533b6af",
   "c690abf1b3d949ba",
-  "4c615358f17bda46"
+  "4c615358f17bda46",
+  "12e40b15fc87cf71",
+  "0aadc8c723039183"
  ],
  "pairs": [],
  "recent_titles": [
-  "Opinion: India’s bittersweet presence at EICMA 2026",
   "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
   "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
   "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
@@ -1230,14 +1231,15 @@
   "Could Christian Horner manage F1’s ‘impossible job’ and take Ferrari back to the top?",
   "Buying used car may attract Green Tax of Rs 3k-15k under new bill",
   "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
-  "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?"
+  "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?",
+  "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 237,
+ "feed_turn": 238,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1329,7 +1331,7 @@
   "royalenfieldhimalayan440": 1796697527.2037146,
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
-  "toyotainnovahycross": 1796721066.0,
+  "toyotainnovahycross": 1797312319.7103817,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
@@ -1462,12 +1464,12 @@
   "jeeprecon": 1797280579.0,
   "mgwindsorevfacelift": 1797282647.0,
   "tvsapachertx300": 1797288692.0,
-  "volkswagencompactsuvindia": 1797324710.0,
+  "volkswagencompactsuvindia": 1797326828.0,
   "olectraelectricbus": 1797324777.0,
-  "royalenfieldguerrilla450": 1797307001.688881
+  "royalenfieldguerrilla450": 1797326812.0
  },
  "pub_day": "2026-12-15",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1559,8 +1561,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 9,
-  "card-5249479977352571330": 8
+  "card-3259571297809480319": 10,
+  "card-5249479977352571330": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1851,7 +1853,8 @@
  ],
  "caption_attr_done": true,
  "comparison_done": [
-  "1861385694349068717"
+  "1861385694349068717",
+  "2143675951295710109"
  ],
  "_refused_run": 0,
  "comparison_redone": [
