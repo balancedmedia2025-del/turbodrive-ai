@@ -848,11 +848,11 @@
   "9e6d59599683ddda",
   "9c81b07c1e55012b",
   "c3f80bb9c493a2c9",
-  "d4feedd6564193cb"
+  "d4feedd6564193cb",
+  "7ee847b2422ab02e"
  ],
  "pairs": [],
  "recent_titles": [
-  "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?",
   "Tata Nexon vs Mahindra XUV 3XO vs Maruti Brezza: Which SUV Should You Buy?",
   "Switch Mobility plans ₹500 cr investment in products, multi-city fleet deployment and exports | Hindustan Times",
   "10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV",
@@ -1251,14 +1251,15 @@
   "Triumph Tiger Sport 800 Could Get A Visual Makeover Soon: Spotted Testing",
   "Planning To Buy A Car In January 2027? Look Out For These Upcoming Launches!",
   "Horse Racing League Teams With Carbone Owner Major Food Group",
-  "Maruti Suzuki announces fifth car price hike since May amid rising costs"
+  "Maruti Suzuki announces fifth car price hike since May amid rising costs",
+  "Maruti Suzuki lines up fifth price hike since May; select cars to get dearer by up to ₹30,000 from January"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 245,
+ "feed_turn": 246,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1488,7 +1489,8 @@
   "royalenfieldguerrilla450": 1797326812.0,
   "bmwm3electric": 1797358926.0,
   "triumphtigersport800": 1797368129.0,
-  "marutisuzukicarshowroomindia": 1797353874.727531
+  "marutisuzukicarshowroomindia": 1797374201.0,
+  "marutisuzukishowroomindia": 1797354442.4105618
  },
  "pub_day": "2026-12-15",
  "pub_count": 6,
@@ -1583,8 +1585,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 17,
-  "card-5249479977352571330": 16
+  "card-3259571297809480319": 18,
+  "card-5249479977352571330": 17
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
