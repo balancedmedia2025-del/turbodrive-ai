@@ -818,24 +818,19 @@
   "47d00eae42d85482",
   "2c1c5146553820a9",
   "13a1c10134abf8df",
-  "9ffde837aae3665d"
+  "9ffde837aae3665d",
+  "80abdc6e7349285e",
+  "ffa9588e75b67660",
+  "ec3777de5a594283",
+  "68d81797b12bb9d6",
+  "d55b78a972a5001a",
+  "409976a9690585f5",
+  "1a1820de5533b6af",
+  "c690abf1b3d949ba",
+  "4c615358f17bda46"
  ],
- "pairs": [
-  {
-   "ml": "4283790577559864233",
-   "en": "7539538933284295577",
-   "t": 1797302816.3251638
-  }
- ],
+ "pairs": [],
  "recent_titles": [
-  "'Dirty Money' - McLaren joins Cadillac F1 sale talk criticism",
-  "Discussion: F1 Abu Dhabi Grand Prix live updates: Follow today’s race with Isack Hadjar on pole, predictions, highlights",
-  "Nashik traffic police challan 254 motorists, collect ₹1.82 lakh in four-day enforcement drive",
-  "BYD teams up with Formula 1’s governing body FIA in Shanghai as F1 entry talks continue",
-  "Switch Mobility earmarks Rs 500 crore for expansion, plans 6-7 new electric vehicle models by 2027",
-  "TVS Gears Up For Multiple New Two-Wheeler Launches",
-  "2026 Honda Alpha Launched in India at Rs 18.99 Lakh; Bass Variant Priced at Rs 10.89 Lakh",
-  "Kerala Blasters Thrash Churchill Brothers 4-1 in Kochi",
   "Opinion: India’s bittersweet presence at EICMA 2026",
   "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
   "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
@@ -1227,14 +1222,22 @@
   "Editorial: India’s deadly roads — unsafe and unchecked",
   "Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win",
   "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
-  "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad"
+  "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad",
+  "Olectra becomes India's first electric bus manufacturer to roll out 5,000 electric buses",
+  "2027 Hyundai Creta Launch Timeline Out: Between April-June",
+  "PM E-DRIVE Scheme",
+  "Ghazipur barrier-free toll plaza to ease congestion? Payment glitch still a hurdle",
+  "Could Christian Horner manage F1’s ‘impossible job’ and take Ferrari back to the top?",
+  "Buying used car may attract Green Tax of Rs 3k-15k under new bill",
+  "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
+  "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 236,
+ "feed_turn": 237,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1460,10 +1463,11 @@
   "mgwindsorevfacelift": 1797282647.0,
   "tvsapachertx300": 1797288692.0,
   "volkswagencompactsuvindia": 1797324710.0,
-  "olectraelectricbus": 1797304946.0868766
+  "olectraelectricbus": 1797324777.0,
+  "royalenfieldguerrilla450": 1797307001.688881
  },
  "pub_day": "2026-12-15",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1555,8 +1559,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 8,
-  "card-5249479977352571330": 7
+  "card-3259571297809480319": 9,
+  "card-5249479977352571330": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1783,8 +1787,8 @@
   "Yamaha FZ": 1797304900.0580318,
   "Suzuki Access": 1796668522.5366237,
   "KTM Duke 390": 1797304902.533773,
-  "KTM Duke 200": 1796677724.7719378,
-  "Ola S1 Pro": 1796697153.5879247,
+  "KTM Duke 200": 1797306942.00816,
+  "Ola S1 Pro": 1797306952.383289,
   "Yamaha MT-15": 1796697886.3238761,
   "Suzuki e Access": 1796697889.4489262
  },
