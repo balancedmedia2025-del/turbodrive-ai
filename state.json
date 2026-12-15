@@ -829,11 +829,11 @@
   "c690abf1b3d949ba",
   "4c615358f17bda46",
   "12e40b15fc87cf71",
-  "0aadc8c723039183"
+  "0aadc8c723039183",
+  "30f7714e0bd0de0c"
  ],
  "pairs": [],
  "recent_titles": [
-  "Honda weighs flex-fuel hybrid vehicles for India in bid to expand powertrain options",
   "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
   "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
   "Not paid e-challan? You may not be able to sell your car",
@@ -1232,14 +1232,15 @@
   "Buying used car may attract Green Tax of Rs 3k-15k under new bill",
   "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
   "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?",
-  "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?"
+  "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?",
+  "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 238,
+ "feed_turn": 239,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1331,7 +1332,7 @@
   "royalenfieldhimalayan440": 1796697527.2037146,
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
-  "toyotainnovahycross": 1797312319.7103817,
+  "toyotainnovahycross": 1797334157.0,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
@@ -1382,7 +1383,7 @@
   "vegahelmetsnewmodels": 1796821197.0,
   "renaultkwid": 1796890868.0,
   "bmw7seriesfacelift": 1796890867.0,
-  "royalenfieldhimalayan750": 1796802769.3359966,
+  "royalenfieldhimalayan750": 1797314385.1291132,
   "citroenbasalt": 1796890866.0,
   "nissan7seatsuv": 1796890864.0,
   "nissanskyline": 1796837487.0,
@@ -1469,7 +1470,7 @@
   "royalenfieldguerrilla450": 1797326812.0
  },
  "pub_day": "2026-12-15",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1561,8 +1562,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 10,
-  "card-5249479977352571330": 9
+  "card-3259571297809480319": 11,
+  "card-5249479977352571330": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1854,7 +1855,8 @@
  "caption_attr_done": true,
  "comparison_done": [
   "1861385694349068717",
-  "2143675951295710109"
+  "2143675951295710109",
+  "9042702079794605580"
  ],
  "_refused_run": 0,
  "comparison_redone": [
