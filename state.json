@@ -841,11 +841,11 @@
   "1f65fe24dac71246",
   "77251931ab81ebd9",
   "21bb1c8d0c941ee4",
-  "6a7632eecc94e9e7"
+  "6a7632eecc94e9e7",
+  "b736be82a83ccc71"
  ],
  "pairs": [],
  "recent_titles": [
-  "Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growt",
   "Kochi city police intensify checks against underage driving",
   "Ferrari – F1 Racing Team – Leclerc, Hamilton",
   "IIT Delhi EV technology programme 2027: 11th batch applications open till December 10, 2026; check eligibility, fee Rs 1,35,000 and modules",
@@ -1244,14 +1244,15 @@
   "Maharashtra has India's largest public EV charging network with 6,985 stations, but utilisation remains a",
   "'Not from the heart, but from pen': SC rejects Kerala Congress's 'unconditional apology' over post on CJI",
   "Delhi-Gurgaon border traffic snarls worsen as MCD prepares barrier-free toll system, commercial drivers f",
-  "2 New Car Brands Launching Soon"
+  "2 New Car Brands Launching Soon",
+  "BMW M3 Electric to debut on January 6; will be first-ever all-electric M car"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 241,
+ "feed_turn": 242,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1478,7 +1479,8 @@
   "tvsapachertx300": 1797288692.0,
   "volkswagencompactsuvindia": 1797326828.0,
   "olectraelectricbus": 1797324777.0,
-  "royalenfieldguerrilla450": 1797326812.0
+  "royalenfieldguerrilla450": 1797326812.0,
+  "bmwm3electric": 1797339066.3599994
  },
  "pub_day": "2026-12-15",
  "pub_count": 6,
@@ -1573,8 +1575,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 13,
-  "card-5249479977352571330": 12
+  "card-3259571297809480319": 14,
+  "card-5249479977352571330": 13
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
