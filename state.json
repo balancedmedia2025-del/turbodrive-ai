@@ -844,7 +844,8 @@
   "6a7632eecc94e9e7",
   "b736be82a83ccc71",
   "1430de09f2717f1c",
-  "1827d174e7d037ef"
+  "1827d174e7d037ef",
+  "9e6d59599683ddda"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1246,14 +1247,15 @@
   "2 New Car Brands Launching Soon",
   "BMW M3 Electric to debut on January 6; will be first-ever all-electric M car",
   "Kashmir to Kanyakumari Records: A Journey of Speed, Endurance and Electric Mobility",
-  "Rajasthan Invites Bids to Install EV Chargers Along Highways"
+  "Rajasthan Invites Bids to Install EV Chargers Along Highways",
+  "Triumph Tiger Sport 800 Could Get A Visual Makeover Soon: Spotted Testing"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 243,
+ "feed_turn": 244,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1481,7 +1483,8 @@
   "volkswagencompactsuvindia": 1797326828.0,
   "olectraelectricbus": 1797324777.0,
   "royalenfieldguerrilla450": 1797326812.0,
-  "bmwm3electric": 1797358926.0
+  "bmwm3electric": 1797358926.0,
+  "triumphtigersport800": 1797348307.9332588
  },
  "pub_day": "2026-12-15",
  "pub_count": 6,
@@ -1576,8 +1579,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 15,
-  "card-5249479977352571330": 14
+  "card-3259571297809480319": 16,
+  "card-5249479977352571330": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
