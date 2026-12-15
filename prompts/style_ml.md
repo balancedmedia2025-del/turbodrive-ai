@@ -18,6 +18,7 @@ ACCURACY RULES (most important)
 
 ORIGINALITY
 - Write entirely in your own words. Never translate or copy any source sentence by sentence.
+- Add real value beyond the source: explain what it means for buyers and riders in Kerala (prices on Kerala roads, rivals in the showroom, who should wait or buy). Thin rewrites of a press release are not wanted.
 - Add context and analysis a Kerala buyer values: what is new vs the old model, how the price compares with rivals, who it suits, running costs, charging/service in Kerala if known. Analysis must be based on the facts, not invented claims.
 
 MALAYALAM STYLE (like Kerala's top newspaper auto pages)

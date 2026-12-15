@@ -3061,6 +3061,10 @@ def can_auto_publish(st, article):
         return False
     if not article.get("researched") and article.get("needs_check") and not CONFIG.get("auto_publish_unchecked"):
         return False
+    words = len(re.sub(r"<[^>]+>", " ", article.get("body_html") or "").split())
+    if words < CONFIG.get("min_words_to_publish", 350):   # thin stories hurt AdSense approval
+        print(f"too short to publish ({words} words)")
+        return False
     # a photo is required only when the story is about a specific vehicle model;
     # policy / scheme / industry stories (e.g. PM E-DRIVE) can go live without one
     if CONFIG.get("auto_publish_requires_image", True) and not article.get("image") \
@@ -3385,6 +3389,43 @@ def repair_json_posts_v2(st):
     st["json_repair_v2"] = True
 
 
+def quality_cleanup(st):
+    """AdSense 'low-value content' clean-up Kevin asked for (15 Dec): listed weak / repeat posts go back
+    to drafts (nothing deleted), and editor checklist boxes are removed from every live post."""
+    if st.get("quality_cleanup_v1") or DRY_RUN:
+        return
+    blog = ENV("BLOG_ID_ML")
+    hide = [u for u in CONFIG.get("unpublish_urls", []) if u]
+    page, hidden, boxes = None, 0, 0
+    while True:
+        prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 50}
+        if page:
+            prm["pageToken"] = page
+        res = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+        for p in res.get("items", []):
+            path = "/" + p.get("url", "").split("/", 3)[-1]
+            if path in hide:
+                blogger("POST", f"/blogs/{blog}/posts/{p['id']}/revert")
+                hidden += 1
+                log(f"🗂 Moved to drafts (weak / repeat post): {p.get('title', '')[:70]}")
+                continue
+            body = p.get("content", "")
+            if "BEFORE PUBLISHING" in body:
+                soup = BeautifulSoup(body, "html.parser")
+                for el in soup.find_all(["div", "p", "aside", "section"]):
+                    if el.parent and "BEFORE PUBLISHING" in el.get_text() and len(el.get_text()) < 1500:
+                        el.decompose()
+                if "BEFORE PUBLISHING" not in str(soup):
+                    blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                    boxes += 1
+                    log(f"🧹 Editor box removed: {p.get('title', '')[:70]}")
+        page = res.get("nextPageToken")
+        if not page:
+            break
+    st["quality_cleanup_v1"] = True
+    log(f"🧹 Clean-up done: {hidden} posts moved to drafts, {boxes} editor boxes removed.")
+
+
 def blogger_can_post(blog_id):
     """Cheap check (no Gemini request): can we create a post on this blog right now?
     Makes a tiny draft and deletes it at once. Returns True / False (403/429) / None (other error)."""
@@ -3422,6 +3463,10 @@ def main():
             custom_posts(st)
         except Exception as ex:
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
+        try:
+            quality_cleanup(st)
+        except Exception as ex:
+            log(f"❌ Clean-up failed: {str(ex)[:150]}")
         try:
             repair_json_posts_v2(st)
         except Exception as ex:
