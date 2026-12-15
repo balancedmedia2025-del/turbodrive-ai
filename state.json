@@ -845,13 +845,13 @@
   "b736be82a83ccc71",
   "1430de09f2717f1c",
   "1827d174e7d037ef",
-  "9e6d59599683ddda"
+  "9e6d59599683ddda",
+  "9c81b07c1e55012b",
+  "c3f80bb9c493a2c9",
+  "d4feedd6564193cb"
  ],
  "pairs": [],
  "recent_titles": [
-  "BMW iX3 LWB India Launch Confirmed – Expected Price, Range & More",
-  "Maruti Suzuki Super Carry On Road Price Narayanpur (CH) Dec 2026 - ₹6.12L",
-  "Honda's Project Ignite: A comeback, or a last chance?",
   "Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?",
   "Tata Nexon vs Mahindra XUV 3XO vs Maruti Brezza: Which SUV Should You Buy?",
   "Switch Mobility plans ₹500 cr investment in products, multi-city fleet deployment and exports | Hindustan Times",
@@ -1248,14 +1248,17 @@
   "BMW M3 Electric to debut on January 6; will be first-ever all-electric M car",
   "Kashmir to Kanyakumari Records: A Journey of Speed, Endurance and Electric Mobility",
   "Rajasthan Invites Bids to Install EV Chargers Along Highways",
-  "Triumph Tiger Sport 800 Could Get A Visual Makeover Soon: Spotted Testing"
+  "Triumph Tiger Sport 800 Could Get A Visual Makeover Soon: Spotted Testing",
+  "Planning To Buy A Car In January 2027? Look Out For These Upcoming Launches!",
+  "Horse Racing League Teams With Carbone Owner Major Food Group",
+  "Maruti Suzuki announces fifth car price hike since May amid rising costs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 244,
+ "feed_turn": 245,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1484,7 +1487,8 @@
   "olectraelectricbus": 1797324777.0,
   "royalenfieldguerrilla450": 1797326812.0,
   "bmwm3electric": 1797358926.0,
-  "triumphtigersport800": 1797348307.9332588
+  "triumphtigersport800": 1797368129.0,
+  "marutisuzukicarshowroomindia": 1797353874.727531
  },
  "pub_day": "2026-12-15",
  "pub_count": 6,
@@ -1579,8 +1583,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 16,
-  "card-5249479977352571330": 15
+  "card-3259571297809480319": 17,
+  "card-5249479977352571330": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
