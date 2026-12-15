@@ -849,12 +849,13 @@
   "9c81b07c1e55012b",
   "c3f80bb9c493a2c9",
   "d4feedd6564193cb",
-  "7ee847b2422ab02e"
+  "7ee847b2422ab02e",
+  "4507ae3e421e23b5",
+  "5e20b6d06c420d72",
+  "f2bc6eaf5eb71513"
  ],
  "pairs": [],
  "recent_titles": [
-  "Tata Nexon vs Mahindra XUV 3XO vs Maruti Brezza: Which SUV Should You Buy?",
-  "Switch Mobility plans ₹500 cr investment in products, multi-city fleet deployment and exports | Hindustan Times",
   "10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV",
   "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
   "Commercial Vehicle Sales in India Grow 3.47% in November: FADA",
@@ -1252,14 +1253,16 @@
   "Planning To Buy A Car In January 2027? Look Out For These Upcoming Launches!",
   "Horse Racing League Teams With Carbone Owner Major Food Group",
   "Maruti Suzuki announces fifth car price hike since May amid rising costs",
-  "Maruti Suzuki lines up fifth price hike since May; select cars to get dearer by up to ₹30,000 from January"
+  "Maruti Suzuki lines up fifth price hike since May; select cars to get dearer by up to ₹30,000 from January",
+  "Ultraviolette Opens New Gurugram Showroom, Expands Delhi-NCR Presence",
+  "Probe begins into filming of video from moving escort vehicle of CM in Keralam"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 246,
+ "feed_turn": 247,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1490,10 +1493,11 @@
   "bmwm3electric": 1797358926.0,
   "triumphtigersport800": 1797368129.0,
   "marutisuzukicarshowroomindia": 1797374201.0,
-  "marutisuzukishowroomindia": 1797354442.4105618
+  "marutisuzukishowroomindia": 1797379552.0,
+  "keralapoliceescortvehicle": 1797359777.4565866
  },
- "pub_day": "2026-12-15",
- "pub_count": 6,
+ "pub_day": "2026-12-16",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1585,8 +1589,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 18,
-  "card-5249479977352571330": 17
+  "card-3259571297809480319": 19,
+  "card-5249479977352571330": 18
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1860,8 +1864,8 @@
   "{\"caption\": \"JSW Chery Q (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Chery)\", \"drop_later_copies\": true, \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"jsw-chery-q-electric-hatchback-india\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-15",
- "usage_minutes": 1333,
+ "usage_day": "2026-12-16",
+ "usage_minutes": 1394,
  "usage_alerts": {
   "2026-12": []
  },
@@ -1885,8 +1889,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-15",
- "en_count": 3,
+ "en_day": "2026-12-16",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
