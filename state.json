@@ -830,11 +830,12 @@
   "4c615358f17bda46",
   "12e40b15fc87cf71",
   "0aadc8c723039183",
-  "30f7714e0bd0de0c"
+  "30f7714e0bd0de0c",
+  "ac19321cf57d287b",
+  "9b0ac12507bdd381"
  ],
  "pairs": [],
  "recent_titles": [
-  "Gurugram Traffic Police issues over 17,700 challans, imposes Rs 3.5 crore fines in a day",
   "Gurgaon traffic police impound motorcycle with 78 pending challans worth Rs 3.31 lakh; most violations lin",
   "Not paid e-challan? You may not be able to sell your car",
   "Max Verstappen ends F1’s season with tears in Abu Dhabi, and all the momentum for 2027",
@@ -1233,14 +1234,15 @@
   "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
   "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?",
   "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?",
-  "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750"
+  "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750",
+  "How to Finance Your Royal Enfield Bullet 350 Purchase with a Two-Wheeler Loan"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 239,
+ "feed_turn": 240,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1318,7 +1320,7 @@
   "heromotocorpmotorcyclesshowroomindia": 1796978487.0,
   "marutisuzukievitara": 1797082157.0,
   "marutidzire": 1796721072.0,
-  "royalenfieldhimalayan450": 1796890867.0,
+  "royalenfieldhimalayan450": 1797334229.0,
   "mghectortomahawkev": 1796978486.0,
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
@@ -1404,7 +1406,7 @@
   "royalenfieldflyingfleas6": 1796920286.0,
   "marutisuzukicarsindiashowroom": 1796926830.0,
   "marutifronxfacelift": 1796926902.0,
-  "royalenfieldclassic350": 1796927042.0,
+  "royalenfieldclassic350": 1797322761.3321922,
   "luminousedgefloevcharger": 1796927075.0,
   "olaelectricscooter": 1796935229.0,
   "indianracingleaguecarsstreetcircuit": 1796935320.0,
@@ -1470,7 +1472,7 @@
   "royalenfieldguerrilla450": 1797326812.0
  },
  "pub_day": "2026-12-15",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1562,8 +1564,8 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 11,
-  "card-5249479977352571330": 10
+  "card-3259571297809480319": 12,
+  "card-5249479977352571330": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
