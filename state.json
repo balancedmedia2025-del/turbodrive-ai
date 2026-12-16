@@ -902,13 +902,12 @@
   "48e4f525a91cc091",
   "f14eda1b3c145952",
   "37c9ae6a56d402b3",
-  "77180599c5ad3e49"
+  "77180599c5ad3e49",
+  "b06d72d613f6e613",
+  "132aa76fed860ff6"
  ],
  "pairs": [],
  "recent_titles": [
-  "2026 Maruti Dzire One-Below-Top ZXi Variant Explored In Detail",
-  "Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]",
-  "Pre-Trial... - DuPage County State's Attorney's Office",
   "Tata Harrier EV, MG Hector Tomahawk, Mahindra XEV 9e: Best EVs Under 30 Lakh (December 2026)",
   "Honda ADV 160 Starts Reaching Dealerships",
   "New-Generation Toyota Fortuner Launch Date, Expected Price, Specs",
@@ -1305,14 +1304,17 @@
   "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027",
   "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
   "2026 Toyota Innova Hycross Facelift: 5 Things You Should Know Before Buying It",
-  "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026"
+  "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026",
+  "Fortress on wheels: Mercedes launches its most exclusive S-Class in India at ₹12.90 crore",
+  "100 years on, MVD in Keralam invokes American dancer’s death as road safety lesson for women",
+  "Toyota Land Cruiser FJ India Launch Expected in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 256,
+ "feed_turn": 257,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1360,7 +1362,7 @@
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
-  "hyundaicretaelectric": 1797400551.0422268,
+  "hyundaicretaelectric": 1797420372.0,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1796759191.0,
   "bharatmobilityglobalexpo": 1796759188.0,
@@ -1548,7 +1550,8 @@
   "mahindraxev9s": 1797407943.0,
   "kiaseltos": 1797409865.0,
   "mgelectricsuvadaptplatform": 1797415331.0,
-  "hyundaiioniqptatanexon": 1797398821.3758569
+  "hyundaiioniqptatanexon": 1797398821.3758569,
+  "toyotalandcruiserfj": 1797405612.696696
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1643,9 +1646,9 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 22,
+  "card-3259571297809480319": 23,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 9
+  "card-6771511516676234532": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1938,7 +1941,8 @@
  "comparison_done": [
   "1861385694349068717",
   "2143675951295710109",
-  "9042702079794605580"
+  "9042702079794605580",
+  "4376442456907043556"
  ],
  "_refused_run": 0,
  "comparison_redone": [
