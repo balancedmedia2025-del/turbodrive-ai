@@ -888,11 +888,12 @@
   "e89fa7831dc85321",
   "dd2f8b72633d8f7d",
   "63b6b0353bfaacde",
-  "9e756e8991df136f"
+  "9e756e8991df136f",
+  "b52f9997046d57fa",
+  "1734628cb2b8a1db"
  ],
  "pairs": [],
  "recent_titles": [
-  "EVs now account for 1 in 10 vehicle sales: What's driving the growth?",
   "Night racing thrills Navi Mumbai, residents raise civic concerns",
   "Škoda Launches Its Brand in Sri Lanka With Three Made-in-India Models",
   "Mahindra XEV 9e Stiluxe Edition To Launch Tomorrow",
@@ -1291,14 +1292,15 @@
   "Best Selling 6/7 Seater Cars in November 2026 – Ertiga, Scorpio, Bolero, Innova, XUV7XO",
   "Royal Enfield brings Gymkhana experience to Delhi NCR, Himalayan 750 also showcased",
   "MoRTH proposes Battery Pack Aadhaar Number for EV traction batteries",
-  "Gold Rate Today In Kerala Cities, December 16: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More"
+  "Gold Rate Today In Kerala Cities, December 16: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More",
+  "JSW MG Could Launch Wuling Starlight 730 MPV in 2027 - PHEV and EV"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 252,
+ "feed_turn": 253,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1532,10 +1534,11 @@
   "marutisuzukishowroomindia": 1797379552.0,
   "keralapoliceescortvehicle": 1797379580.0,
   "mahindraxev9s": 1797407943.0,
-  "kiaseltos": 1797409865.0
+  "kiaseltos": 1797409865.0,
+  "mgelectricsuvadaptplatform": 1797395509.608174
  },
  "pub_day": "2026-12-16",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1628,8 +1631,8 @@
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
   "card-3259571297809480319": 19,
-  "card-5249479977352571330": 23,
-  "card-6771511516676234532": 5
+  "card-5249479977352571330": 24,
+  "card-6771511516676234532": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1929,7 +1932,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-16",
- "en_count": 0,
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
