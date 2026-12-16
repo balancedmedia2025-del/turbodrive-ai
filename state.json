@@ -912,12 +912,12 @@
   "ca45054b47230b1a",
   "cd141f734f64528b",
   "64e83d3ad74c128a",
-  "5dadbc067d7fd071"
+  "5dadbc067d7fd071",
+  "09dddf972d19a36e",
+  "3b3c23235c474260"
  ],
  "pairs": [],
  "recent_titles": [
-  "Udaipur Traffic Enforcement Drive: 1,440 Challans Issued in 3 Hours",
-  "Classic Coyotes Jersey - Royal Enfield Classic 350 Price All New Colours Images In Nepal",
   "Italjet Motorcycles Dragster 459 Silver/Black – Check Silver/Black Price & Images",
   "Updated Triumph Bonneville T100 Launched in India; Prices Start at Rs 9.69 Lakh",
   "Mahindra BE 07 Spied Charging – Frames Doors, Triple Screen",
@@ -1315,14 +1315,16 @@
   "Don't Buy An SUV Just Yet: Upcoming SUVs Launching In 2027 That Will Make The Wait Worthwhile",
   "Alonso urges McLaren to kick on after season’s best qualifying",
   "Mercedes-AMG GLC 53: the Indian Car Of The Year gets AMG treatment",
-  "Electric Commercial Vehicles in India: What Logistics Must Fix"
+  "Electric Commercial Vehicles in India: What Logistics Must Fix",
+  "'എനിക്ക് പി.ആർ. ടീമില്ല'; എസ്കോർട്ട് വാഹനത്തിലെ റീൽസ് ചിത്രീകരണ വിവാദത്തിൽ പ്രതികരിച്ച് മുഖ്യമന്ത്രി",
+  "Updated Yamaha MT-15 India launch soon"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 260,
+ "feed_turn": 261,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1560,7 +1562,8 @@
   "mgelectricsuvadaptplatform": 1797415331.0,
   "hyundaiioniqptatanexon": 1797398821.3758569,
   "toyotalandcruiserfj": 1797425415.0,
-  "mercedesamgglc53": 1797432247.0
+  "mercedesamgglc53": 1797432247.0,
+  "yamahamt15": 1797422471.168934
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1654,10 +1657,10 @@
   "card-2751010795841070862": 5,
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
-  "card-273025592058717638": 4,
+  "card-273025592058717638": 5,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 13
+  "card-6771511516676234532": 14
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
