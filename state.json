@@ -896,13 +896,16 @@
   "5cad021170473b15",
   "f09bb7d15c567a5f",
   "979693dbeedd9443",
-  "927b1d017d09d5cd"
+  "927b1d017d09d5cd",
+  "c28123d826070cf7",
+  "543769b5e65fcc5e",
+  "48e4f525a91cc091",
+  "f14eda1b3c145952",
+  "37c9ae6a56d402b3",
+  "77180599c5ad3e49"
  ],
  "pairs": [],
  "recent_titles": [
-  "Telangana eyes auto, EV hub status, targets 6,000 charging stations by 2030",
-  "Mabunda clinches Indian F4 title, Kichcha’s Kings Bengaluru wins IRL crown in Navi Mumbai",
-  "New TVS Jupiter 125 Launched in India at ₹96,900 with India’s First ABS-CBS scooter",
   "2026 Maruti Dzire One-Below-Top ZXi Variant Explored In Detail",
   "Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]",
   "Pre-Trial... - DuPage County State's Attorney's Office",
@@ -1299,14 +1302,17 @@
   "Compute, customers, and policy: What India’s AI startups need to grow",
   "Jeep Mid-size SUV Launch Date, Expected Price, Specs",
   "Shanta Kumar calls for strict penalties to curb road accidents",
-  "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027"
+  "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027",
+  "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
+  "2026 Toyota Innova Hycross Facelift: 5 Things You Should Know Before Buying It",
+  "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 255,
+ "feed_turn": 256,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1354,7 +1360,7 @@
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
-  "hyundaicretaelectric": 1796978497.0,
+  "hyundaicretaelectric": 1797400551.0422268,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1796759191.0,
   "bharatmobilityglobalexpo": 1796759188.0,
@@ -1498,7 +1504,7 @@
   "hondaactivae": 1797088541.0,
   "tvstr300rrallybike": 1797062634.674174,
   "tvsmotosoul": 1797102037.0,
-  "tatanexon": 1797094559.0,
+  "tatanexon": 1797418646.0,
   "royalenfieldscram450": 1797103092.0,
   "hyundai7seatersuv": 1797107015.0,
   "kimiantonellif1": 1797113905.0,
@@ -1545,7 +1551,7 @@
   "hyundaiioniqptatanexon": 1797398821.3758569
  },
  "pub_day": "2026-12-16",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1637,9 +1643,9 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 21,
+  "card-3259571297809480319": 22,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 8
+  "card-6771511516676234532": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1939,7 +1945,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-16",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
