@@ -859,12 +859,14 @@
   "8733b7a1700eabb1",
   "f0ea18dfc5bd1c5d",
   "3059df8d223952b9",
-  "e0ad6684a3355f00"
+  "e0ad6684a3355f00",
+  "d978befa1bc4285d",
+  "46d53a8044c0f13b",
+  "c569b4b5cc0f2274",
+  "fd3df5db03d60308"
  ],
  "pairs": [],
  "recent_titles": [
-  "Harley-Davidson X350T Showcased In India: Highlights",
-  "India Two-Wheeler Sales Rise 28% to Record 33.85 Lakh: FADA",
   "India auto dealers cautious in December after record November",
   "Ferrari Names 499 P2 As Successor To Le Mans-Winning 499P, Sets 2027 WEC Debut",
   "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November",
@@ -1262,14 +1264,16 @@
   "Which football team does each Formula 1 driver support?",
   "Top 10 Cars, SUVs Nov 2026 - Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue",
   "'അബര്‍' മൊബൈല്‍ വെഹിക്കിള്‍ ഇന്‍സ്പെക്ഷന്‍; ദുബൈയില്‍ ഇനി വീട്ടുപടിക്കലും വാഹന പരിശോധന",
-  "Report card: Mahindra XEV 9S’s 1-year innings"
+  "Report card: Mahindra XEV 9S’s 1-year innings",
+  "WATCH LIVE: Join our stream of the Virtual Spanish Grand Prix | Formula 1®",
+  "Indian Car Of The Year – ICOTY 2027: Kia Seltos Takes Top Honours"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 249,
+ "feed_turn": 250,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1502,10 +1506,11 @@
   "marutisuzukicarshowroomindia": 1797374201.0,
   "marutisuzukishowroomindia": 1797379552.0,
   "keralapoliceescortvehicle": 1797379580.0,
-  "mahindraxev9s": 1797388139.5755215
+  "mahindraxev9s": 1797407943.0,
+  "kiaseltos": 1797390062.0939615
  },
  "pub_day": "2026-12-16",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1598,8 +1603,8 @@
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
   "card-3259571297809480319": 19,
-  "card-5249479977352571330": 20,
-  "card-6771511516676234532": 2
+  "card-5249479977352571330": 21,
+  "card-6771511516676234532": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
