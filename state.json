@@ -917,11 +917,12 @@
   "3b3c23235c474260",
   "690c324939480acd",
   "dc933b8dc27df454",
-  "66296c65efeef54d"
+  "66296c65efeef54d",
+  "8006743bdb966862",
+  "805e69b361fa3779"
  ],
  "pairs": [],
  "recent_titles": [
-  "Speed Demons Delhi's Ntiyiso Mabunda Seals Indian F4 Title In Historic Navi Mumbai Finale",
   "Fire and Injury Risks Prompt Safety Alerts for Several Car Models in Cyprus",
   "India needs long-term plan to accelerate electric CVs, says Principal Scientific Advisor",
   "India Motorcycle Market 2026: Sales Surge 18.3% as Electric Two-Wheelers Exceed 2 Million Units",
@@ -1319,14 +1320,16 @@
   "'എനിക്ക് പി.ആർ. ടീമില്ല'; എസ്കോർട്ട് വാഹനത്തിലെ റീൽസ് ചിത്രീകരണ വിവാദത്തിൽ പ്രതികരിച്ച് മുഖ്യമന്ത്രി",
   "Updated Yamaha MT-15 India launch soon",
   "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027",
-  "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More"
+  "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More",
+  "India May Hit 10% Electric Car Penetration Ahead Of 2030: Centre",
+  "Upcoming Electric Car Launches in India in 2027: Price, Launch Timeline, and Battery Specs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 263,
+ "feed_turn": 264,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1566,7 +1569,8 @@
   "toyotalandcruiserfj": 1797425415.0,
   "mercedesamgglc53": 1797432247.0,
   "yamahamt15": 1797446757.0,
-  "axormarvelhelmet": 1797445903.0
+  "axormarvelhelmet": 1797445903.0,
+  "electriccarindia2027": 1797431676.7925632
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1663,7 +1667,7 @@
   "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 16
+  "card-6771511516676234532": 17
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1897,7 +1901,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 2,
+ "_cards_tried": 1,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
