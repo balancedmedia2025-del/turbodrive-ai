@@ -3212,7 +3212,10 @@ def custom_posts(st):
     for c in CONFIG.get("custom_posts", []):
         if DRY_RUN or not ml_blog or c.get("key") in done:
             continue
-        post = create_draft(ml_blog, c["title"], c["html"], c.get("labels", []), draft=False, slug=c.get("slug"))
+        blog_id = ENV("BLOG_ID_EN") or CONFIG.get("blog_id_en") if c.get("blog") == "en" else ml_blog
+        if not blog_id:
+            continue
+        post = create_draft(blog_id, c["title"], c["html"], c.get("labels", []), draft=False, slug=c.get("slug"))
         done.append(c.get("key"))
         log(f"✅ Published (asked for): {c['title']}\n🔗 {post.get('url', '')}")
 
