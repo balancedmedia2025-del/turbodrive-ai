@@ -915,12 +915,12 @@
   "5dadbc067d7fd071",
   "09dddf972d19a36e",
   "3b3c23235c474260",
-  "690c324939480acd"
+  "690c324939480acd",
+  "dc933b8dc27df454",
+  "66296c65efeef54d"
  ],
  "pairs": [],
  "recent_titles": [
-  "Updated Triumph Bonneville T100 Launched in India; Prices Start at Rs 9.69 Lakh",
-  "Mahindra BE 07 Spied Charging – Frames Doors, Triple Screen",
   "Speed Demons Delhi's Ntiyiso Mabunda Seals Indian F4 Title In Historic Navi Mumbai Finale",
   "Fire and Injury Risks Prompt Safety Alerts for Several Car Models in Cyprus",
   "India needs long-term plan to accelerate electric CVs, says Principal Scientific Advisor",
@@ -1318,14 +1318,15 @@
   "Electric Commercial Vehicles in India: What Logistics Must Fix",
   "'എനിക്ക് പി.ആർ. ടീമില്ല'; എസ്കോർട്ട് വാഹനത്തിലെ റീൽസ് ചിത്രീകരണ വിവാദത്തിൽ പ്രതികരിച്ച് മുഖ്യമന്ത്രി",
   "Updated Yamaha MT-15 India launch soon",
-  "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027"
+  "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027",
+  "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 262,
+ "feed_turn": 263,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1340,7 +1341,7 @@
   "jswcombatsuv": 1796482672.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
-  "hondaalpha": 1797427019.1462176,
+  "hondaalpha": 1797450176.0,
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
@@ -1659,10 +1660,10 @@
   "card-2751010795841070862": 5,
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
-  "card-273025592058717638": 6,
+  "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 15
+  "card-6771511516676234532": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
