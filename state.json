@@ -884,12 +884,14 @@
   "5e0027c8ee913492",
   "b36824f46fc80366",
   "7a09a5459b0cc32f",
-  "d4a6ef6e025145c7"
+  "d4a6ef6e025145c7",
+  "e89fa7831dc85321",
+  "dd2f8b72633d8f7d",
+  "63b6b0353bfaacde",
+  "9e756e8991df136f"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kush Maini to race in Japan's Super Formula for 2027 season",
-  "Indian Car Of The Year (ICOTY) 2027 Finalists: Winners To Be Announced On December 15",
   "EVs now account for 1 in 10 vehicle sales: What's driving the growth?",
   "Night racing thrills Navi Mumbai, residents raise civic concerns",
   "Škoda Launches Its Brand in Sri Lanka With Three Made-in-India Models",
@@ -1287,14 +1289,16 @@
   "2026 Hyundai Creta Variants Explained: Which One Gives You The Most For Your Money?",
   "E3 Electric.Ai Opens a New Experience Centre in Trichy",
   "Best Selling 6/7 Seater Cars in November 2026 – Ertiga, Scorpio, Bolero, Innova, XUV7XO",
-  "Royal Enfield brings Gymkhana experience to Delhi NCR, Himalayan 750 also showcased"
+  "Royal Enfield brings Gymkhana experience to Delhi NCR, Himalayan 750 also showcased",
+  "MoRTH proposes Battery Pack Aadhaar Number for EV traction batteries",
+  "Gold Rate Today In Kerala Cities, December 16: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 251,
+ "feed_turn": 252,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1624,8 +1628,8 @@
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
   "card-3259571297809480319": 19,
-  "card-5249479977352571330": 22,
-  "card-6771511516676234532": 4
+  "card-5249479977352571330": 23,
+  "card-6771511516676234532": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
