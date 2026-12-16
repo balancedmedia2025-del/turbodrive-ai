@@ -1262,7 +1262,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 247,
+ "feed_turn": 248,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1494,7 +1494,7 @@
   "triumphtigersport800": 1797368129.0,
   "marutisuzukicarshowroomindia": 1797374201.0,
   "marutisuzukishowroomindia": 1797379552.0,
-  "keralapoliceescortvehicle": 1797359777.4565866
+  "keralapoliceescortvehicle": 1797379580.0
  },
  "pub_day": "2026-12-16",
  "pub_count": 1,
@@ -1590,7 +1590,8 @@
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
   "card-3259571297809480319": 19,
-  "card-5249479977352571330": 18
+  "card-5249479977352571330": 19,
+  "card-6771511516676234532": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1897,7 +1898,8 @@
   "/2026/12/etihad-mclaren-papaya-boeing-787-livery.html"
  ],
  "custom_done": [
-  "etihad-mclaren-787"
+  "etihad-mclaren-787",
+  "top-cars-nov-2026"
  ],
  "names_done": [
   "1043131915395636206",
