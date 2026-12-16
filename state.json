@@ -940,13 +940,13 @@
   "184d2482a907a4e9",
   "8e187a97454dc702",
   "c995d0e466deb4e6",
-  "fb54789a979088f6"
+  "fb54789a979088f6",
+  "196767c340604ec8",
+  "9272976512dc58a2",
+  "a7c14b83ceff8a78"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kia India Announces Year-End Discounts Of Up To ₹1.70 Lakh On Select Models",
-  "Two killed, multiple people injured in major collision in front of car wash",
-  "6 New 7 Seat SUVs Confirmed For 2027: Renault Boreal To Mahindra BE07",
   "Interview: Nicael Designs Founders On Blending Automotive Engineering With Contemporary Furniture",
   "Hyundai Bayon Gets Rs. 1.0 Lakh Year-End Discounts In Dec 2026",
   "Suzuki e-Access Electric Scooter Price Reduced",
@@ -1343,14 +1343,17 @@
   "TVS Jupiter 125 ABS SXC Launched in India at Rs 96,900",
   "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027",
   "India's Tata Motors PV to invest $435 million in new plant in expansion push",
-  "Honda QC3 Electric Scooter Reach Showroom - Deliveries Soon"
+  "Honda QC3 Electric Scooter Reach Showroom - Deliveries Soon",
+  "Tata Motors PV Signs ₹4,000 Crore MoU With Gujarat For New Sanand Manufacturing Unit",
+  "Keralam CM announces scrutiny of ministers' residence renovation expenses",
+  "Exclusive: Honda to launch a sports car in India at Auto Expo 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 271,
+ "feed_turn": 272,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1504,7 +1507,7 @@
   "bmwixelectricsuv": 1796890861.0,
   "volkswagenvirtusfacelift": 1796890860.0,
   "hyundaisantafefacelift": 1796890860.0,
-  "hondaqc3": 1797440314.813847,
+  "hondaqc3": 1797461394.0,
   "maruti800heritage": 1796890953.0,
   "suzukimotorcycleindia": 1796893017.0,
   "hyundai7seatersuvtestmule": 1796902252.0,
@@ -1595,7 +1598,8 @@
   "upcomingcarsinindia2027": 1797454257.0,
   "motorcyclesridingonindianexpressway": 1797456551.0,
   "tvsjupiter125abs": 1797457736.0,
-  "tatamotorsmanufacturingplantsanand": 1797458721.0
+  "tatamotorsmanufacturingplantsanand": 1797458721.0,
+  "hondaprelude": 1797441637.8723528
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1926,7 +1930,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 1,
+ "_cards_tried": 0,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
