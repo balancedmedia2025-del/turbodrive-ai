@@ -934,11 +934,12 @@
   "e0a725e09d0c6936",
   "354cb7f77aa6cf40",
   "b360123c649ae651",
-  "06d6f2ca5db6c258"
+  "06d6f2ca5db6c258",
+  "5ec71983930bd187",
+  "b250f873f4a7a7bc"
  ],
  "pairs": [],
  "recent_titles": [
-  "EV sales grow faster riding on festive boost",
   "Hyundai+motor+india+price+increase",
   "Toyota Innova Hycross Facelift Reaches Dealerships, Deliveries Begin Soon",
   "5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457",
@@ -1336,14 +1337,16 @@
   "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India",
   "Five EVs and four hybrids: India's premium car and SUV pipeline for 2027, with estimated prices",
   "India records 5.04 lakh road accidents in 2025; up by 3.3 percent",
-  "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’"
+  "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’",
+  "December 2026 Discounts: Get Up To Rs 3.16 Lakh Off On These Popular Compact SUVs",
+  "Proposed ABS norms may raise two-wheeler prices by up to 10%, weigh on demand: Kotak"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 267,
+ "feed_turn": 268,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1585,7 +1588,8 @@
   "yamahamt15": 1797446757.0,
   "axormarvelhelmet": 1797445903.0,
   "electriccarindia2027": 1797451485.0,
-  "upcomingcarsinindia2027": 1797454257.0
+  "upcomingcarsinindia2027": 1797454257.0,
+  "motorcyclesridingonindianexpressway": 1797436748.7501209
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1682,7 +1686,7 @@
   "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 20
+  "card-6771511516676234532": 21
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
