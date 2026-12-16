@@ -919,17 +919,20 @@
   "dc933b8dc27df454",
   "66296c65efeef54d",
   "8006743bdb966862",
-  "805e69b361fa3779"
+  "805e69b361fa3779",
+  "7f471f26d81a3c17",
+  "c5f5b6f71407fa6b",
+  "273659f0196994cc",
+  "e5b9c349af5415c4",
+  "44ccdb94cc1f3b31",
+  "2afc36e16b05da92",
+  "261649ecae1a6623",
+  "5ebe68d3f9640a3a",
+  "ae2238bf25581c17",
+  "c35e4b8e51758d00"
  ],
  "pairs": [],
  "recent_titles": [
-  "Fire and Injury Risks Prompt Safety Alerts for Several Car Models in Cyprus",
-  "India needs long-term plan to accelerate electric CVs, says Principal Scientific Advisor",
-  "India Motorcycle Market 2026: Sales Surge 18.3% as Electric Two-Wheelers Exceed 2 Million Units",
-  "DHL Launches EV Battery Logistics Network in India",
-  "Sales of EVs and hybrids overtake diesel cars in November",
-  "Second Hand 2023 MG ZS EV Exclusive for sale at Rs. 14,85,000 in Mumbai.",
-  "EVs account for 1 in every 10 vehicles sold in India, sales jump 50% in 2026",
   "Eicher Motors Target Price Hiked For Second Time In 10 Days Amid Royal Enfield's 250cc Bike, Export Push",
   "autoX Best of 2026 Contender: Royal Enfield Himalayan 440",
   "Price rise, high interest rates to hit automobile sales in December: FADA",
@@ -1322,14 +1325,20 @@
   "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027",
   "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More",
   "India May Hit 10% Electric Car Penetration Ahead Of 2030: Centre",
-  "Upcoming Electric Car Launches in India in 2027: Price, Launch Timeline, and Battery Specs"
+  "Upcoming Electric Car Launches in India in 2027: Price, Launch Timeline, and Battery Specs",
+  "Wayside amenities centre with rest area and food court to come up near Kozhikode Beach",
+  "MoRTH tightens rules for used vehicle ownership transfer from January 1, 2027",
+  "A Gurgaon woman bought Capital Vista electric scooter with promised lithium battery but received lead-aci",
+  "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans",
+  "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
+  "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 264,
+ "feed_turn": 265,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1570,7 +1579,7 @@
   "mercedesamgglc53": 1797432247.0,
   "yamahamt15": 1797446757.0,
   "axormarvelhelmet": 1797445903.0,
-  "electriccarindia2027": 1797431676.7925632
+  "electriccarindia2027": 1797451485.0
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1667,7 +1676,7 @@
   "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 17
+  "card-6771511516676234532": 18
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
