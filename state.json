@@ -943,12 +943,12 @@
   "fb54789a979088f6",
   "196767c340604ec8",
   "9272976512dc58a2",
-  "a7c14b83ceff8a78"
+  "a7c14b83ceff8a78",
+  "f62f7a93765bfee0",
+  "5d94c2b987590c23"
  ],
  "pairs": [],
  "recent_titles": [
-  "Interview: Nicael Designs Founders On Blending Automotive Engineering With Contemporary Furniture",
-  "Hyundai Bayon Gets Rs. 1.0 Lakh Year-End Discounts In Dec 2026",
   "Suzuki e-Access Electric Scooter Price Reduced",
   "Renault Bridger to Be Offered with CNG, 7-Seat Bigster with Hybrid Engine",
   "Kerala Approves Rs. 70.8 bn Pumped-Storage Project in Kozhikode",
@@ -1346,14 +1346,16 @@
   "Honda QC3 Electric Scooter Reach Showroom - Deliveries Soon",
   "Tata Motors PV Signs ₹4,000 Crore MoU With Gujarat For New Sanand Manufacturing Unit",
   "Keralam CM announces scrutiny of ministers' residence renovation expenses",
-  "Exclusive: Honda to launch a sports car in India at Auto Expo 2027"
+  "Exclusive: Honda to launch a sports car in India at Auto Expo 2027",
+  "F1 Fantasy is back for 2026",
+  "Keeway Hypevolt-R Set for Srinagar Debut, Pre-Bookings Open"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 272,
+ "feed_turn": 273,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1404,7 +1406,7 @@
   "hyundaicretaelectric": 1797420372.0,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1796759191.0,
-  "bharatmobilityglobalexpo": 1796759188.0,
+  "bharatmobilityglobalexpo": 1797461438.0,
   "switchmobilityelectricbus": 1796759190.0,
   "tvsronin": 1797088538.0,
   "hondacityehev": 1796721077.0,
@@ -1599,7 +1601,8 @@
   "motorcyclesridingonindianexpressway": 1797456551.0,
   "tvsjupiter125abs": 1797457736.0,
   "tatamotorsmanufacturingplantsanand": 1797458721.0,
-  "hondaprelude": 1797441637.8723528
+  "hondaprelude": 1797441637.8723528,
+  "keewayhypevoltr": 1797443479.5053134
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
