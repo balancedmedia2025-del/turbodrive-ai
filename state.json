@@ -929,7 +929,9 @@
   "261649ecae1a6623",
   "5ebe68d3f9640a3a",
   "ae2238bf25581c17",
-  "c35e4b8e51758d00"
+  "c35e4b8e51758d00",
+  "a04a1e8529f6439c",
+  "e0a725e09d0c6936"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1331,14 +1333,15 @@
   "A Gurgaon woman bought Capital Vista electric scooter with promised lithium battery but received lead-aci",
   "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans",
   "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
-  "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India"
+  "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India",
+  "Five EVs and four hybrids: India's premium car and SUV pipeline for 2027, with estimated prices"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 265,
+ "feed_turn": 266,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1579,7 +1582,8 @@
   "mercedesamgglc53": 1797432247.0,
   "yamahamt15": 1797446757.0,
   "axormarvelhelmet": 1797445903.0,
-  "electriccarindia2027": 1797451485.0
+  "electriccarindia2027": 1797451485.0,
+  "upcomingcarsinindia2027": 1797434454.6450126
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1676,7 +1680,7 @@
   "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 18
+  "card-6771511516676234532": 19
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
