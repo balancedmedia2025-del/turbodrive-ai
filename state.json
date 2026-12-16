@@ -937,12 +937,12 @@
   "06d6f2ca5db6c258",
   "5ec71983930bd187",
   "b250f873f4a7a7bc",
-  "184d2482a907a4e9"
+  "184d2482a907a4e9",
+  "8e187a97454dc702",
+  "c995d0e466deb4e6"
  ],
  "pairs": [],
  "recent_titles": [
-  "Toyota Innova Hycross Facelift Reaches Dealerships, Deliveries Begin Soon",
-  "5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457",
   "JSW Combat vs. Competition: How Does The New PHEV SUV Compare To Others In India",
   "Kia India Announces Year-End Discounts Of Up To ₹1.70 Lakh On Select Models",
   "Two killed, multiple people injured in major collision in front of car wash",
@@ -1340,14 +1340,16 @@
   "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’",
   "December 2026 Discounts: Get Up To Rs 3.16 Lakh Off On These Popular Compact SUVs",
   "Proposed ABS norms may raise two-wheeler prices by up to 10%, weigh on demand: Kotak",
-  "TVS Jupiter 125 ABS SXC Launched in India at Rs 96,900"
+  "TVS Jupiter 125 ABS SXC Launched in India at Rs 96,900",
+  "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027",
+  "India's Tata Motors PV to invest $435 million in new plant in expansion push"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 269,
+ "feed_turn": 270,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1591,7 +1593,8 @@
   "electriccarindia2027": 1797451485.0,
   "upcomingcarsinindia2027": 1797454257.0,
   "motorcyclesridingonindianexpressway": 1797456551.0,
-  "tvsjupiter125abs": 1797437923.0704932
+  "tvsjupiter125abs": 1797457736.0,
+  "tatamotorsmanufacturingplantsanand": 1797438915.506726
  },
  "pub_day": "2026-12-16",
  "pub_count": 6,
@@ -1688,7 +1691,7 @@
   "card-273025592058717638": 7,
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 22
+  "card-6771511516676234532": 23
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1998,7 +2001,8 @@
  "custom_done": [
   "etihad-mclaren-787",
   "top-cars-nov-2026",
-  "top-cars-nov-2026-en"
+  "top-cars-nov-2026-en",
+  "axor-doomsday-en"
  ],
  "names_done": [
   "1043131915395636206",
