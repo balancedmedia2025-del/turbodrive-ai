@@ -895,11 +895,11 @@
   "f2c989c7e6c59866",
   "5cad021170473b15",
   "f09bb7d15c567a5f",
-  "979693dbeedd9443"
+  "979693dbeedd9443",
+  "927b1d017d09d5cd"
  ],
  "pairs": [],
  "recent_titles": [
-  "FADA November 2026 Vehicle Retail Sales: Record 41.72 Lakh Units, India Crosses 3 Crore Annual Sales",
   "Telangana eyes auto, EV hub status, targets 6,000 charging stations by 2030",
   "Mabunda clinches Indian F4 title, Kichcha’s Kings Bengaluru wins IRL crown in Navi Mumbai",
   "New TVS Jupiter 125 Launched in India at ₹96,900 with India’s First ABS-CBS scooter",
@@ -1298,14 +1298,15 @@
   "Would You Buy This ₹12.90 Crore Mercedes?",
   "Compute, customers, and policy: What India’s AI startups need to grow",
   "Jeep Mid-size SUV Launch Date, Expected Price, Specs",
-  "Shanta Kumar calls for strict penalties to curb road accidents"
+  "Shanta Kumar calls for strict penalties to curb road accidents",
+  "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 254,
+ "feed_turn": 255,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1540,10 +1541,11 @@
   "keralapoliceescortvehicle": 1797379580.0,
   "mahindraxev9s": 1797407943.0,
   "kiaseltos": 1797409865.0,
-  "mgelectricsuvadaptplatform": 1797415331.0
+  "mgelectricsuvadaptplatform": 1797415331.0,
+  "hyundaiioniqptatanexon": 1797398821.3758569
  },
  "pub_day": "2026-12-16",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1635,9 +1637,9 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 20,
+  "card-3259571297809480319": 21,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 7
+  "card-6771511516676234532": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -1937,7 +1939,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-16",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
