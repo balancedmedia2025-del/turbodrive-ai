@@ -890,14 +890,15 @@
   "63b6b0353bfaacde",
   "9e756e8991df136f",
   "b52f9997046d57fa",
-  "1734628cb2b8a1db"
+  "1734628cb2b8a1db",
+  "9cf52e04d223e245",
+  "f2c989c7e6c59866",
+  "5cad021170473b15",
+  "f09bb7d15c567a5f",
+  "979693dbeedd9443"
  ],
  "pairs": [],
  "recent_titles": [
-  "Night racing thrills Navi Mumbai, residents raise civic concerns",
-  "Škoda Launches Its Brand in Sri Lanka With Three Made-in-India Models",
-  "Mahindra XEV 9e Stiluxe Edition To Launch Tomorrow",
-  "Buying a car is getting costlier as higher EMIs, price hikes bite",
   "FADA November 2026 Vehicle Retail Sales: Record 41.72 Lakh Units, India Crosses 3 Crore Annual Sales",
   "Telangana eyes auto, EV hub status, targets 6,000 charging stations by 2030",
   "Mabunda clinches Indian F4 title, Kichcha’s Kings Bengaluru wins IRL crown in Navi Mumbai",
@@ -1293,14 +1294,18 @@
   "Royal Enfield brings Gymkhana experience to Delhi NCR, Himalayan 750 also showcased",
   "MoRTH proposes Battery Pack Aadhaar Number for EV traction batteries",
   "Gold Rate Today In Kerala Cities, December 16: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More",
-  "JSW MG Could Launch Wuling Starlight 730 MPV in 2027 - PHEV and EV"
+  "JSW MG Could Launch Wuling Starlight 730 MPV in 2027 - PHEV and EV",
+  "Would You Buy This ₹12.90 Crore Mercedes?",
+  "Compute, customers, and policy: What India’s AI startups need to grow",
+  "Jeep Mid-size SUV Launch Date, Expected Price, Specs",
+  "Shanta Kumar calls for strict penalties to curb road accidents"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 253,
+ "feed_turn": 254,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1535,7 +1540,7 @@
   "keralapoliceescortvehicle": 1797379580.0,
   "mahindraxev9s": 1797407943.0,
   "kiaseltos": 1797409865.0,
-  "mgelectricsuvadaptplatform": 1797395509.608174
+  "mgelectricsuvadaptplatform": 1797415331.0
  },
  "pub_day": "2026-12-16",
  "pub_count": 4,
@@ -1630,9 +1635,9 @@
   "card-6588158384559031517": 2,
   "card-2910611793147198038": 2,
   "card-273025592058717638": 2,
-  "card-3259571297809480319": 19,
+  "card-3259571297809480319": 20,
   "card-5249479977352571330": 24,
-  "card-6771511516676234532": 6
+  "card-6771511516676234532": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
