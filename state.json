@@ -1002,11 +1002,11 @@
   "bf59941af43405e8",
   "b99e319df09b725c",
   "a8f9580d6d706e18",
-  "c3e992fd751a90ab"
+  "c3e992fd751a90ab",
+  "7d72faf831018833"
  ],
  "pairs": [],
  "recent_titles": [
-  "Goa grants one-year relaxation to private bus operators under Mhaji Bus Scheme",
   "GK: Which City Is Known As India's 'No-Honking City'?",
   "Honda partners with EV charging networks across India",
   "Electric two-wheeler sales jump 79% YoY to 2.23 lakh units in November 2026",
@@ -1405,14 +1405,15 @@
   "Tata Safari EV: 5 Things We Know So Far About The Upcoming Electric SUV",
   "Harley-Davidson for ₹2 lakh? A January launch could shake up the 350cc market",
   "Next-Gen BMW M3 ICE Design Patented; India Launch Soon?",
-  "JSW Motors hints at upcoming 2027 line-up for India"
+  "JSW Motors hints at upcoming 2027 line-up for India",
+  "Best year-end discounts on electric midsize SUVs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 289,
+ "feed_turn": 290,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1424,7 +1425,7 @@
   "kiacarsindia": 1796556099.0,
   "marutiertigatoyotainnovahycross": 1796509270.0,
   "bmwix3": 1796759211.0,
-  "jswcombatsuv": 1797518030.5997703,
+  "jswcombatsuv": 1797537831.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
   "hondaalpha": 1797450176.0,
@@ -1462,7 +1463,7 @@
   "kiaelectricsuv": 1796536327.544871,
   "hyundaicretaelectric": 1797420372.0,
   "hondaavanciersuv": 1796721080.0,
-  "tatacurvvev": 1796759191.0,
+  "tatacurvvev": 1797519641.7592978,
   "bharatmobilityglobalexpo": 1797461438.0,
   "switchmobilityelectricbus": 1796759190.0,
   "tvsronin": 1797088538.0,
@@ -1770,8 +1771,8 @@
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 5,
-  "card-7314046989480481316": 4
+  "card-3296220399071646674": 6,
+  "card-7314046989480481316": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
