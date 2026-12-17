@@ -969,12 +969,13 @@
   "250847994e74c833",
   "1eb2bd687520ed3b",
   "e3b64ba0ed9af4ba",
-  "4423675d8615d8e5"
+  "4423675d8615d8e5",
+  "e171f21e4aebcf68",
+  "26345ff4a7b6af02",
+  "d63636ac64ab61a2"
  ],
  "pairs": [],
  "recent_titles": [
-  "Electric Two-Wheeler Sales Nov 2026: TVS, Bajaj, Ather, Vida, Ola",
-  "Volvo CE Launches 155-Tonne EC1500 Electric Excavator for Mining Operations",
   "Spinny opens new used-car facility in Ludhiana",
   "India’s EV sales cross 10% of overall vehicle retail for first time in November",
   "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
@@ -1372,14 +1373,16 @@
   "Rising fuel costs, lower running expenses drive EV demand in J&K",
   "Why F1 Mobile Racing is the ideal way to get your Formula 1 gaming fix on the go",
   "India-EU FTA gives Tata Motors, M&M five-year shield from imported electric cars",
-  "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement"
+  "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement",
+  "Auto LPG vehicles to touch 3 million mark by 2022: IAC",
+  "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 278,
+ "feed_turn": 279,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1589,7 +1592,6 @@
   "royalenfieldhunter350": 1797165597.0,
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
-  "triumphtiger900": 1797184380.0,
   "ultraviolettetesseract": 1797192429.0,
   "electricvehiclebatterychargingindia": 1797200214.0,
   "herovidaubex": 1797205632.0,
@@ -1727,8 +1729,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 4,
-  "card-8156982081275709828": 3
+  "card-8348372389302926251": 5,
+  "card-8156982081275709828": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
