@@ -1020,11 +1020,12 @@
   "3b08020ae9902d55",
   "5b516737fa808847",
   "b6f89feb9bcfba9f",
-  "075fa69c2f415bec"
+  "075fa69c2f415bec",
+  "d43391161eaa4afa",
+  "f44486d1716251fb"
  ],
  "pairs": [],
  "recent_titles": [
-  "High-traffic toll plazas to get priority for barrierless tolling",
   "Owners illegally modifying vehicles should be prepared to face consequences: Kerala High Court",
   "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price",
   "A pioneer in heavy vehicle driving, Suja to lead Volvo's 'Iron Women'",
@@ -1423,14 +1424,15 @@
   "Scooter racks up 211 challans for violating rules in Hyderabad's Chikkadpally, confiscated",
   "TRAFFIC CHALLAN | വാഹന പരിശോധനയ്ക്കിടെ പിടിയിലായി 211 ട്രാഫിക് ചലാനുകൾ അടയ്ക്കാനുള്ള സ്കൂട്ടർ Traffic violations",
   "Baaz plans major fleet expansion, targets over ₹230 crore revenue by next fiscal",
-  "New year, costlier cars: Maruti, Hyundai, Kia, Skoda, BMW announce price hikes from January"
+  "New year, costlier cars: Maruti, Hyundai, Kia, Skoda, BMW announce price hikes from January",
+  "Tata Motors to dedicate 40 percent of new service capacity to EVs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 294,
+ "feed_turn": 295,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1691,7 +1693,8 @@
   "marutisuzukitestmulesuv": 1797521187.4763165,
   "tatamotorsshowroomindia": 1797542681.0,
   "royalenfieldcontinentalgt750": 1797544352.0,
-  "carslinedupshowroomindia": 1797524809.4034665
+  "carslinedupshowroomindia": 1797546467.0,
+  "tataevservice": 1797526822.2608192
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1790,9 +1793,9 @@
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
-  "card-8156982081275709828": 12,
+  "card-8156982081275709828": 13,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 10,
+  "card-3296220399071646674": 11,
   "card-7314046989480481316": 6
  },
  "brand_photo_fix_v1": true,
