@@ -984,11 +984,11 @@
   "caab9ce12d7f7ca3",
   "33eaecbcd09f2b8b",
   "7e1d9ad0196542aa",
-  "24078c1cc42f7f20"
+  "24078c1cc42f7f20",
+  "0ef5d60f61ce48d3"
  ],
  "pairs": [],
  "recent_titles": [
-  "2026 Tata Punch EV: BHPian compiles 60 Frequently Asked Questions",
   "Electric car retail sales rise 97% YoY in November 2026, Tata leads the market",
   "Skoda Auto Volkswagen India Launch Skoda Brand In Sri Lanka (Press Release)",
   "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port",
@@ -1387,14 +1387,15 @@
   "Škoda Auto India to hike vehicle prices by up to 3% from January 1",
   "Toyota Innova Hycross Vs Innova Crysta Compared In Detail: Which Innova Makes More Sense In 2026?",
   "Team-BHP Two-Wheeler of the Year 2026: Which bike gets your vote?",
-  "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners"
+  "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners",
+  "Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here's Why"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 284,
+ "feed_turn": 285,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1646,7 +1647,8 @@
   "yamahaye01electricmotocross": 1797499644.0,
   "europeanluxurycarsimport": 1797511770.0,
   "skodakylaq": 1797518119.0,
-  "tatamotorsserviceworkshop": 1797501768.149668
+  "tatamotorsserviceworkshop": 1797521575.0,
+  "hondaqc3electricscooter": 1797505071.3010168
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1746,7 +1748,8 @@
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
-  "card-1216450176827647358": 2
+  "card-1216450176827647358": 3,
+  "card-3296220399071646674": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
