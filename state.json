@@ -974,12 +974,14 @@
   "26345ff4a7b6af02",
   "d63636ac64ab61a2",
   "f113d43644218dcb",
-  "79e2cfa173797872"
+  "79e2cfa173797872",
+  "303a896cd56d22bb",
+  "fe84f54425770a2b",
+  "7400249ff3cba348",
+  "324a92599a9dec20"
  ],
  "pairs": [],
  "recent_titles": [
-  "India’s EV sales cross 10% of overall vehicle retail for first time in November",
-  "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
   "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
   "India EV Sales Soar 51% in Nov, Cross 10% Penetration",
   "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut",
@@ -1377,14 +1379,16 @@
   "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement",
   "Auto LPG vehicles to touch 3 million mark by 2022: IAC",
   "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh",
-  "Domestic PV sales up 5.5 pc in November, two-wheeler sales slip: SIAM"
+  "Domestic PV sales up 5.5 pc in November, two-wheeler sales slip: SIAM",
+  "Stellantis delays some payments to suppliers",
+  "KTM Europe Adventure Rally 2027 Heads to Albania"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 280,
+ "feed_turn": 281,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1731,8 +1735,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 6,
-  "card-8156982081275709828": 5
+  "card-8348372389302926251": 7,
+  "card-8156982081275709828": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
