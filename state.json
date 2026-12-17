@@ -961,12 +961,12 @@
   "18771132f719aed0",
   "a593cde2ea8ba6df",
   "3d89db598b744ac2",
-  "7404881b0e6da917"
+  "7404881b0e6da917",
+  "702c54af0188a89d",
+  "482a9a7079be065b"
  ],
  "pairs": [],
  "recent_titles": [
-  "Gurugram traffic police impound vehicle with 35 pending challans of Rs 6.95L",
-  "Two-wheeler retail sales jump 46% MoM in November on festive demand: Report",
   "Kerala HC asks whether temple ritual is must for conversion to Hinduism | The Morning Standard - newspaper",
   "Upcoming Honda Sub-4m SUV Expected Price, Launch Date And Engine Details",
   "Where Does Traffic Challan Money Go in India? Understanding the Revenue Trail",
@@ -1364,14 +1364,16 @@
   "Centre amends Central Motor Vehicles Rules for used-vehicle dealers",
   "Nag Ashwin and Nikkhil Advani team up for India’s first Formula 1-based web series: Report",
   "EV transition: India must plug holes in its battery recycling rules as green mobility picks up",
-  "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership"
+  "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership",
+  "The Nissan Skyline Is Back! 5 Iconic Indian Cars We'd Love To See Make A Comeback",
+  "Yamaha trademarks two names for electric MX bikes"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 276,
+ "feed_turn": 277,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1620,10 +1622,11 @@
   "hondaprelude": 1797441637.8723528,
   "keewayhypevoltr": 1797463282.0,
   "teslamodelyindia": 1797494634.0,
-  "usedcartransfervahanportalindia": 1797496157.0
+  "usedcartransfervahanportalindia": 1797496157.0,
+  "yamahaye01electricmotocross": 1797479821.567685
  },
  "pub_day": "2026-12-17",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1718,8 +1721,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 2,
-  "card-8156982081275709828": 1
+  "card-8348372389302926251": 3,
+  "card-8156982081275709828": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2022,7 +2025,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-17",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
