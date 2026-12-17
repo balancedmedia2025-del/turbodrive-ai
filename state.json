@@ -945,16 +945,15 @@
   "9272976512dc58a2",
   "a7c14b83ceff8a78",
   "f62f7a93765bfee0",
-  "5d94c2b987590c23"
+  "5d94c2b987590c23",
+  "fb937c9dcd1d4bec",
+  "54351c4b49cd0d7b",
+  "e3e745a59f2d7f79",
+  "67a56391cb48750d",
+  "a0080f7fba8a13ee"
  ],
  "pairs": [],
  "recent_titles": [
-  "Suzuki e-Access Electric Scooter Price Reduced",
-  "Renault Bridger to Be Offered with CNG, 7-Seat Bigster with Hybrid Engine",
-  "Kerala Approves Rs. 70.8 bn Pumped-Storage Project in Kozhikode",
-  "Tata Sierra EV vs Mahindra BE 6 real-world range compared",
-  "India Two-Wheeler Retail Sales Rise 28% in November, EV Car Sales Up 160%: Shriram Finance",
-  "Kia cars in India to be pricier by up to 2% from Jan 1, 2027",
   "Bajaj Pulsar NS125 with TFT display spotted ahead of launch",
   "BMW to debut Alpina luxury brand in India on January 14",
   "Kerala Waste Management Corporation Plan Raises Autonomy Concerns",
@@ -1348,14 +1347,20 @@
   "Keralam CM announces scrutiny of ministers' residence renovation expenses",
   "Exclusive: Honda to launch a sports car in India at Auto Expo 2027",
   "F1 Fantasy is back for 2026",
-  "Keeway Hypevolt-R Set for Srinagar Debut, Pre-Bookings Open"
+  "Keeway Hypevolt-R Set for Srinagar Debut, Pre-Bookings Open",
+  "Electric bus services on two routes from Sattari to Panaji",
+  "Aimen's Stunner Fires Sporting Club Delhi Past Wasteful Odisha FC",
+  "Buying or selling a used car? How new government rules promise easier process",
+  "Kunhalikutty gets nod to use ‘Kerala State 2’ on six vehicles",
+  "എംവിഐമാർക്ക് സ്പെഷൽ ഡ്യൂട്ടി: ഗതാഗത പരിശോധന കുറഞ്ഞു, സർക്കാരിന്റെ വരുമാനവും",
+  "Tesla expands after-sales service network in India with eight approved collision centres"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 273,
+ "feed_turn": 274,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1602,10 +1607,11 @@
   "tvsjupiter125abs": 1797457736.0,
   "tatamotorsmanufacturingplantsanand": 1797458721.0,
   "hondaprelude": 1797441637.8723528,
-  "keewayhypevoltr": 1797443479.5053134
+  "keewayhypevoltr": 1797463282.0,
+  "teslamodelyindia": 1797474811.5143483
  },
- "pub_day": "2026-12-16",
- "pub_count": 6,
+ "pub_day": "2026-12-17",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1973,10 +1979,12 @@
   "{\"caption\": \"JSW Chery Q (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Chery)\", \"drop_later_copies\": true, \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg\", \"old\": \"library/jsw-combat/official-1.jpg\", \"post\": \"jsw-chery-q-electric-hatchback-india\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-16",
- "usage_minutes": 1394,
+ "usage_day": "2026-12-17",
+ "usage_minutes": 1534,
  "usage_alerts": {
-  "2026-12": []
+  "2026-12": [
+   1500
+  ]
  },
  "topic_backfill_done": [
   "4111195393928641401",
@@ -1999,8 +2007,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-16",
- "en_count": 3,
+ "en_day": "2026-12-17",
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
