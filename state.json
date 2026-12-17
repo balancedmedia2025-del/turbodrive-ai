@@ -992,15 +992,18 @@
   "159278fdae06c963",
   "673988bca0aea316",
   "b3c5d958a04e1fc6",
-  "9a5444ca4bf080e0"
+  "9a5444ca4bf080e0",
+  "e23c9840f0d8b466",
+  "306a46ef5be2dbcf",
+  "184b0a01b8767ed6",
+  "8d3414147e34a36e",
+  "e63600a40d376344",
+  "eeb4428cbff9b7ec",
+  "bf59941af43405e8",
+  "b99e319df09b725c"
  ],
  "pairs": [],
  "recent_titles": [
-  "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more",
-  "Delhi L-G inaugurates traffic training park, calls for more such facilities",
-  "Assam's Dhubri launches ‘Zero Fatality Week’ campaign to prevent road accidents ahead of New Year",
-  "US Chinese car ban could also hit Mercedes-Benz, Volvo and other western brands",
-  "Renault, Nissan, Jeep, Citroen To Hike Prices In January 2027",
   "Ferrari CEO admits wrong colour used for launch of Luce EV model",
   "Goa grants one-year relaxation to private bus operators under Mhaji Bus Scheme",
   "GK: Which City Is Known As India's 'No-Honking City'?",
@@ -1395,14 +1398,19 @@
   "Greaves Cotton Appoints Karn Singh Kanwal as Chief Strategy Officer",
   "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida",
   "BYD Denza Z Becomes Fastest Electric Production Car Around Nürburgring",
-  "Harley-Davidson X350T Launch Date Announced"
+  "Harley-Davidson X350T Launch Date Announced",
+  "29,000 km Without a Charging Bill: The Economics of Going Electric with VinFast",
+  "F1 FANTASY: Tips for the Italian GP – including one driver who is a must-buy for Monza",
+  "Tata Safari EV: 5 Things We Know So Far About The Upcoming Electric SUV",
+  "Harley-Davidson for ₹2 lakh? A January launch could shake up the 350cc market",
+  "Next-Gen BMW M3 ICE Design Patented; India Launch Soon?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 287,
+ "feed_turn": 288,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1468,7 +1476,7 @@
   "bmwix3lwb": 1796721076.0,
   "mahindraxuv3xo": 1796978494.0,
   "carshowroomindia": 1796637611.0,
-  "harleydavidsonx350t": 1797513484.4336202,
+  "harleydavidsonx350t": 1797533287.0,
   "marutisuzukicarslineup": 1796978491.0,
   "heromotocorphondabikes": 1796644847.0,
   "electriccarsindiacharging": 1796759186.0,
@@ -1658,7 +1666,8 @@
   "hondaqc3electricscooter": 1797505071.3010168,
   "luxurycarsdealershipindia": 1797526542.0,
   "skodaautovolkswagenindia": 1797525746.0,
-  "bajajchetak": 1797529066.0
+  "bajajchetak": 1797529066.0,
+  "bmwm3": 1797517173.3219826
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1759,8 +1768,8 @@
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 3,
-  "card-7314046989480481316": 2
+  "card-3296220399071646674": 4,
+  "card-7314046989480481316": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
