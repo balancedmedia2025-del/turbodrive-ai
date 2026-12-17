@@ -985,16 +985,15 @@
   "33eaecbcd09f2b8b",
   "7e1d9ad0196542aa",
   "24078c1cc42f7f20",
-  "0ef5d60f61ce48d3"
+  "0ef5d60f61ce48d3",
+  "a6105a4a5ea35138",
+  "ff73eb8ea3e2ea33",
+  "7bd0a0397ba7429e",
+  "159278fdae06c963",
+  "673988bca0aea316"
  ],
  "pairs": [],
  "recent_titles": [
-  "Electric car retail sales rise 97% YoY in November 2026, Tata leads the market",
-  "Skoda Auto Volkswagen India Launch Skoda Brand In Sri Lanka (Press Release)",
-  "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port",
-  "Aster adds 454 beds in Kerala with ₹555-crore hospital in Thiruvananthapuram",
-  "Auto Retail Sales Surge 21% In November; EV Share Reaches 10% In CY2026",
-  "Ride Sharing Market Size, Share & Forecast 2036",
   "EVs cross 10% of India's auto retail as sales surge nearly 50% in Jan-Nov",
   "Second Hand 2023 Mahindra XUV400 EL 39.4 KWH for sale at Rs. 11,49,000 in Mumbai.",
   "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more",
@@ -1388,14 +1387,20 @@
   "Toyota Innova Hycross Vs Innova Crysta Compared In Detail: Which Innova Makes More Sense In 2026?",
   "Team-BHP Two-Wheeler of the Year 2026: Which bike gets your vote?",
   "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners",
-  "Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here's Why"
+  "Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here's Why",
+  "Kim Long, BYD open $130 million EV battery plant in Vietnam",
+  "Honda QC3 electric scooter starts reaching dealerships",
+  "Scooters to account for 44.1% of India's two-wheeler market by FY29, electric scooter share to more than double: Report",
+  "F1 Fantasy tips to take on Antonelli in Miami and Canada",
+  "Greaves Cotton Appoints Karn Singh Kanwal as Chief Strategy Officer",
+  "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 285,
+ "feed_turn": 286,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1584,7 +1589,7 @@
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
-  "hondaactivae": 1797088541.0,
+  "hondaactivae": 1797528275.0,
   "tvstr300rrallybike": 1797062634.674174,
   "tvsmotosoul": 1797102037.0,
   "tatanexon": 1797418646.0,
@@ -1648,7 +1653,10 @@
   "europeanluxurycarsimport": 1797511770.0,
   "skodakylaq": 1797518119.0,
   "tatamotorsserviceworkshop": 1797521575.0,
-  "hondaqc3electricscooter": 1797505071.3010168
+  "hondaqc3electricscooter": 1797505071.3010168,
+  "luxurycarsdealershipindia": 1797526542.0,
+  "skodaautovolkswagenindia": 1797525746.0,
+  "bajajchetak": 1797508916.6196523
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1749,7 +1757,8 @@
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 1
+  "card-3296220399071646674": 2,
+  "card-7314046989480481316": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
