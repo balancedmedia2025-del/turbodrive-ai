@@ -981,13 +981,13 @@
   "324a92599a9dec20",
   "27d94cfe734a1c5e",
   "af125c94f9601e6a",
-  "caab9ce12d7f7ca3"
+  "caab9ce12d7f7ca3",
+  "33eaecbcd09f2b8b",
+  "7e1d9ad0196542aa",
+  "24078c1cc42f7f20"
  ],
  "pairs": [],
  "recent_titles": [
-  "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut",
-  "MG Darion PHEV Launch Date, Expected Price, Specs",
-  "Stellantis India Announces Price Hikes For Citroen, Jeep From January 1",
   "2026 Tata Punch EV: BHPian compiles 60 Frequently Asked Questions",
   "Electric car retail sales rise 97% YoY in November 2026, Tata leads the market",
   "Skoda Auto Volkswagen India Launch Skoda Brand In Sri Lanka (Press Release)",
@@ -1384,14 +1384,17 @@
   "Stellantis delays some payments to suppliers",
   "KTM Europe Adventure Rally 2027 Heads to Albania",
   "India-EU FTA: Which Cars Will Get Cheaper & When?",
-  "Škoda Auto India to hike vehicle prices by up to 3% from January 1"
+  "Škoda Auto India to hike vehicle prices by up to 3% from January 1",
+  "Toyota Innova Hycross Vs Innova Crysta Compared In Detail: Which Innova Makes More Sense In 2026?",
+  "Team-BHP Two-Wheeler of the Year 2026: Which bike gets your vote?",
+  "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 283,
+ "feed_turn": 284,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1642,10 +1645,11 @@
   "usedcartransfervahanportalindia": 1797496157.0,
   "yamahaye01electricmotocross": 1797499644.0,
   "europeanluxurycarsimport": 1797511770.0,
-  "skodakylaq": 1797498318.078337
+  "skodakylaq": 1797518119.0,
+  "tatamotorsserviceworkshop": 1797501768.149668
  },
  "pub_day": "2026-12-17",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1741,8 +1745,8 @@
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
-  "card-8156982081275709828": 8,
-  "card-1216450176827647358": 1
+  "card-8156982081275709828": 9,
+  "card-1216450176827647358": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
