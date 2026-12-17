@@ -963,14 +963,16 @@
   "3d89db598b744ac2",
   "7404881b0e6da917",
   "702c54af0188a89d",
-  "482a9a7079be065b"
+  "482a9a7079be065b",
+  "9d5c18efdb71244c",
+  "ffcb0887d1ca10e8",
+  "250847994e74c833",
+  "1eb2bd687520ed3b",
+  "e3b64ba0ed9af4ba",
+  "4423675d8615d8e5"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kerala HC asks whether temple ritual is must for conversion to Hinduism | The Morning Standard - newspaper",
-  "Upcoming Honda Sub-4m SUV Expected Price, Launch Date And Engine Details",
-  "Where Does Traffic Challan Money Go in India? Understanding the Revenue Trail",
-  "Safety audit initiated in Fort Kochi ahead of Christmas-New Year festivities",
   "Electric Two-Wheeler Sales Nov 2026: TVS, Bajaj, Ather, Vida, Ola",
   "Volvo CE Launches 155-Tonne EC1500 Electric Excavator for Mining Operations",
   "Spinny opens new used-car facility in Ludhiana",
@@ -1366,14 +1368,18 @@
   "EV transition: India must plug holes in its battery recycling rules as green mobility picks up",
   "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership",
   "The Nissan Skyline Is Back! 5 Iconic Indian Cars We'd Love To See Make A Comeback",
-  "Yamaha trademarks two names for electric MX bikes"
+  "Yamaha trademarks two names for electric MX bikes",
+  "Rising fuel costs, lower running expenses drive EV demand in J&K",
+  "Why F1 Mobile Racing is the ideal way to get your Formula 1 gaming fix on the go",
+  "India-EU FTA gives Tata Motors, M&M five-year shield from imported electric cars",
+  "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 277,
+ "feed_turn": 278,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1623,7 +1629,7 @@
   "keewayhypevoltr": 1797463282.0,
   "teslamodelyindia": 1797494634.0,
   "usedcartransfervahanportalindia": 1797496157.0,
-  "yamahaye01electricmotocross": 1797479821.567685
+  "yamahaye01electricmotocross": 1797499644.0
  },
  "pub_day": "2026-12-17",
  "pub_count": 3,
@@ -1721,8 +1727,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 3,
-  "card-8156982081275709828": 2
+  "card-8348372389302926251": 4,
+  "card-8156982081275709828": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
