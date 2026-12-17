@@ -1022,11 +1022,11 @@
   "b6f89feb9bcfba9f",
   "075fa69c2f415bec",
   "d43391161eaa4afa",
-  "f44486d1716251fb"
+  "f44486d1716251fb",
+  "5989f5725786e919"
  ],
  "pairs": [],
  "recent_titles": [
-  "Owners illegally modifying vehicles should be prepared to face consequences: Kerala High Court",
   "Top 6 BaaS Electric Cars In India: Ownership Cost vs Upfront Price",
   "A pioneer in heavy vehicle driving, Suja to lead Volvo's 'Iron Women'",
   "Merely 23 Flex Fuel cars sold in India since June '26 launch",
@@ -1425,14 +1425,15 @@
   "TRAFFIC CHALLAN | വാഹന പരിശോധനയ്ക്കിടെ പിടിയിലായി 211 ട്രാഫിക് ചലാനുകൾ അടയ്ക്കാനുള്ള സ്കൂട്ടർ Traffic violations",
   "Baaz plans major fleet expansion, targets over ₹230 crore revenue by next fiscal",
   "New year, costlier cars: Maruti, Hyundai, Kia, Skoda, BMW announce price hikes from January",
-  "Tata Motors to dedicate 40 percent of new service capacity to EVs"
+  "Tata Motors to dedicate 40 percent of new service capacity to EVs",
+  "'Still early days to think about the championship' – Youngest F1 points leader Antonelli reflects on Japanese GP victory"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 295,
+ "feed_turn": 296,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1627,7 +1628,7 @@
   "tatanexon": 1797418646.0,
   "royalenfieldscram450": 1797103092.0,
   "hyundai7seatersuv": 1797107015.0,
-  "kimiantonellif1": 1797113905.0,
+  "kimiantonellif1": 1797528007.125371,
   "bmw7series": 1797116152.0,
   "icaurv23": 1797116213.0,
   "toyotaglanza": 1797097669.4042163,
@@ -1694,7 +1695,7 @@
   "tatamotorsshowroomindia": 1797542681.0,
   "royalenfieldcontinentalgt750": 1797544352.0,
   "carslinedupshowroomindia": 1797546467.0,
-  "tataevservice": 1797526822.2608192
+  "tataevservice": 1797547786.0
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1793,9 +1794,9 @@
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
-  "card-8156982081275709828": 13,
+  "card-8156982081275709828": 14,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 11,
+  "card-3296220399071646674": 12,
   "card-7314046989480481316": 6
  },
  "brand_photo_fix_v1": true,
