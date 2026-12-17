@@ -990,12 +990,12 @@
   "ff73eb8ea3e2ea33",
   "7bd0a0397ba7429e",
   "159278fdae06c963",
-  "673988bca0aea316"
+  "673988bca0aea316",
+  "b3c5d958a04e1fc6",
+  "9a5444ca4bf080e0"
  ],
  "pairs": [],
  "recent_titles": [
-  "EVs cross 10% of India's auto retail as sales surge nearly 50% in Jan-Nov",
-  "Second Hand 2023 Mahindra XUV400 EL 39.4 KWH for sale at Rs. 11,49,000 in Mumbai.",
   "Autocar India December 2026: New car guide 2027, Mercedes Benz S-Class, and more",
   "Delhi L-G inaugurates traffic training park, calls for more such facilities",
   "Assam's Dhubri launches ‘Zero Fatality Week’ campaign to prevent road accidents ahead of New Year",
@@ -1393,14 +1393,16 @@
   "Scooters to account for 44.1% of India's two-wheeler market by FY29, electric scooter share to more than double: Report",
   "F1 Fantasy tips to take on Antonelli in Miami and Canada",
   "Greaves Cotton Appoints Karn Singh Kanwal as Chief Strategy Officer",
-  "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida"
+  "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida",
+  "BYD Denza Z Becomes Fastest Electric Production Car Around Nürburgring",
+  "Harley-Davidson X350T Launch Date Announced"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 286,
+ "feed_turn": 287,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1466,7 +1468,7 @@
   "bmwix3lwb": 1796721076.0,
   "mahindraxuv3xo": 1796978494.0,
   "carshowroomindia": 1796637611.0,
-  "harleydavidsonx350t": 1796721075.0,
+  "harleydavidsonx350t": 1797513484.4336202,
   "marutisuzukicarslineup": 1796978491.0,
   "heromotocorphondabikes": 1796644847.0,
   "electriccarsindiacharging": 1796759186.0,
@@ -1656,7 +1658,7 @@
   "hondaqc3electricscooter": 1797505071.3010168,
   "luxurycarsdealershipindia": 1797526542.0,
   "skodaautovolkswagenindia": 1797525746.0,
-  "bajajchetak": 1797508916.6196523
+  "bajajchetak": 1797529066.0
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1757,8 +1759,8 @@
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 2,
-  "card-7314046989480481316": 1
+  "card-3296220399071646674": 3,
+  "card-7314046989480481316": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
