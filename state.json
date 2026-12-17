@@ -1011,11 +1011,12 @@
   "7b55a66f5ec4948c",
   "713be5d94843aca4",
   "def74406c3514c19",
-  "343de9682f81007d"
+  "343de9682f81007d",
+  "43e1b5007a3bbaed",
+  "8f81f704b24499ba"
  ],
  "pairs": [],
  "recent_titles": [
-  "December Car Discounts: Volkswagen, Tata, Hyundai, Maruti And More - Check Model-Wise Offers",
   "IMOTY 2027 Contenders Announced",
   "Smart City electric buses off roads; commuters struggle with last-mile connectivity",
   "Delhi’s New Policy: Get ₹10,000 For Scrapping Old Car",
@@ -1414,14 +1415,15 @@
   "New Maruti Y43 Micro-SUV Spied Testing, Tata Punch Rival Could Debut At Auto Expo 2027",
   "Lendable Commits $5 Mn to Mufin Green Finance for EV, Solar Lending in India",
   "FAT Racing Department Agrees Full Acquisition of JHR Developments in Major Expansion of Its Motorsport Programme",
-  "India's Tata Motors PV to raise vehicle prices next year as input costs rise"
+  "India's Tata Motors PV to raise vehicle prices next year as input costs rise",
+  "Royal Enfield Continental GT 750 - Continental GT 750 Pictures, Photos & Image Gallery | car&bike"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 292,
+ "feed_turn": 293,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1680,7 +1682,8 @@
   "bajajchetak": 1797529066.0,
   "bmwm3": 1797537052.0,
   "marutisuzukitestmulesuv": 1797521187.4763165,
-  "tatamotorsshowroomindia": 1797522726.9865031
+  "tatamotorsshowroomindia": 1797542681.0,
+  "royalenfieldcontinentalgt750": 1797522990.4611354
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1779,9 +1782,9 @@
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
-  "card-8156982081275709828": 10,
+  "card-8156982081275709828": 11,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 8,
+  "card-3296220399071646674": 9,
   "card-7314046989480481316": 6
  },
  "brand_photo_fix_v1": true,
