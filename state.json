@@ -1003,12 +1003,12 @@
   "b99e319df09b725c",
   "a8f9580d6d706e18",
   "c3e992fd751a90ab",
-  "7d72faf831018833"
+  "7d72faf831018833",
+  "13fa5cd1460e1355",
+  "0065d7a8f18f6271"
  ],
  "pairs": [],
  "recent_titles": [
-  "GK: Which City Is Known As India's 'No-Honking City'?",
-  "Honda partners with EV charging networks across India",
   "Electric two-wheeler sales jump 79% YoY to 2.23 lakh units in November 2026",
   "Upcoming Cars In December 2026 - Alpha, Combat, XEV 9e Stiluxe & Virtus",
   "Delhi gets revamped traffic training park to promote road safety among students",
@@ -1406,14 +1406,16 @@
   "Harley-Davidson for ₹2 lakh? A January launch could shake up the 350cc market",
   "Next-Gen BMW M3 ICE Design Patented; India Launch Soon?",
   "JSW Motors hints at upcoming 2027 line-up for India",
-  "Best year-end discounts on electric midsize SUVs"
+  "Best year-end discounts on electric midsize SUVs",
+  "Kerala turns 44 rivers and dams into economic engines under new water policy",
+  "New Maruti Y43 Micro-SUV Spied Testing, Tata Punch Rival Could Debut At Auto Expo 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 290,
+ "feed_turn": 291,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1463,7 +1465,7 @@
   "kiaelectricsuv": 1796536327.544871,
   "hyundaicretaelectric": 1797420372.0,
   "hondaavanciersuv": 1796721080.0,
-  "tatacurvvev": 1797519641.7592978,
+  "tatacurvvev": 1797540919.0,
   "bharatmobilityglobalexpo": 1797461438.0,
   "switchmobilityelectricbus": 1796759190.0,
   "tvsronin": 1797088538.0,
@@ -1670,7 +1672,8 @@
   "luxurycarsdealershipindia": 1797526542.0,
   "skodaautovolkswagenindia": 1797525746.0,
   "bajajchetak": 1797529066.0,
-  "bmwm3": 1797537052.0
+  "bmwm3": 1797537052.0,
+  "marutisuzukitestmulesuv": 1797521187.4763165
  },
  "pub_day": "2026-12-17",
  "pub_count": 6,
@@ -1771,8 +1774,8 @@
   "card-8348372389302926251": 8,
   "card-8156982081275709828": 9,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 6,
-  "card-7314046989480481316": 5
+  "card-3296220399071646674": 7,
+  "card-7314046989480481316": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
