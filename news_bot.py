@@ -3161,6 +3161,40 @@ def already_on_blog(item, blog_id):
     return None
 
 
+_BRANDS = {"maruti", "suzuki", "tata", "mahindra", "hyundai", "kia", "toyota", "honda", "royal", "enfield", "bajaj",
+           "tvs", "hero", "volkswagen", "skoda", "mercedes", "benz", "bmw", "audi", "renault", "nissan", "jsw", "mg",
+           "ola", "ather", "yamaha", "motors", "motor", "motocorp", "citroen", "jeep", "byd", "vinfast", "lexus", "auto",
+           "india", "cars", "car", "the", "and", "new"}
+
+
+def _subject(t):
+    head = (t or "").split(":", 1)[0] if ":" in (t or "") else ""
+    return " ".join(re.findall(r"[a-z0-9]+", head.lower()))
+
+
+def _wset(t):
+    return {w for w in re.split(r"[\s:;,.!?()\[\]'\"|/₹-]+", (t or "").lower()) if len(w) >= 3}
+
+
+def written_duplicate(title, blog_id):
+    """After writing: is this the same story as a recent live post? Catches repeats like two
+    'Honda QC3: ...' or two 'India-EU FTA: ...' posts on the same day from different sources."""
+    if _LIVE_TITLES is None:
+        already_on_blog({"title": ""}, blog_id)
+    subj = _subject(title)
+    key = {w for w in subj.split() if w not in _BRANDS and len(w) >= 2}
+    words = _wset(title)
+    latin = set(re.findall(r"[a-z0-9]{2,}", (title or "").lower()))
+    for t in (_LIVE_TITLES or []):
+        if key and _subject(t) == subj:
+            return t
+        tw = _wset(t)
+        tl = set(re.findall(r"[a-z0-9]{2,}", (t or "").lower()))
+        if words and tw and (latin & tl) and len(words & tw) / min(len(words), len(tw)) >= 0.6:
+            return t
+    return None
+
+
 def english_from_urls(st):
     """Make English editions of chosen Malayalam posts: config.json -> english_from_urls (post addresses).
     One Gemini request per post; the English post keeps the same photo and web address and is linked both ways."""
@@ -3392,6 +3426,25 @@ def repair_json_posts_v2(st):
     st["json_repair_v2"] = True
 
 
+def move_to_drafts(st):
+    """Repeat posts Kevin or Claude list in config.json -> move_to_drafts ({"blog": "ml"|"en", "path": ...})
+    go back to drafts (nothing deleted). Each one is done once."""
+    done = set(st.setdefault("moved_to_drafts", []))
+    for x in CONFIG.get("move_to_drafts", []):
+        blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if x.get("blog") == "en" else ENV("BLOG_ID_ML")
+        key = f"{x.get('blog', 'ml')}:{x.get('path', '')}"
+        if not blog or key in done or DRY_RUN:
+            continue
+        try:
+            p = blogger("GET", f"/blogs/{blog}/posts/bypath", params={"path": x["path"], "view": "ADMIN"})
+            if p.get("id") and p.get("status", "LIVE") == "LIVE":
+                blogger("POST", f"/blogs/{blog}/posts/{p['id']}/revert")
+                log(f"🗂 Moved to drafts (repeat post): {p.get('title', '')[:70]}")
+            st["moved_to_drafts"].append(key)
+        except Exception as ex:
+            log(f"could not move {x.get('path')} to drafts: {str(ex)[:150]}")
+
+
 def quality_cleanup(st):
     """AdSense 'low-value content' clean-up Kevin asked for (15 Dec): listed weak / repeat posts go back
     to drafts (nothing deleted), and editor checklist boxes are removed from every live post."""
@@ -3468,6 +3521,7 @@ def main():
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
         try:
             quality_cleanup(st)
+            move_to_drafts(st)
         except Exception as ex:
             log(f"❌ Clean-up failed: {str(ex)[:150]}")
         try:
@@ -3596,6 +3650,11 @@ def main():
         if not a:
             skipped += 1
             print("skipped (not relevant):", item["title"])
+            continue
+        dup2 = written_duplicate(a.get("title", ""), ml_blog)
+        if dup2:
+            skipped += 1
+            log(f"⏭ Same story already live: {a.get('title', '')[:60]} = {dup2[:60]}")
             continue
 
         mkey = re.sub(r"[^a-z0-9]", "", (a.get("image_query") or "").lower())

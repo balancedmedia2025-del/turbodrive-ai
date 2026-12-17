@@ -2411,6 +2411,26 @@
   ],
   "max_news_age_hours": 24,
   "topic_photos": {
+    "india-eu-fta": [
+      "India-EU",
+      "India EU",
+      "EU FTA",
+      "India-EU FTA",
+      "European Union",
+      "യൂറോപ്യൻ യൂണിയൻ",
+      "ഇന്ത്യ-ഇയു",
+      "ഇന്ത്യ-യൂറോപ്യൻ"
+    ],
+    "india-uk-fta": [
+      "India-UK",
+      "India UK",
+      "UK FTA",
+      "India-UK FTA",
+      "CETA",
+      "ഇന്ത്യ-യുകെ",
+      "ബ്രിട്ടൻ",
+      "യുകെ വ്യാപാര"
+    ],
     "private-bus": [
       "private bus",
       "private buses",
@@ -2792,6 +2812,11 @@
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/chery-q/20261212172635.jpg",
       "caption": "JSW Chery Q (ചിത്രം: Chery)",
       "drop_later_copies": true
+    },
+    {
+      "post": "kia-seltos-wins-indian-car-of-year",
+      "old": "library/kia-carens-clavis/official-1.jpg",
+      "remove": true
     }
   ],
   "pr_senders": [
@@ -2890,5 +2915,23 @@
     "/2026/12/175.html",
     "/2026/12/blog-post_469.html"
   ],
-  "min_words_to_publish": 0
+  "min_words_to_publish": 0,
+  "move_to_drafts": [
+    {
+      "blog": "en",
+      "path": "/2026/12/top-selling-cars-november-2026_01428187562.html"
+    },
+    {
+      "blog": "ml",
+      "path": "/2026/12/maruti-suzuki-car-price-hike-january_01624863205.html"
+    },
+    {
+      "blog": "ml",
+      "path": "/2026/12/honda-qc3-electric-scooter-showroom.html"
+    },
+    {
+      "blog": "ml",
+      "path": "/2026/12/india-eu-fta-luxury-car-import-duty.html"
+    }
+  ]
 }
