@@ -972,11 +972,12 @@
   "4423675d8615d8e5",
   "e171f21e4aebcf68",
   "26345ff4a7b6af02",
-  "d63636ac64ab61a2"
+  "d63636ac64ab61a2",
+  "f113d43644218dcb",
+  "79e2cfa173797872"
  ],
  "pairs": [],
  "recent_titles": [
-  "Spinny opens new used-car facility in Ludhiana",
   "India’s EV sales cross 10% of overall vehicle retail for first time in November",
   "Mahindra launches the XEV 9e Stiluxee in India at ₹22.75 lakh",
   "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
@@ -1375,14 +1376,15 @@
   "India-EU FTA gives Tata Motors, M&M five-year shield from imported electric cars",
   "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement",
   "Auto LPG vehicles to touch 3 million mark by 2022: IAC",
-  "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh"
+  "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh",
+  "Domestic PV sales up 5.5 pc in November, two-wheeler sales slip: SIAM"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 279,
+ "feed_turn": 280,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1729,8 +1731,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 5,
-  "card-8156982081275709828": 4
+  "card-8348372389302926251": 6,
+  "card-8156982081275709828": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
