@@ -978,11 +978,11 @@
   "303a896cd56d22bb",
   "fe84f54425770a2b",
   "7400249ff3cba348",
-  "324a92599a9dec20"
+  "324a92599a9dec20",
+  "27d94cfe734a1c5e"
  ],
  "pairs": [],
  "recent_titles": [
-  "Renault joins Mahindra and Audi in raising car prices from January as input costs increase",
   "India EV Sales Soar 51% in Nov, Cross 10% Penetration",
   "2026 Triumph Bonneville T100 launched in India at ₹9.69 Lakh; Gets new tech and a ₹1.16 lakh price cut",
   "MG Darion PHEV Launch Date, Expected Price, Specs",
@@ -1381,14 +1381,15 @@
   "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh",
   "Domestic PV sales up 5.5 pc in November, two-wheeler sales slip: SIAM",
   "Stellantis delays some payments to suppliers",
-  "KTM Europe Adventure Rally 2027 Heads to Albania"
+  "KTM Europe Adventure Rally 2027 Heads to Albania",
+  "India-EU FTA: Which Cars Will Get Cheaper & When?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 281,
+ "feed_turn": 282,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1637,10 +1638,11 @@
   "keewayhypevoltr": 1797463282.0,
   "teslamodelyindia": 1797494634.0,
   "usedcartransfervahanportalindia": 1797496157.0,
-  "yamahaye01electricmotocross": 1797499644.0
+  "yamahaye01electricmotocross": 1797499644.0,
+  "europeanluxurycarsimport": 1797491967.0131924
  },
  "pub_day": "2026-12-17",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1735,8 +1737,8 @@
   "card-3259571297809480319": 24,
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
-  "card-8348372389302926251": 7,
-  "card-8156982081275709828": 6
+  "card-8348372389302926251": 8,
+  "card-8156982081275709828": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
