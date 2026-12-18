@@ -1045,12 +1045,12 @@
   "6d62b5b65ca32774",
   "ea196272dd3049be",
   "1a1010275c204e2f",
-  "53eb3fcfcc92369a"
+  "53eb3fcfcc92369a",
+  "241aaf9a9502fc33",
+  "82de7084c2e04121"
  ],
  "pairs": [],
  "recent_titles": [
-  "Tata Safari EV Launch Expected in India in January 2027; Here's the Expected Details and Specifications",
-  "Surat sets new benchmark with solar-powered electric bus depot and second-life battery technology",
   "When is the earliest Antonelli could win the title?",
   "ഹായിലിലെ മണലാരണ്യത്തിലൂടെ സൗദി നിർമ്മിത ഇലക്ട്രിക് കാർ ഓടിച്ച് ടൂറിസം മന്ത്രി",
   "Scrambler 400 X spy shots: what the T40 TFT update brings",
@@ -1448,19 +1448,21 @@
   "Europe EV Sales Surge 55%: Can German Carmakers Keep Up With China in the Electric Car Race?",
   "‘Max was in a league of his own’ – Verstappen’s Spa win ‘up there with the best we achieved in 2010’ says Horner",
   "മുഖ്യമന്ത്രിയുടെ എസ്‌കോര്‍ട്ട് വാഹനത്തിലെ റീല്‍സ് ചിത്രീകരണം; സുരക്ഷാ ഉദ്യോഗസ്ഥര്‍ക്ക് താക്കീത്...",
-  "Want An SUV Under Rs 50 Lakh? These 6 New Models Could Be Worth Waiting For!"
+  "Want An SUV Under Rs 50 Lakh? These 6 New Models Could Be Worth Waiting For!",
+  "Staff shortage, fuel curbs paralyse Kakkanad RTO enforcement wing",
+  "KTM 490 Duke Spotted Testing Overseas: India Launch Likely in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 304,
+ "feed_turn": 305,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
   "italjetdragster": 1796424478.0,
-  "mahindrabe07": 1797571618.8983617,
+  "mahindrabe07": 1797591426.0,
   "marutisuzukiservicecenter": 1796417538.0,
   "f4indiaracecar": 1796406908.0,
   "toyotafortuner": 1796482159.0,
@@ -1724,7 +1726,8 @@
   "hondaafricatwin": 1797584300.0,
   "electricvehiclechargingstationindia": 1797586275.0,
   "genesisgv80": 1797588220.0,
-  "electriccarchargingstationeurope": 1797589824.0
+  "electriccarchargingstationeurope": 1797589824.0,
+  "ktm490duke": 1797573454.8914886
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1829,8 +1832,8 @@
   "card-7314046989480481316": 6,
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
-  "card-1765633096336603968": 3,
-  "card-1324286413460932618": 1
+  "card-1765633096336603968": 4,
+  "card-1324286413460932618": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
