@@ -1039,11 +1039,12 @@
   "96486e2e49ad70d2",
   "4485d5fa443815dd",
   "a5a803144c65fc8e",
-  "8ef80cd5a4f9b256"
+  "8ef80cd5a4f9b256",
+  "b597d4f4c6bed606",
+  "c227906f0aeee030"
  ],
  "pairs": [],
  "recent_titles": [
-  "Honda Avancier SUV: Top 5 Things to Know Ahead of Its India Arrival in 2027",
   "FIA pushing for General Motors to take Cadillac F1 majority share",
   "Nissan Tekton 7-seater Launch Date, Expected Price, Specs",
   "Next-gen Nissan Skyline unveil set for December 14",
@@ -1442,14 +1443,15 @@
   "Honda patent hints at possible supercharged Africa Twin",
   "ദേശീയ സരസ്‌ മേള: ഒരുക്കങ്ങള്‍ പൂര്‍ത്തിയാവുന്നു",
   "Hyundai N announces new Purpose-Built Race Car for Entry Level Customer GT Racing",
-  "KSEB gets ₹43.62 crore central aid to set up 236 EV charging stations in Keralam | India News"
+  "KSEB gets ₹43.62 crore central aid to set up 236 EV charging stations in Keralam | India News",
+  "Genesis GV80 2027: Rs 85 lakh - 1.10 crore, Launch July 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 301,
+ "feed_turn": 302,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1716,10 +1718,11 @@
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
   "hondaafricatwin": 1797584300.0,
-  "electricvehiclechargingstationindia": 1797566455.0739853
+  "electricvehiclechargingstationindia": 1797586275.0,
+  "genesisgv80": 1797568394.3670514
  },
  "pub_day": "2026-12-18",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1820,7 +1823,8 @@
   "card-3296220399071646674": 16,
   "card-7314046989480481316": 6,
   "card-6493631883074129744": 2,
-  "card-1698528216754658708": 1
+  "card-1698528216754658708": 2,
+  "card-1765633096336603968": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2125,7 +2129,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-18",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
