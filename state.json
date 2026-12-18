@@ -1027,11 +1027,11 @@
   "e057fc884e35e6ab",
   "f21a581132e0fbcd",
   "2a3257989ae001d0",
-  "6feb98354385247d"
+  "6feb98354385247d",
+  "f846b53429a60aab"
  ],
  "pairs": [],
  "recent_titles": [
-  "Kerala's Underage Driving Problem Is Getting Harder To Ignore",
   "6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross",
   "Tata Motors Leads November 2026 Electric Four-Wheeler Sales With 39.7% Share",
   "India EV penetration crosses 10% in CY2026, grows 50% YoY",
@@ -1430,14 +1430,15 @@
   "'Still early days to think about the championship' – Youngest F1 points leader Antonelli reflects on Japanese GP victory",
   "Honda ADV 160: Deliveries Start After Dealership Arrivals",
   "Tata Motors to hike car prices by up to ₹35,000 from January 1",
-  "Ola Electric vs TVS Motor Share: EV Losses, Returns and Q2 Growth"
+  "Ola Electric vs TVS Motor Share: EV Losses, Returns and Q2 Growth",
+  "Gurugram Police Acts Swiftly On Viral Reckless Driving Video"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 297,
+ "feed_turn": 298,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1700,10 +1701,11 @@
   "royalenfieldcontinentalgt750": 1797544352.0,
   "carslinedupshowroomindia": 1797546467.0,
   "tataevservice": 1797547786.0,
-  "electricscooterindiacharging": 1797529864.9887896
+  "electricscooterindiacharging": 1797549699.0,
+  "mahindrascorpioclassic": 1797561077.566959
  },
- "pub_day": "2026-12-17",
- "pub_count": 6,
+ "pub_day": "2026-12-18",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1799,9 +1801,9 @@
   "card-5249479977352571330": 24,
   "card-6771511516676234532": 24,
   "card-8348372389302926251": 8,
-  "card-8156982081275709828": 15,
+  "card-8156982081275709828": 16,
   "card-1216450176827647358": 3,
-  "card-3296220399071646674": 13,
+  "card-3296220399071646674": 14,
   "card-7314046989480481316": 6
  },
  "brand_photo_fix_v1": true,
@@ -2077,8 +2079,8 @@
   "{\"old\": \"library/kia-carens-clavis/official-1.jpg\", \"post\": \"kia-seltos-wins-indian-car-of-year\", \"remove\": true}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-17",
- "usage_minutes": 1534,
+ "usage_day": "2026-12-18",
+ "usage_minutes": 1625,
  "usage_alerts": {
   "2026-12": [
    1500
@@ -2106,8 +2108,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-17",
- "en_count": 3,
+ "en_day": "2026-12-18",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
