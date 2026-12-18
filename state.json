@@ -1062,11 +1062,11 @@
   "bb021311c87c906d",
   "fe04eabb869ec0cc",
   "fface517bf80d3c6",
-  "5b89173cb7e31392"
+  "5b89173cb7e31392",
+  "9411f795a3f17048"
  ],
  "pairs": [],
  "recent_titles": [
-  "Car hits pilgrim bus in Pala, two killed",
   "2026 Volkswagen Virtus Facelift - Top 7 Confirmed And Expected Changes",
   "Less than 10 percent of our EV buyers opt for BaaS: Mahindra CEO",
   "Updated Hyundai Santa Fe Revealed With New Design And 17-Inch Touchscreen",
@@ -1465,14 +1465,15 @@
   "Audi’s New Off-Road Rival Set for Debut by 2029",
   "Maruti Suzuki Swift VXi (O): Does This Mid-Spec Variant Hit The Sweet Spot?",
   "New Used-Car Transfer Rules To Come Into Effect From January 1, 2027",
-  "Mahindra Beacon name revealed for production-spec BE 07 SUV"
+  "Mahindra Beacon name revealed for production-spec BE 07 SUV",
+  "Up To Rs 5 Lakh Off! These 5 Electric SUVs Are Being Offered With Huge Discounts"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 313,
+ "feed_turn": 314,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1750,7 +1751,8 @@
   "marutisuzukielectricmpv": 1797611532.0,
   "audiconceptsuv": 1797614717.0,
   "marutisuzukiswift": 1797622477.0,
-  "mahindrabeaconev": 1797604328.2443273
+  "mahindrabeaconev": 1797625743.0,
+  "tataharrierev": 1797605994.3755352
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1856,8 +1858,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 10,
-  "card-3866594507887852123": 5
+  "card-1324286413460932618": 11,
+  "card-3866594507887852123": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
