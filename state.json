@@ -1035,13 +1035,14 @@
   "51a5ef2b97a80aec",
   "605de3f9409d9b09",
   "8841cd28c4204cd6",
-  "cba0a5408f15a00e"
+  "cba0a5408f15a00e",
+  "96486e2e49ad70d2",
+  "4485d5fa443815dd",
+  "a5a803144c65fc8e",
+  "8ef80cd5a4f9b256"
  ],
  "pairs": [],
  "recent_titles": [
-  "Royal Enfield Himalayan 750: Which Variant Should You Be Getting",
-  "Citroën and Jeep models in India to be pricier by up to 3% from January 1, 2027",
-  "India EV Sales Cross 10% Milestone in 2024 with Strong Growth",
   "Honda Avancier SUV: Top 5 Things to Know Ahead of Its India Arrival in 2027",
   "FIA pushing for General Motors to take Cadillac F1 majority share",
   "Nissan Tekton 7-seater Launch Date, Expected Price, Specs",
@@ -1438,14 +1439,17 @@
   "Force India unveil sleek new team livery",
   "F1 FANTASY: Take on Zhou in the Shanghai Showdown",
   "Your car, your rules? Not quite",
-  "Honda patent hints at possible supercharged Africa Twin"
+  "Honda patent hints at possible supercharged Africa Twin",
+  "ദേശീയ സരസ്‌ മേള: ഒരുക്കങ്ങള്‍ പൂര്‍ത്തിയാവുന്നു",
+  "Hyundai N announces new Purpose-Built Race Car for Entry Level Customer GT Racing",
+  "KSEB gets ₹43.62 crore central aid to set up 236 EV charging stations in Keralam | India News"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 300,
+ "feed_turn": 301,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1711,10 +1715,11 @@
   "electricscooterindiacharging": 1797549699.0,
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
-  "hondaafricatwin": 1797564492.983058
+  "hondaafricatwin": 1797584300.0,
+  "electricvehiclechargingstationindia": 1797566455.0739853
  },
  "pub_day": "2026-12-18",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1814,7 +1819,8 @@
   "card-1216450176827647358": 3,
   "card-3296220399071646674": 16,
   "card-7314046989480481316": 6,
-  "card-6493631883074129744": 1
+  "card-6493631883074129744": 2,
+  "card-1698528216754658708": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2119,7 +2125,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-18",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
