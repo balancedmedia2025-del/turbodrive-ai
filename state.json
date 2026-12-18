@@ -1063,15 +1063,19 @@
   "fe04eabb869ec0cc",
   "fface517bf80d3c6",
   "5b89173cb7e31392",
-  "9411f795a3f17048"
+  "9411f795a3f17048",
+  "176835a65652633f",
+  "2c852c9be445030e",
+  "b32516cf71d42733",
+  "04d897568f3d47d1",
+  "ca2770393e7dabca",
+  "0cf83eb61ff6afa3",
+  "649c833e2df5f7fa",
+  "b2bf76f79a62905e",
+  "645c383bd56fb077"
  ],
  "pairs": [],
  "recent_titles": [
-  "2026 Volkswagen Virtus Facelift - Top 7 Confirmed And Expected Changes",
-  "Less than 10 percent of our EV buyers opt for BaaS: Mahindra CEO",
-  "Updated Hyundai Santa Fe Revealed With New Design And 17-Inch Touchscreen",
-  "Red Bull's Frenchman ends F1 season fastest after 113 laps",
-  "1st Car Treasure Trail Made Grand Debut in Kolkata",
   "Mahindra Vision S Could Get Factory-Fitted CNG Option Like XUV 3XO ZNG",
   "Royal Enfield Interceptor 650 Twins Get Rally-Ready Custom Builds for Great Malle Rally",
   "Kia Sorento secures 5-star Bharat NCAP rating, scores 30.29 in adult occupant protection",
@@ -1466,14 +1470,19 @@
   "Maruti Suzuki Swift VXi (O): Does This Mid-Spec Variant Hit The Sweet Spot?",
   "New Used-Car Transfer Rules To Come Into Effect From January 1, 2027",
   "Mahindra Beacon name revealed for production-spec BE 07 SUV",
-  "Up To Rs 5 Lakh Off! These 5 Electric SUVs Are Being Offered With Huge Discounts"
+  "Up To Rs 5 Lakh Off! These 5 Electric SUVs Are Being Offered With Huge Discounts",
+  "India mulls easing airport slot rules for new airlines: Report",
+  "‘We were a little bit quicker than expected’ – Russell seizes opportunity to take unlikely Baku podium",
+  "PLI scheme rings in success for electronics but EVs need a helping hand",
+  "Mahindra BE.07 has been officially named the Beacon",
+  "Moto Guzzi The Trip India launch unlikely"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 314,
+ "feed_turn": 315,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1752,7 +1761,8 @@
   "audiconceptsuv": 1797614717.0,
   "marutisuzukiswift": 1797622477.0,
   "mahindrabeaconev": 1797625743.0,
-  "tataharrierev": 1797605994.3755352
+  "tataharrierev": 1797627252.0,
+  "motoguzzithetrip": 1797607898.069732
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1858,8 +1868,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 11,
-  "card-3866594507887852123": 6
+  "card-1324286413460932618": 12,
+  "card-3866594507887852123": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
