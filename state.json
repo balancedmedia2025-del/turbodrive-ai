@@ -1050,11 +1050,12 @@
   "82de7084c2e04121",
   "4c8fe174260eaec9",
   "600f9d8aea35dc60",
-  "2b46890c078f6c46"
+  "2b46890c078f6c46",
+  "f805b099312c0d32",
+  "88d6e904d3791b15"
  ],
  "pairs": [],
  "recent_titles": [
-  "Exploring North Kerala on two wheels: A weekend in the western ghats",
   "Yamaha R15 V4 Metallic Red Colour Discontinued",
   "Updated KTM 160 Duke Spotted Ahead of Launch: Likely to Get Quickshifter and Traction Control",
   "BMW iX production to end in December 2026 after five years",
@@ -1453,14 +1454,15 @@
   "KTM 490 Duke Spotted Testing Overseas: India Launch Likely in 2027",
   "SUVs Race Ahead, Rural Bikes Lag in K-Shaped India Festive Auto Market",
   "Ujjain launches 30 electric buses under PM e-Bus Seva, fares start at INR 5",
-  "Mercedes-Benz reveals post-India-EU FTA Car Prices"
+  "Mercedes-Benz reveals post-India-EU FTA Car Prices",
+  "Mercedes limits India price cuts to rebuild margins as tariffs fall"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 307,
+ "feed_turn": 308,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1732,7 +1734,8 @@
   "electriccarchargingstationeurope": 1797589824.0,
   "ktm490duke": 1797593262.0,
   "suvcarsindiashowroom": 1797604390.0,
-  "mercedesmaybachsl680": 1797584702.317025
+  "mercedesmaybachsl680": 1797604505.0,
+  "mercedesbenzshowroomindia": 1797588076.9728038
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1837,8 +1840,8 @@
   "card-7314046989480481316": 6,
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
-  "card-1765633096336603968": 6,
-  "card-1324286413460932618": 4
+  "card-1765633096336603968": 7,
+  "card-1324286413460932618": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
