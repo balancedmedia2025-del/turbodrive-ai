@@ -1081,11 +1081,12 @@
   "a8a1f818b8c36038",
   "cef23211936c65a9",
   "adbcc4d1c21092f8",
-  "91619088b58ee4fb"
+  "91619088b58ee4fb",
+  "9bdac2a7a9aca903",
+  "3d559b927807125a"
  ],
  "pairs": [],
  "recent_titles": [
-  "E-Went plans Rs 40 cr equity raise for EV expansion, targets fully made-in-India e-scooter by 2030",
   "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?",
   "MSRTC launches AC electric bus services on Nagpur-Gadchiroli route",
   "Honda Avancier India Launch – 10 Biggest Questions Answered",
@@ -1484,14 +1485,15 @@
   "Mahindra's Upcoming 2027 Launches – Vision S, BE 07, Scorpio Lifestyler, Vision T and More",
   "Mercedes: Ferrari still the benchmark on straight-line speed – but not in the races",
   "India-EU FTA Signed: Regulations Simplified",
-  "Bajaj Dual-Sport Motorcycle Spotted Testing in Brazil"
+  "Bajaj Dual-Sport Motorcycle Spotted Testing in Brazil",
+  "Rethinking Highway Concessions – The BOT (Toll-cum-Annuity) Model"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 317,
+ "feed_turn": 318,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1773,7 +1775,8 @@
   "tataharrierev": 1797627252.0,
   "motoguzzithetrip": 1797627790.0,
   "mahindraupcomingcars2027": 1797629165.0,
-  "bajajadventurebike": 1797611219.4107766
+  "bajajadventurebike": 1797631063.0,
+  "nationalhighwaytollplazaindia": 1797612899.014832
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1879,8 +1882,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 14,
-  "card-3866594507887852123": 9
+  "card-1324286413460932618": 15,
+  "card-3866594507887852123": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
