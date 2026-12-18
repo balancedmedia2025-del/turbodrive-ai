@@ -1055,12 +1055,12 @@
   "88d6e904d3791b15",
   "c5213991e7a147b0",
   "de3f7c3ae573c3a0",
-  "d55625e41144f16f"
+  "d55625e41144f16f",
+  "023bed04e259c628",
+  "a77006b253f326ce"
  ],
  "pairs": [],
  "recent_titles": [
-  "Updated KTM 160 Duke Spotted Ahead of Launch: Likely to Get Quickshifter and Traction Control",
-  "BMW iX production to end in December 2026 after five years",
   "Pay First, Ask Later: Why E-Challan Enforcement Needs Grievance System",
   "KTM Adventure Rally Kerala Dates Announced",
   "More sprints and engine tweaks - what's new in F1 in 2027?",
@@ -1458,14 +1458,16 @@
   "Ujjain launches 30 electric buses under PM e-Bus Seva, fares start at INR 5",
   "Mercedes-Benz reveals post-India-EU FTA Car Prices",
   "Mercedes limits India price cuts to rebuild margins as tariffs fall",
-  "Maruti YMC 7-seater MPV India Launch in Q3, 2027"
+  "Maruti YMC 7-seater MPV India Launch in Q3, 2027",
+  "EV market sees record sales in 2026 driven by legacy brands, but speed bumps persist",
+  "Audi’s New Off-Road Rival Set for Debut by 2029"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 309,
+ "feed_turn": 310,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1740,7 +1742,8 @@
   "mercedesmaybachsl680": 1797604505.0,
   "mercedesbenzshowroomindia": 1797611211.0,
   "mercedesamgg63": 1797607963.0,
-  "marutisuzukielectricmpv": 1797591727.6077297
+  "marutisuzukielectricmpv": 1797611532.0,
+  "audiconceptsuv": 1797594904.5878763
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1846,8 +1849,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 6,
-  "card-3866594507887852123": 1
+  "card-1324286413460932618": 7,
+  "card-3866594507887852123": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
