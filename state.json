@@ -1088,11 +1088,13 @@
   "267767f5a6837b8a",
   "e30a3cd2237bcc43",
   "33313b0e9a9e0559",
-  "9b22f383258f36b1"
+  "9b22f383258f36b1",
+  "07d53a949a8b47ab",
+  "b2dd7127cfdffefb",
+  "791ff860f440ab32"
  ],
  "pairs": [],
  "recent_titles": [
-  "Maruti Suzuki 800 Becomes First Indian Car to Receive FIVA Heritage Award",
   "From Karting To Formula Racing: How To Become A Professional Racer In India",
   "Kia Sorento Becomes First SUV in Its Segment to Get 5-Star BCNAP Rating",
   "Why McLaren is fighting Lando Norris’ Abu Dhabi penalty, and what happens next",
@@ -1490,14 +1492,15 @@
   "Bajaj Dual-Sport Motorcycle Spotted Testing in Brazil",
   "The Legends League – A second chance to play F1 Fantasy this season",
   "Production Mahindra BE.07 Named Beacon; 7-Seat EV To Debut On January 11",
-  "TVS Jupiter price in Kerala - Jupiter On road price in Kochi"
+  "TVS Jupiter price in Kerala - Jupiter On road price in Kochi",
+  "Mercedes-Benz G-Wagon Gets Rs 40 Lakh Price Cut! Massive Price Cuts After India-EU FTA Deal"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 319,
+ "feed_turn": 320,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1885,8 +1888,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 16,
-  "card-3866594507887852123": 11
+  "card-1324286413460932618": 17,
+  "card-3866594507887852123": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
