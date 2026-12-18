@@ -1048,12 +1048,12 @@
   "53eb3fcfcc92369a",
   "241aaf9a9502fc33",
   "82de7084c2e04121",
-  "4c8fe174260eaec9"
+  "4c8fe174260eaec9",
+  "600f9d8aea35dc60",
+  "2b46890c078f6c46"
  ],
  "pairs": [],
  "recent_titles": [
-  "ഹായിലിലെ മണലാരണ്യത്തിലൂടെ സൗദി നിർമ്മിത ഇലക്ട്രിക് കാർ ഓടിച്ച് ടൂറിസം മന്ത്രി",
-  "Scrambler 400 X spy shots: what the T40 TFT update brings",
   "Exploring North Kerala on two wheels: A weekend in the western ghats",
   "Yamaha R15 V4 Metallic Red Colour Discontinued",
   "Updated KTM 160 Duke Spotted Ahead of Launch: Likely to Get Quickshifter and Traction Control",
@@ -1451,14 +1451,16 @@
   "Want An SUV Under Rs 50 Lakh? These 6 New Models Could Be Worth Waiting For!",
   "Staff shortage, fuel curbs paralyse Kakkanad RTO enforcement wing",
   "KTM 490 Duke Spotted Testing Overseas: India Launch Likely in 2027",
-  "SUVs Race Ahead, Rural Bikes Lag in K-Shaped India Festive Auto Market"
+  "SUVs Race Ahead, Rural Bikes Lag in K-Shaped India Festive Auto Market",
+  "Ujjain launches 30 electric buses under PM e-Bus Seva, fares start at INR 5",
+  "Mercedes-Benz reveals post-India-EU FTA Car Prices"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 306,
+ "feed_turn": 307,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1729,7 +1731,8 @@
   "genesisgv80": 1797588220.0,
   "electriccarchargingstationeurope": 1797589824.0,
   "ktm490duke": 1797593262.0,
-  "suvcarsindiashowroom": 1797578625.529233
+  "suvcarsindiashowroom": 1797604390.0,
+  "mercedesmaybachsl680": 1797584702.317025
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1834,8 +1837,8 @@
   "card-7314046989480481316": 6,
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
-  "card-1765633096336603968": 5,
-  "card-1324286413460932618": 3
+  "card-1765633096336603968": 6,
+  "card-1324286413460932618": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
