@@ -1083,12 +1083,15 @@
   "adbcc4d1c21092f8",
   "91619088b58ee4fb",
   "9bdac2a7a9aca903",
-  "f19ef87f0637af88"
+  "f19ef87f0637af88",
+  "53be18f699663221",
+  "267767f5a6837b8a",
+  "e30a3cd2237bcc43",
+  "33313b0e9a9e0559",
+  "9b22f383258f36b1"
  ],
  "pairs": [],
  "recent_titles": [
-  "MSRTC launches AC electric bus services on Nagpur-Gadchiroli route",
-  "Honda Avancier India Launch – 10 Biggest Questions Answered",
   "Maruti Suzuki 800 Becomes First Indian Car to Receive FIVA Heritage Award",
   "From Karting To Formula Racing: How To Become A Professional Racer In India",
   "Kia Sorento Becomes First SUV in Its Segment to Get 5-Star BCNAP Rating",
@@ -1485,14 +1488,16 @@
   "Mercedes: Ferrari still the benchmark on straight-line speed – but not in the races",
   "India-EU FTA Signed: Regulations Simplified",
   "Bajaj Dual-Sport Motorcycle Spotted Testing in Brazil",
-  "The Legends League – A second chance to play F1 Fantasy this season"
+  "The Legends League – A second chance to play F1 Fantasy this season",
+  "Production Mahindra BE.07 Named Beacon; 7-Seat EV To Debut On January 11",
+  "TVS Jupiter price in Kerala - Jupiter On road price in Kochi"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 318,
+ "feed_turn": 319,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1616,7 +1621,6 @@
   "herovidaev": 1796762922.0,
   "mgehubevchargingapp": 1796763439.0,
   "hyundaibayon": 1796764047.0,
-  "tvsjupiter125": 1796764000.0,
   "ubercarindiaairport": 1796769168.0,
   "dhlelectricvehiclebatterylogisticscenterindia": 1796769072.0,
   "skodaoctavia": 1796767204.0,
@@ -1881,8 +1885,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 15,
-  "card-3866594507887852123": 10
+  "card-1324286413460932618": 16,
+  "card-3866594507887852123": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
