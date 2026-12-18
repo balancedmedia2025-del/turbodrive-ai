@@ -1060,11 +1060,11 @@
   "a77006b253f326ce",
   "82731576ad3b660d",
   "bb021311c87c906d",
-  "fe04eabb869ec0cc"
+  "fe04eabb869ec0cc",
+  "fface517bf80d3c6"
  ],
  "pairs": [],
  "recent_titles": [
-  "KTM Adventure Rally Kerala Dates Announced",
   "More sprints and engine tweaks - what's new in F1 in 2027?",
   "Car hits pilgrim bus in Pala, two killed",
   "2026 Volkswagen Virtus Facelift - Top 7 Confirmed And Expected Changes",
@@ -1463,14 +1463,15 @@
   "Maruti YMC 7-seater MPV India Launch in Q3, 2027",
   "EV market sees record sales in 2026 driven by legacy brands, but speed bumps persist",
   "Audi’s New Off-Road Rival Set for Debut by 2029",
-  "Maruti Suzuki Swift VXi (O): Does This Mid-Spec Variant Hit The Sweet Spot?"
+  "Maruti Suzuki Swift VXi (O): Does This Mid-Spec Variant Hit The Sweet Spot?",
+  "New Used-Car Transfer Rules To Come Into Effect From January 1, 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 311,
+ "feed_turn": 312,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1747,7 +1748,7 @@
   "mercedesamgg63": 1797607963.0,
   "marutisuzukielectricmpv": 1797611532.0,
   "audiconceptsuv": 1797614717.0,
-  "marutisuzukiswift": 1797599583.3733873
+  "marutisuzukiswift": 1797622477.0
  },
  "pub_day": "2026-12-18",
  "pub_count": 6,
@@ -1853,8 +1854,8 @@
   "card-6493631883074129744": 2,
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
-  "card-1324286413460932618": 8,
-  "card-3866594507887852123": 3
+  "card-1324286413460932618": 9,
+  "card-3866594507887852123": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
