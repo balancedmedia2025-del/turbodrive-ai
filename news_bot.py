@@ -289,10 +289,13 @@ def swap_photos(st):
     todo = [w for w in swaps if json.dumps(w, sort_keys=True) not in done]
     if not todo or DRY_RUN or not ENV("BLOG_ID_ML"):
         return
-    blog = ENV("BLOG_ID_ML")
-    res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
-                                                         "fetchBodies": "true", "maxResults": 100})
+    cache = {}
     for w in todo:
+        blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if w.get("blog") == "en" else ENV("BLOG_ID_ML")
+        if blog not in cache:
+            cache[blog] = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                                          "fetchBodies": "true", "maxResults": 100})
+        res = cache[blog]
         for p in res.get("items", []):
             if w["post"] not in p.get("url", ""):
                 continue

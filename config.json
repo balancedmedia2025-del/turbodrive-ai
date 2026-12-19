@@ -2581,10 +2581,17 @@
       "ലൈസൻസ്"
     ],
     "toll-plaza": [
-      "toll",
-      "fastag",
       "toll plaza",
-      "ടോൾ"
+      "toll booth",
+      "toll rate",
+      "toll fee",
+      "fastag",
+      "mlff",
+      "ടോൾ പ്ലാസ",
+      "ടോൾ ബൂത്ത്",
+      "ടോൾ നിരക്ക്",
+      "ടോൾ പിരിവ്",
+      "ഫാസ്ടാഗ്"
     ],
     "ev-charging": [
       "charging",
@@ -2817,6 +2824,19 @@
       "post": "kia-seltos-wins-indian-car-of-year",
       "old": "library/kia-carens-clavis/official-1.jpg",
       "remove": true
+    },
+    {
+      "post": "maruti-wagon-r-27-years-india",
+      "old": "toll-plaza",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-wagonr/20261215170819.jpg",
+      "caption": "Maruti Suzuki Wagon R (ചിത്രം: Suzuki)"
+    },
+    {
+      "blog": "en",
+      "post": "maruti-wagon-r-27-years-every-generation",
+      "old": "toll-plaza",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-wagonr/20261215170819.jpg",
+      "caption": "Maruti Suzuki Wagon R (Photo: Suzuki)"
     }
   ],
   "pr_senders": [
