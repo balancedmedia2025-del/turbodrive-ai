@@ -1103,15 +1103,17 @@
   "6a28bc7646b0089b",
   "421d000977c894fd",
   "28b71141b727706a",
-  "957b8093fb01026f"
+  "957b8093fb01026f",
+  "78e879e26ce2efd5",
+  "6c9ad8ebc3fbee1c",
+  "c3ddc455d60a5fea",
+  "d14d6f7aa28e088c",
+  "87f5d203f573c879",
+  "b780a1c25109737a",
+  "c8a901c684e00516"
  ],
  "pairs": [],
  "recent_titles": [
-  "All you need to know about Volkswagen Virtus facelift ahead of launch",
-  "Sleduj Motorsport Online | Live Stream | DAZN SK",
-  "MotoHaus To Launch 'Tromox' Electric Dirt Bike In India On December 11",
-  "Chinese brands take aim at Australia's beloved 'ute' trucks",
-  "e-Sprinto Appoints Praveen Nagpal As Senior Vice President To Lead B2C Expansion",
   "Casino Sponsorship in Formula 1: From Early Partnerships to Modern Racing",
   "Hyundai Ni1i 7-Seater SUV Expected Launch Timeline, Hybrid and Diesel Details",
   "Toyota Innova Hycross Facelift Top ZX Variant Explained: Should You Go All Out To Get All The Gizmos On Offer?",
@@ -1506,14 +1508,19 @@
   "ചേരാനെല്ലൂര്‍ അപകടം; പതിനേഴുകാരന്‍ ഓടിച്ച കാറിന്റെ ആര്‍സി റദ്ദാക്കി",
   "Pending Traffic Challans Will Block Vehicle Ownership Transfer From January 1, 2027",
   "KTM 490 Duke Spied In Near-Production Guise With All-New Twin-Cylinder Engine",
-  "Audi is finally making a Mercedes-Benz G-Class Rival"
+  "Audi is finally making a Mercedes-Benz G-Class Rival",
+  "Kerala judge Mercedes registration cancelled after fatal crash",
+  "Kerala MVD invokes juvenile driving law to cancel judge's Mercedes registration",
+  "4 New MG Hybrid and Electric Cars Confirmed For 2027",
+  "How to play: Pick five drivers and a team",
+  "VinFast Shifts Strategy, Plans Two India-Specific Electric Vehicles"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 324,
+ "feed_turn": 325,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1796,10 +1803,11 @@
   "mahindraupcomingcars2027": 1797629165.0,
   "bajajadventurebike": 1797631063.0,
   "nationalhighwaytollplazaindia": 1797632765.0,
-  "audioffroadsuv": 1797652575.7777889
+  "audioffroadsuv": 1797672399.0,
+  "vinfastvf6electricsuv": 1797654276.1996686
  },
  "pub_day": "2026-12-19",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1905,7 +1913,8 @@
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
-  "card-8440025012227036887": 2
+  "card-8440025012227036887": 3,
+  "card-57083026363649529": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2211,7 +2220,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-19",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
