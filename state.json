@@ -1131,7 +1131,8 @@
   "b633fb3a12bee172",
   "a80f249b90b878f7",
   "b051bbe9c36d88a4",
-  "69a46db5a9f85fa7"
+  "69a46db5a9f85fa7",
+  "7c9c996175699bd8"
  ],
  "pairs": [
   {
@@ -1146,7 +1147,6 @@
   }
  ],
  "recent_titles": [
-  "Car Sales November 2026 – Maruti Suzuki Dominates, Tata Retains No. 2 as Industry Grows 6% YoY",
   "Electric BMW M3 Touring spied testing",
   "BMW iX Production to End on December 31 – Electric SUV Delisted in India",
   "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November",
@@ -1545,14 +1545,15 @@
   "Delhi EV registrations rise more than 51% to 108K so far this year",
   "Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch",
   "Toyota Innova Hycross G Base Variant: What Do You Get For Rs 19.99 Lakh?",
-  "Over 50% Spike: Delhi Crosses 1 Lakh EV Registrations This Year As New Policy Fuels Demand"
+  "Over 50% Spike: Delhi Crosses 1 Lakh EV Registrations This Year As New Policy Fuels Demand",
+  "Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 338,
+ "feed_turn": 339,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1840,7 +1841,8 @@
   "suzukiaccess125": 1797683868.0,
   "busbodybuildingindia": 1797683892.0,
   "hyundaicretakiaseltos": 1797667052.8803525,
-  "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0
+  "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0,
+  "byddenzazracing": 1797688454.274405
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1950,8 +1952,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 14,
-  "card-5665862414966365665": 13
+  "card-57083026363649529": 15,
+  "card-5665862414966365665": 14
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
