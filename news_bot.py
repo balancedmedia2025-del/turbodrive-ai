@@ -3239,6 +3239,29 @@ def english_from_urls(st):
         log(f"🇬🇧 English edition published (asked for): {en_post.get('url', '')}")
 
 
+def custom_pairs(st):
+    """Link a Malayalam post and its English edition that were posted separately:
+    config.json -> custom_pairs ({"ml": path, "en": path}). Each pair is added once;
+    link_published_pairs then adds the 'Read in English' / Malayalam links when both are live."""
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
+    if DRY_RUN or not (ml_blog and en_blog):
+        return
+    done = st.setdefault("custom_pairs_done", [])
+    for x in CONFIG.get("custom_pairs", []):
+        key = f"{x.get('ml')}|{x.get('en')}"
+        if key in done:
+            continue
+        try:
+            ml = blogger("GET", f"/blogs/{ml_blog}/posts/bypath", params={"path": x["ml"], "view": "ADMIN"})
+            en = blogger("GET", f"/blogs/{en_blog}/posts/bypath", params={"path": x["en"], "view": "ADMIN"})
+        except Exception:
+            continue  # not published yet: try again next run
+        if ml.get("id") and en.get("id"):
+            st.setdefault("pairs", []).append({"ml": ml["id"], "en": en["id"], "t": time.time()})
+            done.append(key)
+            log(f"🔗 Paired Malayalam ↔ English: {ml.get('title', '')[:70]}")
+
+
 def custom_posts(st):
     """Articles Kevin asks for in chat: config.json -> custom_posts, each posted once (live)."""
     ml_blog = ENV("BLOG_ID_ML")
@@ -3519,6 +3542,10 @@ def main():
             custom_posts(st)
         except Exception as ex:
             log(f"❌ Asked-for article failed: {str(ex)[:150]}")
+        try:
+            custom_pairs(st)
+        except Exception as ex:
+            log(f"❌ Pairing failed: {str(ex)[:150]}")
         try:
             quality_cleanup(st)
             move_to_drafts(st)

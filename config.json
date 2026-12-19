@@ -2981,5 +2981,11 @@
       "blog": "ml",
       "path": "/2026/12/india-eu-fta-luxury-car-import-duty.html"
     }
+  ],
+  "custom_pairs": [
+    {
+      "ml": "/2026/12/maruti-wagon-r-27-years-india-generations.html",
+      "en": "/2026/12/maruti-wagon-r-27-years-every-generation.html"
+    }
   ]
 }
