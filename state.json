@@ -1161,7 +1161,9 @@
   "23d28b97dcc4442c",
   "7fc556648a251ea6",
   "349fd65bafd96fd6",
-  "8dbb88a9e1c65c6f"
+  "8dbb88a9e1c65c6f",
+  "923c5398d27473a3",
+  "3364075dc250f866"
  ],
  "pairs": [
   {
@@ -1176,7 +1178,6 @@
   }
  ],
  "recent_titles": [
-  "EV demand exceeds supply, limiting electric vehicle penetration: Report",
   "Indian Racing Festival draws over 18,000 spectators at Navi Mumbai Street Circuit debut",
   "Mahindra expands premium in-car entertainment features in XEV 9e",
   "TVS Motor Company Launches New Jupiter 125",
@@ -1575,14 +1576,15 @@
   "Mahindra Teases New Electric SUV, Beacon: Launch Date, Expected Price, Features",
   "Delhi EV registrations jump 52 pc in 2026",
   "Delhi: Electric Two-Wheeler Registrations Witness 30 Percent Surge",
-  "2027 Car Launches Across Mass-Market, EV, and Luxury Segments | Automotive and Technology - News and Reviews"
+  "2027 Car Launches Across Mass-Market, EV, and Luxury Segments | Automotive and Technology - News and Reviews",
+  "ലൈസന്‍സ് സസ്‌പെന്‍ഡ് ചെയ്തതായി സന്ദേശം; ക്ലിക്ക് ചെയ്യരുത്; മുന്നറിയിപ്പുമായി മോട്ടോര്‍ വാഹന വകുപ്പ്"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 346,
+ "feed_turn": 347,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1620,7 +1622,7 @@
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796721082.0,
   "tatasafariev": 1797700561.2427797,
-  "tatasafari": 1797293591.0,
+  "tatasafari": 1797722043.0,
   "autoexponewdelhi": 1796978498.0,
   "kiaseltosindia": 1796721080.0,
   "electricbusindia": 1796759197.0,
@@ -1984,8 +1986,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 22,
-  "card-5665862414966365665": 21
+  "card-57083026363649529": 23,
+  "card-5665862414966365665": 22
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
