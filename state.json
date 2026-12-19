@@ -1093,13 +1093,13 @@
   "b2dd7127cfdffefb",
   "791ff860f440ab32",
   "23ab1771e6e0b748",
-  "f0d2db3c37997948"
+  "f0d2db3c37997948",
+  "d9b9a2fc6b30d773",
+  "b4d74a7a49036033",
+  "4658325b7a8a7535"
  ],
  "pairs": [],
  "recent_titles": [
-  "From Karting To Formula Racing: How To Become A Professional Racer In India",
-  "Kia Sorento Becomes First SUV in Its Segment to Get 5-Star BCNAP Rating",
-  "Why McLaren is fighting Lando Norris’ Abu Dhabi penalty, and what happens next",
   "JLR India Conclude Nationwide Holiday Service Clinic 2026",
   "KYT Helmets Launches Trailmaster And NM-1 In India",
   "Verstappen Racing unveils Red Bull livery for 2027 Daytona 24 Hours GT3 entry",
@@ -1496,14 +1496,17 @@
   "Production Mahindra BE.07 Named Beacon; 7-Seat EV To Debut On January 11",
   "TVS Jupiter price in Kerala - Jupiter On road price in Kochi",
   "Mercedes-Benz G-Wagon Gets Rs 40 Lakh Price Cut! Massive Price Cuts After India-EU FTA Deal",
-  "MVD Suspends Registration of Mercedes-Benz Owned by Additional Judge in Cheranalloor Fatal Accident"
+  "MVD Suspends Registration of Mercedes-Benz Owned by Additional Judge in Cheranalloor Fatal Accident",
+  "Car battery runs out? Find EV charging stations near you: Where Rajasthan will get them, charging time and ...",
+  "Upcoming Cars and Bikes in India in 2027: Quarter-Wise Launch Calendar",
+  "Did India switch to EVs in 2026? What car and two-wheeler buyers chose"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 321,
+ "feed_turn": 322,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1547,7 +1550,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1797249677.0,
+  "electriccarchargingstationindia": 1797649034.1682107,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -1788,7 +1791,7 @@
   "nationalhighwaytollplazaindia": 1797632765.0
  },
  "pub_day": "2026-12-19",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1892,7 +1895,8 @@
   "card-1698528216754658708": 3,
   "card-1765633096336603968": 7,
   "card-1324286413460932618": 18,
-  "card-3866594507887852123": 13
+  "card-3866594507887852123": 14,
+  "card-2211893101030739703": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2183,7 +2187,8 @@
   "2566616546424214925",
   "7168602152102725415",
   "9054178026671920236",
-  "1216450176827647358"
+  "1216450176827647358",
+  "5578113578978510390"
  ],
  "caption_attr_done": true,
  "comparison_done": [
@@ -2209,7 +2214,9 @@
   "top-cars-nov-2026-en",
   "axor-doomsday-en",
   "upcoming-cars-2027-ml",
-  "upcoming-cars-2027-en"
+  "upcoming-cars-2027-en",
+  "wagon-r-27-years-ml",
+  "wagon-r-27-years-en"
  ],
  "names_done": [
   "1043131915395636206",
@@ -2232,5 +2239,6 @@
   "ml:/2026/12/maruti-suzuki-car-price-hike-january_01624863205.html",
   "ml:/2026/12/honda-qc3-electric-scooter-showroom.html",
   "ml:/2026/12/india-eu-fta-luxury-car-import-duty.html"
- ]
+ ],
+ "custom_pairs_done": []
 }
