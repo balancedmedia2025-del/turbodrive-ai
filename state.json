@@ -1155,7 +1155,11 @@
   "f8a7986c26e6b963",
   "38e46bda6fa4f9b0",
   "b94d886da5bf6bb9",
-  "d81f39b35517138f"
+  "d81f39b35517138f",
+  "63884cc9ff52064a",
+  "730ab9a9afc36e24",
+  "23d28b97dcc4442c",
+  "7fc556648a251ea6"
  ],
  "pairs": [
   {
@@ -1170,8 +1174,6 @@
   }
  ],
  "recent_titles": [
-  "Volkswagen Virtus Facelift Launch Tomorrow: Expected Price, Features and Engine Details",
-  "ആന വണ്ടികൾക്കെല്ലാം തട്ടിക്കൂട്ട് ഫിറ്റ്നസ് ടെസ്റ്റ് - LOCAL - KOLLAM",
   "JSW to raise stake in MG Motor India to 47.5%, overtake China's SAIC Motor",
   "Govt unveils new highway PPP model for projects with low traffic density",
   "EV demand exceeds supply, limiting electric vehicle penetration: Report",
@@ -1569,14 +1571,16 @@
   "Football legend José Mourinho on his love for F1",
   "Mahindra Beacon: All You Need To Know About The Upcoming Electric SUV",
   "Ruhaan Alva Wins Indian Racing Festival's 100th Race at BIC",
-  "Skoda Epiq 2027: Price Rs 15-23 Lakh, Launch December 2027"
+  "Skoda Epiq 2027: Price Rs 15-23 Lakh, Launch December 2027",
+  "Mahindra Teases New Electric SUV, Beacon: Launch Date, Expected Price, Features",
+  "Delhi EV registrations jump 52 pc in 2026"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 344,
+ "feed_turn": 345,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1867,7 +1871,8 @@
   "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0,
   "byddenzazracing": 1797708258.0,
   "harleydavidsonx440": 1797715068.0,
-  "skodaepiq": 1797697093.124492
+  "skodaepiq": 1797716908.0,
+  "electricvehicleschargingdelhi": 1797699167.0513322
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1977,8 +1982,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 20,
-  "card-5665862414966365665": 19
+  "card-57083026363649529": 21,
+  "card-5665862414966365665": 20
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
