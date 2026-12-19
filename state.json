@@ -1127,7 +1127,8 @@
   "073848a4a8a5d48d",
   "7fb09746c78836ad",
   "3490ae2dd640c077",
-  "954e517cb701b59d"
+  "954e517cb701b59d",
+  "b633fb3a12bee172"
  ],
  "pairs": [
   {
@@ -1142,7 +1143,6 @@
   }
  ],
  "recent_titles": [
-  "How India's CAFE 3 Rules (2027 to 2032) Will Impact Car Prices",
   "Royal Enfield Flying Flea S6 India Launch Likely in Q2 2027",
   "2026 Honda Alpha Ultra Top Variant Explained: Most Tech-Loaded Honda SUV",
   "Honda WR-V Could Return to India in 2028: Expected Price and Details",
@@ -1541,14 +1541,15 @@
   "Korean Vehicles From Hyundai, Kia Set India Sales Record",
   "സ്‌കൂൾ സമയത്ത് ടിപ്പറുകളുടെ മരണപ്പാച്ചിൽ; നാല് വാഹനങ്ങൾ പിടികൂടി | പാറശ്ശാലയിൽ സ്‌കൂൾ സമയത്ത് ചരക്കുനീക്കം: നാല് ടിപ്പർ ലോറികൾക്ക് പിഴ",
   "Delhi government puts new traffic challan system on hold over lawyers’ objections",
-  "Battery Smart files Rs 1,650 crore IPO as India’s EV market expands"
+  "Battery Smart files Rs 1,650 crore IPO as India’s EV market expands",
+  "Delhi EV registrations rise more than 51% to 108K so far this year"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 335,
+ "feed_turn": 336,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1836,7 +1837,7 @@
   "suzukiaccess125": 1797683868.0,
   "busbodybuildingindia": 1797683892.0,
   "hyundaicretakiaseltos": 1797667052.8803525,
-  "batterysmartelectricscooterbatteryswappingstationindia": 1797673958.6370683
+  "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1946,8 +1947,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 11,
-  "card-5665862414966365665": 10
+  "card-57083026363649529": 12,
+  "card-5665862414966365665": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
