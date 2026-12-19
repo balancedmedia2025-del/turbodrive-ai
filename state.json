@@ -1115,11 +1115,12 @@
   "2ad1c3182b8cab02",
   "a3312de62e0864e2",
   "010ca3f6ab378ecf",
-  "4b4c2f10b1167938"
+  "4b4c2f10b1167938",
+  "1533eb309189b7b0",
+  "69be2f28110b3a80"
  ],
  "pairs": [],
  "recent_titles": [
-  "Updated Bajaj Pulsar NS160 reached dealerships ahead of launch",
   "Ford to Mahindra XUV 7XO: Bought in Kerala, registered in Bangalore",
   "Indian Motorcycle Of The Year 2027: Final Contenders Are Here!",
   "SWITCH Mobility Secures 593 Electric Bus Order Under PM-eBus Sewa Tender 3",
@@ -1518,14 +1519,15 @@
   "VinFast Shifts Strategy, Plans Two India-Specific Electric Vehicles",
   "Mahindra names flagship electric SUV Beacon, to unveil on January 11",
   "Mahindra BE07 Gets A New Name! Meet The Beacon, Unveiling On January 11",
-  "Royal Enfield Hunter 350 price in Bhubaneswar - December 2026 on road price of Hunter 350 in Bhubaneswar"
+  "Royal Enfield Hunter 350 price in Bhubaneswar - December 2026 on road price of Hunter 350 in Bhubaneswar",
+  "Delhi CM meets auto, taxi unions; directs constitution of Driver Welfare Board by Jan"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 328,
+ "feed_turn": 329,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1919,8 +1921,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 4,
-  "card-5665862414966365665": 3
+  "card-57083026363649529": 5,
+  "card-5665862414966365665": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
