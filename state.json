@@ -1147,7 +1147,9 @@
   "c4dee78b0e3e083f",
   "01ee2bea14c8c0ae",
   "e9204702e8b3668e",
-  "43213728cafdd1d6"
+  "43213728cafdd1d6",
+  "f22a50b47a31aa97",
+  "d10eee646eb3f640"
  ],
  "pairs": [
   {
@@ -1162,8 +1164,6 @@
   }
  ],
  "recent_titles": [
-  "BMW cars to cost more in India from New Year, company announces up to 3% price hike citing rising costs",
-  "US House Passes Bill To Ban Chinese Cars For 15 Years; BYD And Geely Face Market Exclusion",
   "BMW iX Production Ends In 2026; Delisted From India Website",
   "‘Find the bus, win a gift’: Residents mock authorities over missing services",
   "Onam Accounts for 35%–45% of Kerala Digital-Device Sales Value",
@@ -1561,14 +1561,16 @@
   "Kerala HC chauffeurs move plea against ’inhumane' working conditions",
   "How do you police AI in Formula 1? For the FIA, the answer involves a stopwatch",
   "Tata Motors’ Upcoming 2027 Launches: Next-Gen Nexon, Safari EV, Avinya X and More",
-  "New-Gen Kia Sonet Coming Sooner Than Expected – What We Know"
+  "New-Gen Kia Sonet Coming Sooner Than Expected – What We Know",
+  "Metro Cities vs Rural Villages: Where Are Two-Wheeler Sales Really Growing?",
+  "Harley-Davidson X440 gets benefits of up to ₹17,000; prices start at ₹2.35 lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 342,
+ "feed_turn": 343,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1663,7 +1665,7 @@
   "toyotainnovahycross": 1797705091.0,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
-  "kiasonet": 1797693543.807394,
+  "kiasonet": 1797713347.0,
   "tatanexonev": 1796978481.0,
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
@@ -1857,7 +1859,8 @@
   "busbodybuildingindia": 1797683892.0,
   "hyundaicretakiaseltos": 1797667052.8803525,
   "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0,
-  "byddenzazracing": 1797708258.0
+  "byddenzazracing": 1797708258.0,
+  "harleydavidsonx440": 1797695261.1759124
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1967,8 +1970,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 18,
-  "card-5665862414966365665": 17
+  "card-57083026363649529": 19,
+  "card-5665862414966365665": 18
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
