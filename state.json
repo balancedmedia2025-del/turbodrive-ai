@@ -1134,7 +1134,8 @@
   "69a46db5a9f85fa7",
   "7c9c996175699bd8",
   "a51b202eadbae987",
-  "512d32b90315a5c9"
+  "512d32b90315a5c9",
+  "2fc6ec1ac8f94d0a"
  ],
  "pairs": [
   {
@@ -1149,7 +1150,6 @@
   }
  ],
  "recent_titles": [
-  "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November",
   "2027 Maruti Fronx Facelift – Top 10 Questions Answered",
   "Best Bikes Under Rs. 2.5 Lakh: From Royal Enfield Classic 350 To Bajaj Pulsar NS200",
   "India’s EV revolution gathers pace; time for ecosystem to catch up | Policy Circle",
@@ -1548,14 +1548,15 @@
   "Over 50% Spike: Delhi Crosses 1 Lakh EV Registrations This Year As New Policy Fuels Demand",
   "Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring",
   "India's Best City EV Below Rs 10L, 15L, 20L, 25L & 30L (On-Road)",
-  "Planning To Buy A Tata Sierra? Here's Its On-Road Price In These Top Cities Broken Down"
+  "Planning To Buy A Tata Sierra? Here's Its On-Road Price In These Top Cities Broken Down",
+  "Hyundai Creta Electric On Road Price Surajpur Dec 2026 - ₹19.57L"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 340,
+ "feed_turn": 341,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1603,7 +1604,7 @@
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
-  "hyundaicretaelectric": 1797420372.0,
+  "hyundaicretaelectric": 1797691868.3171031,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1797540919.0,
   "bharatmobilityglobalexpo": 1797461438.0,
@@ -1655,7 +1656,7 @@
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
   "tatasierraev": 1796710581.581725,
-  "tatasierra": 1797689789.1402519,
+  "tatasierra": 1797711474.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1796732569.0,
@@ -1954,8 +1955,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 16,
-  "card-5665862414966365665": 15
+  "card-57083026363649529": 17,
+  "card-5665862414966365665": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
