@@ -2837,6 +2837,19 @@
       "old": "toll-plaza",
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-wagonr/20261215170819.jpg",
       "caption": "Maruti Suzuki Wagon R (Photo: Suzuki)"
+    },
+    {
+      "post": "maruti-wagon-r-27-years-india",
+      "old": "maruti-suzuki-wagonr/20261215170819",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg",
+      "caption": "Maruti Wagon R @ 27: 1999 മുതൽ 2026 വരെ (TurboDrive India)"
+    },
+    {
+      "blog": "en",
+      "post": "maruti-wagon-r-27-years-every-generation",
+      "old": "maruti-wagon-r-27-years-india-card",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg",
+      "caption": "Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)"
     }
   ],
   "pr_senders": [
