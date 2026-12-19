@@ -1121,18 +1121,24 @@
   "a07bad49a0a1c4e8",
   "09a0921c3a2f05df",
   "60ab4fe6d8964cac",
-  "0597da7862b03496"
+  "0597da7862b03496",
+  "5748f0847b8a586d",
+  "bc2949a1ad23bf0f",
+  "073848a4a8a5d48d"
  ],
  "pairs": [
   {
    "ml": "596436677399745386",
    "en": "4573568979376642573",
    "t": 1797664093.6485622
+  },
+  {
+   "ml": "2018528023751493718",
+   "en": "4231256601989842873",
+   "t": 1797667053.919093
   }
  ],
  "recent_titles": [
-  "SWITCH Mobility Secures 593 Electric Bus Order Under PM-eBus Sewa Tender 3",
-  "Illegal vehicle modifications can nullify insurance claims: Kerala HC",
   "Best Performance And Maxi-Style Scooters Under ₹1.60 Lakh",
   "Global EV sales hit 2026 high in November as Europe offsets China weakness",
   "ആഘോഷങ്ങൾ അരികെ; ‘മൂന്നാം കണ്ണു’മായി എക്സൈസ് | Madhyamam",
@@ -1530,14 +1536,16 @@
   "Royal Enfield Hunter 350 price in Bhubaneswar - December 2026 on road price of Hunter 350 in Bhubaneswar",
   "Delhi CM meets auto, taxi unions; directs constitution of Driver Welfare Board by Jan",
   "Suzuki Access Ride Connect TFT Edition Discontinued In India",
-  "Sleeper buses, factory standards, quality checks: What's changing under new bus rules?"
+  "Sleeper buses, factory standards, quality checks: What's changing under new bus rules?",
+  "All-New Mahindra Beacon Electric SUV – Debut On 11 Jan 2027",
+  "Korean Vehicles From Hyundai, Kia Set India Sales Record"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 332,
+ "feed_turn": 333,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1823,7 +1831,8 @@
   "audioffroadsuv": 1797672399.0,
   "vinfastvf6electricsuv": 1797674097.0,
   "suzukiaccess125": 1797683868.0,
-  "busbodybuildingindia": 1797664090.6064093
+  "busbodybuildingindia": 1797683892.0,
+  "hyundaicretakiaseltos": 1797667052.8803525
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1933,8 +1942,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 8,
-  "card-5665862414966365665": 7
+  "card-57083026363649529": 9,
+  "card-5665862414966365665": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2244,7 +2253,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-19",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
