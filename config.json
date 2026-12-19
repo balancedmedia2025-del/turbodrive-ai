@@ -2872,7 +2872,7 @@
     "jsw-combat-vs-kia-sorento"
   ],
   "blog_id_en": "5462924928753133459",
-  "english_max_per_day": 3,
+  "english_max_per_day": 6,
   "english_hold_if_unsure": false,
   "english_from_urls": [
     "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -3019,6 +3019,24 @@
     {
       "ml": "/2026/12/maruti-wagon-r-27-years-india-generations.html",
       "en": "/2026/12/maruti-wagon-r-27-years-every-generation.html"
+    }
+  ],
+  "pair_links": [
+    {
+      "ml": "/2026/12/maruti-wagon-r-27-years-india.html",
+      "en": "/2026/12/maruti-wagon-r-27-years-every-generation.html"
+    },
+    {
+      "ml": "/2026/12/upcoming-cars-india-2027.html",
+      "en": "/2026/12/upcoming-cars-india-2027.html"
+    },
+    {
+      "ml": "/2026/12/top-selling-cars-november-2026.html",
+      "en": "/2026/12/top-selling-cars-november-2026.html"
+    },
+    {
+      "ml": "/2026/12/axor-doomsday-marvel-graphic-helmet-pre.html",
+      "en": "/2026/12/axor-doomsday-marvel-graphic-helmet.html"
     }
   ]
 }

@@ -3079,6 +3079,87 @@ def can_auto_publish(st, article):
     return st["pub_count"] < CONFIG.get("auto_publish_max_per_day", 3)
 
 
+def pair_links(st):
+    """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
+    [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
+    so the theme shows 'Read in English' / 'Read in Malayalam'. Each pair is done once."""
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
+    done = set(st.setdefault("pair_links_done", []))
+    for x in CONFIG.get("pair_links", []):
+        key = f"{x.get('ml')}|{x.get('en')}"
+        if DRY_RUN or not en_blog or key in done:
+            continue
+        try:
+            ml = blogger("GET", f"/blogs/{ml_blog}/posts/bypath", params={"path": x["ml"], "view": "ADMIN"})
+            en = blogger("GET", f"/blogs/{en_blog}/posts/bypath", params={"path": x["en"], "view": "ADMIN"})
+            for post, blog, lang, other in ((ml, ml_blog, "en", en), (en, en_blog, "ml", ml)):
+                soup = BeautifulSoup(post.get("content", ""), "html.parser")
+                for old in soup.select("span.td-alt"):
+                    old.decompose()
+                tag = soup.new_tag("span", attrs={"class": "td-alt", "data-lang": lang, "data-url": other["url"]})
+                tag.string = lang
+                soup.append(tag)
+                blogger("PATCH", f"/blogs/{blog}/posts/{post['id']}", json={"content": str(soup)})
+            log(f"🔗 Linked Malayalam ↔ English: {ml.get('title', '')[:70]}")
+            st["pair_links_done"].append(key)
+        except Exception as ex:
+            log(f"could not link {x}: {str(ex)[:150]}")
+
+
+def auto_pair(st):
+    """Standard for every story: find Malayalam and English posts of the same story (same address, or
+    published within 3 hours with mostly the same English model/brand words in the title) and add the
+    hidden language link both ways, so 'Read in English' always shows when an English version exists."""
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
+    if DRY_RUN or not en_blog:
+        return
+    def live(blog):
+        r = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
+                                                           "fetchBodies": "true", "maxResults": 100})
+        return r.get("items", [])
+    def toks(t):
+        return {w for w in re.findall(r"[a-z0-9]{2,}", (t or "").lower()) if w not in ("the", "and", "india", "new", "in", "to", "of", "for", "with")}
+    def when(p):
+        from datetime import datetime
+        try:
+            return datetime.fromisoformat(p["published"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    try:
+        mls, ens = live(ml_blog), live(en_blog)
+    except Exception as ex:
+        log(f"auto pair: {str(ex)[:120]}")
+        return
+    free_en = [e for e in ens if "td-alt" not in e.get("content", "")]
+    n = 0
+    for m in mls:
+        if "td-alt" in m.get("content", "") or not free_en:
+            continue
+        slug = m.get("url", "").rsplit("/", 1)[-1]
+        best = None
+        for e in free_en:
+            if e.get("url", "").rsplit("/", 1)[-1] == slug:
+                best = e
+                break
+            a, b = toks(m.get("title")), toks(e.get("title"))
+            if a and b and abs(when(m) - when(e)) <= 3 * 3600 and len(a & b) >= 2 and len(a & b) / min(len(a), len(b)) >= 0.6:
+                best = e
+                break
+        if not best:
+            continue
+        for post, blog, lang, other in ((m, ml_blog, "en", best), (best, en_blog, "ml", m)):
+            soup = BeautifulSoup(post.get("content", ""), "html.parser")
+            tag = soup.new_tag("span", attrs={"class": "td-alt", "data-lang": lang, "data-url": other["url"]})
+            tag.string = lang
+            soup.append(tag)
+            blogger("PATCH", f"/blogs/{blog}/posts/{post['id']}", json={"content": str(soup)})
+        free_en.remove(best)
+        n += 1
+        log(f"🔗 Auto-linked Malayalam ↔ English: {m.get('title', '')[:60]} ↔ {best.get('title', '')[:50]}")
+        if n >= 25:
+            break
+
+
 def link_published_pairs(st):
     """When both the Malayalam and English versions are live, add the hidden
     language link to the Malayalam post so the theme shows 'Read in English'."""
@@ -3821,6 +3902,9 @@ def main():
         time.sleep(CONFIG.get("pause_seconds", 15))  # stay under free-tier per-minute limits
 
     link_published_pairs(st)
+
+    pair_links(st)
+    auto_pair(st)
     try:
         english_names_backfill(st)
     except Exception as ex:
