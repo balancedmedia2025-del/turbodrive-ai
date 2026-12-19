@@ -1096,12 +1096,15 @@
   "f0d2db3c37997948",
   "d9b9a2fc6b30d773",
   "b4d74a7a49036033",
-  "4658325b7a8a7535"
+  "4658325b7a8a7535",
+  "2c1904faeb2e2f99",
+  "478aa593782ed8a8",
+  "670ce90dafe51e59",
+  "6a28bc7646b0089b",
+  "421d000977c894fd"
  ],
  "pairs": [],
  "recent_titles": [
-  "JLR India Conclude Nationwide Holiday Service Clinic 2026",
-  "KYT Helmets Launches Trailmaster And NM-1 In India",
   "Verstappen Racing unveils Red Bull livery for 2027 Daytona 24 Hours GT3 entry",
   "Suzuki Motorcycle India launches customer app for vehicle purchase, servicing",
   "All you need to know about Volkswagen Virtus facelift ahead of launch",
@@ -1499,14 +1502,16 @@
   "MVD Suspends Registration of Mercedes-Benz Owned by Additional Judge in Cheranalloor Fatal Accident",
   "Car battery runs out? Find EV charging stations near you: Where Rajasthan will get them, charging time and ...",
   "Upcoming Cars and Bikes in India in 2027: Quarter-Wise Launch Calendar",
-  "Did India switch to EVs in 2026? What car and two-wheeler buyers chose"
+  "Did India switch to EVs in 2026? What car and two-wheeler buyers chose",
+  "ചേരാനെല്ലൂര്‍ അപകടം; പതിനേഴുകാരന്‍ ഓടിച്ച കാറിന്റെ ആര്‍സി റദ്ദാക്കി",
+  "Pending Traffic Challans Will Block Vehicle Ownership Transfer From January 1, 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 322,
+ "feed_turn": 323,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1550,7 +1555,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1797649034.1682107,
+  "electriccarchargingstationindia": 1797668836.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -1791,7 +1796,7 @@
   "nationalhighwaytollplazaindia": 1797632765.0
  },
  "pub_day": "2026-12-19",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1896,7 +1901,8 @@
   "card-1765633096336603968": 7,
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
-  "card-2211893101030739703": 1
+  "card-2211893101030739703": 2,
+  "card-8440025012227036887": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
