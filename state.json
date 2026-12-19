@@ -1128,7 +1128,9 @@
   "7fb09746c78836ad",
   "3490ae2dd640c077",
   "954e517cb701b59d",
-  "b633fb3a12bee172"
+  "b633fb3a12bee172",
+  "a80f249b90b878f7",
+  "b051bbe9c36d88a4"
  ],
  "pairs": [
   {
@@ -1143,8 +1145,6 @@
   }
  ],
  "recent_titles": [
-  "Royal Enfield Flying Flea S6 India Launch Likely in Q2 2027",
-  "2026 Honda Alpha Ultra Top Variant Explained: Most Tech-Loaded Honda SUV",
   "Honda WR-V Could Return to India in 2028: Expected Price and Details",
   "Car Sales November 2026 – Maruti Suzuki Dominates, Tata Retains No. 2 as Industry Grows 6% YoY",
   "Electric BMW M3 Touring spied testing",
@@ -1542,14 +1542,16 @@
   "സ്‌കൂൾ സമയത്ത് ടിപ്പറുകളുടെ മരണപ്പാച്ചിൽ; നാല് വാഹനങ്ങൾ പിടികൂടി | പാറശ്ശാലയിൽ സ്‌കൂൾ സമയത്ത് ചരക്കുനീക്കം: നാല് ടിപ്പർ ലോറികൾക്ക് പിഴ",
   "Delhi government puts new traffic challan system on hold over lawyers’ objections",
   "Battery Smart files Rs 1,650 crore IPO as India’s EV market expands",
-  "Delhi EV registrations rise more than 51% to 108K so far this year"
+  "Delhi EV registrations rise more than 51% to 108K so far this year",
+  "Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch",
+  "Toyota Innova Hycross G Base Variant: What Do You Get For Rs 19.99 Lakh?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 336,
+ "feed_turn": 337,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1641,7 +1643,7 @@
   "royalenfieldhimalayan440": 1796697527.2037146,
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
-  "toyotainnovahycross": 1797334157.0,
+  "toyotainnovahycross": 1797681013.4432726,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1796978477.0,
@@ -1947,8 +1949,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 12,
-  "card-5665862414966365665": 11
+  "card-57083026363649529": 13,
+  "card-5665862414966365665": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
