@@ -1132,7 +1132,9 @@
   "a80f249b90b878f7",
   "b051bbe9c36d88a4",
   "69a46db5a9f85fa7",
-  "7c9c996175699bd8"
+  "7c9c996175699bd8",
+  "a51b202eadbae987",
+  "512d32b90315a5c9"
  ],
  "pairs": [
   {
@@ -1147,8 +1149,6 @@
   }
  ],
  "recent_titles": [
-  "Electric BMW M3 Touring spied testing",
-  "BMW iX Production to End on December 31 – Electric SUV Delisted in India",
   "EV demand in India outpaces supply as electric two-wheeler sales rise 79% in November",
   "2027 Maruti Fronx Facelift – Top 10 Questions Answered",
   "Best Bikes Under Rs. 2.5 Lakh: From Royal Enfield Classic 350 To Bajaj Pulsar NS200",
@@ -1546,14 +1546,16 @@
   "Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch",
   "Toyota Innova Hycross G Base Variant: What Do You Get For Rs 19.99 Lakh?",
   "Over 50% Spike: Delhi Crosses 1 Lakh EV Registrations This Year As New Policy Fuels Demand",
-  "Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring"
+  "Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring",
+  "India's Best City EV Below Rs 10L, 15L, 20L, 25L & 30L (On-Road)",
+  "Planning To Buy A Tata Sierra? Here's Its On-Road Price In These Top Cities Broken Down"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 339,
+ "feed_turn": 340,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1653,7 +1655,7 @@
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
   "tatasierraev": 1796710581.581725,
-  "tatasierra": 1796978473.0,
+  "tatasierra": 1797689789.1402519,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1796732569.0,
@@ -1842,7 +1844,7 @@
   "busbodybuildingindia": 1797683892.0,
   "hyundaicretakiaseltos": 1797667052.8803525,
   "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0,
-  "byddenzazracing": 1797688454.274405
+  "byddenzazracing": 1797708258.0
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1952,8 +1954,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 15,
-  "card-5665862414966365665": 14
+  "card-57083026363649529": 16,
+  "card-5665862414966365665": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
