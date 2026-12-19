@@ -1149,7 +1149,13 @@
   "e9204702e8b3668e",
   "43213728cafdd1d6",
   "f22a50b47a31aa97",
-  "d10eee646eb3f640"
+  "d10eee646eb3f640",
+  "f5321b00ccdbd561",
+  "f5bdb4ed033cf302",
+  "f8a7986c26e6b963",
+  "38e46bda6fa4f9b0",
+  "b94d886da5bf6bb9",
+  "d81f39b35517138f"
  ],
  "pairs": [
   {
@@ -1164,11 +1170,6 @@
   }
  ],
  "recent_titles": [
-  "BMW iX Production Ends In 2026; Delisted From India Website",
-  "‘Find the bus, win a gift’: Residents mock authorities over missing services",
-  "Onam Accounts for 35%–45% of Kerala Digital-Device Sales Value",
-  "India records highest monthly EV sales in July 2026, up 66% YoY: FADA",
-  "Tata Avinya Electric SUV Coming in 2027 – New Details Out",
   "Volkswagen Virtus Facelift Launch Tomorrow: Expected Price, Features and Engine Details",
   "ആന വണ്ടികൾക്കെല്ലാം തട്ടിക്കൂട്ട് ഫിറ്റ്നസ് ടെസ്റ്റ് - LOCAL - KOLLAM",
   "JSW to raise stake in MG Motor India to 47.5%, overtake China's SAIC Motor",
@@ -1563,14 +1564,19 @@
   "Tata Motors’ Upcoming 2027 Launches: Next-Gen Nexon, Safari EV, Avinya X and More",
   "New-Gen Kia Sonet Coming Sooner Than Expected – What We Know",
   "Metro Cities vs Rural Villages: Where Are Two-Wheeler Sales Really Growing?",
-  "Harley-Davidson X440 gets benefits of up to ₹17,000; prices start at ₹2.35 lakh"
+  "Harley-Davidson X440 gets benefits of up to ₹17,000; prices start at ₹2.35 lakh",
+  "Used 2014 Maruti Suzuki Ciaz [2014-2017] VXi for sale in Kolkata at Rs.3,25,000",
+  "Football legend José Mourinho on his love for F1",
+  "Mahindra Beacon: All You Need To Know About The Upcoming Electric SUV",
+  "Ruhaan Alva Wins Indian Racing Festival's 100th Race at BIC",
+  "Skoda Epiq 2027: Price Rs 15-23 Lakh, Launch December 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 343,
+ "feed_turn": 344,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1860,7 +1866,8 @@
   "hyundaicretakiaseltos": 1797667052.8803525,
   "batterysmartelectricscooterbatteryswappingstationindia": 1797693761.0,
   "byddenzazracing": 1797708258.0,
-  "harleydavidsonx440": 1797695261.1759124
+  "harleydavidsonx440": 1797715068.0,
+  "skodaepiq": 1797697093.124492
  },
  "pub_day": "2026-12-19",
  "pub_count": 6,
@@ -1970,8 +1977,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 19,
-  "card-5665862414966365665": 18
+  "card-57083026363649529": 20,
+  "card-5665862414966365665": 19
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
