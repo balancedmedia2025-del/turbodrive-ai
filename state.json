@@ -1124,7 +1124,9 @@
   "0597da7862b03496",
   "5748f0847b8a586d",
   "bc2949a1ad23bf0f",
-  "073848a4a8a5d48d"
+  "073848a4a8a5d48d",
+  "7fb09746c78836ad",
+  "3490ae2dd640c077"
  ],
  "pairs": [
   {
@@ -1136,11 +1138,14 @@
    "ml": "2018528023751493718",
    "en": "4231256601989842873",
    "t": 1797667053.919093
+  },
+  {
+   "ml": "7009507001089326076",
+   "en": "6534604268587519607",
+   "t": 1797671271.9669983
   }
  ],
  "recent_titles": [
-  "Best Performance And Maxi-Style Scooters Under ₹1.60 Lakh",
-  "Global EV sales hit 2026 high in November as Europe offsets China weakness",
   "ആഘോഷങ്ങൾ അരികെ; ‘മൂന്നാം കണ്ണു’മായി എക്സൈസ് | Madhyamam",
   "How India's CAFE 3 Rules (2027 to 2032) Will Impact Car Prices",
   "Royal Enfield Flying Flea S6 India Launch Likely in Q2 2027",
@@ -1538,14 +1543,16 @@
   "Suzuki Access Ride Connect TFT Edition Discontinued In India",
   "Sleeper buses, factory standards, quality checks: What's changing under new bus rules?",
   "All-New Mahindra Beacon Electric SUV – Debut On 11 Jan 2027",
-  "Korean Vehicles From Hyundai, Kia Set India Sales Record"
+  "Korean Vehicles From Hyundai, Kia Set India Sales Record",
+  "സ്‌കൂൾ സമയത്ത് ടിപ്പറുകളുടെ മരണപ്പാച്ചിൽ; നാല് വാഹനങ്ങൾ പിടികൂടി | പാറശ്ശാലയിൽ സ്‌കൂൾ സമയത്ത് ചരക്കുനീക്കം: നാല് ടിപ്പർ ലോറികൾക്ക് പിഴ",
+  "Delhi government puts new traffic challan system on hold over lawyers’ objections"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 333,
+ "feed_turn": 334,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1628,7 +1635,7 @@
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
   "royalenfieldhimalayan": 1796683570.0,
-  "hyundaicreta": 1797172782.0,
+  "hyundaicreta": 1797690280.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796978483.0,
@@ -1942,8 +1949,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 9,
-  "card-5665862414966365665": 8
+  "card-57083026363649529": 10,
+  "card-5665862414966365665": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2253,7 +2260,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-19",
- "en_count": 5,
+ "en_count": 6,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
