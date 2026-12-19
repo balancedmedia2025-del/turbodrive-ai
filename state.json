@@ -1117,7 +1117,8 @@
   "010ca3f6ab378ecf",
   "4b4c2f10b1167938",
   "1533eb309189b7b0",
-  "69be2f28110b3a80"
+  "69be2f28110b3a80",
+  "a07bad49a0a1c4e8"
  ],
  "pairs": [],
  "recent_titles": [
@@ -1527,7 +1528,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 329,
+ "feed_turn": 330,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1921,8 +1922,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 5,
-  "card-5665862414966365665": 4
+  "card-57083026363649529": 6,
+  "card-5665862414966365665": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2270,5 +2271,11 @@
   "ml:/2026/12/honda-qc3-electric-scooter-showroom.html",
   "ml:/2026/12/india-eu-fta-luxury-car-import-duty.html"
  ],
- "custom_pairs_done": []
+ "custom_pairs_done": [],
+ "pair_links_done": [
+  "/2026/12/maruti-wagon-r-27-years-india.html|/2026/12/maruti-wagon-r-27-years-every-generation.html",
+  "/2026/12/upcoming-cars-india-2027.html|/2026/12/upcoming-cars-india-2027.html",
+  "/2026/12/top-selling-cars-november-2026.html|/2026/12/top-selling-cars-november-2026.html",
+  "/2026/12/axor-doomsday-marvel-graphic-helmet-pre.html|/2026/12/axor-doomsday-marvel-graphic-helmet.html"
+ ]
 }
