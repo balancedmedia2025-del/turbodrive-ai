@@ -1114,11 +1114,11 @@
   "19382c6d04c763db",
   "2ad1c3182b8cab02",
   "a3312de62e0864e2",
-  "010ca3f6ab378ecf"
+  "010ca3f6ab378ecf",
+  "4b4c2f10b1167938"
  ],
  "pairs": [],
  "recent_titles": [
-  "Toyota Innova Hycross Facelift Top ZX Variant Explained: Should You Go All Out To Get All The Gizmos On Offer?",
   "Updated Bajaj Pulsar NS160 reached dealerships ahead of launch",
   "Ford to Mahindra XUV 7XO: Bought in Kerala, registered in Bangalore",
   "Indian Motorcycle Of The Year 2027: Final Contenders Are Here!",
@@ -1517,14 +1517,15 @@
   "How to play: Pick five drivers and a team",
   "VinFast Shifts Strategy, Plans Two India-Specific Electric Vehicles",
   "Mahindra names flagship electric SUV Beacon, to unveil on January 11",
-  "Mahindra BE07 Gets A New Name! Meet The Beacon, Unveiling On January 11"
+  "Mahindra BE07 Gets A New Name! Meet The Beacon, Unveiling On January 11",
+  "Royal Enfield Hunter 350 price in Bhubaneswar - December 2026 on road price of Hunter 350 in Bhubaneswar"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 326,
+ "feed_turn": 327,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1730,7 +1731,7 @@
   "marutibaleno": 1797165504.0,
   "mercedesbenzglbelectric": 1797163544.0,
   "keralahighcourtkochi": 1797165506.0,
-  "royalenfieldhunter350": 1797165597.0,
+  "royalenfieldhunter350": 1797656032.20365,
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
   "ultraviolettetesseract": 1797192429.0,
@@ -1811,7 +1812,7 @@
   "vinfastvf6electricsuv": 1797674097.0
  },
  "pub_day": "2026-12-19",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1918,8 +1919,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 2,
-  "card-5665862414966365665": 1
+  "card-57083026363649529": 3,
+  "card-5665862414966365665": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2227,7 +2228,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-19",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
