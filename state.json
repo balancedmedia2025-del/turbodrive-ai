@@ -1221,7 +1221,10 @@
   "d4fb21e216a03110",
   "f831e188675ed6d5",
   "3255f840d6b937d5",
-  "20daf4be579aeecf"
+  "20daf4be579aeecf",
+  "6d6a32c3435fb5bd",
+  "9abdde596ccaece5",
+  "5c2fe85b17525e8e"
  ],
  "pairs": [
   {
@@ -1236,8 +1239,6 @@
   }
  ],
  "recent_titles": [
-  "Second-gen Mercedes-Benz GLB India launch in Q1 2027",
-  "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch",
   "Formula 1 News: Lambiase apologized to Verstappen before Abu Dhabi farewell win",
   "Protests over controversial Sita-Ravana ad: Kerala HC directs police to maintain law and order on the pre",
   "Mumbai Traffic Police launch drive to mark arterial roads to ensure lane discipline, will enforce rules",
@@ -1635,14 +1636,16 @@
   "2026 Maruti Swift ZXi Plus Variant Explained! What Does The Top-End Get That's Special?",
   "Opinion: Why Global Automakers Are Betting Big on India in 2027",
   "Over 40% Capacity Growth and Faster Spares: How Tata Is Overhauling Car Service",
-  "Statsguru: India's electric vehicle growth story has a charging problem"
+  "Statsguru: India's electric vehicle growth story has a charging problem",
+  "New Used Car Transfer Rules From January: What Owners And Dealers Should Know",
+  "F1 FANTASY: Pick your 2025 team and win great prizes"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 369,
+ "feed_turn": 370,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2057,8 +2060,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 16,
-  "card-490239879486837125": 15
+  "card-2206845082186221121": 17,
+  "card-490239879486837125": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
