@@ -1183,7 +1183,12 @@
   "7ac401e8eed6c1d0",
   "5ebcdab0803d270c",
   "48131e891acfa687",
-  "2ab5ee6825228d4e"
+  "2ab5ee6825228d4e",
+  "07e80d980feeadaa",
+  "09a7525382913935",
+  "9bccf93292c68be9",
+  "2e8eef9612c8b077",
+  "8e104fe74d5c2be5"
  ],
  "pairs": [
   {
@@ -1198,8 +1203,6 @@
   }
  ],
  "recent_titles": [
-  "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
-  "Maserati Tridente concept previews upcoming V8-powered GT",
   "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
   "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi",
   "97 e-buses to hit Jalandhar roads soon",
@@ -1597,14 +1600,16 @@
   "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Officer Injured",
   "F1 FANTASY: Tips for the Tuscan Grand Prix – who should you sub in for Mugello?",
   "Mahindra XEV 9e long-term review, 6,500km report",
-  "New Maruti Fronx Facelift – Launch Timeline & 4 Big Updates"
+  "New Maruti Fronx Facelift – Launch Timeline & 4 Big Updates",
+  "Used 2017 Maruti Suzuki Omni 5 STR BS-IV for sale in Bangalore at Rs.3,75,000",
+  "Honda Motorcycle & Scooter India Announces Prices for Rebel 500"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 356,
+ "feed_turn": 357,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1900,7 +1905,8 @@
   "marutisuzukidzire": 1797755209.0,
   "moderncarsparkedindealership": 1797762375.0,
   "delhipolicelawyersprotesttrafficchallan": 1797763831.0,
-  "marutifronx": 1797750777.519541
+  "marutifronx": 1797770597.0,
+  "hondarebel500": 1797753599.2294536
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2013,8 +2019,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 3,
-  "card-490239879486837125": 2
+  "card-2206845082186221121": 4,
+  "card-490239879486837125": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
