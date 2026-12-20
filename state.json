@@ -1173,7 +1173,8 @@
   "b1c37595ca7b8cf0",
   "a55d194d74bdd95d",
   "6dfbdb1cc0e5697e",
-  "ccc92eab8d63382b"
+  "ccc92eab8d63382b",
+  "605d5f0ac44ac788"
  ],
  "pairs": [
   {
@@ -1188,7 +1189,6 @@
   }
  ],
  "recent_titles": [
-  "വലുപ്പം കൂടുന്തോറും ഫീസും കൂടും; പരസ്യവണ്ടിക്ക് രണ്ടുലക്ഷത്തിന്റെ പിഴയുമായി എം.വി.ഡി. | വാഹനങ്ങളിൽ പരസ്യം പതിക്കാൻ സർക്കാർ ഫീസ് നിർബന്ധം; പിഴ ചുമത്തി എംവിഡി",
   "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?",
   "New KSRTC bus donated by industrialist to connect Alappuzha and Athirappilly",
   "India’s shift to electric mobility a strategic imperative for Viksit Bharat: Rajiv Gauba",
@@ -1587,14 +1587,15 @@
   "2 delivery agents dead, law student injured in New Town bike crash",
   "Six F1 drivers and a Real Madrid star confirmed for this weekend's Chinese Virtual Grand Prix | Formula 1®",
   "How the new Seltos is powering Kia’s resurgence",
-  "Maruti Dzire Hybrid 2028: Price Rs 8.5-12 Lakh, Launch JAN 2028"
+  "Maruti Dzire Hybrid 2028: Price Rs 8.5-12 Lakh, Launch JAN 2028",
+  "Maruti Suzuki 800 On Road Price Silchar Dec 2026 - ₹2.32L"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 350,
+ "feed_turn": 351,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1996,10 +1997,10 @@
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
-  "card-8440025012227036887": 5,
+  "card-8440025012227036887": 6,
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
-  "card-5578113578978510390": 1
+  "card-5578113578978510390": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
