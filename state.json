@@ -1163,7 +1163,12 @@
   "349fd65bafd96fd6",
   "8dbb88a9e1c65c6f",
   "923c5398d27473a3",
-  "3364075dc250f866"
+  "3364075dc250f866",
+  "bc1d81217cc3f965",
+  "c42ef04a2342ac0f",
+  "817a4627863ff91d",
+  "cda5b4554abd03e9",
+  "37c5722c7c56766a"
  ],
  "pairs": [
   {
@@ -1178,9 +1183,6 @@
   }
  ],
  "recent_titles": [
-  "Indian Racing Festival draws over 18,000 spectators at Navi Mumbai Street Circuit debut",
-  "Mahindra expands premium in-car entertainment features in XEV 9e",
-  "TVS Motor Company Launches New Jupiter 125",
   "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip",
   "വലുപ്പം കൂടുന്തോറും ഫീസും കൂടും; പരസ്യവണ്ടിക്ക് രണ്ടുലക്ഷത്തിന്റെ പിഴയുമായി എം.വി.ഡി. | വാഹനങ്ങളിൽ പരസ്യം പതിക്കാൻ സർക്കാർ ഫീസ് നിർബന്ധം; പിഴ ചുമത്തി എംവിഡി",
   "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?",
@@ -1577,14 +1579,17 @@
   "Delhi EV registrations jump 52 pc in 2026",
   "Delhi: Electric Two-Wheeler Registrations Witness 30 Percent Surge",
   "2027 Car Launches Across Mass-Market, EV, and Luxury Segments | Automotive and Technology - News and Reviews",
-  "ലൈസന്‍സ് സസ്‌പെന്‍ഡ് ചെയ്തതായി സന്ദേശം; ക്ലിക്ക് ചെയ്യരുത്; മുന്നറിയിപ്പുമായി മോട്ടോര്‍ വാഹന വകുപ്പ്"
+  "ലൈസന്‍സ് സസ്‌പെന്‍ഡ് ചെയ്തതായി സന്ദേശം; ക്ലിക്ക് ചെയ്യരുത്; മുന്നറിയിപ്പുമായി മോട്ടോര്‍ വാഹന വകുപ്പ്",
+  "2 delivery agents dead, law student injured in New Town bike crash",
+  "Six F1 drivers and a Real Madrid star confirmed for this weekend's Chinese Virtual Grand Prix | Formula 1®",
+  "How the new Seltos is powering Kia’s resurgence"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 347,
+ "feed_turn": 348,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1635,7 +1640,7 @@
   "hyundaicretaelectric": 1797713035.0,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1797540919.0,
-  "bharatmobilityglobalexpo": 1797461438.0,
+  "bharatmobilityglobalexpo": 1797542394.0,
   "switchmobilityelectricbus": 1796759190.0,
   "tvsronin": 1797088538.0,
   "hondacityehev": 1796721077.0,
@@ -1986,8 +1991,8 @@
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
   "card-8440025012227036887": 3,
-  "card-57083026363649529": 23,
-  "card-5665862414966365665": 22
+  "card-57083026363649529": 24,
+  "card-5665862414966365665": 23
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2266,11 +2271,12 @@
   "{\"blog\": \"en\", \"caption\": \"Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg\", \"old\": \"maruti-wagon-r-27-years-india-card\", \"post\": \"maruti-wagon-r-27-years-every-generation\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-19",
- "usage_minutes": 1743,
+ "usage_day": "2026-12-20",
+ "usage_minutes": 1836,
  "usage_alerts": {
   "2026-12": [
-   1500
+   1500,
+   1800
   ]
  },
  "topic_backfill_done": [
@@ -2296,8 +2302,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-19",
- "en_count": 6,
+ "en_day": "2026-12-20",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
