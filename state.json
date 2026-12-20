@@ -1210,7 +1210,13 @@
   "a735e0465c42f772",
   "c7c7885997d95412",
   "1f74a4ae4b8b93da",
-  "5f21cef96a892c8e"
+  "5f21cef96a892c8e",
+  "640026f2512f76f8",
+  "bfbbb551221d6b00",
+  "484a2b840e893efe",
+  "60a6351e8657791c",
+  "a42d86eed6dac6ee",
+  "ac12a877eda78cbf"
  ],
  "pairs": [
   {
@@ -1225,10 +1231,6 @@
   }
  ],
  "recent_titles": [
-  "From WB to PB-G: Bengal’s proposed number plate drives social media into meme mode",
-  "Child drivers on the loose",
-  "വൻ മാറ്റങ്ങൾക്കൊരുങ്ങി നേമം ജങ്ഷൻ; കാമറകൾ ഉൾപ്പെടെ സ്ഥാപിക്കും, എൻഎച്ച്എഐയുടെ അംഗീകാരം ലഭിച്ചാലുടൻ നടപടികൾ",
-  "Top 12 Upcoming EVs Launching In 2027: Exciting Cars Worth Waiting For!",
   "Production-spec Norton Atlas spotted ahead of India launch",
   "Second-gen Mercedes-Benz GLB India launch in Q1 2027",
   "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch",
@@ -1624,14 +1626,18 @@
   "Weekly News Wrap: India Signs EU Trade Pact, Tata Motors Taps China for Avinya Platform, Motherson to Buy Akebono and IMI",
   "Indy 500 celebrations, motorbike madness and prestigious awards – what F1 drivers have been up to before Monaco",
   "Aprilia SXR 175 GT First Ride Review: Fast, Flashy, Practical?",
-  "Tata Sierra 7-seater Launch Date, Expected Price, Specs"
+  "Tata Sierra 7-seater Launch Date, Expected Price, Specs",
+  "Two New 3-row EVs Coming in Q1 2027",
+  "2026 Maruti Swift ZXi Plus Variant Explained! What Does The Top-End Get That's Special?",
+  "Opinion: Why Global Automakers Are Betting Big on India in 2027",
+  "Over 40% Capacity Growth and Faster Spares: How Tata Is Overhauling Car Service"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 366,
+ "feed_turn": 367,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1731,7 +1737,7 @@
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
   "tatasierraev": 1797780207.9903207,
-  "tatasierra": 1797711474.0,
+  "tatasierra": 1797800027.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1796732569.0,
@@ -2046,8 +2052,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 13,
-  "card-490239879486837125": 12
+  "card-2206845082186221121": 14,
+  "card-490239879486837125": 13
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
