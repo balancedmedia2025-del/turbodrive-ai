@@ -1626,7 +1626,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 363,
+ "feed_turn": 364,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1797,7 +1797,7 @@
   "electriccarsindia": 1796941421.0,
   "tataavinyaconceptev": 1796916735.1932678,
   "fiattopolinodolcevitacorallo": 1796938314.0,
-  "tataavinyax": 1796936539.0,
+  "tataavinyax": 1797796948.0,
   "jswmgmotorindia": 1796941458.0,
   "jswcombat": 1796979526.0,
   "ksrtcbuskerala": 1796958745.6428401,
@@ -2040,8 +2040,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 10,
-  "card-490239879486837125": 9
+  "card-2206845082186221121": 11,
+  "card-490239879486837125": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
