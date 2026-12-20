@@ -1207,7 +1207,10 @@
   "d05e5d6286406208",
   "e5d1b593552ae15a",
   "cfa98e4109bb5999",
-  "a735e0465c42f772"
+  "a735e0465c42f772",
+  "c7c7885997d95412",
+  "1f74a4ae4b8b93da",
+  "5f21cef96a892c8e"
  ],
  "pairs": [
   {
@@ -1222,7 +1225,6 @@
   }
  ],
  "recent_titles": [
-  "Cadillac F1 reserve role “wasn’t super-appetising” to Herta",
   "From WB to PB-G: Bengal’s proposed number plate drives social media into meme mode",
   "Child drivers on the loose",
   "വൻ മാറ്റങ്ങൾക്കൊരുങ്ങി നേമം ജങ്ഷൻ; കാമറകൾ ഉൾപ്പെടെ സ്ഥാപിക്കും, എൻഎച്ച്എഐയുടെ അംഗീകാരം ലഭിച്ചാലുടൻ നടപടികൾ",
@@ -1621,14 +1623,15 @@
   "റോങ് സൈഡ് ഡ്രൈവിങ്: ഹൈദരാബാദിൽ ഒരാഴ്ചയ്ക്കിടെ 27,472 കേസുകൾ; ഇരുചക്ര വാഹനങ്ങൾ മുന്നിൽ",
   "Weekly News Wrap: India Signs EU Trade Pact, Tata Motors Taps China for Avinya Platform, Motherson to Buy Akebono and IMI",
   "Indy 500 celebrations, motorbike madness and prestigious awards – what F1 drivers have been up to before Monaco",
-  "Aprilia SXR 175 GT First Ride Review: Fast, Flashy, Practical?"
+  "Aprilia SXR 175 GT First Ride Review: Fast, Flashy, Practical?",
+  "Tata Sierra 7-seater Launch Date, Expected Price, Specs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 365,
+ "feed_turn": 366,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1727,7 +1730,7 @@
   "tatanexonev": 1796978481.0,
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
-  "tatasierraev": 1796710581.581725,
+  "tatasierraev": 1797780207.9903207,
   "tatasierra": 1797711474.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
@@ -1930,7 +1933,7 @@
   "audia5": 1797783917.0,
   "tvsapachertr310": 1797787418.0,
   "tatamotorsavinyaev": 1797775475.29828,
-  "apriliasxrgt175": 1797778962.7010112
+  "apriliasxrgt175": 1797798765.0
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2043,8 +2046,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 12,
-  "card-490239879486837125": 11
+  "card-2206845082186221121": 13,
+  "card-490239879486837125": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
