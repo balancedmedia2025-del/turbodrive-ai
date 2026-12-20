@@ -1197,7 +1197,9 @@
   "3af2093f61c21bad",
   "6acdc27380201ca9",
   "0166722a2806d6f7",
-  "6c2c81e26cf538c6"
+  "6c2c81e26cf538c6",
+  "ba0f854b8320df28",
+  "ae80c04cbeae00c2"
  ],
  "pairs": [
   {
@@ -1212,7 +1214,6 @@
   }
  ],
  "recent_titles": [
-  "Looking to buy a new EV: Confused between e-Vitara and XEV 9S",
   "Royal Enfield Himalayan 450 Slate Himalayan Salt Colour Discontinued",
   "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
   "Manufacturing Momentum:Building a Self-Reliant India",
@@ -1611,14 +1612,15 @@
   "VinFast Kinet Launched in Philippines Ahead of India Expansion",
   "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
   "മോട്ടോർ വാഹന ചട്ട ഭേദഗതിക്കെതിരെ രാജ്യമെങ്ങും പ്രതിഷേധം",
-  "EVs Slashed Global Fuel Consumption Massively In 2025"
+  "EVs Slashed Global Fuel Consumption Massively In 2025",
+  "Audi A5 2027: Price Rs 70-80 Lakh, Launch February 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 359,
+ "feed_turn": 360,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1916,7 +1918,8 @@
   "delhipolicelawyersprotesttrafficchallan": 1797763831.0,
   "marutifronx": 1797770597.0,
   "hondarebel500": 1797776751.0,
-  "vinfastkinetelectricscooter": 1797776995.0
+  "vinfastkinetelectricscooter": 1797776995.0,
+  "audia5": 1797763844.4485657
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2029,8 +2032,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 6,
-  "card-490239879486837125": 5
+  "card-2206845082186221121": 7,
+  "card-490239879486837125": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
