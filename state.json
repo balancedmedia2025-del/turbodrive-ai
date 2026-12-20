@@ -1180,7 +1180,9 @@
   "b35c57da0ad78eef",
   "93d12626e0cb00d7",
   "d8cd245c99acb9b2",
-  "7ac401e8eed6c1d0"
+  "7ac401e8eed6c1d0",
+  "5ebcdab0803d270c",
+  "48131e891acfa687"
  ],
  "pairs": [
   {
@@ -1195,8 +1197,6 @@
   }
  ],
  "recent_titles": [
-  "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
-  "കൗമാരക്കൈകളിലെ സ്റ്റിയറിംഗ്: പൊലിയുന്ന ജീവനുകളും തകരുന്ന കുടുംബങ്ങളും",
   "FASTag queues at busy toll plazas could become a thing of the past; Centre prioritises barrier-free tolling at Bengaluru’s Electronic City and Attibele to tackle peak-hour and holiday congestion",
   "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
   "Maserati Tridente concept previews upcoming V8-powered GT",
@@ -1594,14 +1594,16 @@
   "Dragster 300 vs Hypevolt-R: Price, Mileage & Range",
   "Every carmaker that announced a price hike for January 2027",
   "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight ‘disinformation’",
-  "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Officer Injured"
+  "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Officer Injured",
+  "F1 FANTASY: Tips for the Tuscan Grand Prix – who should you sub in for Mugello?",
+  "Mahindra XEV 9e long-term review, 6,500km report"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 354,
+ "feed_turn": 355,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1620,7 +1622,7 @@
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
-  "mahindraxev9e": 1796856441.0,
+  "mahindraxev9e": 1797745809.4272141,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
@@ -1896,10 +1898,10 @@
   "electricvehicleschargingdelhi": 1797718969.0,
   "marutisuzukidzire": 1797755209.0,
   "moderncarsparkedindealership": 1797762375.0,
-  "delhipolicelawyersprotesttrafficchallan": 1797744006.1805184
+  "delhipolicelawyersprotesttrafficchallan": 1797763831.0
  },
  "pub_day": "2026-12-20",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2009,7 +2011,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 1
+  "card-2206845082186221121": 2,
+  "card-490239879486837125": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2320,7 +2323,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-20",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
