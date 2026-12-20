@@ -1168,7 +1168,10 @@
   "c42ef04a2342ac0f",
   "817a4627863ff91d",
   "cda5b4554abd03e9",
-  "37c5722c7c56766a"
+  "37c5722c7c56766a",
+  "f8c729e0a71ba688",
+  "b1c37595ca7b8cf0",
+  "a55d194d74bdd95d"
  ],
  "pairs": [
   {
@@ -1183,7 +1186,6 @@
   }
  ],
  "recent_titles": [
-  "To Ladakh on a Royal Enfield Himalayan 450: One epic biking trip",
   "വലുപ്പം കൂടുന്തോറും ഫീസും കൂടും; പരസ്യവണ്ടിക്ക് രണ്ടുലക്ഷത്തിന്റെ പിഴയുമായി എം.വി.ഡി. | വാഹനങ്ങളിൽ പരസ്യം പതിക്കാൻ സർക്കാർ ഫീസ് നിർബന്ധം; പിഴ ചുമത്തി എംവിഡി",
   "JSW Combat Vs Kia Sorento: Which Premium SUV Offers More For Your Money?",
   "New KSRTC bus donated by industrialist to connect Alappuzha and Athirappilly",
@@ -1582,14 +1584,15 @@
   "ലൈസന്‍സ് സസ്‌പെന്‍ഡ് ചെയ്തതായി സന്ദേശം; ക്ലിക്ക് ചെയ്യരുത്; മുന്നറിയിപ്പുമായി മോട്ടോര്‍ വാഹന വകുപ്പ്",
   "2 delivery agents dead, law student injured in New Town bike crash",
   "Six F1 drivers and a Real Madrid star confirmed for this weekend's Chinese Virtual Grand Prix | Formula 1®",
-  "How the new Seltos is powering Kia’s resurgence"
+  "How the new Seltos is powering Kia’s resurgence",
+  "Maruti Dzire Hybrid 2028: Price Rs 8.5-12 Lakh, Launch JAN 2028"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 348,
+ "feed_turn": 349,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1881,10 +1884,11 @@
   "byddenzazracing": 1797708258.0,
   "harleydavidsonx440": 1797715068.0,
   "skodaepiq": 1797716908.0,
-  "electricvehicleschargingdelhi": 1797718969.0
+  "electricvehicleschargingdelhi": 1797718969.0,
+  "marutisuzukidzire": 1797735385.508601
  },
- "pub_day": "2026-12-19",
- "pub_count": 6,
+ "pub_day": "2026-12-20",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -1990,9 +1994,9 @@
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
-  "card-8440025012227036887": 3,
+  "card-8440025012227036887": 4,
   "card-57083026363649529": 24,
-  "card-5665862414966365665": 23
+  "card-5665862414966365665": 24
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2303,7 +2307,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-20",
- "en_count": 0,
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
