@@ -1224,7 +1224,8 @@
   "20daf4be579aeecf",
   "6d6a32c3435fb5bd",
   "9abdde596ccaece5",
-  "5c2fe85b17525e8e"
+  "5c2fe85b17525e8e",
+  "3bbea0b035e0989c"
  ],
  "pairs": [
   {
@@ -1239,7 +1240,6 @@
   }
  ],
  "recent_titles": [
-  "Formula 1 News: Lambiase apologized to Verstappen before Abu Dhabi farewell win",
   "Protests over controversial Sita-Ravana ad: Kerala HC directs police to maintain law and order on the pre",
   "Mumbai Traffic Police launch drive to mark arterial roads to ensure lane discipline, will enforce rules",
   "ZigOpinion: The New Norton Manx Will Be The Usable 200 BHP Super Naked For India",
@@ -1638,14 +1638,15 @@
   "Over 40% Capacity Growth and Faster Spares: How Tata Is Overhauling Car Service",
   "Statsguru: India's electric vehicle growth story has a charging problem",
   "New Used Car Transfer Rules From January: What Owners And Dealers Should Know",
-  "F1 FANTASY: Pick your 2025 team and win great prizes"
+  "F1 FANTASY: Pick your 2025 team and win great prizes",
+  "ICOTY 2027: Kia Seltos Bags Top Honour; Mahindra XEV 9S, Kia Sorento Emerge Runners-up"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 370,
+ "feed_turn": 371,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2060,8 +2061,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 17,
-  "card-490239879486837125": 16
+  "card-2206845082186221121": 18,
+  "card-490239879486837125": 17
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
