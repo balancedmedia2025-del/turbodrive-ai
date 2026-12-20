@@ -1176,7 +1176,11 @@
   "ccc92eab8d63382b",
   "605d5f0ac44ac788",
   "476fc6f612279ae2",
-  "2a189c0723be9671"
+  "2a189c0723be9671",
+  "b35c57da0ad78eef",
+  "93d12626e0cb00d7",
+  "d8cd245c99acb9b2",
+  "7ac401e8eed6c1d0"
  ],
  "pairs": [
   {
@@ -1191,8 +1195,6 @@
   }
  ],
  "recent_titles": [
-  "India’s shift to electric mobility a strategic imperative for Viksit Bharat: Rajiv Gauba",
-  "Luminous launches EV home charger range",
   "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
   "കൗമാരക്കൈകളിലെ സ്റ്റിയറിംഗ്: പൊലിയുന്ന ജീവനുകളും തകരുന്ന കുടുംബങ്ങളും",
   "FASTag queues at busy toll plazas could become a thing of the past; Centre prioritises barrier-free tolling at Bengaluru’s Electronic City and Attibele to tackle peak-hour and holiday congestion",
@@ -1590,14 +1592,16 @@
   "Maruti Dzire Hybrid 2028: Price Rs 8.5-12 Lakh, Launch JAN 2028",
   "Maruti Suzuki 800 On Road Price Silchar Dec 2026 - ₹2.32L",
   "Dragster 300 vs Hypevolt-R: Price, Mileage & Range",
-  "Every carmaker that announced a price hike for January 2027"
+  "Every carmaker that announced a price hike for January 2027",
+  "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight ‘disinformation’",
+  "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Officer Injured"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 353,
+ "feed_turn": 354,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1891,10 +1895,11 @@
   "skodaepiq": 1797716908.0,
   "electricvehicleschargingdelhi": 1797718969.0,
   "marutisuzukidzire": 1797755209.0,
-  "moderncarsparkedindealership": 1797742552.787393
+  "moderncarsparkedindealership": 1797762375.0,
+  "delhipolicelawyersprotesttrafficchallan": 1797744006.1805184
  },
  "pub_day": "2026-12-20",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2000,10 +2005,11 @@
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
-  "card-8440025012227036887": 8,
+  "card-8440025012227036887": 9,
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
-  "card-5578113578978510390": 4
+  "card-5578113578978510390": 4,
+  "card-2206845082186221121": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2314,7 +2320,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-20",
- "en_count": 3,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
