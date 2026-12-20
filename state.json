@@ -1219,7 +1219,9 @@
   "ac12a877eda78cbf",
   "428bf34dd461d8c3",
   "d4fb21e216a03110",
-  "f831e188675ed6d5"
+  "f831e188675ed6d5",
+  "3255f840d6b937d5",
+  "20daf4be579aeecf"
  ],
  "pairs": [
   {
@@ -1234,7 +1236,6 @@
   }
  ],
  "recent_titles": [
-  "Production-spec Norton Atlas spotted ahead of India launch",
   "Second-gen Mercedes-Benz GLB India launch in Q1 2027",
   "Maruti Suzuki App Crosses Six Million Downloads Since May 2025 Launch",
   "Formula 1 News: Lambiase apologized to Verstappen before Abu Dhabi farewell win",
@@ -1633,14 +1634,15 @@
   "Two New 3-row EVs Coming in Q1 2027",
   "2026 Maruti Swift ZXi Plus Variant Explained! What Does The Top-End Get That's Special?",
   "Opinion: Why Global Automakers Are Betting Big on India in 2027",
-  "Over 40% Capacity Growth and Faster Spares: How Tata Is Overhauling Car Service"
+  "Over 40% Capacity Growth and Faster Spares: How Tata Is Overhauling Car Service",
+  "Statsguru: India's electric vehicle growth story has a charging problem"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 368,
+ "feed_turn": 369,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2055,8 +2057,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 15,
-  "card-490239879486837125": 14
+  "card-2206845082186221121": 16,
+  "card-490239879486837125": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
