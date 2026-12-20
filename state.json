@@ -1193,7 +1193,11 @@
   "0ea90a9d270978d0",
   "6ef013c04e1a5853",
   "a9dcce207731d1a2",
-  "9199aee620501ddf"
+  "9199aee620501ddf",
+  "3af2093f61c21bad",
+  "6acdc27380201ca9",
+  "0166722a2806d6f7",
+  "6c2c81e26cf538c6"
  ],
  "pairs": [
   {
@@ -1208,9 +1212,6 @@
   }
  ],
  "recent_titles": [
-  "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
-  "TVS Motor Enters Moto2 World Championship with 50% Stake in REDS Racing",
-  "Mahindra believes autorickshaws in India will see 100% EV penetration in 3-5 years",
   "Looking to buy a new EV: Confused between e-Vitara and XEV 9S",
   "Royal Enfield Himalayan 450 Slate Himalayan Salt Colour Discontinued",
   "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
@@ -1607,14 +1608,17 @@
   "2026 Hyundai Creta On-road Prices In 5 Cities: Difference Of Over Rs 3 Lakh!",
   "Used 2016 Maruti Suzuki Swift Dzire [2015-2017] VDI for sale in Pune at Rs.5,30,000",
   "Delhi Govt pauses new traffic challan rules: Can you now challenge a fine without paying 50% upfront?",
-  "VinFast Kinet Launched in Philippines Ahead of India Expansion"
+  "VinFast Kinet Launched in Philippines Ahead of India Expansion",
+  "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
+  "മോട്ടോർ വാഹന ചട്ട ഭേദഗതിക്കെതിരെ രാജ്യമെങ്ങും പ്രതിഷേധം",
+  "EVs Slashed Global Fuel Consumption Massively In 2025"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 358,
+ "feed_turn": 359,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1912,7 +1916,7 @@
   "delhipolicelawyersprotesttrafficchallan": 1797763831.0,
   "marutifronx": 1797770597.0,
   "hondarebel500": 1797776751.0,
-  "vinfastkinetelectricscooter": 1797757193.638442
+  "vinfastkinetelectricscooter": 1797776995.0
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2025,8 +2029,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 5,
-  "card-490239879486837125": 4
+  "card-2206845082186221121": 6,
+  "card-490239879486837125": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
