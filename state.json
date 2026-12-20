@@ -1201,7 +1201,8 @@
   "ba0f854b8320df28",
   "ae80c04cbeae00c2",
   "8c9813654ddc1eac",
-  "ae36cdd9677670b4"
+  "ae36cdd9677670b4",
+  "4092a764fa33e8b4"
  ],
  "pairs": [
   {
@@ -1216,7 +1217,6 @@
   }
  ],
  "recent_titles": [
-  "TROMOX MC10 Electric Off-Road Motorcycle Launched In India At ₹2.50 Lakh",
   "Manufacturing Momentum:Building a Self-Reliant India",
   "Cops step up drive against traffic rule violators",
   "TVS Ronin And Apache RTX Get New Colour Options; Prices Start From Rs. 1.66 Lakh",
@@ -1615,14 +1615,15 @@
   "മോട്ടോർ വാഹന ചട്ട ഭേദഗതിക്കെതിരെ രാജ്യമെങ്ങും പ്രതിഷേധം",
   "EVs Slashed Global Fuel Consumption Massively In 2025",
   "Audi A5 2027: Price Rs 70-80 Lakh, Launch February 2027",
-  "Another Podium Finish And A Ton of Drama: TVS YMRP 2026 Round-2"
+  "Another Podium Finish And A Ton of Drama: TVS YMRP 2026 Round-2",
+  "Windsor Indulge Edition vs Windsor Excite EV (2026) - Price, Range & Features"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 361,
+ "feed_turn": 362,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1806,7 +1807,7 @@
   "tromoxmc10electricmotorcycle": 1797033073.0,
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
   "keralapolicetrafficcheck": 1797033121.0,
-  "mgwindsorev": 1797033607.0,
+  "mgwindsorev": 1797772102.1297336,
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
@@ -1922,7 +1923,7 @@
   "hondarebel500": 1797776751.0,
   "vinfastkinetelectricscooter": 1797776995.0,
   "audia5": 1797783917.0,
-  "tvsapachertr310": 1797767351.762772
+  "tvsapachertr310": 1797787418.0
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2035,8 +2036,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 8,
-  "card-490239879486837125": 7
+  "card-2206845082186221121": 9,
+  "card-490239879486837125": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
