@@ -1188,7 +1188,12 @@
   "09a7525382913935",
   "9bccf93292c68be9",
   "2e8eef9612c8b077",
-  "8e104fe74d5c2be5"
+  "8e104fe74d5c2be5",
+  "1c4cb71d02b0421a",
+  "0ea90a9d270978d0",
+  "6ef013c04e1a5853",
+  "a9dcce207731d1a2",
+  "9199aee620501ddf"
  ],
  "pairs": [
   {
@@ -1203,10 +1208,6 @@
   }
  ],
  "recent_titles": [
-  "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
-  "Ghazipur toll plaza to go barrier-free in\n10 days, 1st in Delhi",
-  "97 e-buses to hit Jalandhar roads soon",
-  "BMW Cars to Become Costlier by Up to 3% From January 2027",
   "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
   "TVS Motor Enters Moto2 World Championship with 50% Stake in REDS Racing",
   "Mahindra believes autorickshaws in India will see 100% EV penetration in 3-5 years",
@@ -1602,14 +1603,18 @@
   "Mahindra XEV 9e long-term review, 6,500km report",
   "New Maruti Fronx Facelift – Launch Timeline & 4 Big Updates",
   "Used 2017 Maruti Suzuki Omni 5 STR BS-IV for sale in Bangalore at Rs.3,75,000",
-  "Honda Motorcycle & Scooter India Announces Prices for Rebel 500"
+  "Honda Motorcycle & Scooter India Announces Prices for Rebel 500",
+  "2026 Hyundai Creta On-road Prices In 5 Cities: Difference Of Over Rs 3 Lakh!",
+  "Used 2016 Maruti Suzuki Swift Dzire [2015-2017] VDI for sale in Pune at Rs.5,30,000",
+  "Delhi Govt pauses new traffic challan rules: Can you now challenge a fine without paying 50% upfront?",
+  "VinFast Kinet Launched in Philippines Ahead of India Expansion"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 357,
+ "feed_turn": 358,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1906,7 +1911,8 @@
   "moderncarsparkedindealership": 1797762375.0,
   "delhipolicelawyersprotesttrafficchallan": 1797763831.0,
   "marutifronx": 1797770597.0,
-  "hondarebel500": 1797753599.2294536
+  "hondarebel500": 1797776751.0,
+  "vinfastkinetelectricscooter": 1797757193.638442
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2019,8 +2025,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 4,
-  "card-490239879486837125": 3
+  "card-2206845082186221121": 5,
+  "card-490239879486837125": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
