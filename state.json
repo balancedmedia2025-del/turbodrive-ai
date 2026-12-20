@@ -1171,7 +1171,9 @@
   "37c5722c7c56766a",
   "f8c729e0a71ba688",
   "b1c37595ca7b8cf0",
-  "a55d194d74bdd95d"
+  "a55d194d74bdd95d",
+  "6dfbdb1cc0e5697e",
+  "ccc92eab8d63382b"
  ],
  "pairs": [
   {
@@ -1592,7 +1594,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 349,
+ "feed_turn": 350,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1885,7 +1887,7 @@
   "harleydavidsonx440": 1797715068.0,
   "skodaepiq": 1797716908.0,
   "electricvehicleschargingdelhi": 1797718969.0,
-  "marutisuzukidzire": 1797735385.508601
+  "marutisuzukidzire": 1797755209.0
  },
  "pub_day": "2026-12-20",
  "pub_count": 1,
@@ -1994,9 +1996,10 @@
   "card-1324286413460932618": 18,
   "card-3866594507887852123": 14,
   "card-2211893101030739703": 3,
-  "card-8440025012227036887": 4,
+  "card-8440025012227036887": 5,
   "card-57083026363649529": 24,
-  "card-5665862414966365665": 24
+  "card-5665862414966365665": 24,
+  "card-5578113578978510390": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
