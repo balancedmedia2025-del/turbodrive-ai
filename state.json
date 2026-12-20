@@ -1182,7 +1182,8 @@
   "d8cd245c99acb9b2",
   "7ac401e8eed6c1d0",
   "5ebcdab0803d270c",
-  "48131e891acfa687"
+  "48131e891acfa687",
+  "2ab5ee6825228d4e"
  ],
  "pairs": [
   {
@@ -1197,7 +1198,6 @@
   }
  ],
  "recent_titles": [
-  "FASTag queues at busy toll plazas could become a thing of the past; Centre prioritises barrier-free tolling at Bengaluru’s Electronic City and Attibele to tackle peak-hour and holiday congestion",
   "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
   "Maserati Tridente concept previews upcoming V8-powered GT",
   "Kerala's famous '369 Garage': Complete updated 2026 car and bike list",
@@ -1596,14 +1596,15 @@
   "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight ‘disinformation’",
   "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Officer Injured",
   "F1 FANTASY: Tips for the Tuscan Grand Prix – who should you sub in for Mugello?",
-  "Mahindra XEV 9e long-term review, 6,500km report"
+  "Mahindra XEV 9e long-term review, 6,500km report",
+  "New Maruti Fronx Facelift – Launch Timeline & 4 Big Updates"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 355,
+ "feed_turn": 356,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1622,7 +1623,7 @@
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
-  "mahindraxev9e": 1797745809.4272141,
+  "mahindraxev9e": 1797765630.0,
   "ather450x": 1796468723.4675846,
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1796741363.868682,
@@ -1898,10 +1899,11 @@
   "electricvehicleschargingdelhi": 1797718969.0,
   "marutisuzukidzire": 1797755209.0,
   "moderncarsparkedindealership": 1797762375.0,
-  "delhipolicelawyersprotesttrafficchallan": 1797763831.0
+  "delhipolicelawyersprotesttrafficchallan": 1797763831.0,
+  "marutifronx": 1797750777.519541
  },
  "pub_day": "2026-12-20",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2011,8 +2013,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 2,
-  "card-490239879486837125": 1
+  "card-2206845082186221121": 3,
+  "card-490239879486837125": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2150,7 +2152,7 @@
   "Maruti Suzuki Baleno": 1796535617.864414,
   "Maruti Suzuki Brezza": 1796535911.283942,
   "Maruti Suzuki Fronx": 1796535912.897391,
-  "Maruti Suzuki Ertiga": 1797141006.6432023,
+  "Maruti Suzuki Ertiga": 1797750750.305587,
   "Maruti Suzuki XL6": 1796536202.2073717,
   "Maruti Suzuki Grand Vitara": 1796536290.9390805,
   "Maruti Suzuki Victoris": 1796536293.9091742,
@@ -2323,7 +2325,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-20",
- "en_count": 5,
+ "en_count": 6,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
