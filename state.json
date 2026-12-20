@@ -1205,7 +1205,9 @@
   "4092a764fa33e8b4",
   "dcc78d08caa0fd4a",
   "d05e5d6286406208",
-  "e5d1b593552ae15a"
+  "e5d1b593552ae15a",
+  "cfa98e4109bb5999",
+  "a735e0465c42f772"
  ],
  "pairs": [
   {
@@ -1220,8 +1222,6 @@
   }
  ],
  "recent_titles": [
-  "TVS Ronin And Apache RTX Get New Colour Options; Prices Start From Rs. 1.66 Lakh",
-  "The Moon Needs Traffic Rules Before It Needs Roads – Analysis",
   "Cadillac F1 reserve role “wasn’t super-appetising” to Herta",
   "From WB to PB-G: Bengal’s proposed number plate drives social media into meme mode",
   "Child drivers on the loose",
@@ -1619,14 +1619,16 @@
   "Another Podium Finish And A Ton of Drama: TVS YMRP 2026 Round-2",
   "Windsor Indulge Edition vs Windsor Excite EV (2026) - Price, Range & Features",
   "റോങ് സൈഡ് ഡ്രൈവിങ്: ഹൈദരാബാദിൽ ഒരാഴ്ചയ്ക്കിടെ 27,472 കേസുകൾ; ഇരുചക്ര വാഹനങ്ങൾ മുന്നിൽ",
-  "Weekly News Wrap: India Signs EU Trade Pact, Tata Motors Taps China for Avinya Platform, Motherson to Buy Akebono and IMI"
+  "Weekly News Wrap: India Signs EU Trade Pact, Tata Motors Taps China for Avinya Platform, Motherson to Buy Akebono and IMI",
+  "Indy 500 celebrations, motorbike madness and prestigious awards – what F1 drivers have been up to before Monaco",
+  "Aprilia SXR 175 GT First Ride Review: Fast, Flashy, Practical?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 364,
+ "feed_turn": 365,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1927,7 +1929,8 @@
   "vinfastkinetelectricscooter": 1797776995.0,
   "audia5": 1797783917.0,
   "tvsapachertr310": 1797787418.0,
-  "tatamotorsavinyaev": 1797775475.29828
+  "tatamotorsavinyaev": 1797775475.29828,
+  "apriliasxrgt175": 1797778962.7010112
  },
  "pub_day": "2026-12-20",
  "pub_count": 6,
@@ -2040,8 +2043,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 11,
-  "card-490239879486837125": 10
+  "card-2206845082186221121": 12,
+  "card-490239879486837125": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
