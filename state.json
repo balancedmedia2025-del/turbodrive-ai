@@ -1299,7 +1299,10 @@
   "0fbaef80afc52dc0",
   "3010212416449c43",
   "eea6e6a83047bdb9",
-  "82a2e2939fb6dfce"
+  "82a2e2939fb6dfce",
+  "22526d51de5815f0",
+  "5a45d6bc62d158d7",
+  "4215f5160a32fa71"
  ],
  "pairs": [
   {
@@ -1319,9 +1322,6 @@
   }
  ],
  "recent_titles": [
-  "Royal Enfield Dirt Track Challenge: How I Bagged The Holeshot And Won the Race",
-  "Mizoram Police adds 25 Ather 450 Apex electric scooters to patrolling fleet",
-  "Plea filed before Kerala HC against illegal parking near the court",
   "Eicher Motors stock hits new highs as capacity expansion boosts outlook",
   "EV charging stations planned at eight tourist destinations",
   "ഫോട്ടോ​​ഗ്രാഫറെ കടലിൽ കാണാതായിട്ട് മൂന്ന് ദിവസം ; തിരുവല്ലത്ത് തെരച്ചിൽ തുടരുന്നു; നാവികസേനയും തെരച്ചിലിന്",
@@ -1718,14 +1718,17 @@
   "Tata Sierra Vs Foxconn Model A+: Court Restrains Foxconn Over Design Dispute",
   "VinFast Kinet launches with 145km range, 90km/h speed and India launch plans",
   "Madras HC Favours Tata Motors in Foxconn Model A+ Row",
-  "Classic Legends Opens Technical Training Centre In Kerala To Develop Automotive Workforce"
+  "Classic Legends Opens Technical Training Centre In Kerala To Develop Automotive Workforce",
+  "Formula 1 News: Series celebrates record-breaking 2026 season",
+  "Car price hike in 2027: Major brands announce increases of up to 5%",
+  "Hits & Misses: Maruti Suzuki Edition"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 393,
+ "feed_turn": 394,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2044,7 +2047,8 @@
   "usedcarsdealershipindia": 1797886918.0,
   "bydatto2": 1797889061.0,
   "hyundaivernasedancar": 1797893672.0,
-  "jawamotorcycleservice": 1797873962.542399
+  "jawamotorcycleservice": 1797893766.0,
+  "marutisuzukihistorycars": 1797875751.8958898
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2160,8 +2164,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 18,
-  "card-8078982078925953361": 15
+  "card-3131483172212966742": 19,
+  "card-8078982078925953361": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
