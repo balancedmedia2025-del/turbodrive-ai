@@ -1287,7 +1287,9 @@
   "83ddad8e9b73666b",
   "052113da0729e340",
   "a30605fc324161b2",
-  "2d85254825761562"
+  "2d85254825761562",
+  "fee22612d7caa9e7",
+  "74c3c017bf58798c"
  ],
  "pairs": [
   {
@@ -1307,8 +1309,6 @@
   }
  ],
  "recent_titles": [
-  "Who Decides What Powers Your Car?",
-  "Car deaths decline for first time; biker and pedestrian fatalities rise to 68% of total fatalities",
   "Indian Motorsports Costs: Navi Mumbai Street Circuit Highlights Funding Strain from Karting to Formula 4",
   "Volvo commences deliveries of EX90 SUV in India",
   "Royal Enfield Flying Flea C6 real-world range tested and explained",
@@ -1706,14 +1706,16 @@
   "Two-wheeler retail sales hit record 33.9 lakh units in November as festive demand boosts purchases: Icra",
   "Video: DTC bus rams vehicles waiting at signal, crashes into Metro boundary wall",
   "Why India can’t afford to lock into one EV charger standard",
-  "VinFast VF5 spotted on Indian roads, electric crossover could be launched soon"
+  "VinFast VF5 spotted on Indian roads, electric crossover could be launched soon",
+  "Royal Enfield Partners With HPCL To Recycle Used Engine Oil",
+  "New rules set 6-month cap for used car ownership transfer to dealers from 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 388,
+ "feed_turn": 389,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2028,7 +2030,8 @@
   "aisinengineoilindia": 1797877516.0,
   "royalenfieldmotorcycleservicecenter": 1797876647.0,
   "mahindratharroxx": 1797883293.0,
-  "vinfastvf5": 1797865785.224244
+  "vinfastvf5": 1797885587.0,
+  "usedcarsdealershipindia": 1797867115.8175147
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2144,8 +2147,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 13,
-  "card-8078982078925953361": 10
+  "card-3131483172212966742": 14,
+  "card-8078982078925953361": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
