@@ -1236,7 +1236,13 @@
   "88ba04fc3b89e67c",
   "f9a105a6cc823018",
   "3d9cb8e3d26ed450",
-  "76602075aed8d2e5"
+  "76602075aed8d2e5",
+  "e0f80c6c0928532b",
+  "c1cdab17474853e3",
+  "26624fa31a87e84a",
+  "6c6e7fb677c41167",
+  "90a05cd511313912",
+  "58a7389df874a26d"
  ],
  "pairs": [
   {
@@ -1251,11 +1257,6 @@
   }
  ],
  "recent_titles": [
-  "TVS Apache RTX Dolomite Beige Released at Rs. 2.22 Lakh",
-  "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More",
-  "5 Reasons Why The Maruti Suzuki e Vitara Is The Best First Electric SUV You Can Buy Today",
-  "Five-time World Chess Champion Viswanathan Anand Takes Delivery Of Volvo EX90",
-  "TVS TR300R Unveiled: Apache RTX 300’s Rally-Ready Avatar",
   "TVS TR300R Rally Bike Showcased at MotoSoul 2026",
   "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH | India News",
   "Upcoming compact SUV launches and debuts in 2027",
@@ -1650,14 +1651,19 @@
   "Audi Building A Rugged Off-Roader SUV: Mercedes G Wagen Rival",
   "Tripura Plans to Introduce 10 Electric Buses in Agartala by March 2027",
   "Nov ’26 car registrations dip by 9% after 10 months of growth",
-  "Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric"
+  "Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric",
+  "Zee Business. . STOCK OF THE DAY \n\nBuy HAL Futures:\nSL 5500 Tgt 5665, 5720, 5800\nIt could be 'Hero Of The Day'\n\nBuy Waaree Energies Futures:\nSL 2065 Tgt 2125, 2150, 2185\nGovernment to not increase the 31st of Dec’26 ALMM List-II deadline\n\nBuy Premier Energies Futures:\nSL 710 Tgt 740, 750, 765\nGovernment to not increase the 31st of Dec’26 ALMM List-II deadline\n\nSell Bank Of Maharashtra Futures:\nSL 95 Tgt 92.50, 91, 89\nRs 92 Crore Siphoned off From Bank of Maharashtra Accounts of BCCI, CM’s Welfare Scheme in Cyber Attack\n\nSell Dr Reddy's Futures:\nSL 1410 Tgt 1360, 1340, 1330\nUSFDA issues Complete Response Letter for Abatacept IV biosimilar\n\n#StockOfTheDay #HAL #WaareeEnergies #PremierEnergies #BankOfMaharashtra",
+  "Kerala power demand surges by 1 crore units in 10 days, dam levels fall to 62%; KSEB imports up to 85% electricity",
+  "HIGHLIGHTS: Relive a dramatic qualifying as Verstappen takes Spanish GP pole ahead of Sainz",
+  "Kia overtakes Toyota after 3 years as Japanese rival loses ground",
+  "Mahindra Beacon 7-Seater EV – Expected Price, Launch, Features & More"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 373,
+ "feed_turn": 374,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1961,7 +1967,7 @@
   "tatamotorsavinyaev": 1797775475.29828,
   "apriliasxrgt175": 1797798765.0,
   "electriccarsparkedindia": 1797840899.0,
-  "mercedesbenzclaelectric": 1797822471.1678095
+  "mercedesbenzclaelectric": 1797842302.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 2,
@@ -2075,8 +2081,8 @@
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
   "card-2206845082186221121": 19,
-  "card-490239879486837125": 19,
-  "card-1981436553754758762": 1
+  "card-490239879486837125": 20,
+  "card-1981436553754758762": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
