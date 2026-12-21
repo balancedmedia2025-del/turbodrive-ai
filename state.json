@@ -1289,7 +1289,10 @@
   "a30605fc324161b2",
   "2d85254825761562",
   "fee22612d7caa9e7",
-  "74c3c017bf58798c"
+  "74c3c017bf58798c",
+  "29b7c4b1e39c5759",
+  "8f7facb6a3257788",
+  "d865fea412a3dd39"
  ],
  "pairs": [
   {
@@ -1309,8 +1312,6 @@
   }
  ],
  "recent_titles": [
-  "Indian Motorsports Costs: Navi Mumbai Street Circuit Highlights Funding Strain from Karting to Formula 4",
-  "Volvo commences deliveries of EX90 SUV in India",
   "Royal Enfield Flying Flea C6 real-world range tested and explained",
   "VW India: CNG Priority, BEVs Later, New SUV Planned",
   "Volkswagen India plans sub-4-metre SUV next year, eyes EV entry as market matures",
@@ -1708,14 +1709,16 @@
   "Why India can’t afford to lock into one EV charger standard",
   "VinFast VF5 spotted on Indian roads, electric crossover could be launched soon",
   "Royal Enfield Partners With HPCL To Recycle Used Engine Oil",
-  "New rules set 6-month cap for used car ownership transfer to dealers from 2027"
+  "New rules set 6-month cap for used car ownership transfer to dealers from 2027",
+  "EV sales hit 3.21 mn in 2026, but battery, chip import gap widens",
+  "BYD Atto 2 2027: Price Rs 20 - 27 lakh, Launch February 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 389,
+ "feed_turn": 390,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2031,7 +2034,8 @@
   "royalenfieldmotorcycleservicecenter": 1797876647.0,
   "mahindratharroxx": 1797883293.0,
   "vinfastvf5": 1797885587.0,
-  "usedcarsdealershipindia": 1797867115.8175147
+  "usedcarsdealershipindia": 1797886918.0,
+  "bydatto2": 1797869256.4038727
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2147,8 +2151,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 14,
-  "card-8078982078925953361": 11
+  "card-3131483172212966742": 15,
+  "card-8078982078925953361": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
