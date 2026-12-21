@@ -1256,7 +1256,9 @@
   "c5b5c8b19673d455",
   "015cf5229e97cd74",
   "e4b18a32cdb5737b",
-  "b20c4f3336c3547e"
+  "b20c4f3336c3547e",
+  "912deb7ec91fea47",
+  "7f22b28017ade523"
  ],
  "pairs": [
   {
@@ -1271,7 +1273,6 @@
   }
  ],
  "recent_titles": [
-  "4 students killed as car loses control, crosses divider, hits Karnataka state bus",
   "West Bengal proposes 'PB-G' vehicle registration code after renaming move",
   "Creta Electric vs XEV 9e STILUXE: Price, Range & Verdict",
   "TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates",
@@ -1670,14 +1671,15 @@
   "Maruti Swift facelift 2028 – Expected Price, Hybrid Specs & Launch",
   "Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months",
   "Ceer Exobot Patented in India",
-  "Keralam govt approves new digital system to track seized vehicles"
+  "Keralam govt approves new digital system to track seized vehicles",
+  "Kia India to Launch 2 New SUVs, 1 Hybrid MPV in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 378,
+ "feed_turn": 379,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1983,10 +1985,11 @@
   "electriccarsparkedindia": 1797840899.0,
   "mercedesbenzclaelectric": 1797842302.0,
   "teslamodely": 1797846309.0,
-  "apriliarsv4obscurespeed": 1797848117.0
+  "apriliarsv4obscurespeed": 1797848117.0,
+  "kiacarsindia2027": 1797833967.1296308
  },
  "pub_day": "2026-12-21",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2099,7 +2102,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 3
+  "card-3131483172212966742": 4,
+  "card-8078982078925953361": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2298,7 +2302,7 @@
   "Nissan Magnite": 1797828270.419261,
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
-  "BYD Sealion 7": 1797228670.0713272,
+  "BYD Sealion 7": 1797833891.0498285,
   "Jeep Compass": 1797229851.4967391,
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
@@ -2411,7 +2415,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-21",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
