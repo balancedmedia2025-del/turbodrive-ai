@@ -1294,7 +1294,8 @@
   "8f7facb6a3257788",
   "d865fea412a3dd39",
   "0ce8c31972871e25",
-  "2172a13f3eb93fb8"
+  "2172a13f3eb93fb8",
+  "61d11657d317c2f1"
  ],
  "pairs": [
   {
@@ -1712,14 +1713,15 @@
   "New rules set 6-month cap for used car ownership transfer to dealers from 2027",
   "EV sales hit 3.21 mn in 2026, but battery, chip import gap widens",
   "BYD Atto 2 2027: Price Rs 20 - 27 lakh, Launch February 2027",
-  "F1 Fantasy: 5 of the best leagues you should get involved with"
+  "F1 Fantasy: 5 of the best leagues you should get involved with",
+  "CarDekho Rearview: 5 Sedan Launches Of 2026 That Kept The Segment Alive!"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 391,
+ "feed_turn": 392,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2036,7 +2038,8 @@
   "mahindratharroxx": 1797883293.0,
   "vinfastvf5": 1797885587.0,
   "usedcarsdealershipindia": 1797886918.0,
-  "bydatto2": 1797889061.0
+  "bydatto2": 1797889061.0,
+  "hyundaivernasedancar": 1797872465.3111608
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2152,8 +2155,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 16,
-  "card-8078982078925953361": 13
+  "card-3131483172212966742": 17,
+  "card-8078982078925953361": 14
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2372,7 +2375,7 @@
   "TVS Apache RTR 160": 1797262741.2114313,
   "TVS Raider": 1796656767.2334037,
   "TVS Ntorq": 1797267433.520423,
-  "TVS iQube": 1797267556.7396176,
+  "TVS iQube": 1797872411.589673,
   "Bajaj Pulsar NS200": 1796663696.648361,
   "Bajaj Pulsar N160": 1796663703.2143888,
   "Bajaj Chetak": 1797273676.5576222,
