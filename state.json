@@ -1258,7 +1258,11 @@
   "e4b18a32cdb5737b",
   "b20c4f3336c3547e",
   "912deb7ec91fea47",
-  "7f22b28017ade523"
+  "7f22b28017ade523",
+  "11a16fed49ed68b6",
+  "cbbdd4798efa1c62",
+  "d21ae69c91ae6672",
+  "f0626c585bb5d07a"
  ],
  "pairs": [
   {
@@ -1273,7 +1277,6 @@
   }
  ],
  "recent_titles": [
-  "West Bengal proposes 'PB-G' vehicle registration code after renaming move",
   "Creta Electric vs XEV 9e STILUXE: Price, Range & Verdict",
   "TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates",
   "Why there’s still a long way to go to realise F1’s return to Africa",
@@ -1672,14 +1675,15 @@
   "Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months",
   "Ceer Exobot Patented in India",
   "Keralam govt approves new digital system to track seized vehicles",
-  "Kia India to Launch 2 New SUVs, 1 Hybrid MPV in 2027"
+  "Kia India to Launch 2 New SUVs, 1 Hybrid MPV in 2027",
+  "Royal Enfield Himalayan: Choosing The Right Himalayan For You: Himalayan 440, Himalayan 450, Himalayan 750"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 379,
+ "feed_turn": 380,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1761,7 +1765,7 @@
   "mghectortomahawkev": 1796978486.0,
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
-  "royalenfieldhimalayan": 1796683570.0,
+  "royalenfieldhimalayan": 1797839840.9407463,
   "hyundaicreta": 1797691095.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
@@ -1986,7 +1990,7 @@
   "mercedesbenzclaelectric": 1797842302.0,
   "teslamodely": 1797846309.0,
   "apriliarsv4obscurespeed": 1797848117.0,
-  "kiacarsindia2027": 1797833967.1296308
+  "kiacarsindia2027": 1797853799.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2102,8 +2106,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 4,
-  "card-8078982078925953361": 1
+  "card-3131483172212966742": 5,
+  "card-8078982078925953361": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2232,7 +2236,11 @@
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dweb7ab251/images/X400/large/XUV400_602x339.png": "library/mahindra-xuv400/official-1.jpg",
   "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa25a9899/images/X3XE/large/AX7L_602x339_DeepForest.png": "library/mahindra-xuv-3xo-ev/official-1.jpg",
   "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber_turbo_kv_new2.jpg.ximg.small.webp/c32c36f866.webp": "library/renault/official-1.jpg",
-  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/jsw-combat-green.jpg": "library/jsw-combat/official-1.jpg"
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/jsw-combat-green.jpg": "library/jsw-combat/official-1.jpg",
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg": "library/jsw-motors/official-1.jpg",
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front.jpg": "library/jsw-combat/official-2.jpg",
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg": "library/jsw-combat/official-3.jpg",
+  "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg": "library/jsw-combat/official-4.jpg"
  },
  "lib_tried": {
   "JSW Combat": 1796535088.9069245,
@@ -2303,7 +2311,7 @@
   "Citroen Basalt": 1796617660.8208544,
   "BYD Atto 3": 1796622879.318454,
   "BYD Sealion 7": 1797833891.0498285,
-  "Jeep Compass": 1797229851.4967391,
+  "Jeep Compass": 1797839634.7665446,
   "Royal Enfield Classic 350": 1796624936.4595046,
   "Royal Enfield Hunter 350": 1796633696.0263863,
   "Royal Enfield Bullet 350": 1796633705.6271667,
@@ -2379,7 +2387,12 @@
   "{\"caption\": \"Maruti Suzuki Wagon R (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-wagonr/20261215170819.jpg\", \"old\": \"toll-plaza\", \"post\": \"maruti-wagon-r-27-years-india\"}",
   "{\"blog\": \"en\", \"caption\": \"Maruti Suzuki Wagon R (Photo: Suzuki)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/maruti-suzuki-wagonr/20261215170819.jpg\", \"old\": \"toll-plaza\", \"post\": \"maruti-wagon-r-27-years-every-generation\"}",
   "{\"caption\": \"Maruti Wagon R @ 27: 1999 \\u0d2e\\u0d41\\u0d24\\u0d7d 2026 \\u0d35\\u0d30\\u0d46 (TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg\", \"old\": \"maruti-suzuki-wagonr/20261215170819\", \"post\": \"maruti-wagon-r-27-years-india\"}",
-  "{\"blog\": \"en\", \"caption\": \"Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg\", \"old\": \"maruti-wagon-r-27-years-india-card\", \"post\": \"maruti-wagon-r-27-years-every-generation\"}"
+  "{\"blog\": \"en\", \"caption\": \"Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg\", \"old\": \"maruti-wagon-r-27-years-india-card\", \"post\": \"maruti-wagon-r-27-years-every-generation\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"gallery\": [[\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg\", \"JSW Combat \\u0d2a\\u0d3f\\u0d7b\\u0d2d\\u0d3e\\u0d17\\u0d02 (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"], [\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg\", \"JSW Combat \\u0d07\\u0d28\\u0d4d\\u0d31\\u0d40\\u0d30\\u0d3f\\u0d2f\\u0d7c (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"]], \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-combat-phev-suv-price-specs-launch\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"gallery\": [[\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg\", \"JSW Combat \\u0d2a\\u0d3f\\u0d7b\\u0d2d\\u0d3e\\u0d17\\u0d02 (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"], [\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg\", \"JSW Combat \\u0d07\\u0d28\\u0d4d\\u0d31\\u0d40\\u0d30\\u0d3f\\u0d2f\\u0d7c (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"]], \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motors-combat-hybrid-suv-india-entry\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-combat-vs-kia-sorento-price-specs\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motor-100000-sales-mid-priced-cars\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\"}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-21",
