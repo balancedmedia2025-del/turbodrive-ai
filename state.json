@@ -1277,7 +1277,10 @@
   "248dae866c32ffa3",
   "850ade9454d6065c",
   "5f3fc2172279c6fc",
-  "25429a8e7d3da4b7"
+  "25429a8e7d3da4b7",
+  "a4aae0966a87c95a",
+  "ae5ab10ea91ce002",
+  "628042ecf36d0b16"
  ],
  "pairs": [
   {
@@ -1297,8 +1300,6 @@
   }
  ],
  "recent_titles": [
-  "Dubai's Lab of Future Makes Its Mumbai Debut with New Centres in Andheri and Navi Mumbai",
-  "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
   "4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23",
   "TVS Motor unveils new Ronin, Apache RTX colours, expands racing initiatives at MotoSoul 6.0",
   "Toyota Glanza Facelift Vs Maruti Baleno Vs Tata Altroz: Is the Glanza Worth the Premium?",
@@ -1696,14 +1697,16 @@
   "Several injured after DTC bus runs over pedestrians in Delhi's Sangam Vihar, some feared dead",
   "2026 Hyundai Creta: This Variant Gets Almost Everything! Is It Worth The Money?",
   "Skoda Cars to Get Expensive Soon: Price Hike Confirmed",
-  "Mercedes-Benz Research and Development India and TERI Release Whitepaper on Digital Traceability for India’s Battery Value Chain"
+  "Mercedes-Benz Research and Development India and TERI Release Whitepaper on Digital Traceability for India’s Battery Value Chain",
+  "7 dead, 30 hurt as DTC bus runs over pedestrians in Delhi; brake failure suspected",
+  "Top Lifestyle Pickup Trucks and 4x4 Off-Road SUVs You Can Buy in India (2026): From Maruti Jimny to the New…"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 385,
+ "feed_turn": 386,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2014,7 +2017,10 @@
   "carmanufacturingassemblylineindia": 1797859783.0,
   "yamahanmax155": 1797867897.0,
   "skodacarsindia": 1797871328.0,
-  "mercedesbenzelectricbatterytechnology": 1797854602.6842482
+  "mercedesbenzelectricbatterytechnology": 1797874406.0,
+  "aisinengineoilindia": 1797877516.0,
+  "royalenfieldmotorcycleservicecenter": 1797876647.0,
+  "mahindratharroxx": 1797859401.927826
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2130,8 +2136,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 10,
-  "card-8078982078925953361": 7
+  "card-3131483172212966742": 11,
+  "card-8078982078925953361": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
