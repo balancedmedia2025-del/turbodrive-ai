@@ -1292,7 +1292,9 @@
   "74c3c017bf58798c",
   "29b7c4b1e39c5759",
   "8f7facb6a3257788",
-  "d865fea412a3dd39"
+  "d865fea412a3dd39",
+  "0ce8c31972871e25",
+  "2172a13f3eb93fb8"
  ],
  "pairs": [
   {
@@ -1312,8 +1314,6 @@
   }
  ],
  "recent_titles": [
-  "Royal Enfield Flying Flea C6 real-world range tested and explained",
-  "VW India: CNG Priority, BEVs Later, New SUV Planned",
   "Volkswagen India plans sub-4-metre SUV next year, eyes EV entry as market matures",
   "All Car Launches Of The Past 6 Months, & How They're Doing: From Maruti Baleno Facelift To Hyundai Bayon",
   "Mercedes-Benz GLB Electric India Launch Date – 631km Range, 7-Seats & More",
@@ -1711,14 +1711,15 @@
   "Royal Enfield Partners With HPCL To Recycle Used Engine Oil",
   "New rules set 6-month cap for used car ownership transfer to dealers from 2027",
   "EV sales hit 3.21 mn in 2026, but battery, chip import gap widens",
-  "BYD Atto 2 2027: Price Rs 20 - 27 lakh, Launch February 2027"
+  "BYD Atto 2 2027: Price Rs 20 - 27 lakh, Launch February 2027",
+  "F1 Fantasy: 5 of the best leagues you should get involved with"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 390,
+ "feed_turn": 391,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2035,7 +2036,7 @@
   "mahindratharroxx": 1797883293.0,
   "vinfastvf5": 1797885587.0,
   "usedcarsdealershipindia": 1797886918.0,
-  "bydatto2": 1797869256.4038727
+  "bydatto2": 1797889061.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2151,8 +2152,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 15,
-  "card-8078982078925953361": 12
+  "card-3131483172212966742": 16,
+  "card-8078982078925953361": 13
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
