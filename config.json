@@ -1733,10 +1733,33 @@
       ]
     },
     "JSW Combat": {
+      "aliases": [
+        "Combat PHEV",
+        "JSW Combat PHEV",
+        "ജെഎസ്ഡബ്ല്യു കോംബാറ്റ്",
+        "കോംബാറ്റ്"
+      ],
+      "credit": "JSW Motors",
       "photos": [
         [
-          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/jsw-combat-green.jpg",
-          "JSW Combat"
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+          "JSW Combat",
+          "exterior"
+        ],
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front.jpg",
+          "JSW Combat മുൻഭാഗം",
+          "exterior"
+        ],
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg",
+          "JSW Combat പിൻഭാഗം",
+          "exterior"
+        ],
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg",
+          "JSW Combat ഇന്റീരിയർ",
+          "interior"
         ]
       ]
     }
@@ -1995,6 +2018,20 @@
         [
           "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc4930484/images/X3XO/large/S220_602x339.png",
           "മഹീന്ദ്ര XUV 3XO"
+        ]
+      ]
+    },
+    "JSW Motors": {
+      "aliases": [
+        "JSW Motor",
+        "ജെഎസ്ഡബ്ല്യു മോട്ടോഴ്സ്",
+        "ജെഎസ്‌ഡബ്ല്യു മോട്ടോഴ്സ്"
+      ],
+      "credit": "JSW Motors",
+      "photos": [
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+          "JSW Combat"
         ]
       ]
     }
@@ -2850,6 +2887,51 @@
       "old": "maruti-wagon-r-27-years-india-card",
       "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg",
       "caption": "Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)"
+    },
+    {
+      "post": "jsw-combat-phev-suv-price-specs-launch",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+      "caption": "JSW Combat (ചിത്രം: JSW Motors)",
+      "gallery": [
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg",
+          "JSW Combat പിൻഭാഗം (ചിത്രം: JSW Motors)"
+        ],
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg",
+          "JSW Combat ഇന്റീരിയർ (ചിത്രം: JSW Motors)"
+        ]
+      ]
+    },
+    {
+      "post": "jsw-motors-combat-hybrid-suv-india-entry",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+      "caption": "JSW Combat (ചിത്രം: JSW Motors)",
+      "gallery": [
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg",
+          "JSW Combat പിൻഭാഗം (ചിത്രം: JSW Motors)"
+        ],
+        [
+          "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg",
+          "JSW Combat ഇന്റീരിയർ (ചിത്രം: JSW Motors)"
+        ]
+      ]
+    },
+    {
+      "post": "jsw-combat-vs-kia-sorento-price-specs",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+      "caption": "JSW Combat (ചിത്രം: JSW Motors)"
+    },
+    {
+      "post": "jsw-motor-100000-sales-mid-priced-cars",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+      "caption": "JSW Combat (ചിത്രം: JSW Motors)"
+    },
+    {
+      "post": "jsw-increases-stake-in-mg-motor-india-to",
+      "new": "https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg",
+      "caption": "JSW Combat (ചിത്രം: JSW Motors)"
     }
   ],
   "pr_senders": [

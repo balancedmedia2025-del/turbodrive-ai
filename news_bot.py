@@ -301,6 +301,19 @@ def swap_photos(st):
                 continue
             soup = BeautifulSoup(p.get("content", ""), "html.parser")
             imgs = [i for i in soup.find_all("img") if not w.get("old") or w["old"] in i.get("src", "")]
+            if not imgs and w.get("new") and not w.get("old"):   # story has no photo yet: put one at the top
+                fig = BeautifulSoup(f'<figure style="margin:16px 0"><img src="{w["new"]}" alt="{w.get("caption", "")}" '
+                                    f'title="{w.get("caption", "")}" loading="lazy" style="width:100%;height:auto"/></figure>',
+                                    "html.parser")
+                first = soup.find("p")
+                (first.insert_after(fig) if first else soup.insert(0, fig))
+                imgs = []
+                if w.get("gallery"):
+                    for g in reversed(w["gallery"]):
+                        fig.insert_after(BeautifulSoup(f'<figure style="margin:16px 0"><img src="{g[0]}" alt="{g[1]}" title="{g[1]}" loading="lazy" style="width:100%;height:auto"/></figure>', "html.parser"))
+                blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                log(f"🖼 Photo added as asked: {p.get('title', '')[:70]}")
+                break
             if imgs and w.get("remove"):   # wrong photo and no right one yet: take it out
                 (imgs[0].find_parent("figure") or imgs[0]).decompose()
                 blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
@@ -320,6 +333,12 @@ def swap_photos(st):
                     cap = fig.find("figcaption") if fig else None
                     if cap:
                         cap.string = w["caption"]
+                if w.get("gallery"):   # extra photos right after the main one
+                    anchor = imgs[0].find_parent("figure") or imgs[0]
+                    have = {i.get("src") for i in soup.find_all("img")}
+                    for g in reversed(w["gallery"]):
+                        if g[0] not in have:
+                            anchor.insert_after(BeautifulSoup(f'<figure style="margin:16px 0"><img src="{g[0]}" alt="{g[1]}" title="{g[1]}" loading="lazy" style="width:100%;height:auto"/></figure>', "html.parser"))
                 blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
                 log(f"🖼 Photo changed as asked: {p.get('title', '')[:70]}")
             break
