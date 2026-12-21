@@ -1246,7 +1246,14 @@
   "1b541f3d6c68a4b2",
   "f3f4ae0889cb4c26",
   "2e5e5861f6d92c11",
-  "08b7f4e9d554b045"
+  "08b7f4e9d554b045",
+  "4ca5a42568a90d89",
+  "8e89bb3479752e98",
+  "0ef0898a4f8cf209",
+  "c3e4a8fd98d6f547",
+  "4c187661659cebe8",
+  "151150a0a9139663",
+  "c5b5c8b19673d455"
  ],
  "pairs": [
   {
@@ -1261,14 +1268,6 @@
   }
  ],
  "recent_titles": [
-  "Upcoming compact SUV launches and debuts in 2027",
-  "Scoop! Chery Q-based EV among 3 new JSW Motors launches in 2027",
-  "70% of India’s road fatalities in 2025 linked to over-speeding: MoRTH | India News",
-  "McLaren responds to Formula 1 World Championship decision: Two questions remain unanswered",
-  "India's Truck Industry: Beyond Tata and Ashok Leyland",
-  "Punalur police station crippled by severe vehicle shortage",
-  "3 Upcoming Royal Enfield Bikes Launch Confirmed in 2027",
-  "6 Touring Bikes Under Rs. 3.5 Lakh With Over 14-Litre Fuel Tanks: Meteor 350, Himalayan 450, 390 Adventure &…",
   "സൈറണ്‍ മുഴക്കിയിട്ടും വഴിമാറിയില്ല; തെറ്റായ ദിശയില്‍ ബസ് ഓടിച്ചുകയറ്റി; ആംബുലന്‍സില്‍ രോഗിയുമായി പത്തുമിനിറ്റ് കാത്തുനില്‍പ്പ്; സ്വകാര്യ ബസിനെതിരെ നടപടി",
   "Adris Electric Develops Swappable-Battery Motorcycles in India",
   "Hyundai New 7-Seater SUV Spied Testing In India For The First Time",
@@ -1660,14 +1659,22 @@
   "Kia overtakes Toyota after 3 years as Japanese rival loses ground",
   "Mahindra Beacon 7-Seater EV – Expected Price, Launch, Features & More",
   "Tesla Model Y L vs BYD Sealion 7 real-world range compared",
-  "Aprilia RSV4 Obscure Spe.Ed. Bookings Open Worldwide; Limited to 500 Units"
+  "Aprilia RSV4 Obscure Spe.Ed. Bookings Open Worldwide; Limited to 500 Units",
+  "Mercedes-AMG C 53 Electric Revealed with 670bhp, 666km Claimed Range",
+  "29 minors killed in road accidents in Keralam in 2025; unlicensed drivers involved in 961 crashes",
+  "What Happens When You Sell Your Car To A Used Car Dealer?",
+  "Next-Gen Hyundai i10 Coming In 2027 – Here’s What We Know",
+  "Amid FTA traffic, govt lens on jumping of tariff lines",
+  "027 Hyundai Creta & Kia Seltos Hybrids to Get Same Hybrid Engine?",
+  "2 New Honda Cars Coming in February 2027 – 7-Seater SUV & Sports Car",
+  "Maruti Swift facelift 2028 – Expected Price, Hybrid Specs & Launch"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 376,
+ "feed_turn": 377,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1973,7 +1980,7 @@
   "electriccarsparkedindia": 1797840899.0,
   "mercedesbenzclaelectric": 1797842302.0,
   "teslamodely": 1797846309.0,
-  "apriliarsv4obscurespeed": 1797828290.342505
+  "apriliarsv4obscurespeed": 1797848117.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 4,
@@ -2088,8 +2095,8 @@
   "card-5578113578978510390": 4,
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
-  "card-1981436553754758762": 4,
-  "card-3131483172212966742": 1
+  "card-1981436553754758762": 5,
+  "card-3131483172212966742": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
