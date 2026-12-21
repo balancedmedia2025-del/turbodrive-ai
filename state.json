@@ -1262,7 +1262,8 @@
   "11a16fed49ed68b6",
   "cbbdd4798efa1c62",
   "d21ae69c91ae6672",
-  "f0626c585bb5d07a"
+  "f0626c585bb5d07a",
+  "1f8fb00a42abd2ff"
  ],
  "pairs": [
   {
@@ -1274,10 +1275,14 @@
    "ml": "7009507001089326076",
    "en": "6534604268587519607",
    "t": 1797671271.9669983
+  },
+  {
+   "ml": "3925185560120541905",
+   "en": "4506622852827271768",
+   "t": 1797839984.7705514
   }
  ],
  "recent_titles": [
-  "Creta Electric vs XEV 9e STILUXE: Price, Range & Verdict",
   "TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates",
   "Why there’s still a long way to go to realise F1’s return to Africa",
   "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
@@ -1676,14 +1681,15 @@
   "Ceer Exobot Patented in India",
   "Keralam govt approves new digital system to track seized vehicles",
   "Kia India to Launch 2 New SUVs, 1 Hybrid MPV in 2027",
-  "Royal Enfield Himalayan: Choosing The Right Himalayan For You: Himalayan 440, Himalayan 450, Himalayan 750"
+  "Royal Enfield Himalayan: Choosing The Right Himalayan For You: Himalayan 440, Himalayan 450, Himalayan 750",
+  "Car prices to rise from January 2027: Check hikes by major carmakers"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 380,
+ "feed_turn": 381,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1765,7 +1771,7 @@
   "mghectortomahawkev": 1796978486.0,
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
-  "royalenfieldhimalayan": 1797839840.9407463,
+  "royalenfieldhimalayan": 1797859757.0,
   "hyundaicreta": 1797691095.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
@@ -1855,8 +1861,8 @@
   "tataavinyaconceptev": 1796916735.1932678,
   "fiattopolinodolcevitacorallo": 1796938314.0,
   "tataavinyax": 1797796948.0,
-  "jswmgmotorindia": 1796941458.0,
-  "jswcombat": 1796979526.0,
+  "jswmgmotorindia": 1797859747.0,
+  "jswcombat": 1797859744.0,
   "ksrtcbuskerala": 1796958745.6428401,
   "luminousevhomechargeredgeflo": 1796958916.9236004,
   "bmwluxurycarindia": 1796970962.5253067,
@@ -1990,7 +1996,8 @@
   "mercedesbenzclaelectric": 1797842302.0,
   "teslamodely": 1797846309.0,
   "apriliarsv4obscurespeed": 1797848117.0,
-  "kiacarsindia2027": 1797853799.0
+  "kiacarsindia2027": 1797853799.0,
+  "carmanufacturingassemblylineindia": 1797839979.080475
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2106,8 +2113,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 5,
-  "card-8078982078925953361": 2
+  "card-3131483172212966742": 6,
+  "card-8078982078925953361": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2392,7 +2399,12 @@
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"gallery\": [[\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg\", \"JSW Combat \\u0d2a\\u0d3f\\u0d7b\\u0d2d\\u0d3e\\u0d17\\u0d02 (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"], [\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg\", \"JSW Combat \\u0d07\\u0d28\\u0d4d\\u0d31\\u0d40\\u0d30\\u0d3f\\u0d2f\\u0d7c (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"]], \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motors-combat-hybrid-suv-india-entry\"}",
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-combat-vs-kia-sorento-price-specs\"}",
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motor-100000-sales-mid-priced-cars\"}",
-  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\"}"
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\"}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"gallery\": [[\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg\", \"JSW Combat \\u0d2a\\u0d3f\\u0d7b\\u0d2d\\u0d3e\\u0d17\\u0d02 (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"], [\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg\", \"JSW Combat \\u0d07\\u0d28\\u0d4d\\u0d31\\u0d40\\u0d30\\u0d3f\\u0d2f\\u0d7c (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"]], \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-combat-phev-suv-price-specs-launch\", \"v\": 2}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"gallery\": [[\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-rear-quarter.jpg\", \"JSW Combat \\u0d2a\\u0d3f\\u0d7b\\u0d2d\\u0d3e\\u0d17\\u0d02 (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"], [\"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-interior.jpg\", \"JSW Combat \\u0d07\\u0d28\\u0d4d\\u0d31\\u0d40\\u0d30\\u0d3f\\u0d2f\\u0d7c (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\"]], \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motors-combat-hybrid-suv-india-entry\", \"v\": 2}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-combat-vs-kia-sorento-price-specs\", \"v\": 2}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-motor-100000-sales-mid-priced-cars\", \"v\": 2}",
+  "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\", \"v\": 2}"
  ],
  "ev_relabel_v1": true,
  "usage_day": "2026-12-21",
@@ -2428,7 +2440,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-21",
- "en_count": 5,
+ "en_count": 6,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
