@@ -1285,7 +1285,9 @@
   "38e92bca3893d923",
   "e19720dfffaa0308",
   "83ddad8e9b73666b",
-  "052113da0729e340"
+  "052113da0729e340",
+  "a30605fc324161b2",
+  "2d85254825761562"
  ],
  "pairs": [
   {
@@ -1305,7 +1307,6 @@
   }
  ],
  "recent_titles": [
-  "e-Sprinto G1 vs TVS iQube: Price, Range & Verdict",
   "Who Decides What Powers Your Car?",
   "Car deaths decline for first time; biker and pedestrian fatalities rise to 68% of total fatalities",
   "Indian Motorsports Costs: Navi Mumbai Street Circuit Highlights Funding Strain from Karting to Formula 4",
@@ -1703,14 +1704,16 @@
   "7 dead, 30 hurt as DTC bus runs over pedestrians in Delhi; brake failure suspected",
   "Top Lifestyle Pickup Trucks and 4x4 Off-Road SUVs You Can Buy in India (2026): From Maruti Jimny to the New…",
   "Two-wheeler retail sales hit record 33.9 lakh units in November as festive demand boosts purchases: Icra",
-  "Video: DTC bus rams vehicles waiting at signal, crashes into Metro boundary wall"
+  "Video: DTC bus rams vehicles waiting at signal, crashes into Metro boundary wall",
+  "Why India can’t afford to lock into one EV charger standard",
+  "VinFast VF5 spotted on Indian roads, electric crossover could be launched soon"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 387,
+ "feed_turn": 388,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2024,7 +2027,8 @@
   "mercedesbenzelectricbatterytechnology": 1797874406.0,
   "aisinengineoilindia": 1797877516.0,
   "royalenfieldmotorcycleservicecenter": 1797876647.0,
-  "mahindratharroxx": 1797883293.0
+  "mahindratharroxx": 1797883293.0,
+  "vinfastvf5": 1797865785.224244
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2140,8 +2144,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 12,
-  "card-8078982078925953361": 9
+  "card-3131483172212966742": 13,
+  "card-8078982078925953361": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
