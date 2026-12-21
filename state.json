@@ -1253,7 +1253,10 @@
   "c3e4a8fd98d6f547",
   "4c187661659cebe8",
   "151150a0a9139663",
-  "c5b5c8b19673d455"
+  "c5b5c8b19673d455",
+  "015cf5229e97cd74",
+  "e4b18a32cdb5737b",
+  "b20c4f3336c3547e"
  ],
  "pairs": [
   {
@@ -1268,9 +1271,6 @@
   }
  ],
  "recent_titles": [
-  "സൈറണ്‍ മുഴക്കിയിട്ടും വഴിമാറിയില്ല; തെറ്റായ ദിശയില്‍ ബസ് ഓടിച്ചുകയറ്റി; ആംബുലന്‍സില്‍ രോഗിയുമായി പത്തുമിനിറ്റ് കാത്തുനില്‍പ്പ്; സ്വകാര്യ ബസിനെതിരെ നടപടി",
-  "Adris Electric Develops Swappable-Battery Motorcycles in India",
-  "Hyundai New 7-Seater SUV Spied Testing In India For The First Time",
   "4 students killed as car loses control, crosses divider, hits Karnataka state bus",
   "West Bengal proposes 'PB-G' vehicle registration code after renaming move",
   "Creta Electric vs XEV 9e STILUXE: Price, Range & Verdict",
@@ -1667,14 +1667,17 @@
   "Amid FTA traffic, govt lens on jumping of tariff lines",
   "027 Hyundai Creta & Kia Seltos Hybrids to Get Same Hybrid Engine?",
   "2 New Honda Cars Coming in February 2027 – 7-Seater SUV & Sports Car",
-  "Maruti Swift facelift 2028 – Expected Price, Hybrid Specs & Launch"
+  "Maruti Swift facelift 2028 – Expected Price, Hybrid Specs & Launch",
+  "Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months",
+  "Ceer Exobot Patented in India",
+  "Keralam govt approves new digital system to track seized vehicles"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 377,
+ "feed_turn": 378,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1983,7 +1986,7 @@
   "apriliarsv4obscurespeed": 1797848117.0
  },
  "pub_day": "2026-12-21",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2095,8 +2098,8 @@
   "card-5578113578978510390": 4,
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
-  "card-1981436553754758762": 5,
-  "card-3131483172212966742": 2
+  "card-1981436553754758762": 6,
+  "card-3131483172212966742": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2408,7 +2411,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-21",
- "en_count": 3,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
