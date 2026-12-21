@@ -292,10 +292,22 @@ def swap_photos(st):
     cache = {}
     for w in todo:
         blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if w.get("blog") == "en" else ENV("BLOG_ID_ML")
-        if blog not in cache:
-            cache[blog] = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN",
-                                                                          "fetchBodies": "true", "maxResults": 100})
+        if blog not in cache:   # all live posts, not just the latest 100
+            items, tok = [], None
+            for _ in range(8):
+                prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+                if tok:
+                    prm["pageToken"] = tok
+                r = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+                items += r.get("items", [])
+                tok = r.get("nextPageToken")
+                if not tok:
+                    break
+            cache[blog] = {"items": items}
         res = cache[blog]
+        if not any(w["post"] in p.get("url", "") for p in res.get("items", [])):
+            log(f"🖼 photo swap: story not found yet: {w['post']}")
+            continue   # try again next run
         for p in res.get("items", []):
             if w["post"] not in p.get("url", ""):
                 continue
