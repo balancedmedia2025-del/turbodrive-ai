@@ -1280,7 +1280,12 @@
   "25429a8e7d3da4b7",
   "a4aae0966a87c95a",
   "ae5ab10ea91ce002",
-  "628042ecf36d0b16"
+  "628042ecf36d0b16",
+  "bcdbfcaa92253aa0",
+  "38e92bca3893d923",
+  "e19720dfffaa0308",
+  "83ddad8e9b73666b",
+  "052113da0729e340"
  ],
  "pairs": [
   {
@@ -1300,9 +1305,6 @@
   }
  ],
  "recent_titles": [
-  "4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23",
-  "TVS Motor unveils new Ronin, Apache RTX colours, expands racing initiatives at MotoSoul 6.0",
-  "Toyota Glanza Facelift Vs Maruti Baleno Vs Tata Altroz: Is the Glanza Worth the Premium?",
   "e-Sprinto G1 vs TVS iQube: Price, Range & Verdict",
   "Who Decides What Powers Your Car?",
   "Car deaths decline for first time; biker and pedestrian fatalities rise to 68% of total fatalities",
@@ -1699,14 +1701,16 @@
   "Skoda Cars to Get Expensive Soon: Price Hike Confirmed",
   "Mercedes-Benz Research and Development India and TERI Release Whitepaper on Digital Traceability for India’s Battery Value Chain",
   "7 dead, 30 hurt as DTC bus runs over pedestrians in Delhi; brake failure suspected",
-  "Top Lifestyle Pickup Trucks and 4x4 Off-Road SUVs You Can Buy in India (2026): From Maruti Jimny to the New…"
+  "Top Lifestyle Pickup Trucks and 4x4 Off-Road SUVs You Can Buy in India (2026): From Maruti Jimny to the New…",
+  "Two-wheeler retail sales hit record 33.9 lakh units in November as festive demand boosts purchases: Icra",
+  "Video: DTC bus rams vehicles waiting at signal, crashes into Metro boundary wall"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 386,
+ "feed_turn": 387,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2020,7 +2024,7 @@
   "mercedesbenzelectricbatterytechnology": 1797874406.0,
   "aisinengineoilindia": 1797877516.0,
   "royalenfieldmotorcycleservicecenter": 1797876647.0,
-  "mahindratharroxx": 1797859401.927826
+  "mahindratharroxx": 1797883293.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2136,8 +2140,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 11,
-  "card-8078982078925953361": 8
+  "card-3131483172212966742": 12,
+  "card-8078982078925953361": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
