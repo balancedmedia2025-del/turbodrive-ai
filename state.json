@@ -1268,7 +1268,14 @@
   "27bb2b18be0b937e",
   "69041b3636a148d6",
   "f57d903911ebc167",
-  "c6dc1c45a7df884b"
+  "c6dc1c45a7df884b",
+  "95b7cec3c4cdb1db",
+  "25c797d17e59d948",
+  "f34832a83bf364f2",
+  "879f0de583d2dc5b",
+  "1a487b88cb3a89ce",
+  "248dae866c32ffa3",
+  "850ade9454d6065c"
  ],
  "pairs": [
   {
@@ -1288,9 +1295,6 @@
   }
  ],
  "recent_titles": [
-  "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
-  "US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms",
-  "BMW 7 Series First Drive Review: Petrol 740 Keeps Classic BMW Soul Alive",
   "How to watch Racing Santander vs. Real Betis in the U.S.: TV channel and streaming options for December 12",
   "Suresh Gopi brings a touch of cinema to politics with his new 17-seater mobile office in Kerala",
   "Dubai's Lab of Future Makes Its Mumbai Debut with New Centres in Andheri and Navi Mumbai",
@@ -1687,14 +1691,17 @@
   "Royal Enfield Himalayan: Choosing The Right Himalayan For You: Himalayan 440, Himalayan 450, Himalayan 750",
   "Car prices to rise from January 2027: Check hikes by major carmakers",
   "Max Verstappen hails ‘statement’ Austrian GP pole after dominant qualifying display | Formula 1®",
-  "7 Upcoming Yamaha Bikes & Scooters Likely Launched In India"
+  "7 Upcoming Yamaha Bikes & Scooters Likely Launched In India",
+  "Horner expects Mercedes to join championship fight ‘fairly soon’",
+  "Several injured after DTC bus runs over pedestrians in Delhi's Sangam Vihar, some feared dead",
+  "2026 Hyundai Creta: This Variant Gets Almost Everything! Is It Worth The Money?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 382,
+ "feed_turn": 383,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2003,7 +2010,7 @@
   "apriliarsv4obscurespeed": 1797848117.0,
   "kiacarsindia2027": 1797853799.0,
   "carmanufacturingassemblylineindia": 1797859783.0,
-  "yamahanmax155": 1797842117.5284677
+  "yamahanmax155": 1797867897.0
  },
  "pub_day": "2026-12-21",
  "pub_count": 6,
@@ -2119,8 +2126,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 7,
-  "card-8078982078925953361": 4
+  "card-3131483172212966742": 8,
+  "card-8078982078925953361": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
