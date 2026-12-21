@@ -1242,7 +1242,9 @@
   "26624fa31a87e84a",
   "6c6e7fb677c41167",
   "90a05cd511313912",
-  "58a7389df874a26d"
+  "58a7389df874a26d",
+  "1b541f3d6c68a4b2",
+  "f3f4ae0889cb4c26"
  ],
  "pairs": [
   {
@@ -1257,7 +1259,6 @@
   }
  ],
  "recent_titles": [
-  "TVS TR300R Rally Bike Showcased at MotoSoul 2026",
   "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH | India News",
   "Upcoming compact SUV launches and debuts in 2027",
   "Scoop! Chery Q-based EV among 3 new JSW Motors launches in 2027",
@@ -1656,14 +1657,15 @@
   "Kerala power demand surges by 1 crore units in 10 days, dam levels fall to 62%; KSEB imports up to 85% electricity",
   "HIGHLIGHTS: Relive a dramatic qualifying as Verstappen takes Spanish GP pole ahead of Sainz",
   "Kia overtakes Toyota after 3 years as Japanese rival loses ground",
-  "Mahindra Beacon 7-Seater EV – Expected Price, Launch, Features & More"
+  "Mahindra Beacon 7-Seater EV – Expected Price, Launch, Features & More",
+  "Tesla Model Y L vs BYD Sealion 7 real-world range compared"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 374,
+ "feed_turn": 375,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1967,10 +1969,11 @@
   "tatamotorsavinyaev": 1797775475.29828,
   "apriliasxrgt175": 1797798765.0,
   "electriccarsparkedindia": 1797840899.0,
-  "mercedesbenzclaelectric": 1797842302.0
+  "mercedesbenzclaelectric": 1797842302.0,
+  "teslamodely": 1797826409.0971777
  },
  "pub_day": "2026-12-21",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2081,8 +2084,8 @@
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
   "card-2206845082186221121": 19,
-  "card-490239879486837125": 20,
-  "card-1981436553754758762": 2
+  "card-490239879486837125": 21,
+  "card-1981436553754758762": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2259,7 +2262,7 @@
   "Toyota Glanza": 1796581604.8136835,
   "Toyota Rumion": 1797218527.88758,
   "Toyota Taisor": 1797218553.497501,
-  "Kia Seltos": 1797220686.3895237,
+  "Kia Seltos": 1797826265.1458085,
   "Kia Sonet": 1796587363.3028343,
   "Kia Syros": 1796587365.4821055,
   "Kia Carens Clavis": 1796590702.1061387,
@@ -2393,7 +2396,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-21",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
