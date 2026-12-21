@@ -1225,7 +1225,15 @@
   "6d6a32c3435fb5bd",
   "9abdde596ccaece5",
   "5c2fe85b17525e8e",
-  "3bbea0b035e0989c"
+  "3bbea0b035e0989c",
+  "a0c655c27418311c",
+  "bd50d479c65cd583",
+  "9ad1f010cf63e804",
+  "0d0667aa9dfd006c",
+  "b92c3bf77ab79a6d",
+  "cb7327d8a7235222",
+  "de94de000a640797",
+  "88ba04fc3b89e67c"
  ],
  "pairs": [
   {
@@ -1240,12 +1248,6 @@
   }
  ],
  "recent_titles": [
-  "Protests over controversial Sita-Ravana ad: Kerala HC directs police to maintain law and order on the pre",
-  "Mumbai Traffic Police launch drive to mark arterial roads to ensure lane discipline, will enforce rules",
-  "ZigOpinion: The New Norton Manx Will Be The Usable 200 BHP Super Naked For India",
-  "Volkswagen Virtus Facelift Unveiled – Gets Level 2 ADAS, 8-Speed AT and Rear Seat Massage",
-  "TVS Motor Aims for 40% International Sales by 2030",
-  "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth",
   "What would different Man City punishments do to the table, title race and relegation battle?",
   "TVS Apache RTX Dolomite Beige Released at Rs. 2.22 Lakh",
   "4 Electric Scooters With Removable Batteries: Magnus Neo, Vida V2, Activa e & More",
@@ -1639,14 +1641,20 @@
   "Statsguru: India's electric vehicle growth story has a charging problem",
   "New Used Car Transfer Rules From January: What Owners And Dealers Should Know",
   "F1 FANTASY: Pick your 2025 team and win great prizes",
-  "ICOTY 2027: Kia Seltos Bags Top Honour; Mahindra XEV 9S, Kia Sorento Emerge Runners-up"
+  "ICOTY 2027: Kia Seltos Bags Top Honour; Mahindra XEV 9S, Kia Sorento Emerge Runners-up",
+  "ISL 2026-27: Kerala Blasters extends unbeaten run to seven games after goalless draw against Odisha FC",
+  "The F1 Fantasy Strategist on Baku, Sepang and Singapore",
+  "Keeway Hypevolt-R First Ride: Fun to Ride, Tricky to Live With",
+  "Audi Building A Rugged Off-Roader SUV: Mercedes G Wagen Rival",
+  "Tripura Plans to Introduce 10 Electric Buses in Agartala by March 2027",
+  "Nov ’26 car registrations dip by 9% after 10 months of growth"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 371,
+ "feed_turn": 372,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1948,10 +1956,11 @@
   "audia5": 1797783917.0,
   "tvsapachertr310": 1797787418.0,
   "tatamotorsavinyaev": 1797775475.29828,
-  "apriliasxrgt175": 1797798765.0
+  "apriliasxrgt175": 1797798765.0,
+  "electriccarsparkedindia": 1797821095.1605332
  },
- "pub_day": "2026-12-20",
- "pub_count": 6,
+ "pub_day": "2026-12-21",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2061,8 +2070,8 @@
   "card-57083026363649529": 24,
   "card-5665862414966365665": 24,
   "card-5578113578978510390": 4,
-  "card-2206845082186221121": 18,
-  "card-490239879486837125": 17
+  "card-2206845082186221121": 19,
+  "card-490239879486837125": 18
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2341,8 +2350,8 @@
   "{\"blog\": \"en\", \"caption\": \"Maruti Wagon R turns 27: 1999 to 2026 (TurboDrive India)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/2026/12/wagon-r-27-turbodrive-card.jpg\", \"old\": \"maruti-wagon-r-27-years-india-card\", \"post\": \"maruti-wagon-r-27-years-every-generation\"}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-20",
- "usage_minutes": 1836,
+ "usage_day": "2026-12-21",
+ "usage_minutes": 1915,
  "usage_alerts": {
   "2026-12": [
    1500,
@@ -2372,8 +2381,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-20",
- "en_count": 6,
+ "en_day": "2026-12-21",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
