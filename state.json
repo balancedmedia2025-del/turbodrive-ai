@@ -1313,7 +1313,8 @@
   "04b3c0d1d489218b",
   "48d19deea50c5fee",
   "863a5260bc8da912",
-  "cae8eb526fa27a16"
+  "cae8eb526fa27a16",
+  "ca821760ef8b5d41"
  ],
  "pairs": [
   {
@@ -1333,7 +1334,6 @@
   }
  ],
  "recent_titles": [
-  "Volkswagen weighs CNG entry in India, keeps EVs on longer-term roadmap",
   "Honda Activa e vs Bajaj Chetak: Which Electric Scooter Is Better for Daily City Use?",
   "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog",
   "All-New Tata Nexon Coming Sooner Than Expected – Launch Timeline",
@@ -1732,14 +1732,15 @@
   "Upcoming budget cars India 2027: Maruti Y43, new Nexon, Volkswagen SUV and more",
   "2027 Triumph Tiger 1200 Range Launched in India from Rs. 20.99 Lakh",
   "Court Blocks Potential Foxconn EV Launch in India After Tata Motors Claims Design Infringement",
-  "VinFast Sudub electric cruiser patented in India"
+  "VinFast Sudub electric cruiser patented in India",
+  "SC gives states three months to frame road safety rules, warns of contempt proceedings"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 396,
+ "feed_turn": 397,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2061,10 +2062,11 @@
   "jawamotorcycleservice": 1797893766.0,
   "marutisuzukihistorycars": 1797926810.0,
   "marutisuzukiy43": 1797927040.0,
-  "vinfastsudubelectriccruiser": 1797908764.0984387
+  "vinfastsudubelectriccruiser": 1797928591.0,
+  "trafficpoliceroadsafetyindia": 1797910440.6238968
  },
  "pub_day": "2026-12-22",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2178,7 +2180,8 @@
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
   "card-3131483172212966742": 21,
-  "card-8078982078925953361": 18
+  "card-8078982078925953361": 19,
+  "card-5481574062488582390": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2406,9 +2409,9 @@
   "Hero Xtreme 160R": 1796666606.3300889,
   "Hero Vida": 1797908698.4401329,
   "Yamaha R15": 1797908718.614146,
-  "Yamaha FZ": 1797304900.0580318,
+  "Yamaha FZ": 1797910405.0208943,
   "Suzuki Access": 1796668522.5366237,
-  "KTM Duke 390": 1797304902.533773,
+  "KTM Duke 390": 1797910408.3726373,
   "KTM Duke 200": 1797306942.00816,
   "Ola S1 Pro": 1797306952.383289,
   "Yamaha MT-15": 1796697886.3238761,
@@ -2505,7 +2508,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-22",
- "en_count": 2,
+ "en_count": 3,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
