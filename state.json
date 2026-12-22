@@ -1302,7 +1302,12 @@
   "82a2e2939fb6dfce",
   "22526d51de5815f0",
   "5a45d6bc62d158d7",
-  "4215f5160a32fa71"
+  "4215f5160a32fa71",
+  "ba7e3da05c99c607",
+  "c85de2296f953532",
+  "f4910e6430800835",
+  "65fb7ddddf80e6f2",
+  "a25c1037a1eab02e"
  ],
  "pairs": [
   {
@@ -1322,10 +1327,6 @@
   }
  ],
  "recent_titles": [
-  "Eicher Motors stock hits new highs as capacity expansion boosts outlook",
-  "EV charging stations planned at eight tourist destinations",
-  "ഫോട്ടോ​​ഗ്രാഫറെ കടലിൽ കാണാതായിട്ട് മൂന്ന് ദിവസം ; തിരുവല്ലത്ത് തെരച്ചിൽ തുടരുന്നു; നാവികസേനയും തെരച്ചിലിന്",
-  "Mahindra SUVs Now Available With Massive Year-End Discounts",
   "Quite a ‘bash’ on India debut: Ashton Turner stars as Big Bash lights up Chennai",
   "India plans new two-wheeler safety rules, proposes two helmets at purchase from 2028",
   "Hyundai and Kia's annual sales in India reach a record 900,245 units",
@@ -1721,14 +1722,18 @@
   "Classic Legends Opens Technical Training Centre In Kerala To Develop Automotive Workforce",
   "Formula 1 News: Series celebrates record-breaking 2026 season",
   "Car price hike in 2027: Major brands announce increases of up to 5%",
-  "Hits & Misses: Maruti Suzuki Edition"
+  "Hits & Misses: Maruti Suzuki Edition",
+  "2026 Was A Breakout Year For EVs, But India's Buyers Still Have Doubts",
+  "Delhi: 8 killed, 36 injured as speeding DTC electric bus wreaks havoc at traffic signal",
+  "Ratan Tata once backed this smallcap’s EV arm. It overtook Ola Electric in November",
+  "Upcoming budget cars India 2027: Maruti Y43, new Nexon, Volkswagen SUV and more"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 394,
+ "feed_turn": 395,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2048,10 +2053,11 @@
   "bydatto2": 1797889061.0,
   "hyundaivernasedancar": 1797893672.0,
   "jawamotorcycleservice": 1797893766.0,
-  "marutisuzukihistorycars": 1797875751.8958898
+  "marutisuzukihistorycars": 1797926810.0,
+  "marutisuzukiy43": 1797907185.7902467
  },
- "pub_day": "2026-12-21",
- "pub_count": 6,
+ "pub_day": "2026-12-22",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2164,8 +2170,8 @@
   "card-2206845082186221121": 19,
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
-  "card-3131483172212966742": 19,
-  "card-8078982078925953361": 16
+  "card-3131483172212966742": 20,
+  "card-8078982078925953361": 17
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2387,8 +2393,8 @@
   "TVS iQube": 1797872411.589673,
   "Bajaj Pulsar NS200": 1796663696.648361,
   "Bajaj Pulsar N160": 1796663703.2143888,
-  "Bajaj Chetak": 1797273676.5576222,
-  "Hero Splendor Plus": 1797273682.5766027,
+  "Bajaj Chetak": 1797906892.968755,
+  "Hero Splendor Plus": 1797906895.67612,
   "Bajaj Platina": 1796666427.0091882,
   "Hero Xtreme 160R": 1796666606.3300889,
   "Hero Vida": 1797302664.2337315,
@@ -2458,12 +2464,13 @@
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\", \"v\": 2}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-21",
- "usage_minutes": 1915,
+ "usage_day": "2026-12-22",
+ "usage_minutes": 2028,
  "usage_alerts": {
   "2026-12": [
    1500,
-   1800
+   1800,
+   1950
   ]
  },
  "topic_backfill_done": [
@@ -2490,8 +2497,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-21",
- "en_count": 6,
+ "en_day": "2026-12-22",
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
