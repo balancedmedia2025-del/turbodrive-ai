@@ -1314,7 +1314,8 @@
   "48d19deea50c5fee",
   "863a5260bc8da912",
   "cae8eb526fa27a16",
-  "ca821760ef8b5d41"
+  "ca821760ef8b5d41",
+  "8ef5ed98ce5c07b6"
  ],
  "pairs": [
   {
@@ -1334,7 +1335,6 @@
   }
  ],
  "recent_titles": [
-  "Honda Activa e vs Bajaj Chetak: Which Electric Scooter Is Better for Daily City Use?",
   "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog",
   "All-New Tata Nexon Coming Sooner Than Expected – Launch Timeline",
   "Will December Car Discounts Offset Automakers’ Price Hikes? BofA Weighs In",
@@ -1733,14 +1733,15 @@
   "2027 Triumph Tiger 1200 Range Launched in India from Rs. 20.99 Lakh",
   "Court Blocks Potential Foxconn EV Launch in India After Tata Motors Claims Design Infringement",
   "VinFast Sudub electric cruiser patented in India",
-  "SC gives states three months to frame road safety rules, warns of contempt proceedings"
+  "SC gives states three months to frame road safety rules, warns of contempt proceedings",
+  "India's vehicle registrations rise 20% in December, EVs nearly double"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 397,
+ "feed_turn": 398,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2006,7 +2007,7 @@
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
   "hondaafricatwin": 1797584300.0,
-  "electricvehiclechargingstationindia": 1797586275.0,
+  "electricvehiclechargingstationindia": 1797912256.370611,
   "genesisgv80": 1797588220.0,
   "electriccarchargingstationeurope": 1797589824.0,
   "ktm490duke": 1797593262.0,
@@ -2063,10 +2064,10 @@
   "marutisuzukihistorycars": 1797926810.0,
   "marutisuzukiy43": 1797927040.0,
   "vinfastsudubelectriccruiser": 1797928591.0,
-  "trafficpoliceroadsafetyindia": 1797910440.6238968
+  "trafficpoliceroadsafetyindia": 1797932017.0
  },
  "pub_day": "2026-12-22",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2180,8 +2181,8 @@
   "card-490239879486837125": 21,
   "card-1981436553754758762": 6,
   "card-3131483172212966742": 21,
-  "card-8078982078925953361": 19,
-  "card-5481574062488582390": 1
+  "card-8078982078925953361": 20,
+  "card-5481574062488582390": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2412,8 +2413,8 @@
   "Yamaha FZ": 1797910405.0208943,
   "Suzuki Access": 1796668522.5366237,
   "KTM Duke 390": 1797910408.3726373,
-  "KTM Duke 200": 1797306942.00816,
-  "Ola S1 Pro": 1797306952.383289,
+  "KTM Duke 200": 1797912221.500088,
+  "Ola S1 Pro": 1797912231.1897342,
   "Yamaha MT-15": 1796697886.3238761,
   "Suzuki e Access": 1796697889.4489262
  },
@@ -2493,7 +2494,8 @@
   "7168602152102725415",
   "9054178026671920236",
   "1216450176827647358",
-  "5578113578978510390"
+  "5578113578978510390",
+  "3091141686137020077"
  ],
  "caption_attr_done": true,
  "comparison_done": [
