@@ -1333,7 +1333,9 @@
   "2a037514ca1d8b50",
   "5db4637c9f5c08b8",
   "d281b8edc0f3da24",
-  "0f86c7287468d53c"
+  "0f86c7287468d53c",
+  "661813ef763b7bb7",
+  "473de492cf0ae27b"
  ],
  "pairs": [
   {
@@ -1353,7 +1355,6 @@
   }
  ],
  "recent_titles": [
-  "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
   "Keralam health minister urges doctors to call off proposed strike from December 18",
   "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India",
   "Why Hero MotoCorp Lost Its Motorcycle Crown?",
@@ -1752,14 +1753,15 @@
   "ഇലക്ട്രിക് വാഹനങ്ങള്‍ മാത്രമല്ല, കേരളത്തില്‍ പുക സര്‍ട്ടിഫിക്കറ്റ് വേണ്ടാത്ത 5 വാഹനങ്ങള്‍; 3 വര്‍ഷം കാലാവധിയും 10,000 രൂപ പിഴയും",
   "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More",
   "ശ്രീനാഥ് ഭാസി രാസലഹരി ഉപയോഗിച്ചു? നർക്കോട്ടിക് കിറ്റ് പരിശോധന പോസിറ്റീവ്; നടനെ സ്റ്റേഷൻ ജാമ്യത്തിൽ വിട്ടയച്ചു",
-  "STUDDS Ninja Comet SV Launched at Rs. 1,295 as an Affordable Flip-Up"
+  "STUDDS Ninja Comet SV Launched at Rs. 1,295 as an Affordable Flip-Up",
+  "ElectricPe officially enters India’s electric two-wheeler market with five scooter models"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 406,
+ "feed_turn": 407,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2088,7 +2090,8 @@
   "policecarkeralaroad": 1798024040.0,
   "marutibrezza": 1798024546.0,
   "kochiroadtrafficindia": 1798025455.0,
-  "studdsninjacomethelmet": 1798005993.9654293
+  "studdsninjacomethelmet": 1798025821.0,
+  "electricpeelectricscooter": 1798007837.7509038
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2211,7 +2214,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 1
+  "card-8216717871964974025": 2,
+  "card-466526861760954933": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2539,11 +2543,15 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 5,
+ "en_count": 9,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
-  "/2026/12/etihad-mclaren-papaya-boeing-787-livery.html"
+  "/2026/12/etihad-mclaren-papaya-boeing-787-livery.html",
+  "/2026/12/jsw-combat-drive-review-1100-suv.html",
+  "/2026/12/mg-hector-tomahawk-phev-drive-report-malayalam.html",
+  "/2026/12/sreenath-bhasi-kochi-car-accident-ndps.html",
+  "/2026/12/jm-financial-auto-demand-h2-fy27-outlook.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2589,5 +2597,8 @@
  ],
  "section_inserts_done": [
   "combat-vs-tomahawk-phev"
- ]
+ ],
+ "en_backfill_day": "2026-12-23",
+ "en_backfill_today": 2,
+ "en_backfill_skip": []
 }
