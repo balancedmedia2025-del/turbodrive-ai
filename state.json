@@ -1378,7 +1378,10 @@
   "a652e0e6622243ee",
   "49654380f6e5cf9e",
   "456ec469bae7a5a0",
-  "d468106e22b65b96"
+  "d468106e22b65b96",
+  "db36838896c1a9dc",
+  "d92b263fdc63096e",
+  "362a2d101eef1bb1"
  ],
  "pairs": [
   {
@@ -1398,8 +1401,6 @@
   }
  ],
  "recent_titles": [
-  "Mahindra BE 07 and Tata Safari EV: Electric SUVs Expected in Q1, 2027",
-  "MG Windsor EV facelift spotted testing for the first time",
   "India’s EV growth depends on expanding charging infrastructure beyond cities",
   "Beyond FASTag. Can barrier-free tolling end India’s toll plaza nightmares?",
   "TVS TR 300R Revealed, Apache RTX 300 and Ronin get new colours",
@@ -1797,14 +1798,16 @@
   "Is India's EV manufacturing push meeting its targets? Here's what latest data show",
   "CCI Approves Lightrock Investment in Mahindra EV Unit, Advancing Series C Deal",
   "Maruti Suzuki Production May Fall By Up To 35,000 Units Due To Supplier Fire",
-  "New Bus Safety Rules From April 2027: Centre Mandates Three-Stage Inspection"
+  "New Bus Safety Rules From April 2027: Centre Mandates Three-Stage Inspection",
+  "MVD finds violation of sun control film norms in around 80 vehicles",
+  "New Hyundai Creta Spied Ahead of Q2 2027 Launch Plans"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 421,
+ "feed_turn": 422,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2143,7 +2146,8 @@
   "electriccarchargingstationindiahighway": 1798058291.0,
   "vinfastindiaevlineup": 1798059982.0,
   "marutisuzukimanufacturingplantindia": 1798063202.0,
-  "bussafetyinspectionindia": 1798043486.1068485
+  "bussafetyinspectionindia": 1798063288.0,
+  "hyundaicretaspied": 1798045599.1031451
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2266,8 +2270,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 13,
-  "card-466526861760954933": 12
+  "card-8216717871964974025": 14,
+  "card-466526861760954933": 13
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
