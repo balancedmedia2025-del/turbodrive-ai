@@ -1360,7 +1360,8 @@
   "6678e12e2cffb172",
   "2c70b5348c7d12e0",
   "f1cd80db3bd2e05f",
-  "17b5d3522f560fa1"
+  "17b5d3522f560fa1",
+  "92bbc09211af65eb"
  ],
  "pairs": [
   {
@@ -1380,7 +1381,6 @@
   }
  ],
  "recent_titles": [
-  "Harley-Davidson’s Electric Motorcycle Business LiveWire Files For Bankruptcy",
   "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
   "PV sales cross 4.35 lakh, three-wheelers log record high in November: SIAM",
   "Thodupuzha residents raise safety alarms over speeding quarry trucks",
@@ -1779,14 +1779,15 @@
   "New Mahindra Beacon teaser reveals fresh design details",
   "The F1 Fantasy Strategist on the US, Mexico and Brazil",
   "India's Car Market Is Closing In on 50 Lakh Annual Sales; Maruti and Tata Lead Growth",
-  "Bajaj Chetak price in Kolhapur - December 2026 on road price of Chetak in Kolhapur"
+  "Bajaj Chetak price in Kolhapur - December 2026 on road price of Chetak in Kolhapur",
+  "Ather Konarc showcased in Pune with an all-Marathi presentation"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 416,
+ "feed_turn": 417,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2041,7 +2042,7 @@
   "hondaqc3electricscooter": 1797505071.3010168,
   "luxurycarsdealershipindia": 1797542385.0,
   "skodaautovolkswagenindia": 1797525746.0,
-  "bajajchetak": 1798031989.5613298,
+  "bajajchetak": 1798051798.0,
   "bmwm3": 1797537052.0,
   "marutisuzukitestmulesuv": 1797521187.4763165,
   "tatamotorsshowroomindia": 1797542681.0,
@@ -2054,9 +2055,9 @@
   "hondaafricatwin": 1797584300.0,
   "electricvehiclechargingstationindia": 1798030460.0,
   "genesisgv80": 1797588220.0,
-  "electriccarchargingstationeurope": 1797589824.0,
+  "electriccarchargingstationeurope": 1798051822.0,
   "ktm490duke": 1797593262.0,
-  "suvcarsindiashowroom": 1797604390.0,
+  "suvcarsindiashowroom": 1798051818.0,
   "mercedesmaybachsl680": 1797604505.0,
   "mercedesbenzshowroomindia": 1798049528.0,
   "mercedesamgg63": 1798049532.0,
@@ -2120,7 +2121,8 @@
   "nortonmanxrfirstedition": 1798030776.0,
   "bajajfreedom125": 1798040287.0,
   "vidavx2electricscooter": 1798047023.0,
-  "mahindrabeaconelectricsuv": 1798049510.0
+  "mahindrabeaconelectricsuv": 1798049510.0,
+  "atherkonarcelectricscooter": 1798036448.2213821
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2243,8 +2245,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 8,
-  "card-466526861760954933": 7
+  "card-8216717871964974025": 9,
+  "card-466526861760954933": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
