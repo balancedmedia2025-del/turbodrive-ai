@@ -1340,7 +1340,8 @@
   "112a258fe746ff0d",
   "f2ce85e4ac52aa8d",
   "2eed842c5ef3d195",
-  "9c0fe5ed941a182e"
+  "9c0fe5ed941a182e",
+  "9e7cfd03e1702ad4"
  ],
  "pairs": [
   {
@@ -1360,7 +1361,6 @@
   }
  ],
  "recent_titles": [
-  "Why Hero MotoCorp Lost Its Motorcycle Crown?",
   "IIT Madras to host national dialogue on accelerating India’s electric trucking transition",
   "India Proposes ABS for L2 Two-Wheelers From April 2028, Along With Two Helmets at Purchase",
   "Formula 1 to headline 2027 LEGO League STEM season | ETIH EdTech News",
@@ -1759,14 +1759,15 @@
   "STUDDS Ninja Comet SV Launched at Rs. 1,295 as an Affordable Flip-Up",
   "ElectricPe officially enters India’s electric two-wheeler market with five scooter models",
   "Suzuki Hayabusa Tuned by JURI Could Arrive in the US, India Launch Also Possible",
-  "Delhi bus accident: Questions emerge over inadequate training of e-bus drivers | Latest News Delhi"
+  "Delhi bus accident: Questions emerge over inadequate training of e-bus drivers | Latest News Delhi",
+  "Norton Manx R First Edition Launched Abroad"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 408,
+ "feed_turn": 409,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1807,7 +1808,7 @@
   "tatasafari": 1797722043.0,
   "autoexponewdelhi": 1796978498.0,
   "kiaseltosindia": 1796721080.0,
-  "electricbusindia": 1798010627.831031,
+  "electricbusindia": 1798030440.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
   "electriccarchargingstationindia": 1798027663.0,
@@ -2032,7 +2033,7 @@
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
   "hondaafricatwin": 1797584300.0,
-  "electricvehiclechargingstationindia": 1797932060.0,
+  "electricvehiclechargingstationindia": 1798030460.0,
   "genesisgv80": 1797588220.0,
   "electriccarchargingstationeurope": 1797589824.0,
   "ktm490duke": 1797593262.0,
@@ -2086,7 +2087,7 @@
   "bydatto2": 1797889061.0,
   "hyundaivernasedancar": 1797893672.0,
   "jawamotorcycleservice": 1797893766.0,
-  "marutisuzukihistorycars": 1797926810.0,
+  "marutisuzukihistorycars": 1798030464.0,
   "marutisuzukiy43": 1797927040.0,
   "vinfastsudubelectriccruiser": 1797928591.0,
   "trafficpoliceroadsafetyindia": 1797932017.0,
@@ -2096,7 +2097,8 @@
   "marutibrezza": 1798024546.0,
   "kochiroadtrafficindia": 1798025455.0,
   "studdsninjacomethelmet": 1798025821.0,
-  "electricpeelectricscooter": 1798027640.0
+  "electricpeelectricscooter": 1798027640.0,
+  "nortonmanxrfirstedition": 1798010971.8745852
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2219,8 +2221,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 3,
-  "card-466526861760954933": 2
+  "card-8216717871964974025": 4,
+  "card-466526861760954933": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2548,7 +2550,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 11,
+ "en_count": 13,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2558,7 +2560,9 @@
   "/2026/12/sreenath-bhasi-kochi-car-accident-ndps.html",
   "/2026/12/jm-financial-auto-demand-h2-fy27-outlook.html",
   "/2026/12/india-vehicle-registrations-ev-growth.html",
-  "/2026/12/maruti-suzuki-hits-and-misses-40-years.html"
+  "/2026/12/maruti-suzuki-hits-and-misses-40-years.html",
+  "/2026/12/sedan-launches-of-2026-hyundai-tata.html",
+  "/2026/12/royal-enfield-hpcl-lubricant.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2606,9 +2610,11 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-23",
- "en_backfill_today": 4,
+ "en_backfill_today": 6,
  "en_backfill_skip": [
-  "/2026/12/honda-activa-tvs-jupiter-market-share.html"
+  "/2026/12/honda-activa-tvs-jupiter-market-share.html",
+  "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
+  "/2026/12/aisin-ask-passenger-vehicle-engine-oils.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
