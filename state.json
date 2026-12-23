@@ -1319,7 +1319,8 @@
   "54716294ce51fae7",
   "21458a285a826bfb",
   "0ef434a8233e91de",
-  "cbc0a138095259c4"
+  "cbc0a138095259c4",
+  "269db98f2628946d"
  ],
  "pairs": [
   {
@@ -1339,7 +1340,6 @@
   }
  ],
  "recent_titles": [
-  "Will December Car Discounts Offset Automakers’ Price Hikes? BofA Weighs In",
   "Best Selling Sedans in November 2026 – Dzire Dominates, Tata Aeris Takes Third Spot",
   "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
   "New Triumph Tiger 900 Debuts on 15 December 2026",
@@ -1745,7 +1745,7 @@
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 400,
+ "feed_turn": 401,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1789,7 +1789,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1797996630.6227036,
+  "electriccarchargingstationindia": 1798016434.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -2188,7 +2188,8 @@
   "card-3131483172212966742": 21,
   "card-8078982078925953361": 20,
   "card-5481574062488582390": 4,
-  "card-7699230254192714314": 2
+  "card-7699230254192714314": 3,
+  "card-3868230555961834476": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
