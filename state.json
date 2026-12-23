@@ -1346,7 +1346,12 @@
   "cdb027ac3cdf86fd",
   "6e0fc2364ff7a99d",
   "9bb64fbcb9c6fc81",
-  "68084b5ed8df8e94"
+  "68084b5ed8df8e94",
+  "e36fd224b23e697d",
+  "4fd762ec91f98f93",
+  "5d6d934b63ef4b0a",
+  "893c64fb966eed94",
+  "d79e17b9b13ce290"
  ],
  "pairs": [
   {
@@ -1366,9 +1371,6 @@
   }
  ],
  "recent_titles": [
-  "GST relief wears thin as car prices increase again",
-  "7 things to know about the Ducati DesertX V2",
-  "AI-based dynamic bus scheduling system proposed to check reckless driving in city",
   "JSW Chery Q Electric Hatchback Coming to India in 2027",
   "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
   "Maruti Grand Vitara Facelift Launching in Q1, 2027",
@@ -1765,14 +1767,17 @@
   "Norton Manx R First Edition Launched Abroad",
   "Five years on, govt's battery PLI awaits first payout, electric car scheme finds no takers",
   "\"Driver's Negligence\": Delhi Transport Minister Rules Out Brake Failure in DTC Bus Crash",
-  "Bajaj Freedom 125 CNG base and mid variants discontinued"
+  "Bajaj Freedom 125 CNG base and mid variants discontinued",
+  "EV stock JBM Auto share price rockets 19% following Delhi govt's 6,130 electric bus expansion sparks buying frenzy",
+  "വീഡിയോ തെളിവില്ലാതെ ഇനി പുതിയ ബസുകള്‍ക്ക് രജിസ്ട്രേഷനില്ല; ഏപ്രില്‍ മുതല്‍ കര്‍ശന നിയമം, കേരളത്തിലും ബാധകം",
+  "Updated Bajaj Pulsar NS125 launched from Rs 1 lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 412,
+ "feed_turn": 413,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1864,7 +1869,7 @@
   "royalenfieldhimalayan440": 1796697527.2037146,
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
-  "toyotainnovahycross": 1797705091.0,
+  "toyotainnovahycross": 1798040304.0,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1797713347.0,
@@ -1875,7 +1880,7 @@
   "tatasierra": 1797800027.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
-  "bajajpulsarns125": 1796732569.0,
+  "bajajpulsarns125": 1798023763.0109055,
   "bmwalpinab7": 1796978471.0,
   "ashokleylandcommercialtruckindia": 1796805928.0,
   "hondacompactsuv": 1796978470.0,
@@ -2104,7 +2109,7 @@
   "studdsninjacomethelmet": 1798025821.0,
   "electricpeelectricscooter": 1798027640.0,
   "nortonmanxrfirstedition": 1798030776.0,
-  "bajajfreedom125": 1798020477.7332258
+  "bajajfreedom125": 1798040287.0
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2227,8 +2232,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 5,
-  "card-466526861760954933": 4
+  "card-8216717871964974025": 6,
+  "card-466526861760954933": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2556,7 +2561,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 19,
+ "en_count": 21,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2574,7 +2579,9 @@
   "/2026/12/honda-rebel-500-price-launch-features.html",
   "/2026/12/tata-sierra-on-road-price-breakup-major.html",
   "/2026/12/toyota-innova-hycross-base-g-hybrid.html",
-  "/2026/12/pending-traffic-challans-to-block.html"
+  "/2026/12/pending-traffic-challans-to-block.html",
+  "/2026/12/evs-and-hybrids-outsell-diesel-cars.html",
+  "/2026/12/electric-suv-discounts-december-2026.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2622,7 +2629,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-23",
- "en_backfill_today": 12,
+ "en_backfill_today": 14,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
