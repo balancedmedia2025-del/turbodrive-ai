@@ -3132,5 +3132,13 @@
       "youtube": "WxHwCpu6wY0",
       "title": "JSW Combat Drive Review - TurboDrive"
     }
+  ],
+  "section_inserts": [
+    {
+      "key": "combat-vs-tomahawk-phev",
+      "post": "jsw-combat-drive-review",
+      "before_h2": "ടർബോ ഡ്രൈവ് വിധി",
+      "html": "<h2>JSW Combat vs MG Tomahawk PHEV</h2>\n<p>Combat-ന്റെ പ്രധാന എതിരാളികളിലൊന്നാണ് MG Tomahawk PHEV. രണ്ടും പ്ലഗ്-ഇൻ ഹൈബ്രിഡ് SUV-കളാണ്, രണ്ടിനും 1,100 കിലോമീറ്ററിലധികം ആകെ റേഞ്ച് അവകാശപ്പെടുന്നു. കഴിഞ്ഞ ആഴ്ച ഞങ്ങൾ <a href=\"https://www.turbodriveindia.com/2026/12/mg-hector-tomahawk-phev-drive-report-malayalam.html\">Tomahawk PHEV ഓടിച്ചിരുന്നു</a>. രണ്ടും തമ്മിലുള്ള പ്രധാന വ്യത്യാസങ്ങൾ ഇതാ.</p>\n<table><thead><tr><th></th><th>JSW Combat PHEV</th><th>MG Tomahawk PHEV</th></tr></thead><tbody>\n<tr><td>എക്സ്-ഷോറൂം വില</td><td>₹40.99–42.99 ലക്ഷം</td><td>₹25.69–27.79 ലക്ഷം</td></tr>\n<tr><td>ബാറ്ററി വാടക (BaaS)</td><td>ഇല്ല</td><td>₹21.79 ലക്ഷം + ₹3.20/km</td></tr>\n<tr><td>പവർട്രെയിൻ</td><td>1.5 ടർബോ പെട്രോൾ + 2 മോട്ടോർ</td><td>1.5 പെട്രോൾ + ഇലക്ട്രിക് മോട്ടോർ</td></tr>\n<tr><td>കരുത്ത് / ടോർക്ക്</td><td>354 bhp / 590 Nm</td><td>198 bhp / 237 Nm (മോട്ടോർ)</td></tr>\n<tr><td>ബാറ്ററി</td><td>18 kWh</td><td>20.5 kWh</td></tr>\n<tr><td>ഇലക്ട്രിക് റേഞ്ച് (അവകാശവാദം)</td><td>89 km</td><td>115 km-ലധികം</td></tr>\n<tr><td>ആകെ റേഞ്ച് (അവകാശവാദം)</td><td>1,100 km</td><td>1,100 km-ലധികം</td></tr>\n<tr><td>സീറ്റുകൾ</td><td>5</td><td>7</td></tr>\n<tr><td>ഡ്രൈവ്</td><td>ഫ്രണ്ട്-വീൽ ഡ്രൈവ്</td><td>ഫ്രണ്ട്-വീൽ ഡ്രൈവ്</td></tr></tbody></table>\n<p><b>Tomahawk PHEV-ന്റെ മുൻതൂക്കം:</b> ഏകദേശം ₹15 ലക്ഷം കുറഞ്ഞ വില, 7 സീറ്റുകൾ, കൂടുതൽ ഇലക്ട്രിക് റേഞ്ച്, ബാറ്ററി വാടക പദ്ധതിയിലൂടെ കുറഞ്ഞ പ്രാരംഭ ചെലവ്.</p>\n<p><b>Combat-ന്റെ മുൻതൂക്കം:</b> ഇരട്ടിയോളം കരുത്തും ടോർക്കും, റഗ്ഡ് ഡിസൈനും റോഡ് പ്രസൻസും, കൂടുതൽ പ്രീമിയം ക്യാബിൻ, 24 ഫംഗ്ഷനുള്ള ലെവൽ 2 ADAS, ഫാക്ടറി ഡാഷ് ക്യാം.</p>\n<p>കുറഞ്ഞ ചെലവിൽ 7 സീറ്റുള്ള ഫാമിലി പ്ലഗ്-ഇൻ ഹൈബ്രിഡ് ആണ് ആവശ്യമെങ്കിൽ Tomahawk PHEV; കരുത്തും ആഡംബരവും വ്യത്യസ്തമായ ഡിസൈനും പ്രധാനമെങ്കിൽ Combat.</p>"
+    }
   ]
 }

@@ -3159,6 +3159,44 @@ def video_embeds(st):
             log(f"could not add video {v}: {str(ex)[:150]}")
 
 
+def section_inserts(st):
+    """Add a block to a live story just before a heading (config.json -> section_inserts:
+    [{"key": "...", "post": "slug part", "before_h2": "heading text", "html": "...", "blog": "ml"|"en"}]).
+    Each one is done once."""
+    done = set(st.setdefault("section_inserts_done", []))
+    for v in CONFIG.get("section_inserts", []):
+        blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if v.get("blog") == "en" else ENV("BLOG_ID_ML")
+        if DRY_RUN or not blog or v["key"] in done:
+            continue
+        try:
+            items, tok = [], None
+            for _ in range(8):
+                prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+                if tok:
+                    prm["pageToken"] = tok
+                r = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+                items += r.get("items", [])
+                tok = r.get("nextPageToken")
+                if not tok:
+                    break
+            p = next((x for x in items if v["post"] in x.get("url", "")), None)
+            if not p:
+                log(f"🧩 section insert: story not found: {v['post']}")
+                continue
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            if soup.find(attrs={"data-td-insert": v["key"]}):
+                st["section_inserts_done"].append(v["key"])
+                continue
+            block = BeautifulSoup(f'<div data-td-insert="{v["key"]}">{v["html"]}</div>', "html.parser")
+            h = next((x for x in soup.find_all("h2") if v["before_h2"] in x.get_text()), None)
+            (h.insert_before(block) if h else soup.append(block))
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+            log(f"🧩 Section added: {p.get('title', '')[:70]}")
+            st["section_inserts_done"].append(v["key"])
+        except Exception as ex:
+            log(f"could not add section {v.get('key')}: {str(ex)[:150]}")
+
+
 def pair_links(st):
     """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
     [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
@@ -3985,6 +4023,7 @@ def main():
 
     pair_links(st)
     video_embeds(st)
+    section_inserts(st)
     auto_pair(st)
     try:
         english_names_backfill(st)
