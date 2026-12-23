@@ -1316,7 +1316,10 @@
   "cae8eb526fa27a16",
   "ca821760ef8b5d41",
   "8ef5ed98ce5c07b6",
-  "54716294ce51fae7"
+  "54716294ce51fae7",
+  "21458a285a826bfb",
+  "0ef434a8233e91de",
+  "cbc0a138095259c4"
  ],
  "pairs": [
   {
@@ -1336,7 +1339,6 @@
   }
  ],
  "recent_titles": [
-  "All-New Tata Nexon Coming Sooner Than Expected – Launch Timeline",
   "Will December Car Discounts Offset Automakers’ Price Hikes? BofA Weighs In",
   "Best Selling Sedans in November 2026 – Dzire Dominates, Tata Aeris Takes Third Spot",
   "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
@@ -1735,14 +1737,15 @@
   "VinFast Sudub electric cruiser patented in India",
   "SC gives states three months to frame road safety rules, warns of contempt proceedings",
   "India's vehicle registrations rise 20% in December, EVs nearly double",
-  "EXPLAINED | Honda Activa and TVS Jupiter corner half of India's scooter market. Should motorcycles be worried?"
+  "EXPLAINED | Honda Activa and TVS Jupiter corner half of India's scooter market. Should motorcycles be worried?",
+  "Auto demand to stay healthy in H2 FY27, margin pressures likely to ease: JM Financial"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 399,
+ "feed_turn": 400,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1786,7 +1789,7 @@
   "electricbusindia": 1796759197.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1797668836.0,
+  "electriccarchargingstationindia": 1797996630.6227036,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -2066,10 +2069,10 @@
   "marutisuzukiy43": 1797927040.0,
   "vinfastsudubelectriccruiser": 1797928591.0,
   "trafficpoliceroadsafetyindia": 1797932017.0,
-  "hondaactiva": 1797914208.4242663
+  "hondaactiva": 1797934010.0
  },
- "pub_day": "2026-12-22",
- "pub_count": 5,
+ "pub_day": "2026-12-23",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2184,8 +2187,8 @@
   "card-1981436553754758762": 6,
   "card-3131483172212966742": 21,
   "card-8078982078925953361": 20,
-  "card-5481574062488582390": 3,
-  "card-7699230254192714314": 1
+  "card-5481574062488582390": 4,
+  "card-7699230254192714314": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2478,8 +2481,8 @@
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\", \"v\": 2}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-22",
- "usage_minutes": 2028,
+ "usage_day": "2026-12-23",
+ "usage_minutes": 2068,
  "usage_alerts": {
   "2026-12": [
    1500,
@@ -2512,8 +2515,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-22",
- "en_count": 3,
+ "en_day": "2026-12-23",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
