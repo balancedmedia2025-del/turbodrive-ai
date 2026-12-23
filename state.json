@@ -1383,7 +1383,11 @@
   "d92b263fdc63096e",
   "362a2d101eef1bb1",
   "c4307bc7e031b9a5",
-  "bef9944febcbf2d0"
+  "bef9944febcbf2d0",
+  "97580044e3b20e4b",
+  "f256116f8081e4d8",
+  "c1d30ec7c9828eb9",
+  "095bdc582b5f9888"
  ],
  "pairs": [
   {
@@ -1403,8 +1407,6 @@
   }
  ],
  "recent_titles": [
-  "Beyond FASTag. Can barrier-free tolling end India’s toll plaza nightmares?",
-  "TVS TR 300R Revealed, Apache RTX 300 and Ronin get new colours",
   "5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC",
   "ഇലക്ട്രിക് വാഹന ബാറ്ററികൾക്ക് ഇനി 'ആധാർ' നമ്പർ; തട്ടിപ്പുകൾ തടയാൻ പുതിയ നിയമം വരുന്നു",
   "Videos of Kawasaki Versys 1100 2025 - 2026",
@@ -1802,14 +1804,16 @@
   "New Bus Safety Rules From April 2027: Centre Mandates Three-Stage Inspection",
   "MVD finds violation of sun control film norms in around 80 vehicles",
   "New Hyundai Creta Spied Ahead of Q2 2027 Launch Plans",
-  "Good news for EV owners: Telangana plans to extend road tax exemption beyond Dec 31"
+  "Good news for EV owners: Telangana plans to extend road tax exemption beyond Dec 31",
+  "Kia Seltos accounts for 40 percent of brand’s 2026 sales so far",
+  "Pulsar N160 vs Apache RTR 160 4V vs Raider: Price & Mileage"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 423,
+ "feed_turn": 424,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2149,7 +2153,8 @@
   "vinfastindiaevlineup": 1798059982.0,
   "marutisuzukimanufacturingplantindia": 1798063202.0,
   "bussafetyinspectionindia": 1798063288.0,
-  "hyundaicretaspied": 1798045599.1031451
+  "hyundaicretaspied": 1798045599.1031451,
+  "bajajpulsarn160": 1798048671.1735446
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2272,8 +2277,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 15,
-  "card-466526861760954933": 14
+  "card-8216717871964974025": 16,
+  "card-466526861760954933": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
