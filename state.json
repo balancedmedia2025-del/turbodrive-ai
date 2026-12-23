@@ -1320,7 +1320,10 @@
   "21458a285a826bfb",
   "0ef434a8233e91de",
   "cbc0a138095259c4",
-  "269db98f2628946d"
+  "269db98f2628946d",
+  "5737fb1149050fa7",
+  "2fe7208104dcc0b1",
+  "5014373f86feb610"
  ],
  "pairs": [
   {
@@ -1340,8 +1343,6 @@
   }
  ],
  "recent_titles": [
-  "Best Selling Sedans in November 2026 – Dzire Dominates, Tata Aeris Takes Third Spot",
-  "Odisha: 25 Electric Buses Launched In Baripada Across Three Routes Under Ama Bus Service | #shorts | Videos",
   "New Triumph Tiger 900 Debuts on 15 December 2026",
   "Second Hand 2026 Maruti Suzuki e Vitara Alpha 61.0 kWh for sale at Rs. 19,25,000 in Mumbai.",
   "Ultraviolette Tesseract Electric Scooter India Launch Next Month",
@@ -1738,14 +1739,17 @@
   "SC gives states three months to frame road safety rules, warns of contempt proceedings",
   "India's vehicle registrations rise 20% in December, EVs nearly double",
   "EXPLAINED | Honda Activa and TVS Jupiter corner half of India's scooter market. Should motorcycles be worried?",
-  "Auto demand to stay healthy in H2 FY27, margin pressures likely to ease: JM Financial"
+  "Auto demand to stay healthy in H2 FY27, margin pressures likely to ease: JM Financial",
+  "Formula 1 launches Virtual Grand Prix Series to replace postponed races",
+  "Kia India annual sales cross 300,000 for the first time since market entry in 2019",
+  "Mercedes-Benz GLE and GLS to launch in India on January 7; surprise debut to be teased"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 401,
+ "feed_turn": 402,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2069,10 +2073,11 @@
   "marutisuzukiy43": 1797927040.0,
   "vinfastsudubelectriccruiser": 1797928591.0,
   "trafficpoliceroadsafetyindia": 1797932017.0,
-  "hondaactiva": 1797934010.0
+  "hondaactiva": 1797934010.0,
+  "mercedesbenzglegls": 1797998969.9873857
  },
  "pub_day": "2026-12-23",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2188,8 +2193,8 @@
   "card-3131483172212966742": 21,
   "card-8078982078925953361": 20,
   "card-5481574062488582390": 4,
-  "card-7699230254192714314": 3,
-  "card-3868230555961834476": 1
+  "card-7699230254192714314": 4,
+  "card-3868230555961834476": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2517,7 +2522,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 0,
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
