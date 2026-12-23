@@ -3197,6 +3197,23 @@ def section_inserts(st):
             log(f"could not add section {v.get('key')}: {str(ex)[:150]}")
 
 
+def title_fixes(st):
+    """Correct a live story's headline (config.json -> title_fixes: [{"blog": "ml"|"en", "path": ..., "title": ...}])."""
+    done = set(st.setdefault("title_fixes_done", []))
+    for x in CONFIG.get("title_fixes", []):
+        blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if x.get("blog") == "en" else ENV("BLOG_ID_ML")
+        key = f"{x.get('blog', 'ml')}:{x['path']}:{x['title']}"
+        if DRY_RUN or not blog or key in done:
+            continue
+        try:
+            p = blogger("GET", f"/blogs/{blog}/posts/bypath", params={"path": x["path"], "view": "ADMIN"})
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"title": x["title"]})
+            log(f"✏️ Headline corrected: {x['title'][:80]}")
+            st["title_fixes_done"].append(key)
+        except Exception as ex:
+            log(f"could not fix title {x['path']}: {str(ex)[:120]}")
+
+
 def pair_links(st):
     """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
     [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
@@ -4093,6 +4110,7 @@ def main():
     pair_links(st)
     video_embeds(st)
     section_inserts(st)
+    title_fixes(st)
     auto_pair(st)
     try:
         english_names_backfill(st)

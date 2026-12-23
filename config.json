@@ -3144,5 +3144,12 @@
     }
   ],
   "english_backfill_per_run": 2,
-  "english_backfill_per_day": 20
+  "english_backfill_per_day": 20,
+  "title_fixes": [
+    {
+      "blog": "en",
+      "path": "/2026/12/jsw-combat-drive-review-1100-suv.html",
+      "title": "JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
+    }
+  ]
 }
