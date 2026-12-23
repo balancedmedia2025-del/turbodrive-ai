@@ -3265,6 +3265,43 @@ def title_fixes(st):
             log(f"could not fix title {x['path']}: {str(ex)[:120]}")
 
 
+def strip_live_boxes(st):
+    """Readers must never see the yellow 'BEFORE PUBLISHING' editor note. Every run, remove it from live
+    stories on both sites (also catches drafts Kevin publishes by hand). First run checks all stories,
+    later runs the newest 100."""
+    blogs = [ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))]
+    pages = 1 if st.get("strip_boxes_full_done") else 8
+    for blog in [b for b in blogs if b]:
+        if DRY_RUN:
+            return
+        items, tok = [], None
+        for _ in range(pages):
+            prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+            if tok:
+                prm["pageToken"] = tok
+            r = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+            items += r.get("items", [])
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        for p in items:
+            if "BEFORE PUBLISHING" not in p.get("content", ""):
+                continue
+            soup = BeautifulSoup(p["content"], "html.parser")
+            n = 0
+            for el in soup.find_all(["p", "div"]):
+                if el.parent is not None and "BEFORE PUBLISHING" in el.get_text() and len(el.get_text()) < 1500:
+                    el.decompose()
+                    n += 1
+            if n:
+                try:
+                    blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+                    log(f"🧹 Editor box removed from live story: {p.get('title', '')[:70]}")
+                except Exception as ex:
+                    log(f"could not clean {p.get('url', '')}: {str(ex)[:100]}")
+    st["strip_boxes_full_done"] = True
+
+
 def pair_links(st):
     """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
     [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
@@ -4164,6 +4201,7 @@ def main():
 
     link_published_pairs(st)
 
+    strip_live_boxes(st)
     pair_links(st)
     video_embeds(st)
     video_fallback(st)
