@@ -3110,6 +3110,55 @@ def can_auto_publish(st, article):
     return st["pub_count"] < CONFIG.get("auto_publish_max_per_day", 3)
 
 
+def video_embeds(st):
+    """Add a YouTube video to a live story (config.json -> video_embeds: [{"post": "slug part",
+    "youtube": "VIDEO_ID", "title": "...", "blog": "ml"|"en"}]): the player goes right after the
+    first paragraph, and a 'watch the full video' link goes at the end. Each one is done once."""
+    done = set(st.setdefault("video_embeds_done", []))
+    for v in CONFIG.get("video_embeds", []):
+        key = f"{v.get('blog', 'ml')}:{v['post']}:{v['youtube']}"
+        blog = (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))) if v.get("blog") == "en" else ENV("BLOG_ID_ML")
+        if DRY_RUN or not blog or key in done:
+            continue
+        try:
+            items, tok = [], None
+            for _ in range(8):
+                prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+                if tok:
+                    prm["pageToken"] = tok
+                r = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+                items += r.get("items", [])
+                tok = r.get("nextPageToken")
+                if not tok:
+                    break
+            p = next((x for x in items if v["post"] in x.get("url", "")), None)
+            if not p:
+                log(f"🎬 video: story not live yet: {v['post']}")
+                continue
+            soup = BeautifulSoup(p.get("content", ""), "html.parser")
+            if v["youtube"] in str(soup):
+                st["video_embeds_done"].append(key)
+                continue
+            vid, title = v["youtube"], v.get("title", "TurboDrive video")
+            player = BeautifulSoup(
+                f'<div class="td-video" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:16px 0;border-radius:8px">'
+                f'<iframe src="https://www.youtube.com/embed/{vid}" title="{title}" loading="lazy" '
+                f'style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" '
+                f'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+                f'allowfullscreen></iframe></div>', "html.parser")
+            first = soup.find("p")
+            (first.insert_after(player) if first else soup.insert(0, player))
+            label = v.get("link_text", "▶ മുഴുവൻ വീഡിയോ റിവ്യൂ YouTube-ൽ കാണാം")
+            link = BeautifulSoup(f'<p><b><a href="https://youtu.be/{vid}" target="_blank" rel="noopener">{label}</a></b></p>', "html.parser")
+            src = soup.find(class_="td-src")
+            (src.insert_before(link) if src else soup.append(link))
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+            log(f"🎬 YouTube video added: {p.get('title', '')[:70]}")
+            st["video_embeds_done"].append(key)
+        except Exception as ex:
+            log(f"could not add video {v}: {str(ex)[:150]}")
+
+
 def pair_links(st):
     """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
     [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
@@ -3935,6 +3984,7 @@ def main():
     link_published_pairs(st)
 
     pair_links(st)
+    video_embeds(st)
     auto_pair(st)
     try:
         english_names_backfill(st)
