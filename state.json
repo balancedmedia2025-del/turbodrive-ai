@@ -1332,7 +1332,8 @@
   "c803318eac27c72e",
   "2a037514ca1d8b50",
   "5db4637c9f5c08b8",
-  "f82ad774ac9e8482"
+  "d281b8edc0f3da24",
+  "0f86c7287468d53c"
  ],
  "pairs": [
   {
@@ -1352,7 +1353,6 @@
   }
  ],
  "recent_titles": [
-  "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
   "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
   "Keralam health minister urges doctors to call off proposed strike from December 18",
   "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India",
@@ -1751,7 +1751,8 @@
   "2026 Honda Alpha EV Pros And Cons: 6 Things To Know Before Buying!",
   "ഇലക്ട്രിക് വാഹനങ്ങള്‍ മാത്രമല്ല, കേരളത്തില്‍ പുക സര്‍ട്ടിഫിക്കറ്റ് വേണ്ടാത്ത 5 വാഹനങ്ങള്‍; 3 വര്‍ഷം കാലാവധിയും 10,000 രൂപ പിഴയും",
   "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More",
-  "Kerala High Courts Directs Joint Inspection To Assess Safety Of 9 Roads In Kochi, Seeks Comprehensive..."
+  "ശ്രീനാഥ് ഭാസി രാസലഹരി ഉപയോഗിച്ചു? നർക്കോട്ടിക് കിറ്റ് പരിശോധന പോസിറ്റീവ്; നടനെ സ്റ്റേഷൻ ജാമ്യത്തിൽ വിട്ടയച്ചു",
+  "STUDDS Ninja Comet SV Launched at Rs. 1,295 as an Affordable Flip-Up"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -2086,7 +2087,8 @@
   "mercedesbenzglegls": 1798018852.0,
   "policecarkeralaroad": 1798024040.0,
   "marutibrezza": 1798024546.0,
-  "kochiroadtrafficindia": 1798005633.349164
+  "kochiroadtrafficindia": 1798025455.0,
+  "studdsninjacomethelmet": 1798005993.9654293
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2207,8 +2209,9 @@
   "card-5481574062488582390": 4,
   "card-7699230254192714314": 4,
   "card-3868230555961834476": 4,
-  "card-8635506875739859185": 4,
-  "card-6219271072027534055": 2
+  "card-8635506875739859185": 3,
+  "card-6219271072027534055": 2,
+  "card-8216717871964974025": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2583,5 +2586,8 @@
  ],
  "video_embeds_done": [
   "ml:jsw-combat-drive-review:WxHwCpu6wY0"
+ ],
+ "section_inserts_done": [
+  "combat-vs-tomahawk-phev"
  ]
 }
