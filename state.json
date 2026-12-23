@@ -1330,7 +1330,9 @@
   "5df06431e565deca",
   "a701d2894a70ef49",
   "c803318eac27c72e",
-  "2a037514ca1d8b50"
+  "2a037514ca1d8b50",
+  "5db4637c9f5c08b8",
+  "f82ad774ac9e8482"
  ],
  "pairs": [
   {
@@ -1350,7 +1352,6 @@
   }
  ],
  "recent_titles": [
-  "Opinion: Why EVs Are Ready for the Mainstream but India's Charging Network Isn't",
   "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
   "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
   "Keralam health minister urges doctors to call off proposed strike from December 18",
@@ -1749,14 +1750,15 @@
   "Delhi EV Registrations Rise 51.8 Per Cent to 108,152 in 2026",
   "2026 Honda Alpha EV Pros And Cons: 6 Things To Know Before Buying!",
   "ഇലക്ട്രിക് വാഹനങ്ങള്‍ മാത്രമല്ല, കേരളത്തില്‍ പുക സര്‍ട്ടിഫിക്കറ്റ് വേണ്ടാത്ത 5 വാഹനങ്ങള്‍; 3 വര്‍ഷം കാലാവധിയും 10,000 രൂപ പിഴയും",
-  "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More"
+  "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More",
+  "Kerala High Courts Directs Joint Inspection To Assess Safety Of 9 Roads In Kochi, Seeks Comprehensive..."
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 405,
+ "feed_turn": 406,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2083,10 +2085,11 @@
   "hondaactiva": 1797934010.0,
   "mercedesbenzglegls": 1798018852.0,
   "policecarkeralaroad": 1798024040.0,
-  "marutibrezza": 1798004722.8820157
+  "marutibrezza": 1798024546.0,
+  "kochiroadtrafficindia": 1798005633.349164
  },
  "pub_day": "2026-12-23",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2204,8 +2207,8 @@
   "card-5481574062488582390": 4,
   "card-7699230254192714314": 4,
   "card-3868230555961834476": 4,
-  "card-8635506875739859185": 3,
-  "card-6219271072027534055": 1
+  "card-8635506875739859185": 4,
+  "card-6219271072027534055": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2533,7 +2536,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 4,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
