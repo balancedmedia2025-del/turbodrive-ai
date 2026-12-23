@@ -1328,7 +1328,9 @@
   "1f980c3ef7a4e879",
   "be95eb2f29bcebb6",
   "5df06431e565deca",
-  "cfe9672c58ceb1bf"
+  "a701d2894a70ef49",
+  "c803318eac27c72e",
+  "2a037514ca1d8b50"
  ],
  "pairs": [
   {
@@ -1348,7 +1350,6 @@
   }
  ],
  "recent_titles": [
-  "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases",
   "Opinion: Why EVs Are Ready for the Mainstream but India's Charging Network Isn't",
   "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
   "KSRTC mini e-bus breakdowns leave Thiruvananthapuram neighbourhoods struggling with connectivity",
@@ -1747,7 +1748,8 @@
   "Best-Selling Hybrid Cars in November 2026 – Hycross Leads, Hyryder Grows 35% as Market Declines 22%",
   "Delhi EV Registrations Rise 51.8 Per Cent to 108,152 in 2026",
   "2026 Honda Alpha EV Pros And Cons: 6 Things To Know Before Buying!",
-  "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident"
+  "ഇലക്ട്രിക് വാഹനങ്ങള്‍ മാത്രമല്ല, കേരളത്തില്‍ പുക സര്‍ട്ടിഫിക്കറ്റ് വേണ്ടാത്ത 5 വാഹനങ്ങള്‍; 3 വര്‍ഷം കാലാവധിയും 10,000 രൂപ പിഴയും",
+  "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More"
  ],
  "sources_removed": true,
  "merged_labels": [
@@ -2080,7 +2082,8 @@
   "trafficpoliceroadsafetyindia": 1797932017.0,
   "hondaactiva": 1797934010.0,
   "mercedesbenzglegls": 1798018852.0,
-  "policecarkeralaroad": 1798004237.1863124
+  "policecarkeralaroad": 1798024040.0,
+  "marutibrezza": 1798004722.8820157
  },
  "pub_day": "2026-12-23",
  "pub_count": 5,
@@ -2200,8 +2203,9 @@
   "card-8078982078925953361": 20,
   "card-5481574062488582390": 4,
   "card-7699230254192714314": 4,
-  "card-3868230555961834476": 5,
-  "card-8635506875739859185": 3
+  "card-3868230555961834476": 4,
+  "card-8635506875739859185": 3,
+  "card-6219271072027534055": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2529,7 +2533,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 3,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
