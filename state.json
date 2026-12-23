@@ -1381,7 +1381,9 @@
   "d468106e22b65b96",
   "db36838896c1a9dc",
   "d92b263fdc63096e",
-  "362a2d101eef1bb1"
+  "362a2d101eef1bb1",
+  "c4307bc7e031b9a5",
+  "bef9944febcbf2d0"
  ],
  "pairs": [
   {
@@ -1401,7 +1403,6 @@
   }
  ],
  "recent_titles": [
-  "India’s EV growth depends on expanding charging infrastructure beyond cities",
   "Beyond FASTag. Can barrier-free tolling end India’s toll plaza nightmares?",
   "TVS TR 300R Revealed, Apache RTX 300 and Ronin get new colours",
   "5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC",
@@ -1800,14 +1801,15 @@
   "Maruti Suzuki Production May Fall By Up To 35,000 Units Due To Supplier Fire",
   "New Bus Safety Rules From April 2027: Centre Mandates Three-Stage Inspection",
   "MVD finds violation of sun control film norms in around 80 vehicles",
-  "New Hyundai Creta Spied Ahead of Q2 2027 Launch Plans"
+  "New Hyundai Creta Spied Ahead of Q2 2027 Launch Plans",
+  "Good news for EV owners: Telangana plans to extend road tax exemption beyond Dec 31"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 422,
+ "feed_turn": 423,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1890,7 +1892,7 @@
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
   "royalenfieldhimalayan": 1798037154.0,
-  "hyundaicreta": 1798020504.0,
+  "hyundaicreta": 1798065399.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796978483.0,
@@ -2270,8 +2272,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 14,
-  "card-466526861760954933": 13
+  "card-8216717871964974025": 15,
+  "card-466526861760954933": 14
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
