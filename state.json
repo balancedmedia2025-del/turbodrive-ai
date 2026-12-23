@@ -1377,7 +1377,8 @@
   "e4f3eac2410b31da",
   "a652e0e6622243ee",
   "49654380f6e5cf9e",
-  "456ec469bae7a5a0"
+  "456ec469bae7a5a0",
+  "d468106e22b65b96"
  ],
  "pairs": [
   {
@@ -1397,7 +1398,6 @@
   }
  ],
  "recent_titles": [
-  "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
   "Mahindra BE 07 and Tata Safari EV: Electric SUVs Expected in Q1, 2027",
   "MG Windsor EV facelift spotted testing for the first time",
   "India’s EV growth depends on expanding charging infrastructure beyond cities",
@@ -1796,14 +1796,15 @@
   "Five takeaways from our series on F1 and AI: What’s left for humans to decide?",
   "Is India's EV manufacturing push meeting its targets? Here's what latest data show",
   "CCI Approves Lightrock Investment in Mahindra EV Unit, Advancing Series C Deal",
-  "Maruti Suzuki Production May Fall By Up To 35,000 Units Due To Supplier Fire"
+  "Maruti Suzuki Production May Fall By Up To 35,000 Units Due To Supplier Fire",
+  "New Bus Safety Rules From April 2027: Centre Mandates Three-Stage Inspection"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 420,
+ "feed_turn": 421,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2141,7 +2142,8 @@
   "atherkonarcelectricscooter": 1798056263.0,
   "electriccarchargingstationindiahighway": 1798058291.0,
   "vinfastindiaevlineup": 1798059982.0,
-  "marutisuzukimanufacturingplantindia": 1798041901.2299063
+  "marutisuzukimanufacturingplantindia": 1798063202.0,
+  "bussafetyinspectionindia": 1798043486.1068485
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2264,8 +2266,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 12,
-  "card-466526861760954933": 11
+  "card-8216717871964974025": 13,
+  "card-466526861760954933": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
