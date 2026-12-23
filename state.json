@@ -1364,7 +1364,11 @@
   "92bbc09211af65eb",
   "c5bd733d105978b9",
   "fd90c02ab81a8af0",
-  "b7bbe7dda3fe8a2d"
+  "b7bbe7dda3fe8a2d",
+  "5f9a5fdabe8fd888",
+  "4355453d041c75c7",
+  "51f3acab4f7c2134",
+  "e33933ad0da5a233"
  ],
  "pairs": [
   {
@@ -1384,8 +1388,6 @@
   }
  ],
  "recent_titles": [
-  "Tata Sales Breakup Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor",
-  "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28",
   "Sporty Scooters Which Redefined The Segment In India",
   "DYFI Keralam secretariat member Arsho questions inaction over reel filmed from CM’s escort vehicle",
   "''വാഷ്റൂമിൽ പോകണം, മനുഷ്യൻ്റെ പ്രാഥമിക ആവശ്യമാണ്''; വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ ബസിൽ നിന്ന്...",
@@ -1783,14 +1785,16 @@
   "Ather Konarc showcased in Pune with an all-Marathi presentation",
   "എറണാകുളത്ത് എംവിഡിയുടെ മിന്നല്‍ പരിശോധന; ടിന്റ് മീറ്റര്‍ ഉപയോഗിച്ച് സുതാര്യത അളന്നു, കൂളിംഗ് ഫിലിം...",
   "CarDekho Rearview: Top 10 Compact SUV Launches In 2026, From Kia Seltos To Tata Sierra EV",
-  "Mumbai's EV charging boom hides highway gap, with 84 operational wayside amenities against 52,718 public"
+  "Mumbai's EV charging boom hides highway gap, with 84 operational wayside amenities against 52,718 public",
+  "13.5m long electric sleeper bus to operate along coast in 2027",
+  "Fleet-spec Limo Green makes up over 50 percent of Vinfast India sales in FY27"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 418,
+ "feed_turn": 419,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2126,7 +2130,8 @@
   "vidavx2electricscooter": 1798047023.0,
   "mahindrabeaconelectricsuv": 1798049510.0,
   "atherkonarcelectricscooter": 1798056263.0,
-  "electriccarchargingstationindiahighway": 1798038489.2683957
+  "electriccarchargingstationindiahighway": 1798058291.0,
+  "vinfastindiaevlineup": 1798040180.366852
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2249,8 +2254,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 10,
-  "card-466526861760954933": 9
+  "card-8216717871964974025": 11,
+  "card-466526861760954933": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
