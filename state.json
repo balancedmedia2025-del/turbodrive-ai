@@ -1351,7 +1351,10 @@
   "4fd762ec91f98f93",
   "5d6d934b63ef4b0a",
   "893c64fb966eed94",
-  "d79e17b9b13ce290"
+  "d79e17b9b13ce290",
+  "676a14baec70394f",
+  "c192ca14e4e1f3fe",
+  "a26047bdbd4cccc4"
  ],
  "pairs": [
   {
@@ -1371,7 +1374,6 @@
   }
  ],
  "recent_titles": [
-  "JSW Chery Q Electric Hatchback Coming to India in 2027",
   "Himalayan 450 vs KTM 390 Adventure (2027): Which to Buy?",
   "Maruti Grand Vitara Facelift Launching in Q1, 2027",
   "Unpaid traffic challans: Rajasthan tightens rules, vehicle services may be blocked after 120 days; check fines and rules",
@@ -1770,14 +1772,15 @@
   "Bajaj Freedom 125 CNG base and mid variants discontinued",
   "EV stock JBM Auto share price rockets 19% following Delhi govt's 6,130 electric bus expansion sparks buying frenzy",
   "വീഡിയോ തെളിവില്ലാതെ ഇനി പുതിയ ബസുകള്‍ക്ക് രജിസ്ട്രേഷനില്ല; ഏപ്രില്‍ മുതല്‍ കര്‍ശന നിയമം, കേരളത്തിലും ബാധകം",
-  "Updated Bajaj Pulsar NS125 launched from Rs 1 lakh"
+  "Updated Bajaj Pulsar NS125 launched from Rs 1 lakh",
+  "VIDA VX2 price in Thrissur - December 2026 on road price of VX2 in Thrissur"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 413,
+ "feed_turn": 414,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1821,7 +1824,7 @@
   "electricbusindia": 1798030440.0,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1798027663.0,
+  "electriccarchargingstationindia": 1798043580.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -1880,7 +1883,7 @@
   "tatasierra": 1797800027.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
-  "bajajpulsarns125": 1798023763.0109055,
+  "bajajpulsarns125": 1798044600.0,
   "bmwalpinab7": 1796978471.0,
   "ashokleylandcommercialtruckindia": 1796805928.0,
   "hondacompactsuv": 1796978470.0,
@@ -2109,7 +2112,8 @@
   "studdsninjacomethelmet": 1798025821.0,
   "electricpeelectricscooter": 1798027640.0,
   "nortonmanxrfirstedition": 1798030776.0,
-  "bajajfreedom125": 1798040287.0
+  "bajajfreedom125": 1798040287.0,
+  "vidavx2electricscooter": 1798027205.478875
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2232,8 +2236,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 6,
-  "card-466526861760954933": 5
+  "card-8216717871964974025": 7,
+  "card-466526861760954933": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2561,7 +2565,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 21,
+ "en_count": 23,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2581,7 +2585,9 @@
   "/2026/12/toyota-innova-hycross-base-g-hybrid.html",
   "/2026/12/pending-traffic-challans-to-block.html",
   "/2026/12/evs-and-hybrids-outsell-diesel-cars.html",
-  "/2026/12/electric-suv-discounts-december-2026.html"
+  "/2026/12/electric-suv-discounts-december-2026.html",
+  "/2026/12/bajaj-pulsar-ns125-1.html",
+  "/2026/12/mahindra-beacon-electric-suv-be07-debut.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2629,7 +2635,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-23",
- "en_backfill_today": 14,
+ "en_backfill_today": 16,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
