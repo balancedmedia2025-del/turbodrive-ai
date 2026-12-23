@@ -1323,7 +1323,8 @@
   "269db98f2628946d",
   "5737fb1149050fa7",
   "2fe7208104dcc0b1",
-  "5014373f86feb610"
+  "5014373f86feb610",
+  "ff469db921247a86"
  ],
  "pairs": [
   {
@@ -1343,7 +1344,6 @@
   }
  ],
  "recent_titles": [
-  "New Triumph Tiger 900 Debuts on 15 December 2026",
   "Second Hand 2026 Maruti Suzuki e Vitara Alpha 61.0 kWh for sale at Rs. 19,25,000 in Mumbai.",
   "Ultraviolette Tesseract Electric Scooter India Launch Next Month",
   "Road accidents in India claimed 1.85 lakh lives in 2025: MoRTH",
@@ -1742,14 +1742,15 @@
   "Auto demand to stay healthy in H2 FY27, margin pressures likely to ease: JM Financial",
   "Formula 1 launches Virtual Grand Prix Series to replace postponed races",
   "Kia India annual sales cross 300,000 for the first time since market entry in 2019",
-  "Mercedes-Benz GLE and GLS to launch in India on January 7; surprise debut to be teased"
+  "Mercedes-Benz GLE and GLS to launch in India on January 7; surprise debut to be teased",
+  "From Electric SUVs To Affordable Cars: 15 Biggest Car And Bike Launches Of 2026 In India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 402,
+ "feed_turn": 403,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1832,7 +1833,7 @@
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
   "royalenfieldhimalayan": 1797859757.0,
-  "hyundaicreta": 1797691095.0,
+  "hyundaicreta": 1798000678.2137113,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
   "electrictruckindia": 1796978483.0,
@@ -2074,10 +2075,10 @@
   "vinfastsudubelectriccruiser": 1797928591.0,
   "trafficpoliceroadsafetyindia": 1797932017.0,
   "hondaactiva": 1797934010.0,
-  "mercedesbenzglegls": 1797998969.9873857
+  "mercedesbenzglegls": 1798018852.0
  },
  "pub_day": "2026-12-23",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2194,7 +2195,8 @@
   "card-8078982078925953361": 20,
   "card-5481574062488582390": 4,
   "card-7699230254192714314": 4,
-  "card-3868230555961834476": 2
+  "card-3868230555961834476": 3,
+  "card-8635506875739859185": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2522,7 +2524,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 1,
+ "en_count": 2,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
