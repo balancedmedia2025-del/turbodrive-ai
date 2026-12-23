@@ -1335,7 +1335,12 @@
   "d281b8edc0f3da24",
   "0f86c7287468d53c",
   "661813ef763b7bb7",
-  "473de492cf0ae27b"
+  "473de492cf0ae27b",
+  "5f75a6534a57d3e8",
+  "112a258fe746ff0d",
+  "f2ce85e4ac52aa8d",
+  "2eed842c5ef3d195",
+  "9c0fe5ed941a182e"
  ],
  "pairs": [
   {
@@ -1355,8 +1360,6 @@
   }
  ],
  "recent_titles": [
-  "Keralam health minister urges doctors to call off proposed strike from December 18",
-  "2 Upcoming Bajaj Pulsar Bikes Launching Soon in India",
   "Why Hero MotoCorp Lost Its Motorcycle Crown?",
   "IIT Madras to host national dialogue on accelerating India’s electric trucking transition",
   "India Proposes ABS for L2 Two-Wheelers From April 2028, Along With Two Helmets at Purchase",
@@ -1754,14 +1757,16 @@
   "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More",
   "ശ്രീനാഥ് ഭാസി രാസലഹരി ഉപയോഗിച്ചു? നർക്കോട്ടിക് കിറ്റ് പരിശോധന പോസിറ്റീവ്; നടനെ സ്റ്റേഷൻ ജാമ്യത്തിൽ വിട്ടയച്ചു",
   "STUDDS Ninja Comet SV Launched at Rs. 1,295 as an Affordable Flip-Up",
-  "ElectricPe officially enters India’s electric two-wheeler market with five scooter models"
+  "ElectricPe officially enters India’s electric two-wheeler market with five scooter models",
+  "Suzuki Hayabusa Tuned by JURI Could Arrive in the US, India Launch Also Possible",
+  "Delhi bus accident: Questions emerge over inadequate training of e-bus drivers | Latest News Delhi"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 407,
+ "feed_turn": 408,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1802,10 +1807,10 @@
   "tatasafari": 1797722043.0,
   "autoexponewdelhi": 1796978498.0,
   "kiaseltosindia": 1796721080.0,
-  "electricbusindia": 1796759197.0,
+  "electricbusindia": 1798010627.831031,
   "kochiboatjettyswtdferry": 1796554964.0,
   "mahindrasuvlineup": 1796759195.0,
-  "electriccarchargingstationindia": 1798016434.0,
+  "electriccarchargingstationindia": 1798027663.0,
   "hondacity": 1796759194.0,
   "tollplazaindia": 1797288542.0,
   "kiaelectricsuv": 1796536327.544871,
@@ -2087,11 +2092,11 @@
   "trafficpoliceroadsafetyindia": 1797932017.0,
   "hondaactiva": 1797934010.0,
   "mercedesbenzglegls": 1798018852.0,
-  "policecarkeralaroad": 1798024040.0,
+  "policecarkeralaroad": 1798027661.0,
   "marutibrezza": 1798024546.0,
   "kochiroadtrafficindia": 1798025455.0,
   "studdsninjacomethelmet": 1798025821.0,
-  "electricpeelectricscooter": 1798007837.7509038
+  "electricpeelectricscooter": 1798027640.0
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2214,8 +2219,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 2,
-  "card-466526861760954933": 1
+  "card-8216717871964974025": 3,
+  "card-466526861760954933": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2543,7 +2548,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 9,
+ "en_count": 11,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2551,7 +2556,9 @@
   "/2026/12/jsw-combat-drive-review-1100-suv.html",
   "/2026/12/mg-hector-tomahawk-phev-drive-report-malayalam.html",
   "/2026/12/sreenath-bhasi-kochi-car-accident-ndps.html",
-  "/2026/12/jm-financial-auto-demand-h2-fy27-outlook.html"
+  "/2026/12/jm-financial-auto-demand-h2-fy27-outlook.html",
+  "/2026/12/india-vehicle-registrations-ev-growth.html",
+  "/2026/12/maruti-suzuki-hits-and-misses-40-years.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2599,6 +2606,11 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-23",
- "en_backfill_today": 2,
- "en_backfill_skip": []
+ "en_backfill_today": 4,
+ "en_backfill_skip": [
+  "/2026/12/honda-activa-tvs-jupiter-market-share.html"
+ ],
+ "title_fixes_done": [
+  "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
+ ]
 }
