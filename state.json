@@ -1368,7 +1368,16 @@
   "5f9a5fdabe8fd888",
   "4355453d041c75c7",
   "51f3acab4f7c2134",
-  "e33933ad0da5a233"
+  "e33933ad0da5a233",
+  "431fa1591c71b08d",
+  "6c78a823a36efb5a",
+  "bfa07a40b36832b9",
+  "bdcf074bb6e3404a",
+  "763fa0c79cc59237",
+  "e4f3eac2410b31da",
+  "a652e0e6622243ee",
+  "49654380f6e5cf9e",
+  "456ec469bae7a5a0"
  ],
  "pairs": [
   {
@@ -1388,10 +1397,6 @@
   }
  ],
  "recent_titles": [
-  "Sporty Scooters Which Redefined The Segment In India",
-  "DYFI Keralam secretariat member Arsho questions inaction over reel filmed from CM’s escort vehicle",
-  "''വാഷ്റൂമിൽ പോകണം, മനുഷ്യൻ്റെ പ്രാഥമിക ആവശ്യമാണ്''; വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ ബസിൽ നിന്ന്...",
-  "25 New AMA Bus E-Buses Roll Out in Baripada to Ease Commutes to PRM Medical College",
   "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
   "Mahindra BE 07 and Tata Safari EV: Electric SUVs Expected in Q1, 2027",
   "MG Windsor EV facelift spotted testing for the first time",
@@ -1787,14 +1792,18 @@
   "CarDekho Rearview: Top 10 Compact SUV Launches In 2026, From Kia Seltos To Tata Sierra EV",
   "Mumbai's EV charging boom hides highway gap, with 84 operational wayside amenities against 52,718 public",
   "13.5m long electric sleeper bus to operate along coast in 2027",
-  "Fleet-spec Limo Green makes up over 50 percent of Vinfast India sales in FY27"
+  "Fleet-spec Limo Green makes up over 50 percent of Vinfast India sales in FY27",
+  "Five takeaways from our series on F1 and AI: What’s left for humans to decide?",
+  "Is India's EV manufacturing push meeting its targets? Here's what latest data show",
+  "CCI Approves Lightrock Investment in Mahindra EV Unit, Advancing Series C Deal",
+  "Maruti Suzuki Production May Fall By Up To 35,000 Units Due To Supplier Fire"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 419,
+ "feed_turn": 420,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2131,7 +2140,8 @@
   "mahindrabeaconelectricsuv": 1798049510.0,
   "atherkonarcelectricscooter": 1798056263.0,
   "electriccarchargingstationindiahighway": 1798058291.0,
-  "vinfastindiaevlineup": 1798040180.366852
+  "vinfastindiaevlineup": 1798059982.0,
+  "marutisuzukimanufacturingplantindia": 1798041901.2299063
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2254,8 +2264,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 11,
-  "card-466526861760954933": 10
+  "card-8216717871964974025": 12,
+  "card-466526861760954933": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
