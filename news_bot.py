@@ -3410,6 +3410,17 @@ def english_from_urls(st):
         path = "/" + re.sub(r"^https?://[^/]+/", "", u.strip()).split("?")[0].lstrip("/")
         if path in done:
             continue
+        try:
+            make_english_edition(st, path, "asked for")
+        except Exception as ex:
+            log(f"🇬🇧 English edition failed for {path}: {str(ex)[:150]}")
+
+
+def make_english_edition(st, path, why="asked for"):
+    en_blog = ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))
+    ml_blog = ENV("BLOG_ID_ML")
+    done = st.setdefault("en_from_done", [])
+    if True:
         p = blogger("GET", f"/blogs/{ml_blog}/posts/bypath", params={"path": path, "view": "ADMIN"})
         body = p.get("content", "")
         soup = BeautifulSoup(body, "html.parser")
@@ -3427,7 +3438,7 @@ def english_from_urls(st):
                                 search=False))
         if not out.get("title") or len(out.get("body_html") or "") < 300:
             log(f"🇬🇧 English edition not made (empty answer): {p.get('title', '')[:60]}")
-            continue
+            return False
         labels = [EN_EDITION_LABEL[l] for l in p.get("labels", []) if l in EN_EDITION_LABEL] or ["News"]
         labels += [l for l in p.get("labels", []) if l not in EN_EDITION_LABEL and re.fullmatch(r"[A-Za-z0-9 .&-]+", l)]
         e = {"title": str(out["title"]).strip()[:150], "body_html": out["body_html"], "slug": path.rsplit("/", 1)[-1][:-5]}
@@ -3438,7 +3449,64 @@ def english_from_urls(st):
         st.setdefault("pairs", []).append({"ml": p["id"], "en": en_post["id"], "t": time.time()})
         done.append(path)
         st["en_count"] = st.get("en_count", 0) + 1
-        log(f"🇬🇧 English edition published (asked for): {en_post.get('url', '')}")
+        log(f"🇬🇧 English edition published ({why}): {en_post.get('url', '')}")
+        return True
+
+
+def english_backfill(st):
+    """Standard: every Malayalam story should have an English version and a 'Read in English' link.
+    Each run translates a few older Malayalam stories that have none yet (newest first, last 60 days,
+    real articles only). config.json -> english_backfill_per_run (0 = off)."""
+    n = int(CONFIG.get("english_backfill_per_run", 0) or 0)
+    ml_blog, en_blog = ENV("BLOG_ID_ML"), (ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))
+    if n <= 0 or DRY_RUN or not (ml_blog and en_blog):
+        return
+    day = time.strftime("%Y-%m-%d")
+    if st.get("en_backfill_day") != day:
+        st["en_backfill_day"], st["en_backfill_today"] = day, 0
+    cap = int(CONFIG.get("english_backfill_per_day", 20) or 20)
+    if st["en_backfill_today"] >= cap:
+        return
+    done = set(st.setdefault("en_from_done", [])) | set(st.setdefault("en_backfill_skip", []))
+    paired = {x.get("ml") for x in st.get("pairs", [])}
+    items, tok = [], None
+    for _ in range(4):
+        prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+        if tok:
+            prm["pageToken"] = tok
+        r = blogger("GET", f"/blogs/{ml_blog}/posts", params=prm)
+        items += r.get("items", [])
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    cutoff = time.time() - 60 * 86400
+    made = 0
+    for p in items:
+        if made >= n or st["en_backfill_today"] >= cap:
+            break
+        path = "/" + re.sub(r"^https?://[^/]+/", "", p.get("url", "")).lstrip("/")
+        if path in done or p.get("id") in paired or "td-alt" in p.get("content", "") or "/p/" in path:
+            continue
+        try:
+            from datetime import datetime
+            if datetime.fromisoformat(p["published"].replace("Z", "+00:00")).timestamp() < cutoff:
+                continue
+        except Exception:
+            pass
+        words = len(re.sub(r"<[^>]+>", " ", p.get("content", "")).split())
+        if words < 200:
+            st["en_backfill_skip"].append(path)
+            continue
+        try:
+            ok = make_english_edition(st, path, "older story")
+        except Exception as ex:
+            log(f"🇬🇧 backfill failed for {path}: {str(ex)[:120]}")
+            ok = False
+        if not ok:
+            st["en_backfill_skip"].append(path)
+        else:
+            made += 1
+            st["en_backfill_today"] += 1
 
 
 def custom_pairs(st):
@@ -3767,6 +3835,7 @@ def main():
             log(f"❌ Adding to post failed: {str(ex)[:150]}")
         try:
             english_from_urls(st)
+            english_backfill(st)
         except Exception as ex:
             log(f"🇬🇧 English edition (asked for) failed: {str(ex)[:150]}")
         restore_posts(st)
