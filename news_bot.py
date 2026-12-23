@@ -3110,6 +3110,55 @@ def can_auto_publish(st, article):
     return st["pub_count"] < CONFIG.get("auto_publish_max_per_day", 3)
 
 
+# On Google Translate pages (Hindi, Tamil and other languages) embedded YouTube players are blocked,
+# so the video becomes a tap-to-play YouTube thumbnail there. Normal pages keep the player.
+TD_YT_FALLBACK = (
+    '<script class="td-yt-fallback">(function(){if(!/translate\\.goog$/.test(location.hostname))return;'
+    'var v=document.querySelectorAll(".td-video");for(var i=0;i<v.length;i++){var d=v[i],f=d.querySelector("iframe"),'
+    'm=f&&(f.getAttribute("src")||"").match(/embed\\/([\\w-]{11})/),id=d.getAttribute("data-yt")||(m&&m[1]);if(!id)continue;'
+    'd.outerHTML=\'<a href="https://www.youtube.com/watch?v=\'+id+\'" target="_blank" rel="noopener" '
+    'style="display:block;position:relative;margin:16px 0"><img src="https://i.ytimg.com/vi/\'+id+\'/hqdefault.jpg" '
+    'alt="YouTube video" style="width:100%;display:block;border-radius:8px"/><span style="position:absolute;left:50%;'
+    'top:50%;transform:translate(-50%,-50%);background:#d7141a;color:#fff;border-radius:14px;padding:10px 22px;'
+    'font:700 20px sans-serif">&#9654; YouTube</span></a>\'}})();</script>')
+
+
+def video_fallback(st):
+    """Give every live story that has a YouTube player (both sites) the translate fallback, once."""
+    if DRY_RUN or st.get("video_fallback_v1_done"):
+        return
+    blogs = [ENV("BLOG_ID_ML"), ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", ""))]
+    for blog in [b for b in blogs if b]:
+        items, tok = [], None
+        for _ in range(8):
+            prm = {"status": "live", "view": "ADMIN", "fetchBodies": "true", "maxResults": 100}
+            if tok:
+                prm["pageToken"] = tok
+            r = blogger("GET", f"/blogs/{blog}/posts", params=prm)
+            items += r.get("items", [])
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        for p in items:
+            c = p.get("content", "")
+            if "youtube.com/embed/" not in c or "td-yt-fallback" in c:
+                continue
+            soup = BeautifulSoup(c, "html.parser")
+            for f in soup.find_all("iframe"):
+                m = re.search(r"embed/([\w-]{11})", f.get("src", ""))
+                if not m:
+                    continue
+                box = f.find_parent("div", class_="td-video")
+                if not box:   # wrap a bare player so the fallback can find it
+                    box = soup.new_tag("div", attrs={"class": "td-video"})
+                    f.wrap(box)
+                box["data-yt"] = m.group(1)
+            soup.append(BeautifulSoup(TD_YT_FALLBACK, "html.parser"))
+            blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
+            log(f"🎬 Video kept for other languages: {p.get('title', '')[:60]}")
+    st["video_fallback_v1_done"] = True
+
+
 def video_embeds(st):
     """Add a YouTube video to a live story (config.json -> video_embeds: [{"post": "slug part",
     "youtube": "VIDEO_ID", "title": "...", "blog": "ml"|"en"}]): the player goes right after the
@@ -3141,7 +3190,7 @@ def video_embeds(st):
                 continue
             vid, title = v["youtube"], v.get("title", "TurboDrive video")
             player = BeautifulSoup(
-                f'<div class="td-video" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:16px 0;border-radius:8px">'
+                f'<div class="td-video" data-yt="{vid}" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:16px 0;border-radius:8px">'
                 f'<iframe src="https://www.youtube.com/embed/{vid}" title="{title}" loading="lazy" '
                 f'style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" '
                 f'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
@@ -3152,6 +3201,8 @@ def video_embeds(st):
             link = BeautifulSoup(f'<p><b><a href="https://youtu.be/{vid}" target="_blank" rel="noopener">{label}</a></b></p>', "html.parser")
             src = soup.find(class_="td-src")
             (src.insert_before(link) if src else soup.append(link))
+            if "td-yt-fallback" not in str(soup):
+                soup.append(BeautifulSoup(TD_YT_FALLBACK, "html.parser"))
             blogger("PATCH", f"/blogs/{blog}/posts/{p['id']}", json={"content": str(soup)})
             log(f"🎬 YouTube video added: {p.get('title', '')[:70]}")
             st["video_embeds_done"].append(key)
@@ -3445,8 +3496,12 @@ def make_english_edition(st, path, why="asked for"):
         fig_html = str(fig) if fig else ""
         if fig:
             fig.decompose()
-        for sp in soup.select("span.td-key, span.td-alt, span.td-slug"):
+        for sp in soup.select("span.td-key, span.td-alt, span.td-slug, script.td-yt-fallback"):
             sp.decompose()
+        vids = []
+        for vbox in soup.select("div.td-video"):
+            vids.append(str(vbox))
+            vbox.decompose()
         system = ("You are the English editor of TurboDrive India (en.turbodriveindia.com). Rewrite the Malayalam "
                   "article below as a natural Indian-English news article with exactly the same facts, figures, "
                   "tables and sections - add nothing, drop nothing. Keep the HTML structure (h2, p, ul, table). "
@@ -3462,6 +3517,8 @@ def make_english_edition(st, path, why="asked for"):
         fig_html = re.sub(r'alt="[^"]*"', 'alt="' + html.escape(str(out["title"]).strip()[:150]) + '"', fig_html)
         content = (fig_html.replace("ചിത്രം", "Image").replace("(ഔദ്യോഗികം)", "(official)") + "\n" if fig_html else "") \
             + build_html(e, {"title": e["title"]}, "en", False)
+        if vids:   # keep the YouTube video in the English version
+            content = content.replace("</p>", "</p>" + "".join(vids), 1) + TD_YT_FALLBACK
         en_post = create_draft(en_blog, e["title"], content, list(dict.fromkeys(labels)), draft=False, slug=e["slug"])
         st.setdefault("pairs", []).append({"ml": p["id"], "en": en_post["id"], "t": time.time()})
         done.append(path)
@@ -4109,6 +4166,7 @@ def main():
 
     pair_links(st)
     video_embeds(st)
+    video_fallback(st)
     section_inserts(st)
     title_fixes(st)
     auto_pair(st)
