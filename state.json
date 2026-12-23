@@ -1361,7 +1361,10 @@
   "2c70b5348c7d12e0",
   "f1cd80db3bd2e05f",
   "17b5d3522f560fa1",
-  "92bbc09211af65eb"
+  "92bbc09211af65eb",
+  "c5bd733d105978b9",
+  "fd90c02ab81a8af0",
+  "b7bbe7dda3fe8a2d"
  ],
  "pairs": [
   {
@@ -1381,9 +1384,6 @@
   }
  ],
  "recent_titles": [
-  "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
-  "PV sales cross 4.35 lakh, three-wheelers log record high in November: SIAM",
-  "Thodupuzha residents raise safety alarms over speeding quarry trucks",
   "Tata Sales Breakup Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor",
   "TVS Motor to begin flex-fuel two-wheeler deliveries in FY28",
   "Sporty Scooters Which Redefined The Segment In India",
@@ -1780,14 +1780,17 @@
   "The F1 Fantasy Strategist on the US, Mexico and Brazil",
   "India's Car Market Is Closing In on 50 Lakh Annual Sales; Maruti and Tata Lead Growth",
   "Bajaj Chetak price in Kolhapur - December 2026 on road price of Chetak in Kolhapur",
-  "Ather Konarc showcased in Pune with an all-Marathi presentation"
+  "Ather Konarc showcased in Pune with an all-Marathi presentation",
+  "എറണാകുളത്ത് എംവിഡിയുടെ മിന്നല്‍ പരിശോധന; ടിന്റ് മീറ്റര്‍ ഉപയോഗിച്ച് സുതാര്യത അളന്നു, കൂളിംഗ് ഫിലിം...",
+  "CarDekho Rearview: Top 10 Compact SUV Launches In 2026, From Kia Seltos To Tata Sierra EV",
+  "Mumbai's EV charging boom hides highway gap, with 84 operational wayside amenities against 52,718 public"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 417,
+ "feed_turn": 418,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2122,7 +2125,8 @@
   "bajajfreedom125": 1798040287.0,
   "vidavx2electricscooter": 1798047023.0,
   "mahindrabeaconelectricsuv": 1798049510.0,
-  "atherkonarcelectricscooter": 1798036448.2213821
+  "atherkonarcelectricscooter": 1798056263.0,
+  "electriccarchargingstationindiahighway": 1798038489.2683957
  },
  "pub_day": "2026-12-23",
  "pub_count": 6,
@@ -2245,8 +2249,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 9,
-  "card-466526861760954933": 8
+  "card-8216717871964974025": 10,
+  "card-466526861760954933": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
