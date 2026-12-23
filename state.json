@@ -1327,7 +1327,8 @@
   "ff469db921247a86",
   "1f980c3ef7a4e879",
   "be95eb2f29bcebb6",
-  "5df06431e565deca"
+  "5df06431e565deca",
+  "cfe9672c58ceb1bf"
  ],
  "pairs": [
   {
@@ -1347,7 +1348,6 @@
   }
  ],
  "recent_titles": [
-  "Police, MVD yet to take action over reel stunt in CM’s convoy",
   "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases",
   "Opinion: Why EVs Are Ready for the Mainstream but India's Charging Network Isn't",
   "MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition",
@@ -1746,14 +1746,15 @@
   "From Electric SUVs To Affordable Cars: 15 Biggest Car And Bike Launches Of 2026 In India",
   "Best-Selling Hybrid Cars in November 2026 – Hycross Leads, Hyryder Grows 35% as Market Declines 22%",
   "Delhi EV Registrations Rise 51.8 Per Cent to 108,152 in 2026",
-  "2026 Honda Alpha EV Pros And Cons: 6 Things To Know Before Buying!"
+  "2026 Honda Alpha EV Pros And Cons: 6 Things To Know Before Buying!",
+  "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 404,
+ "feed_turn": 405,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1768,7 +1769,7 @@
   "jswcombatsuv": 1797537831.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
-  "hondaalpha": 1797450176.0,
+  "hondaalpha": 1798022548.0,
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
@@ -2078,10 +2079,11 @@
   "vinfastsudubelectriccruiser": 1797928591.0,
   "trafficpoliceroadsafetyindia": 1797932017.0,
   "hondaactiva": 1797934010.0,
-  "mercedesbenzglegls": 1798018852.0
+  "mercedesbenzglegls": 1798018852.0,
+  "policecarkeralaroad": 1798004237.1863124
  },
  "pub_day": "2026-12-23",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2198,8 +2200,8 @@
   "card-8078982078925953361": 20,
   "card-5481574062488582390": 4,
   "card-7699230254192714314": 4,
-  "card-3868230555961834476": 4,
-  "card-8635506875739859185": 2
+  "card-3868230555961834476": 5,
+  "card-8635506875739859185": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2571,5 +2573,8 @@
   "/2026/12/upcoming-cars-india-2027.html|/2026/12/upcoming-cars-india-2027.html",
   "/2026/12/top-selling-cars-november-2026.html|/2026/12/top-selling-cars-november-2026.html",
   "/2026/12/axor-doomsday-marvel-graphic-helmet-pre.html|/2026/12/axor-doomsday-marvel-graphic-helmet.html"
+ ],
+ "video_embeds_done": [
+  "ml:jsw-combat-drive-review:WxHwCpu6wY0"
  ]
 }
