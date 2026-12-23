@@ -1361,7 +1361,6 @@
   }
  ],
  "recent_titles": [
-  "IIT Madras to host national dialogue on accelerating India’s electric trucking transition",
   "India Proposes ABS for L2 Two-Wheelers From April 2028, Along With Two Helmets at Purchase",
   "Formula 1 to headline 2027 LEGO League STEM season | ETIH EdTech News",
   "GST relief wears thin as car prices increase again",
@@ -1760,14 +1759,15 @@
   "ElectricPe officially enters India’s electric two-wheeler market with five scooter models",
   "Suzuki Hayabusa Tuned by JURI Could Arrive in the US, India Launch Also Possible",
   "Delhi bus accident: Questions emerge over inadequate training of e-bus drivers | Latest News Delhi",
-  "Norton Manx R First Edition Launched Abroad"
+  "Norton Manx R First Edition Launched Abroad",
+  "Five years on, govt's battery PLI awaits first payout, electric car scheme finds no takers"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 410,
+ "feed_turn": 411,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1849,7 +1849,7 @@
   "mghectortomahawkev": 1796978486.0,
   "marutivictoris": 1796721071.0,
   "triumphscrambler400x": 1796978484.0,
-  "royalenfieldhimalayan": 1797859757.0,
+  "royalenfieldhimalayan": 1798037154.0,
   "hyundaicreta": 1798020504.0,
   "italjetdragster459": 1796732663.0,
   "triumphbonnevillet100": 1796721086.0,
@@ -1951,7 +1951,7 @@
   "tromoxmc10electricmotorcycle": 1797033073.0,
   "tatamotorscommercialvehiclestrucks": 1797033078.0,
   "keralapolicetrafficcheck": 1797033121.0,
-  "mgwindsorev": 1797795201.0,
+  "mgwindsorev": 1798037159.0,
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
@@ -2550,7 +2550,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-23",
- "en_count": 15,
+ "en_count": 17,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2564,7 +2564,9 @@
   "/2026/12/sedan-launches-of-2026-hyundai-tata.html",
   "/2026/12/royal-enfield-hpcl-lubricant.html",
   "/2026/12/royal-enfield-himalayan-lineup.html",
-  "/2026/12/mg-windsor-ev-indulge-edition-launched.html"
+  "/2026/12/mg-windsor-ev-indulge-edition-launched.html",
+  "/2026/12/honda-rebel-500-price-launch-features.html",
+  "/2026/12/tata-sierra-on-road-price-breakup-major.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2612,16 +2614,19 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-23",
- "en_backfill_today": 8,
+ "en_backfill_today": 10,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
   "/2026/12/aisin-ask-passenger-vehicle-engine-oils.html",
   "/2026/12/upcoming-yamaha-bikes-and-scooters-india.html",
   "/2026/12/november-2026-ev-car-sales-vahan-data.html",
-  "/2026/12/weekly-news-wrap-india-eu-trade-pact.html"
+  "/2026/12/weekly-news-wrap-india-eu-trade-pact.html",
+  "/2026/12/upcoming-car-launches-india-2027-mass.html",
+  "/2026/12/hyundai-creta-electric-price-range.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
- ]
+ ],
+ "video_fallback_v1_done": true
 }
