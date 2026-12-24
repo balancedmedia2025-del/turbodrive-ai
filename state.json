@@ -1409,7 +1409,8 @@
   "39f863e16207b4c9",
   "f861929cc221b588",
   "13975a64b1d879d3",
-  "e01f267ca318d90d"
+  "e01f267ca318d90d",
+  "efbd271cee573ac0"
  ],
  "pairs": [
   {
@@ -1429,7 +1430,6 @@
   }
  ],
  "recent_titles": [
-  "Could Christian Horner manage F1’s ‘impossible job’ and take Ferrari back to the top?",
   "Buying used car may attract Green Tax of Rs 3k-15k under new bill",
   "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
   "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?",
@@ -1828,14 +1828,15 @@
   "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India",
   "Kerala plans online system to settle traffic fines without court proceedings",
   "Scooters Eat Into Motorcycle Market Share, EVs to Help Sales Cross 10 Million Units in FY2027",
-  "Skoda Elroq 2027: Price Rs 28 - 35 lakh, Launch 2027"
+  "Skoda Elroq 2027: Price Rs 28 - 35 lakh, Launch 2027",
+  "Eicher Motors Invests Rs 43 Crore In Bounce: What It Means"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 431,
+ "feed_turn": 432,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2085,7 +2086,7 @@
   "usedcartransfervahanportalindia": 1797496157.0,
   "yamahaye01electricmotocross": 1797499644.0,
   "europeanluxurycarsimport": 1797542388.0,
-  "skodakylaq": 1797518119.0,
+  "skodakylaq": 1798110420.0,
   "tatamotorsserviceworkshop": 1798108731.0,
   "hondaqc3electricscooter": 1797505071.3010168,
   "luxurycarsdealershipindia": 1797542385.0,
@@ -2181,8 +2182,9 @@
   "autostocksmarketindia": 1798103116.0,
   "marutievitara": 1798106943.0,
   "vinfastelectricscooter": 1798108729.0,
-  "keralatrafficpoliceaicamera": 1798108711.0,
-  "skodaelroq": 1798090583.1457224
+  "keralatrafficpoliceaicamera": 1798110418.0,
+  "skodaelroq": 1798110400.0,
+  "bounceelectricscooter": 1798092168.909945
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2309,8 +2311,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 2,
-  "card-1044207632127364235": 1
+  "card-8087794905372448896": 3,
+  "card-1044207632127364235": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2639,7 +2641,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 13,
+ "en_count": 15,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2679,7 +2681,9 @@
   "/2026/12/vinfast-evo-kyo-kinet-electric-scooters.html",
   "/2026/12/tata-cars-revamped-service-centres.html",
   "/2026/12/kerala-online-system-settle-traffic.html",
-  "/2026/12/skoda-auto-india-car-price-hike-january.html"
+  "/2026/12/skoda-auto-india-car-price-hike-january.html",
+  "/2026/12/india-eu-fta-car-price-reduction-import.html",
+  "/2026/12/honda-alpha-ev-reaches-dealerships.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2727,7 +2731,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 14,
+ "en_backfill_today": 16,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
