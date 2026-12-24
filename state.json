@@ -1446,7 +1446,11 @@
   "ee65e319c28d5be0",
   "2b71efca1fff9fb7",
   "173d443fda40ef74",
-  "e658a7a16aef2bdf"
+  "e658a7a16aef2bdf",
+  "e870bfdf223992b8",
+  "47175dd0e76008b6",
+  "3fe977904e88baee",
+  "b9f3f489a81fb973"
  ],
  "pairs": [
   {
@@ -1466,10 +1470,6 @@
   }
  ],
  "recent_titles": [
-  "'അബര്‍' മൊബൈല്‍ വെഹിക്കിള്‍ ഇന്‍സ്പെക്ഷന്‍; ദുബൈയില്‍ ഇനി വീട്ടുപടിക്കലും വാഹന പരിശോധന",
-  "Report card: Mahindra XEV 9S’s 1-year innings",
-  "WATCH LIVE: Join our stream of the Virtual Spanish Grand Prix | Formula 1®",
-  "Indian Car Of The Year – ICOTY 2027: Kia Seltos Takes Top Honours",
   "Bus fares for teenagers to be capped at £1 in West Yorkshire",
   "Triumph Trident 800 Launched In India At Rs 10.95 Lakh",
   "Rohit Sharma gets Maharashtra's only tinted-window exemption as state plans VIP crackdown",
@@ -1865,14 +1865,18 @@
   "Why Olectra Greentech Share Price is Falling",
   "Youdha Tej X Electric Three-Wheeler 170km Range Efficient",
   "TVS Apache RTX 300 ADV Leaked, India Launch Soon",
-  "FIRST EVER GLOBAL VW EV INCOMING! Skoda Peaq EV 7 Seater SPIED IN INDIA!"
+  "FIRST EVER GLOBAL VW EV INCOMING! Skoda Peaq EV 7 Seater SPIED IN INDIA!",
+  "Kerala headmistress becomes a bus driver after school bus operator suddenly falls ill; takes the wheel to",
+  "Mahindra Beacon vs Tata Harrier EV: Which offers better range?",
+  "Youdha TejX launched in India, priced at ₹2.22 lakh",
+  "My EV Service To Open Second Pune Centre In Bavdhan, Plans Four More Locations"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 445,
+ "feed_turn": 446,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1992,7 +1996,7 @@
   "mercedesbenz": 1796757010.0,
   "renaultandcitroencarsindia": 1796890872.0,
   "hondaalphaevchargingstation": 1796741289.133389,
-  "electricscooterchargingindia": 1796761141.0,
+  "electricscooterchargingindia": 1798134992.8800516,
   "herovidaev": 1796762922.0,
   "mgehubevchargingapp": 1796763439.0,
   "hyundaibayon": 1796764047.0,
@@ -2229,7 +2233,7 @@
   "bmwf450gs": 1798144407.0,
   "bajajdualsporttestmule": 1798146047.0,
   "youdhatejxelectricthreewheeler": 1798149666.0,
-  "skodapeaqev": 1798133303.0258148
+  "skodapeaqev": 1798153117.0
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2356,8 +2360,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 15,
-  "card-1044207632127364235": 14
+  "card-8087794905372448896": 16,
+  "card-1044207632127364235": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
