@@ -1443,7 +1443,10 @@
   "3351f17858858bb9",
   "91748e17813e05a2",
   "1352a97fee778d48",
-  "ee65e319c28d5be0"
+  "ee65e319c28d5be0",
+  "2b71efca1fff9fb7",
+  "173d443fda40ef74",
+  "e658a7a16aef2bdf"
  ],
  "pairs": [
   {
@@ -1463,7 +1466,6 @@
   }
  ],
  "recent_titles": [
-  "Top 10 Cars, SUVs Nov 2026 - Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue",
   "'അബര്‍' മൊബൈല്‍ വെഹിക്കിള്‍ ഇന്‍സ്പെക്ഷന്‍; ദുബൈയില്‍ ഇനി വീട്ടുപടിക്കലും വാഹന പരിശോധന",
   "Report card: Mahindra XEV 9S’s 1-year innings",
   "WATCH LIVE: Join our stream of the Virtual Spanish Grand Prix | Formula 1®",
@@ -1862,14 +1864,15 @@
   "CNG Car Sales November 2026: Volumes Surge 21% to 1.14 Lakh Units; Ertiga Leads, Competition Intensifies",
   "Why Olectra Greentech Share Price is Falling",
   "Youdha Tej X Electric Three-Wheeler 170km Range Efficient",
-  "TVS Apache RTX 300 ADV Leaked, India Launch Soon"
+  "TVS Apache RTX 300 ADV Leaked, India Launch Soon",
+  "FIRST EVER GLOBAL VW EV INCOMING! Skoda Peaq EV 7 Seater SPIED IN INDIA!"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 444,
+ "feed_turn": 445,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2091,7 +2094,7 @@
   "yamahaaerox155": 1797273578.0,
   "jeeprecon": 1797280579.0,
   "mgwindsorevfacelift": 1797282647.0,
-  "tvsapachertx300": 1798131660.8362768,
+  "tvsapachertx300": 1798151471.0,
   "volkswagencompactsuvindia": 1797326828.0,
   "olectraelectricbus": 1797324777.0,
   "royalenfieldguerrilla450": 1797326812.0,
@@ -2225,7 +2228,8 @@
   "nortonatlasmotorcycle": 1798142652.0,
   "bmwf450gs": 1798144407.0,
   "bajajdualsporttestmule": 1798146047.0,
-  "youdhatejxelectricthreewheeler": 1798149666.0
+  "youdhatejxelectricthreewheeler": 1798149666.0,
+  "skodapeaqev": 1798133303.0258148
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2352,8 +2356,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 14,
-  "card-1044207632127364235": 13
+  "card-8087794905372448896": 15,
+  "card-1044207632127364235": 14
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
