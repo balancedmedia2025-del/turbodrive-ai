@@ -1413,7 +1413,8 @@
   "efbd271cee573ac0",
   "5ae4322482673732",
   "ebcf9ee37aa9f081",
-  "4c047f5baaa39c21"
+  "4c047f5baaa39c21",
+  "4f0a86e6dee8aae8"
  ],
  "pairs": [
   {
@@ -1433,7 +1434,6 @@
   }
  ],
  "recent_titles": [
-  "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?",
   "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750",
   "How to Finance Your Royal Enfield Bullet 350 Purchase with a Two-Wheeler Loan",
   "2027 MG Windsor EV Facelift Spied: A Sharper Look, And Possibly More Range?",
@@ -1832,14 +1832,15 @@
   "Eicher Motors Invests Rs 43 Crore In Bounce: What It Means",
   "Toll to return on Mumbai-Nashik Highway after 9 years, motorists to pay extra",
   "Why Navi Mumbai’s First Street Race Was As Memorable As It Was Forgettable",
-  "India’s EV companies are exploring revenue streams beyond vehicle sales"
+  "India’s EV companies are exploring revenue streams beyond vehicle sales",
+  "Honda Cars India announces vehicle price hike of up to Rs 29,000 from January 1"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 433,
+ "feed_turn": 434,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1863,7 +1864,7 @@
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1798002727.2391396,
   "hondarebel300": 1796492119.0,
-  "hondaelevate": 1797071721.0,
+  "hondaelevate": 1798103635.9248023,
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
@@ -2070,8 +2071,8 @@
   "marutisuzukicarshowroomindia": 1797374201.0,
   "marutisuzukishowroomindia": 1797542383.0,
   "keralapoliceescortvehicle": 1797379580.0,
-  "mahindraxev9s": 1797407943.0,
-  "kiaseltos": 1797542386.0,
+  "mahindraxev9s": 1798117151.0,
+  "kiaseltos": 1798117150.0,
   "mgelectricsuvadaptplatform": 1797415331.0,
   "hyundaiioniqptatanexon": 1797398821.3758569,
   "toyotalandcruiserfj": 1797425415.0,
@@ -2188,7 +2189,7 @@
   "keralatrafficpoliceaicamera": 1798110418.0,
   "skodaelroq": 1798110400.0,
   "bounceelectricscooter": 1798117108.0,
-  "electriccarschargingstationindia": 1798097327.8891525
+  "electriccarschargingstationindia": 1798123326.0
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2554,7 +2555,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 2,
+ "_cards_tried": 0,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
@@ -2645,7 +2646,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 17,
+ "en_count": 19,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2689,7 +2690,9 @@
   "/2026/12/india-eu-fta-car-price-reduction-import.html",
   "/2026/12/honda-alpha-ev-reaches-dealerships.html",
   "/2026/12/kia-seltos-wins-indian-car-of-year.html",
-  "/2026/12/mahindra-xev-9s-one-year-sales-price.html"
+  "/2026/12/mahindra-xev-9s-one-year-sales-price.html",
+  "/2026/12/cm-escort-vehicle-reel-video.html",
+  "/2026/12/royal-enfield-bullet-350-classic-350.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2737,7 +2740,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 18,
+ "en_backfill_today": 20,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2756,7 +2759,9 @@
   "/2026/12/goldman-sachs-revises-auto-stocks.html",
   "/2026/12/tata-motors-vehicle-price-hike-january.html",
   "/2026/12/electric-midsize-suv-year-end-discounts.html",
-  "/2026/12/yamaha-mt-15-facelift-update-india.html"
+  "/2026/12/yamaha-mt-15-facelift-update-india.html",
+  "/2026/12/eicher-motors-invests-in-bounce-ev.html",
+  "/2026/12/maruti-suzuki-car-price-hike-january.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
