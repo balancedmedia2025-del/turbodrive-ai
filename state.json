@@ -1405,7 +1405,9 @@
   "3fbb37097aa4fec3",
   "c7c9777eec1cffe7",
   "9830f24caaeb048a",
-  "1f1b608871d9a477"
+  "1f1b608871d9a477",
+  "39f863e16207b4c9",
+  "f861929cc221b588"
  ],
  "pairs": [
   {
@@ -1425,7 +1427,6 @@
   }
  ],
  "recent_titles": [
-  "2027 Hyundai Creta Launch Timeline Out: Between April-June",
   "PM E-DRIVE Scheme",
   "Ghazipur barrier-free toll plaza to ease congestion? Payment glitch still a hurdle",
   "Could Christian Horner manage F1’s ‘impossible job’ and take Ferrari back to the top?",
@@ -1824,14 +1825,15 @@
   "New Maruti Electric SUV Spied – 3-Row Electric MPV Likely",
   "Centre allocates 25,000 MT rice to Kerala for ration scheme",
   "Passenger vehicle dispatches rise in November; Maruti, Hyundai, Tata Motors record growth",
-  "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India"
+  "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India",
+  "Kerala plans online system to settle traffic fines without court proceedings"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 429,
+ "feed_turn": 430,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2019,7 +2021,7 @@
   "tvsapachemotorcycleindia": 1797071674.0,
   "herovidav2electricscooter": 1797054663.5227456,
   "kineticdxelectricscooter": 1797082056.0,
-  "hondaactivae": 1797528275.0,
+  "hondaactivae": 1798106945.0,
   "tvstr300rrallybike": 1797062634.674174,
   "tvsmotosoul": 1797102037.0,
   "tatanexon": 1797418646.0,
@@ -2175,11 +2177,12 @@
   "bajajpulsarn160": 1798099462.0,
   "skodasuperb": 1798101341.0,
   "autostocksmarketindia": 1798103116.0,
-  "marutievitara": 1798105087.0,
-  "vinfastelectricscooter": 1798087115.2701125
+  "marutievitara": 1798106943.0,
+  "vinfastelectricscooter": 1798106925.0,
+  "keralatrafficpoliceaicamera": 1798088908.26772
  },
  "pub_day": "2026-12-24",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2302,7 +2305,8 @@
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
-  "card-3253700989632984954": 2
+  "card-3253700989632984954": 3,
+  "card-8087794905372448896": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2631,7 +2635,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 9,
+ "en_count": 11,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2667,7 +2671,9 @@
   "/2026/12/maruti-suzuki-y43-micro-suv-spied.html",
   "/2026/12/skoda-auto-volkswagen-welcomes-india-eu.html",
   "/2026/12/maruti-samurai-electric-car-spied-india.html",
-  "/2026/12/honda-qc3-electric-scooter-dealership.html"
+  "/2026/12/honda-qc3-electric-scooter-dealership.html",
+  "/2026/12/vinfast-evo-kyo-kinet-electric-scooters.html",
+  "/2026/12/tata-cars-revamped-service-centres.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2715,7 +2721,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 10,
+ "en_backfill_today": 12,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
