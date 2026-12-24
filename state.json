@@ -1414,7 +1414,9 @@
   "5ae4322482673732",
   "ebcf9ee37aa9f081",
   "4c047f5baaa39c21",
-  "4f0a86e6dee8aae8"
+  "4f0a86e6dee8aae8",
+  "90495335d8279dce",
+  "ee3af72964d261a5"
  ],
  "pairs": [
   {
@@ -1434,8 +1436,6 @@
   }
  ],
  "recent_titles": [
-  "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750",
-  "How to Finance Your Royal Enfield Bullet 350 Purchase with a Two-Wheeler Loan",
   "2027 MG Windsor EV Facelift Spied: A Sharper Look, And Possibly More Range?",
   "Hyundai, Tata, Mahindra: Which Cars Will Get Costlier From January 2027?",
   "Maharashtra has India's largest public EV charging network with 6,985 stations, but utilisation remains a",
@@ -1833,14 +1833,15 @@
   "Toll to return on Mumbai-Nashik Highway after 9 years, motorists to pay extra",
   "Why Navi Mumbai’s First Street Race Was As Memorable As It Was Forgettable",
   "India’s EV companies are exploring revenue streams beyond vehicle sales",
-  "Honda Cars India announces vehicle price hike of up to Rs 29,000 from January 1"
+  "Honda Cars India announces vehicle price hike of up to Rs 29,000 from January 1",
+  "November 2026: Indian car sales figures & market analysis"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 434,
+ "feed_turn": 435,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1864,7 +1865,7 @@
   "mahindrabe6": 1796468843.3897598,
   "hondaalphaev": 1798002727.2391396,
   "hondarebel300": 1796492119.0,
-  "hondaelevate": 1798103635.9248023,
+  "hondaelevate": 1798126415.0,
   "bmwix4": 1796507940.0,
   "mghectorphev": 1796505542.0,
   "autorickshawtrafficpoliceindia": 1796501622.0,
@@ -2003,7 +2004,7 @@
   "royalenfieldflyingfleas6": 1796920286.0,
   "marutisuzukicarsindiashowroom": 1796926830.0,
   "marutifronxfacelift": 1796926902.0,
-  "royalenfieldclassic350": 1797342563.0,
+  "royalenfieldclassic350": 1798123455.0,
   "luminousedgefloevcharger": 1796927075.0,
   "olaelectricscooter": 1796935229.0,
   "indianracingleaguecarsstreetcircuit": 1796935320.0,
@@ -2070,7 +2071,7 @@
   "triumphtigersport800": 1797368129.0,
   "marutisuzukicarshowroomindia": 1797374201.0,
   "marutisuzukishowroomindia": 1797542383.0,
-  "keralapoliceescortvehicle": 1797379580.0,
+  "keralapoliceescortvehicle": 1798123453.0,
   "mahindraxev9s": 1798117151.0,
   "kiaseltos": 1798117150.0,
   "mgelectricsuvadaptplatform": 1797415331.0,
@@ -2316,8 +2317,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 4,
-  "card-1044207632127364235": 3
+  "card-8087794905372448896": 5,
+  "card-1044207632127364235": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2555,7 +2556,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 0,
+ "_cards_tried": 2,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
