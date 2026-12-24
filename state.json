@@ -1436,7 +1436,13 @@
   "4b16ca4bcf3e3328",
   "444fafe7ab9c20bc",
   "5c909b53dded958d",
-  "efd7d70be31c2952"
+  "efd7d70be31c2952",
+  "4ef2b070a9f42f17",
+  "358a8d9a6b19baa3",
+  "caddef79d75869bb",
+  "3351f17858858bb9",
+  "91748e17813e05a2",
+  "1352a97fee778d48"
  ],
  "pairs": [
   {
@@ -1456,11 +1462,6 @@
   }
  ],
  "recent_titles": [
-  "Maruti Suzuki announces fifth car price hike since May amid rising costs",
-  "Maruti Suzuki lines up fifth price hike since May; select cars to get dearer by up to ₹30,000 from January",
-  "Ultraviolette Opens New Gurugram Showroom, Expands Delhi-NCR Presence",
-  "Probe begins into filming of video from moving escort vehicle of CM in Keralam",
-  "Malappuram fourth among India’s most accident-prone cities: Report",
   "Which football team does each Formula 1 driver support?",
   "Top 10 Cars, SUVs Nov 2026 - Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue",
   "'അബര്‍' മൊബൈല്‍ വെഹിക്കിള്‍ ഇന്‍സ്പെക്ഷന്‍; ദുബൈയില്‍ ഇനി വീട്ടുപടിക്കലും വാഹന പരിശോധന",
@@ -1855,14 +1856,19 @@
   "India's EV Manufacturing Scheme Gets No Global Takers; Why Are Tesla & Other Giants Staying Away?",
   "ElectricPe launches five electric scooters in India, targets budget buyers with ₹40,000 starting price",
   "2024 Honda ADV 160 Gets a Fresh Coat of Paint",
-  "No More Stopping At These 9 Highway Toll Plazas As India Rolls Out Barrier-Less Tolling"
+  "No More Stopping At These 9 Highway Toll Plazas As India Rolls Out Barrier-Less Tolling",
+  "Traffic violations, reckless driving cause 59% accidents",
+  "Formula 1 returns to Africa with 10-year agreement to race in Rwanda",
+  "CNG Car Sales November 2026: Volumes Surge 21% to 1.14 Lakh Units; Ertiga Leads, Competition Intensifies",
+  "Why Olectra Greentech Share Price is Falling",
+  "Youdha Tej X Electric Three-Wheeler 170km Range Efficient"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 442,
+ "feed_turn": 443,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1992,7 +1998,7 @@
   "trafficpoliceechallanindia": 1796769818.0,
   "axorhelmetmotoverse": 1796773194.0,
   "hondaelectricsuvindia": 1796772950.0,
-  "tollplazaindiafastag": 1798128151.7855294,
+  "tollplazaindiafastag": 1798147954.0,
   "carmodificationsafety": 1796805921.0,
   "tatatiagoev": 1796890870.0,
   "marutiwagonrbioflex": 1796807012.0,
@@ -2217,7 +2223,8 @@
   "nortonatlas": 1798138424.0,
   "nortonatlasmotorcycle": 1798142652.0,
   "bmwf450gs": 1798144407.0,
-  "bajajdualsporttestmule": 1798146047.0
+  "bajajdualsporttestmule": 1798146047.0,
+  "youdhatejxelectricthreewheeler": 1798129863.8081305
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2344,8 +2351,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 12,
-  "card-1044207632127364235": 11
+  "card-8087794905372448896": 13,
+  "card-1044207632127364235": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
