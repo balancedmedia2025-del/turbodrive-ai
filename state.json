@@ -1410,7 +1410,10 @@
   "f861929cc221b588",
   "13975a64b1d879d3",
   "e01f267ca318d90d",
-  "efbd271cee573ac0"
+  "efbd271cee573ac0",
+  "5ae4322482673732",
+  "ebcf9ee37aa9f081",
+  "4c047f5baaa39c21"
  ],
  "pairs": [
   {
@@ -1430,9 +1433,6 @@
   }
  ],
  "recent_titles": [
-  "Buying used car may attract Green Tax of Rs 3k-15k under new bill",
-  "Upcoming Maruti Suzuki Cars In 2027: 8 New Models You Should Watch Out For",
-  "Royal Enfield Guerrilla 450 vs Triumph Speed 400: Which Small Roadster?",
   "2026 Toyota Innova Hycross Facelift Vs BYD eMAX7: Would You Choose An EV Over India's Favourite MPV?",
   "5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750",
   "How to Finance Your Royal Enfield Bullet 350 Purchase with a Two-Wheeler Loan",
@@ -1829,14 +1829,17 @@
   "Kerala plans online system to settle traffic fines without court proceedings",
   "Scooters Eat Into Motorcycle Market Share, EVs to Help Sales Cross 10 Million Units in FY2027",
   "Skoda Elroq 2027: Price Rs 28 - 35 lakh, Launch 2027",
-  "Eicher Motors Invests Rs 43 Crore In Bounce: What It Means"
+  "Eicher Motors Invests Rs 43 Crore In Bounce: What It Means",
+  "Toll to return on Mumbai-Nashik Highway after 9 years, motorists to pay extra",
+  "Why Navi Mumbai’s First Street Race Was As Memorable As It Was Forgettable",
+  "India’s EV companies are exploring revenue streams beyond vehicle sales"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 432,
+ "feed_turn": 433,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1851,7 +1854,7 @@
   "jswcombatsuv": 1797537831.0,
   "hondaalphaelectricsuv": 1796759206.0,
   "electrictruckcommercialvehicleindia": 1796555727.0,
-  "hondaalpha": 1798022548.0,
+  "hondaalpha": 1798111994.0,
   "evchargingstationindia": 1796759210.0,
   "hondaavancier": 1796890865.0,
   "mghectortomahawkphev": 1796465173.8075705,
@@ -2085,7 +2088,7 @@
   "teslamodelyindia": 1797494634.0,
   "usedcartransfervahanportalindia": 1797496157.0,
   "yamahaye01electricmotocross": 1797499644.0,
-  "europeanluxurycarsimport": 1797542388.0,
+  "europeanluxurycarsimport": 1798111990.0,
   "skodakylaq": 1798110420.0,
   "tatamotorsserviceworkshop": 1798108731.0,
   "hondaqc3electricscooter": 1797505071.3010168,
@@ -2184,7 +2187,8 @@
   "vinfastelectricscooter": 1798108729.0,
   "keralatrafficpoliceaicamera": 1798110418.0,
   "skodaelroq": 1798110400.0,
-  "bounceelectricscooter": 1798092168.909945
+  "bounceelectricscooter": 1798117108.0,
+  "electriccarschargingstationindia": 1798097327.8891525
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2311,8 +2315,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 3,
-  "card-1044207632127364235": 2
+  "card-8087794905372448896": 4,
+  "card-1044207632127364235": 3
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2641,7 +2645,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 15,
+ "en_count": 17,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2683,7 +2687,9 @@
   "/2026/12/kerala-online-system-settle-traffic.html",
   "/2026/12/skoda-auto-india-car-price-hike-january.html",
   "/2026/12/india-eu-fta-car-price-reduction-import.html",
-  "/2026/12/honda-alpha-ev-reaches-dealerships.html"
+  "/2026/12/honda-alpha-ev-reaches-dealerships.html",
+  "/2026/12/kia-seltos-wins-indian-car-of-year.html",
+  "/2026/12/mahindra-xev-9s-one-year-sales-price.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2731,7 +2737,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 16,
+ "en_backfill_today": 18,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2749,7 +2755,8 @@
   "/2026/12/skoda-and-volkswagen-upcoming-cars-2027.html",
   "/2026/12/goldman-sachs-revises-auto-stocks.html",
   "/2026/12/tata-motors-vehicle-price-hike-january.html",
-  "/2026/12/electric-midsize-suv-year-end-discounts.html"
+  "/2026/12/electric-midsize-suv-year-end-discounts.html",
+  "/2026/12/yamaha-mt-15-facelift-update-india.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
