@@ -1400,7 +1400,12 @@
   "bd6c9df539a98848",
   "c4a9718c79b335c2",
   "86acac823e3efe46",
-  "34ce5d4b6cf0cd37"
+  "34ce5d4b6cf0cd37",
+  "a55862bd43cbd0a4",
+  "3fbb37097aa4fec3",
+  "c7c9777eec1cffe7",
+  "9830f24caaeb048a",
+  "1f1b608871d9a477"
  ],
  "pairs": [
   {
@@ -1420,9 +1425,6 @@
   }
  ],
  "recent_titles": [
-  "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
-  "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad",
-  "Olectra becomes India's first electric bus manufacturer to roll out 5,000 electric buses",
   "2027 Hyundai Creta Launch Timeline Out: Between April-June",
   "PM E-DRIVE Scheme",
   "Ghazipur barrier-free toll plaza to ease congestion? Payment glitch still a hurdle",
@@ -1819,14 +1821,17 @@
   "Upcoming 2027 Skoda and Volkswagen Cars | Automotive and Technology - News and Reviews",
   "Jewar set to get district’s first traffic training park",
   "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts",
-  "New Maruti Electric SUV Spied – 3-Row Electric MPV Likely"
+  "New Maruti Electric SUV Spied – 3-Row Electric MPV Likely",
+  "Centre allocates 25,000 MT rice to Kerala for ration scheme",
+  "Passenger vehicle dispatches rise in November; Maruti, Hyundai, Tata Motors record growth",
+  "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 428,
+ "feed_turn": 429,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1877,7 +1882,7 @@
   "hyundaicretaelectric": 1797713035.0,
   "hondaavanciersuv": 1796721080.0,
   "tatacurvvev": 1797540919.0,
-  "bharatmobilityglobalexpo": 1797542394.0,
+  "bharatmobilityglobalexpo": 1798105106.0,
   "switchmobilityelectricbus": 1796759190.0,
   "tvsronin": 1797088538.0,
   "hondacityehev": 1796721077.0,
@@ -2080,7 +2085,7 @@
   "tatamotorsserviceworkshop": 1797521575.0,
   "hondaqc3electricscooter": 1797505071.3010168,
   "luxurycarsdealershipindia": 1797542385.0,
-  "skodaautovolkswagenindia": 1797525746.0,
+  "skodaautovolkswagenindia": 1798105108.0,
   "bajajchetak": 1798051798.0,
   "bmwm3": 1797537052.0,
   "marutisuzukitestmulesuv": 1797521187.4763165,
@@ -2170,10 +2175,11 @@
   "bajajpulsarn160": 1798099462.0,
   "skodasuperb": 1798101341.0,
   "autostocksmarketindia": 1798103116.0,
-  "marutievitara": 1798085282.20852
+  "marutievitara": 1798105087.0,
+  "vinfastelectricscooter": 1798087115.2701125
  },
  "pub_day": "2026-12-24",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2295,8 +2301,8 @@
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
-  "card-1962407570306840314": 3,
-  "card-3253700989632984954": 1
+  "card-1962407570306840314": 4,
+  "card-3253700989632984954": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2625,7 +2631,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 7,
+ "en_count": 9,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2659,7 +2665,9 @@
   "/2026/12/car-price-hike-january-2027-maruti.html",
   "/2026/12/royal-enfield-continental-gt-750.html",
   "/2026/12/maruti-suzuki-y43-micro-suv-spied.html",
-  "/2026/12/skoda-auto-volkswagen-welcomes-india-eu.html"
+  "/2026/12/skoda-auto-volkswagen-welcomes-india-eu.html",
+  "/2026/12/maruti-samurai-electric-car-spied-india.html",
+  "/2026/12/honda-qc3-electric-scooter-dealership.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2707,7 +2715,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 8,
+ "en_backfill_today": 10,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
