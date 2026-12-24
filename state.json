@@ -1387,7 +1387,9 @@
   "97580044e3b20e4b",
   "f256116f8081e4d8",
   "c1d30ec7c9828eb9",
-  "095bdc582b5f9888"
+  "095bdc582b5f9888",
+  "f2032e9d3f64642b",
+  "cb18f9b0d86aa700"
  ],
  "pairs": [
   {
@@ -1407,8 +1409,6 @@
   }
  ],
  "recent_titles": [
-  "5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC",
-  "ഇലക്ട്രിക് വാഹന ബാറ്ററികൾക്ക് ഇനി 'ആധാർ' നമ്പർ; തട്ടിപ്പുകൾ തടയാൻ പുതിയ നിയമം വരുന്നു",
   "Videos of Kawasaki Versys 1100 2025 - 2026",
   "From Kerala to Los Angeles City Hall: Nithya Raman takes oath as city’s 44th mayor",
   "CNG First, EV Later, Says Volkswagen India: Sub-4 Meter SUV Is The Big Bet",
@@ -1806,14 +1806,16 @@
   "New Hyundai Creta Spied Ahead of Q2 2027 Launch Plans",
   "Good news for EV owners: Telangana plans to extend road tax exemption beyond Dec 31",
   "Kia Seltos accounts for 40 percent of brand’s 2026 sales so far",
-  "Pulsar N160 vs Apache RTR 160 4V vs Raider: Price & Mileage"
+  "Pulsar N160 vs Apache RTR 160 4V vs Raider: Price & Mileage",
+  "Hyundai Creta EX Vs EX (O): Is The Rs 1.07 Lakh Upgrade Worth It?",
+  "India e-scooter sales set to cross 2 million mark in FY2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 424,
+ "feed_turn": 425,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1913,7 +1915,7 @@
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
   "tatasierraev": 1797780207.9903207,
-  "tatasierra": 1797800027.0,
+  "tatasierra": 1798038656.0,
   "heromotocorpshowroomindia": 1796732474.0,
   "kiaseltossonetcarsindia": 1796732502.0,
   "bajajpulsarns125": 1798049537.0,
@@ -2075,7 +2077,7 @@
   "royalenfieldcontinentalgt750": 1797544352.0,
   "carslinedupshowroomindia": 1797546467.0,
   "tataevservice": 1797547786.0,
-  "electricscooterindiacharging": 1797549699.0,
+  "electricscooterindiacharging": 1798079751.43707,
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
   "hondaafricatwin": 1797584300.0,
@@ -2154,10 +2156,10 @@
   "marutisuzukimanufacturingplantindia": 1798063202.0,
   "bussafetyinspectionindia": 1798063288.0,
   "hyundaicretaspied": 1798045599.1031451,
-  "bajajpulsarn160": 1798048671.1735446
+  "bajajpulsarn160": 1798099462.0
  },
- "pub_day": "2026-12-23",
- "pub_count": 6,
+ "pub_day": "2026-12-24",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2277,8 +2279,8 @@
   "card-3868230555961834476": 4,
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
-  "card-8216717871964974025": 16,
-  "card-466526861760954933": 15
+  "card-8216717871964974025": 17,
+  "card-466526861760954933": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2571,8 +2573,8 @@
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\", \"v\": 2}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-23",
- "usage_minutes": 2068,
+ "usage_day": "2026-12-24",
+ "usage_minutes": 2231,
  "usage_alerts": {
   "2026-12": [
    1500,
@@ -2605,8 +2607,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-23",
- "en_count": 27,
+ "en_day": "2026-12-24",
+ "en_count": 1,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2632,7 +2634,9 @@
   "/2026/12/mercedes-benz-india-import-car-price.html",
   "/2026/12/mercedes-benz-cbu-models-price-cut.html",
   "/2026/12/india-festive-auto-market-suv-demand.html",
-  "/2026/12/europe-ev-sales-surge-chinese-carmakers.html"
+  "/2026/12/europe-ev-sales-surge-chinese-carmakers.html",
+  "/2026/12/maruti-suzuki-production-impact.html",
+  "/2026/12/honda-africa-twin-supercharged-engine.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2679,8 +2683,8 @@
  "section_inserts_done": [
   "combat-vs-tomahawk-phev"
  ],
- "en_backfill_day": "2026-12-23",
- "en_backfill_today": 20,
+ "en_backfill_day": "2026-12-24",
+ "en_backfill_today": 2,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
