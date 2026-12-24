@@ -1418,7 +1418,9 @@
   "90495335d8279dce",
   "ee3af72964d261a5",
   "ce1b08122f238837",
-  "7fb2864eacf4a2b4"
+  "7fb2864eacf4a2b4",
+  "9b28ed088407bac2",
+  "7218cc21c114166c"
  ],
  "pairs": [
   {
@@ -1438,8 +1440,6 @@
   }
  ],
  "recent_titles": [
-  "2027 MG Windsor EV Facelift Spied: A Sharper Look, And Possibly More Range?",
-  "Hyundai, Tata, Mahindra: Which Cars Will Get Costlier From January 2027?",
   "Maharashtra has India's largest public EV charging network with 6,985 stations, but utilisation remains a",
   "'Not from the heart, but from pen': SC rejects Kerala Congress's 'unconditional apology' over post on CJI",
   "Delhi-Gurgaon border traffic snarls worsen as MCD prepares barrier-free toll system, commercial drivers f",
@@ -1837,14 +1837,16 @@
   "India’s EV companies are exploring revenue streams beyond vehicle sales",
   "Honda Cars India announces vehicle price hike of up to Rs 29,000 from January 1",
   "November 2026: Indian car sales figures & market analysis",
-  "Hyundai Ioniq P Spied In India With A Big Screen, Could Debut Pleos Before The Creta"
+  "Hyundai Ioniq P Spied In India With A Big Screen, Could Debut Pleos Before The Creta",
+  "2027 Mercedes GLE and GLS Launch On Jan 7 – What’s Changing?",
+  "Skoda Peaq Spied In India: First Look At The 7-Seater Electric SUV On Test"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 436,
+ "feed_turn": 437,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2194,7 +2196,8 @@
   "skodaelroq": 1798110400.0,
   "bounceelectricscooter": 1798117108.0,
   "electriccarschargingstationindia": 1798123326.0,
-  "hyundaiioniqp": 1798110890.3179333
+  "hyundaiioniqp": 1798110890.3179333,
+  "skodapeaq": 1798113689.060225
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2321,8 +2324,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 6,
-  "card-1044207632127364235": 5
+  "card-8087794905372448896": 7,
+  "card-1044207632127364235": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
