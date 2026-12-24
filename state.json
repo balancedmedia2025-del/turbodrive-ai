@@ -1399,7 +1399,8 @@
   "a73481479a727d01",
   "bd6c9df539a98848",
   "c4a9718c79b335c2",
-  "86acac823e3efe46"
+  "86acac823e3efe46",
+  "34ce5d4b6cf0cd37"
  ],
  "pairs": [
   {
@@ -1419,7 +1420,6 @@
   }
  ],
  "recent_titles": [
-  "Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win",
   "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
   "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad",
   "Olectra becomes India's first electric bus manufacturer to roll out 5,000 electric buses",
@@ -1818,14 +1818,15 @@
   "India’s electric car revolution has a long way to go still",
   "Upcoming 2027 Skoda and Volkswagen Cars | Automotive and Technology - News and Reviews",
   "Jewar set to get district’s first traffic training park",
-  "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts"
+  "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts",
+  "New Maruti Electric SUV Spied – 3-Row Electric MPV Likely"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 427,
+ "feed_turn": 428,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2084,8 +2085,8 @@
   "bmwm3": 1797537052.0,
   "marutisuzukitestmulesuv": 1797521187.4763165,
   "tatamotorsshowroomindia": 1797542681.0,
-  "royalenfieldcontinentalgt750": 1797544352.0,
-  "carslinedupshowroomindia": 1797546467.0,
+  "royalenfieldcontinentalgt750": 1798103136.0,
+  "carslinedupshowroomindia": 1798103134.0,
   "tataevservice": 1798101366.0,
   "electricscooterindiacharging": 1798099600.0,
   "mahindrascorpioclassic": 1797580879.0,
@@ -2168,10 +2169,11 @@
   "hyundaicretaspied": 1798045599.1031451,
   "bajajpulsarn160": 1798099462.0,
   "skodasuperb": 1798101341.0,
-  "autostocksmarketindia": 1798083313.8361738
+  "autostocksmarketindia": 1798103116.0,
+  "marutievitara": 1798085282.20852
  },
  "pub_day": "2026-12-24",
- "pub_count": 3,
+ "pub_count": 4,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2293,7 +2295,8 @@
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
-  "card-1962407570306840314": 2
+  "card-1962407570306840314": 3,
+  "card-3253700989632984954": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2622,7 +2625,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 5,
+ "en_count": 7,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2654,7 +2657,9 @@
   "/2026/12/kimi-antonelli-japanese-gp-win-f1.html",
   "/2026/12/tata-motors-ev-service-capacity.html",
   "/2026/12/car-price-hike-january-2027-maruti.html",
-  "/2026/12/royal-enfield-continental-gt-750.html"
+  "/2026/12/royal-enfield-continental-gt-750.html",
+  "/2026/12/maruti-suzuki-y43-micro-suv-spied.html",
+  "/2026/12/skoda-auto-volkswagen-welcomes-india-eu.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2702,7 +2707,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 6,
+ "en_backfill_today": 8,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2717,7 +2722,10 @@
   "/2026/12/maruti-suzuki-swift-vxi-o-variant-price.html",
   "/2026/12/bajaj-pulsar-n160-vs-tvs-apache-rtr-160.html",
   "/2026/12/mahindra-scorpio-classic-seized.html",
-  "/2026/12/skoda-and-volkswagen-upcoming-cars-2027.html"
+  "/2026/12/skoda-and-volkswagen-upcoming-cars-2027.html",
+  "/2026/12/goldman-sachs-revises-auto-stocks.html",
+  "/2026/12/tata-motors-vehicle-price-hike-january.html",
+  "/2026/12/electric-midsize-suv-year-end-discounts.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
