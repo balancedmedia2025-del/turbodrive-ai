@@ -1397,7 +1397,9 @@
   "2a60900b434e5cb6",
   "294c8d9bcb8b0627",
   "a73481479a727d01",
-  "bd6c9df539a98848"
+  "bd6c9df539a98848",
+  "c4a9718c79b335c2",
+  "86acac823e3efe46"
  ],
  "pairs": [
   {
@@ -1417,8 +1419,6 @@
   }
  ],
  "recent_titles": [
-  "Toyota Hyryder Facelift Launching in First Half of 2027",
-  "Editorial: India’s deadly roads — unsafe and unchecked",
   "Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win",
   "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
   "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad",
@@ -1816,14 +1816,16 @@
   "Murukkumpuzha assault case: Car had window films violating light transmission norms, inspection report te",
   "Illegal Car Films Under Scanner After Mangalapuram Case | മോഡിഫിക്കേഷൻക്കാർക്ക് പണി... മംഗലപുരം പീഡനക്കേസിലെ പ്രതിയുടെ കാറിൽ നിയമവിരുദ്ധ കൂളിങ് ഫിലിം; ഹൈക്കോടതിയിൽ സർക്കാരിന്റെ റിപ്പോർട്ട്, വ",
   "India’s electric car revolution has a long way to go still",
-  "Upcoming 2027 Skoda and Volkswagen Cars | Automotive and Technology - News and Reviews"
+  "Upcoming 2027 Skoda and Volkswagen Cars | Automotive and Technology - News and Reviews",
+  "Jewar set to get district’s first traffic training park",
+  "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 426,
+ "feed_turn": 427,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2017,7 +2019,7 @@
   "tatanexon": 1797418646.0,
   "royalenfieldscram450": 1797103092.0,
   "hyundai7seatersuv": 1797107015.0,
-  "kimiantonellif1": 1797549613.0,
+  "kimiantonellif1": 1798101362.0,
   "bmw7series": 1797116152.0,
   "icaurv23": 1797116213.0,
   "toyotaglanza": 1797097669.4042163,
@@ -2084,7 +2086,7 @@
   "tatamotorsshowroomindia": 1797542681.0,
   "royalenfieldcontinentalgt750": 1797544352.0,
   "carslinedupshowroomindia": 1797546467.0,
-  "tataevservice": 1797547786.0,
+  "tataevservice": 1798101366.0,
   "electricscooterindiacharging": 1798099600.0,
   "mahindrascorpioclassic": 1797580879.0,
   "keralamvddrivingtest": 1797582584.0,
@@ -2165,10 +2167,11 @@
   "bussafetyinspectionindia": 1798063288.0,
   "hyundaicretaspied": 1798045599.1031451,
   "bajajpulsarn160": 1798099462.0,
-  "skodasuperb": 1798081480.907738
+  "skodasuperb": 1798101341.0,
+  "autostocksmarketindia": 1798083313.8361738
  },
  "pub_day": "2026-12-24",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2289,8 +2292,8 @@
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
-  "card-466526861760954933": 17,
-  "card-1962407570306840314": 1
+  "card-466526861760954933": 18,
+  "card-1962407570306840314": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2619,7 +2622,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-24",
- "en_count": 3,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2649,7 +2652,9 @@
   "/2026/12/maruti-suzuki-production-impact.html",
   "/2026/12/honda-africa-twin-supercharged-engine.html",
   "/2026/12/kimi-antonelli-japanese-gp-win-f1.html",
-  "/2026/12/tata-motors-ev-service-capacity.html"
+  "/2026/12/tata-motors-ev-service-capacity.html",
+  "/2026/12/car-price-hike-january-2027-maruti.html",
+  "/2026/12/royal-enfield-continental-gt-750.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2697,7 +2702,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-24",
- "en_backfill_today": 4,
+ "en_backfill_today": 6,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2711,7 +2716,8 @@
   "/2026/12/audi-mercedes-benz-g-class-rival-off.html",
   "/2026/12/maruti-suzuki-swift-vxi-o-variant-price.html",
   "/2026/12/bajaj-pulsar-n160-vs-tvs-apache-rtr-160.html",
-  "/2026/12/mahindra-scorpio-classic-seized.html"
+  "/2026/12/mahindra-scorpio-classic-seized.html",
+  "/2026/12/skoda-and-volkswagen-upcoming-cars-2027.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
