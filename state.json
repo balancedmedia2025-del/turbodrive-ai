@@ -1425,7 +1425,10 @@
   "c3b5d57b55a54c01",
   "7f50b78b4328207e",
   "0517a2b4fd35dd93",
-  "2720f4868615793d"
+  "2720f4868615793d",
+  "fbe42db13199df5f",
+  "df29496b0a16cb34",
+  "ae1fce0bf27d46e8"
  ],
  "pairs": [
   {
@@ -1445,7 +1448,6 @@
   }
  ],
  "recent_titles": [
-  "Kashmir to Kanyakumari Records: A Journey of Speed, Endurance and Electric Mobility",
   "Rajasthan Invites Bids to Install EV Chargers Along Highways",
   "Triumph Tiger Sport 800 Could Get A Visual Makeover Soon: Spotted Testing",
   "Planning To Buy A Car In January 2027? Look Out For These Upcoming Launches!",
@@ -1844,14 +1846,15 @@
   "Norton Motorcycles appoints former Ducati executive Jason Chinnock as CEO",
   "Car Involved In Mangalapuram Rape Case Had Sunblock Film Above Limits Set By Motor Vehicle Rules: Kerala...",
   "Norton Motorcycles India Launch Date Announced",
-  "BMW's take on India's growing luxury EV market, localisation and charging infrastructure"
+  "BMW's take on India's growing luxury EV market, localisation and charging infrastructure",
+  "Bajaj’s New Dual-Sport Bike to Rival Hero Xpulse 210, Launch Soon"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 440,
+ "feed_turn": 441,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2205,7 +2208,8 @@
   "skodapeaq": 1798133489.0,
   "nortonatlas": 1798138424.0,
   "nortonatlasmotorcycle": 1798142652.0,
-  "bmwf450gs": 1798124549.7850645
+  "bmwf450gs": 1798144407.0,
+  "bajajdualsporttestmule": 1798126187.2603035
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2332,8 +2336,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 10,
-  "card-1044207632127364235": 9
+  "card-8087794905372448896": 11,
+  "card-1044207632127364235": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
