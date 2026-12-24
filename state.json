@@ -1422,7 +1422,9 @@
   "9b28ed088407bac2",
   "7218cc21c114166c",
   "77177a84843e9ef0",
-  "c3b5d57b55a54c01"
+  "c3b5d57b55a54c01",
+  "7f50b78b4328207e",
+  "0517a2b4fd35dd93"
  ],
  "pairs": [
   {
@@ -1442,8 +1444,6 @@
   }
  ],
  "recent_titles": [
-  "Delhi-Gurgaon border traffic snarls worsen as MCD prepares barrier-free toll system, commercial drivers f",
-  "2 New Car Brands Launching Soon",
   "BMW M3 Electric to debut on January 6; will be first-ever all-electric M car",
   "Kashmir to Kanyakumari Records: A Journey of Speed, Endurance and Electric Mobility",
   "Rajasthan Invites Bids to Install EV Chargers Along Highways",
@@ -1841,14 +1841,16 @@
   "2027 Mercedes GLE and GLS Launch On Jan 7 – What’s Changing?",
   "Skoda Peaq Spied In India: First Look At The 7-Seater Electric SUV On Test",
   "New 2027 Tata Nexon Spied: Is A Bigger Screen Coming?",
-  "Norton Motorcycles appoints former Ducati executive Jason Chinnock as CEO"
+  "Norton Motorcycles appoints former Ducati executive Jason Chinnock as CEO",
+  "Car Involved In Mangalapuram Rape Case Had Sunblock Film Above Limits Set By Motor Vehicle Rules: Kerala...",
+  "Norton Motorcycles India Launch Date Announced"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 438,
+ "feed_turn": 439,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2200,7 +2202,8 @@
   "electriccarschargingstationindia": 1798123326.0,
   "hyundaiioniqp": 1798110890.3179333,
   "skodapeaq": 1798133489.0,
-  "nortonatlas": 1798118547.9244316
+  "nortonatlas": 1798138424.0,
+  "nortonatlasmotorcycle": 1798122852.3183575
  },
  "pub_day": "2026-12-24",
  "pub_count": 6,
@@ -2327,8 +2330,8 @@
   "card-466526861760954933": 18,
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 8,
-  "card-1044207632127364235": 7
+  "card-8087794905372448896": 9,
+  "card-1044207632127364235": 8
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
