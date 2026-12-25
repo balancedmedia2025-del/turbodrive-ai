@@ -1507,7 +1507,9 @@
   "fbb1f382be860e57",
   "4b04c22620149e60",
   "11fe53a0d94cfc6c",
-  "0156a8649df79cf1"
+  "0156a8649df79cf1",
+  "5b9b4011ad495b23",
+  "d9ea02644ab38a0b"
  ],
  "pairs": [
   {
@@ -1527,7 +1529,6 @@
   }
  ],
  "recent_titles": [
-  "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
   "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India",
   "Five EVs and four hybrids: India's premium car and SUV pipeline for 2027, with estimated prices",
   "India records 5.04 lakh road accidents in 2025; up by 3.3 percent",
@@ -1926,14 +1927,15 @@
   "Vingroup's Green SM drives 46% of VinFast's EV sales in India",
   "Royal Enfield 250cc Motorcycle Testing Starts in India – First Pics",
   "2026 in review: 20 cars and bikes that dared to be different",
-  "Tata Curvv Automatic Variant Prices Begin At ₹12.49 Lakh"
+  "Tata Curvv Automatic Variant Prices Begin At ₹12.49 Lakh",
+  "Rajasthan CM Checks Out All-New Honda Alpha EV"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 468,
+ "feed_turn": 469,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2307,7 +2309,7 @@
   "nortonmotorcycle": 1798230487.0,
   "electricbusdelhipublictransport": 1798232226.0,
   "royalenfield250ccmotorcyclespied": 1798234152.0,
-  "tatacurvv": 1798217965.9873877
+  "tatacurvv": 1798239239.0
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2437,8 +2439,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 19,
-  "card-6270183180308623613": 18
+  "card-5027885495289428667": 20,
+  "card-6270183180308623613": 19
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2914,5 +2916,11 @@
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
  ],
  "video_fallback_v1_done": true,
- "strip_boxes_full_done": true
+ "strip_boxes_full_done": true,
+ "pv_hist": {
+  "2026-12-25": {
+   "Malayalam": "11361",
+   "English": "500"
+  }
+ }
 }
