@@ -1496,7 +1496,13 @@
   "3f6620936267edb5",
   "8095fdda6a605198",
   "f10408ef2ed7c336",
-  "c18184538d10f1ed"
+  "c18184538d10f1ed",
+  "6ca0d6984b962364",
+  "4fa5dda2af6a8246",
+  "1e1a5ebd5aec22f7",
+  "2875123b766b831d",
+  "d25701510fa7047a",
+  "3159e8a1e80f7e32"
  ],
  "pairs": [
   {
@@ -1516,11 +1522,6 @@
   }
  ],
  "recent_titles": [
-  "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More",
-  "India May Hit 10% Electric Car Penetration Ahead Of 2030: Centre",
-  "Upcoming Electric Car Launches in India in 2027: Price, Launch Timeline, and Battery Specs",
-  "Wayside amenities centre with rest area and food court to come up near Kozhikode Beach",
-  "MoRTH tightens rules for used vehicle ownership transfer from January 1, 2027",
   "A Gurgaon woman bought Capital Vista electric scooter with promised lithium battery but received lead-aci",
   "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans",
   "Excise department steps up raids across Keralam’s Kollam ahead of Christmas and New Year",
@@ -1915,14 +1916,19 @@
   "2027 Kawasaki Ninja H2 and Ninja H2 Carbon Launched in India; Prices Start at Rs 40.80 Lakh",
   "Repeat traffic offenders risk losing driving licences under proposed new rules",
   "TVS-Owned Norton To Launch In India On Republic Day 2027: Three Premium Motorcycles Expected",
-  "Delhi govt plans to add over 6,000 electric buses over next two years"
+  "Delhi govt plans to add over 6,000 electric buses over next two years",
+  "The New Ev Pecking Order",
+  "350cc Royal Enfield Bikes Getting 6th Gear - Classic, Bullet, Hunter, Meteor",
+  "Videos of Renault Duster Strong Hybrid Real-World Mileage Tested | Is It Really Better Than Diesel?, news & updates",
+  "Vingroup's Green SM drives 46% of VinFast's EV sales in India",
+  "Royal Enfield 250cc Motorcycle Testing Starts in India – First Pics"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 465,
+ "feed_turn": 466,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2294,7 +2300,8 @@
   "bajajpulsarns400z": 1798227231.0,
   "kawasakininjah2": 1798227312.0,
   "nortonmotorcycle": 1798230487.0,
-  "electricbusdelhipublictransport": 1798212423.9587724
+  "electricbusdelhipublictransport": 1798232226.0,
+  "royalenfield250ccmotorcyclespied": 1798214342.6273746
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2424,8 +2431,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 16,
-  "card-6270183180308623613": 15
+  "card-5027885495289428667": 17,
+  "card-6270183180308623613": 16
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
