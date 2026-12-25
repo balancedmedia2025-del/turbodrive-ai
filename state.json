@@ -1509,7 +1509,9 @@
   "11fe53a0d94cfc6c",
   "0156a8649df79cf1",
   "5b9b4011ad495b23",
-  "d9ea02644ab38a0b"
+  "d9ea02644ab38a0b",
+  "f7ca3f0d6753b808",
+  "7eb77f951456bf67"
  ],
  "pairs": [
   {
@@ -1529,7 +1531,6 @@
   }
  ],
  "recent_titles": [
-  "Unlimit Powers Payments for ChargeZone’s 15,000 EV Charging Points Across India",
   "Five EVs and four hybrids: India's premium car and SUV pipeline for 2027, with estimated prices",
   "India records 5.04 lakh road accidents in 2025; up by 3.3 percent",
   "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’",
@@ -1928,14 +1929,15 @@
   "Royal Enfield 250cc Motorcycle Testing Starts in India – First Pics",
   "2026 in review: 20 cars and bikes that dared to be different",
   "Tata Curvv Automatic Variant Prices Begin At ₹12.49 Lakh",
-  "Rajasthan CM Checks Out All-New Honda Alpha EV"
+  "Rajasthan CM Checks Out All-New Honda Alpha EV",
+  "ഗതാഗത നിയമലംഘനങ്ങൾക്ക് ഇനി പോയിന്റ് അടിസ്ഥാനത്തിൽ ലൈസൻസ് റദ്ദാക്കും! മോട്ടോർ വാഹന നിയമ ഭേദഗതി ബില്ലിന് അംഗീകാരം"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 469,
+ "feed_turn": 470,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2439,8 +2441,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 20,
-  "card-6270183180308623613": 19
+  "card-5027885495289428667": 21,
+  "card-6270183180308623613": 20
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2920,7 +2922,7 @@
  "pv_hist": {
   "2026-12-25": {
    "Malayalam": "11361",
-   "English": "500"
+   "English": "501"
   }
  }
 }
