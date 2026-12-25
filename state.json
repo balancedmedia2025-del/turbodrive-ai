@@ -1469,7 +1469,9 @@
   "a080c3434449bfb7",
   "6c56c3a8ae2196b3",
   "8387fc6f6859bbcb",
-  "26155783d4677525"
+  "26155783d4677525",
+  "4d37032d3a63abff",
+  "05d47690ebe8fb05"
  ],
  "pairs": [
   {
@@ -1489,8 +1491,6 @@
   }
  ],
  "recent_titles": [
-  "JSW MG Could Launch Wuling Starlight 730 MPV in 2027 - PHEV and EV",
-  "Would You Buy This ₹12.90 Crore Mercedes?",
   "Compute, customers, and policy: What India’s AI startups need to grow",
   "Jeep Mid-size SUV Launch Date, Expected Price, Specs",
   "Shanta Kumar calls for strict penalties to curb road accidents",
@@ -1888,14 +1888,16 @@
   "Beyond the race track: What goes into building a motorsport team in India",
   "India's auto industry looks back at a year of repeated car price hikes",
   "Batam to launch electric bus and feeder fleets in May 2027",
-  "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi"
+  "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
+  "Honda Cars To Become More Expensive In India From January 1: Check Details",
+  "Honda To Launch Its Sportiest Car For India Soon: Colour Already Available On The ALPHA EV"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 451,
+ "feed_turn": 452,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2113,7 +2115,7 @@
   "cheryqev": 1797249644.0,
   "livewireelectricmotorcycle": 1797258101.0,
   "tvsapacheflexfuel": 1797266931.0,
-  "mercedesbenzs680guard": 1797272872.0,
+  "mercedesbenzs680guard": 1798193452.0,
   "yamahaaerox155": 1797273578.0,
   "jeeprecon": 1798191564.0,
   "mgwindsorevfacelift": 1797282647.0,
@@ -2139,7 +2141,7 @@
   "motorcyclesridingonindianexpressway": 1797456551.0,
   "tvsjupiter125abs": 1797457736.0,
   "tatamotorsmanufacturingplantsanand": 1797458721.0,
-  "hondaprelude": 1797441637.8723528,
+  "hondaprelude": 1798175519.1671846,
   "keewayhypevoltr": 1797463282.0,
   "teslamodelyindia": 1797494634.0,
   "usedcartransfervahanportalindia": 1797496157.0,
@@ -2256,11 +2258,11 @@
   "upcomingcarsindia2027": 1798187730.0,
   "dtcelectricbusdelhi": 1798189546.0,
   "tvsapacherte": 1798189550.0,
-  "apsrtcbusandhrapradesh": 1798191541.0,
-  "kochiinfoparkroadkerala": 1798173625.837
+  "apsrtcbusandhrapradesh": 1798193448.0,
+  "kochiinfoparkroadkerala": 1798195272.0
  },
  "pub_day": "2026-12-25",
- "pub_count": 5,
+ "pub_count": 6,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2387,8 +2389,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 2,
-  "card-6270183180308623613": 1
+  "card-5027885495289428667": 3,
+  "card-6270183180308623613": 2
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2701,7 +2703,8 @@
   "9054178026671920236",
   "1216450176827647358",
   "5578113578978510390",
-  "3091141686137020077"
+  "3091141686137020077",
+  "5330025385478153005"
  ],
  "caption_attr_done": true,
  "comparison_done": [
@@ -2717,7 +2720,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-25",
- "en_count": 9,
+ "en_count": 11,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2773,7 +2776,9 @@
   "/2026/12/delhi-barrier-free-mlff-toll-system.html",
   "/2026/12/jeep-recon-electric-suv-brussels-motor.html",
   "/2026/12/apsrtc-sankranti-special-buses-2027.html",
-  "/2026/12/mercedes-benz-s-680-guard-4matic.html"
+  "/2026/12/mercedes-benz-s-680-guard-4matic.html",
+  "/2026/12/tvs-motor-flex-fuel-two-wheelers-launch.html",
+  "/2026/12/road-accident-deaths-morth-report-2025.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2821,7 +2826,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-25",
- "en_backfill_today": 10,
+ "en_backfill_today": 12,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2845,7 +2850,8 @@
   "/2026/12/maruti-suzuki-car-price-hike-january.html",
   "/2026/12/hyundai-ioniq-p-spied-interior-screen.html",
   "/2026/12/honda-cars-india-price-hike-january.html",
-  "/2026/12/sporty-scooters-that-redefined-indian.html"
+  "/2026/12/sporty-scooters-that-redefined-indian.html",
+  "/2026/12/kochi-infopark-bus-accident-licence.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
