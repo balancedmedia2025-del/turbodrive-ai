@@ -3313,6 +3313,15 @@ def log_pageviews(st):
             r = blogger("GET", f"/blogs/{blog}/pageviews", params={"range": ["all", "30DAYS", "7DAYS"]})
             counts = {c.get("timeRange"): c.get("count") for c in r.get("counts", [])}
             log(f"📊 Views {name}: all-time {counts.get('ALL_TIME')}, 30 days {counts.get('THIRTY_DAYS')}, 7 days {counts.get('SEVEN_DAYS')}")
+            try:
+                import datetime as _dt
+                day = (_dt.datetime.utcnow() + _dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d")
+                hist = st.setdefault("pv_hist", {})
+                hist.setdefault(day, {})[name] = counts.get("ALL_TIME")
+                for k in sorted(hist)[:-120]:
+                    hist.pop(k, None)
+            except Exception:
+                pass
         except Exception as ex:
             log(f"📊 views {name}: {str(ex)[:120]}")
 
