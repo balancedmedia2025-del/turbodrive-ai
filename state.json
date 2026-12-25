@@ -1450,7 +1450,11 @@
   "e870bfdf223992b8",
   "47175dd0e76008b6",
   "3fe977904e88baee",
-  "b9f3f489a81fb973"
+  "b9f3f489a81fb973",
+  "c6498cea47758622",
+  "aeab9fe38f1d746e",
+  "8dcdbfd34a4299f3",
+  "3198ac4e9bfad9da"
  ],
  "pairs": [
   {
@@ -1470,9 +1474,6 @@
   }
  ],
  "recent_titles": [
-  "Bus fares for teenagers to be capped at £1 in West Yorkshire",
-  "Triumph Trident 800 Launched In India At Rs 10.95 Lakh",
-  "Rohit Sharma gets Maharashtra's only tinted-window exemption as state plans VIP crackdown",
   "സെക്കൻഡ് ഹാൻഡ് വാഹന വിൽപ്പനയിൽ വൻ അഴിച്ചുപണി; 2027 ജനുവരി മുതൽ ഡീലർമാർക്ക് 50,000 രൂപ ലൈസൻസ് ഫീസും ആറ് മാസത്തെ സമയപരിധിയും",
   "Tajikistan Turns to Chinese Electric Cars as Fuel Costs Surge",
   "Royal Enfield Himalayan 750 wins Indian Motorcycle of the Year 2027",
@@ -1869,14 +1870,17 @@
   "Kerala headmistress becomes a bus driver after school bus operator suddenly falls ill; takes the wheel to",
   "Mahindra Beacon vs Tata Harrier EV: Which offers better range?",
   "Youdha TejX launched in India, priced at ₹2.22 lakh",
-  "My EV Service To Open Second Pune Centre In Bavdhan, Plans Four More Locations"
+  "My EV Service To Open Second Pune Centre In Bavdhan, Plans Four More Locations",
+  "SCOOP! Royal Enfield 350cc engine to get mechanical upgrade in 2027",
+  "Shah Rukh Khan’s Hyundai Ads Over 28 Years: From The Santro To The Ioniq 5",
+  "Buying a car in 2027? Five upcoming models from Tata, Maruti, Mahindra and others worth watching"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 446,
+ "feed_turn": 447,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1996,7 +2000,7 @@
   "mercedesbenz": 1796757010.0,
   "renaultandcitroencarsindia": 1796890872.0,
   "hondaalphaevchargingstation": 1796741289.133389,
-  "electricscooterchargingindia": 1798134992.8800516,
+  "electricscooterchargingindia": 1798154795.0,
   "herovidaev": 1796762922.0,
   "mgehubevchargingapp": 1796763439.0,
   "hyundaibayon": 1796764047.0,
@@ -2233,10 +2237,11 @@
   "bmwf450gs": 1798144407.0,
   "bajajdualsporttestmule": 1798146047.0,
   "youdhatejxelectricthreewheeler": 1798149666.0,
-  "skodapeaqev": 1798153117.0
+  "skodapeaqev": 1798153117.0,
+  "upcomingcarsindia2027": 1798166418.7540941
  },
- "pub_day": "2026-12-24",
- "pub_count": 6,
+ "pub_day": "2026-12-25",
+ "pub_count": 1,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2599,7 +2604,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 2,
+ "_cards_tried": 0,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
@@ -2654,8 +2659,8 @@
   "{\"caption\": \"JSW Combat (\\u0d1a\\u0d3f\\u0d24\\u0d4d\\u0d30\\u0d02: JSW Motors)\", \"new\": \"https://cdn.jsdelivr.net/gh/balancedmedia2025-del/turbodrive-images@main/library/jsw-combat/official-front-quarter.jpg\", \"post\": \"jsw-increases-stake-in-mg-motor-india-to\", \"v\": 2}"
  ],
  "ev_relabel_v1": true,
- "usage_day": "2026-12-24",
- "usage_minutes": 2231,
+ "usage_day": "2026-12-25",
+ "usage_minutes": 2326,
  "usage_alerts": {
   "2026-12": [
    1500,
@@ -2689,8 +2694,8 @@
  "comparison_redone": [
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
- "en_day": "2026-12-24",
- "en_count": 19,
+ "en_day": "2026-12-25",
+ "en_count": 0,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2736,7 +2741,9 @@
   "/2026/12/kia-seltos-wins-indian-car-of-year.html",
   "/2026/12/mahindra-xev-9s-one-year-sales-price.html",
   "/2026/12/cm-escort-vehicle-reel-video.html",
-  "/2026/12/royal-enfield-bullet-350-classic-350.html"
+  "/2026/12/royal-enfield-bullet-350-classic-350.html",
+  "/2026/12/india-ev-sales-november-2026-fada-report.html",
+  "/2026/12/royal-enfield-himalayan-750-upcoming.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2783,8 +2790,8 @@
  "section_inserts_done": [
   "combat-vs-tomahawk-phev"
  ],
- "en_backfill_day": "2026-12-24",
- "en_backfill_today": 20,
+ "en_backfill_day": "2026-12-25",
+ "en_backfill_today": 2,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2805,7 +2812,9 @@
   "/2026/12/electric-midsize-suv-year-end-discounts.html",
   "/2026/12/yamaha-mt-15-facelift-update-india.html",
   "/2026/12/eicher-motors-invests-in-bounce-ev.html",
-  "/2026/12/maruti-suzuki-car-price-hike-january.html"
+  "/2026/12/maruti-suzuki-car-price-hike-january.html",
+  "/2026/12/hyundai-ioniq-p-spied-interior-screen.html",
+  "/2026/12/honda-cars-india-price-hike-january.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
