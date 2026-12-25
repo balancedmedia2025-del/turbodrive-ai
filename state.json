@@ -1474,7 +1474,8 @@
   "05d47690ebe8fb05",
   "22b21335cb37779f",
   "c256a767838ee7d2",
-  "24a9d8118a17d855"
+  "24a9d8118a17d855",
+  "7e14b4d89129e9e2"
  ],
  "pairs": [
   {
@@ -1494,7 +1495,6 @@
   }
  ],
  "recent_titles": [
-  "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027",
   "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
   "2026 Toyota Innova Hycross Facelift: 5 Things You Should Know Before Buying It",
   "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026",
@@ -1893,14 +1893,15 @@
   "Honda To Launch Its Sportiest Car For India Soon: Colour Already Available On The ALPHA EV",
   "SCOOP! New Bajaj Pulsar 220F to launch in early 2027",
   "Renault Bridger Electric Launch Date, Expected Price, Specs",
-  "SCOOP! Honda Activa models likely to get ABS in 2027"
+  "SCOOP! Honda Activa models likely to get ABS in 2027",
+  "Motor Vehicles Act Amendments: New Rules for DL, EVs, and RC"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 455,
+ "feed_turn": 456,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2265,7 +2266,8 @@
   "kochiinfoparkroadkerala": 1798195272.0,
   "bajajpulsar220f": 1798197030.0,
   "renaultbridgerconcept": 1798198664.0,
-  "hondaactiva125": 1798181664.4165795
+  "hondaactiva125": 1798201464.0,
+  "electricscooterindia": 1798183734.9041317
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2395,8 +2397,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 6,
-  "card-6270183180308623613": 5
+  "card-5027885495289428667": 7,
+  "card-6270183180308623613": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2726,7 +2728,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-25",
- "en_count": 17,
+ "en_count": 19,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2790,7 +2792,9 @@
   "/2026/12/ducati-desertx-v2-launch-price-specs.html",
   "/2026/12/skoda-octavia-hybrid-superb-kodiaq-peaq.html",
   "/2026/12/tata-motors-sanand-expansion-jsw-mg.html",
-  "/2026/12/hyundai-kia-india-record-annual-sales-9.html"
+  "/2026/12/hyundai-kia-india-record-annual-sales-9.html",
+  "/2026/12/royal-enfield-flying-flea-c6-real-world.html",
+  "/2026/12/volvo-ex90-electric-suv-india-launch.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2838,7 +2842,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-25",
- "en_backfill_today": 18,
+ "en_backfill_today": 20,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2863,7 +2867,8 @@
   "/2026/12/hyundai-ioniq-p-spied-interior-screen.html",
   "/2026/12/honda-cars-india-price-hike-january.html",
   "/2026/12/sporty-scooters-that-redefined-indian.html",
-  "/2026/12/kochi-infopark-bus-accident-licence.html"
+  "/2026/12/kochi-infopark-bus-accident-licence.html",
+  "/2026/12/mahindra-suvs-year-end-discounts.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
