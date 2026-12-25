@@ -1478,7 +1478,8 @@
   "7e14b4d89129e9e2",
   "2f69a97ebc202aa9",
   "42c8899f253ccbdb",
-  "c9ab4c8e8a073f83"
+  "c9ab4c8e8a073f83",
+  "70808c686d208fb2"
  ],
  "pairs": [
   {
@@ -1498,7 +1499,6 @@
   }
  ],
  "recent_titles": [
-  "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026",
   "Fortress on wheels: Mercedes launches its most exclusive S-Class in India at ₹12.90 crore",
   "100 years on, MVD in Keralam invokes American dancer’s death as road safety lesson for women",
   "Toyota Land Cruiser FJ India Launch Expected in 2027",
@@ -1897,14 +1897,15 @@
   "SCOOP! Honda Activa models likely to get ABS in 2027",
   "Motor Vehicles Act Amendments: New Rules for DL, EVs, and RC",
   "Royal Enfield Hunter 350: Why Is It One of India's Best-Selling RE Bikes Every Month?",
-  "Repeat traffic violations? Proposed rules could put your licence at risk"
+  "Repeat traffic violations? Proposed rules could put your licence at risk",
+  "Volvo EX60 2027: Price Rs 75-85 lakh, Launch, Features, Rivals"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 458,
+ "feed_turn": 459,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2270,7 +2271,8 @@
   "bajajpulsar220f": 1798197030.0,
   "renaultbridgerconcept": 1798198664.0,
   "hondaactiva125": 1798201464.0,
-  "electricscooterindia": 1798203547.0
+  "electricscooterindia": 1798203547.0,
+  "volvoex60": 1798196393.1791456
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2400,8 +2402,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 9,
-  "card-6270183180308623613": 8
+  "card-5027885495289428667": 10,
+  "card-6270183180308623613": 9
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
