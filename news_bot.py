@@ -3302,6 +3302,21 @@ def strip_live_boxes(st):
     st["strip_boxes_full_done"] = True
 
 
+def log_pageviews(st):
+    """Print Blogger's own view counts (all time, last 30 days, last 7 days) for both sites."""
+    if DRY_RUN:
+        return
+    for name, blog in (("Malayalam", ENV("BLOG_ID_ML")), ("English", ENV("BLOG_ID_EN") or str(CONFIG.get("blog_id_en", "")))):
+        if not blog:
+            continue
+        try:
+            r = blogger("GET", f"/blogs/{blog}/pageviews", params={"range": ["all", "30DAYS", "7DAYS"]})
+            counts = {c.get("timeRange"): c.get("count") for c in r.get("counts", [])}
+            log(f"📊 Views {name}: all-time {counts.get('ALL_TIME')}, 30 days {counts.get('THIRTY_DAYS')}, 7 days {counts.get('SEVEN_DAYS')}")
+        except Exception as ex:
+            log(f"📊 views {name}: {str(ex)[:120]}")
+
+
 def pair_links(st):
     """Stories posted on both sites by hand or by Claude (config.json -> pair_links:
     [{"ml": "/2026/12/x.html", "en": "/2026/12/y.html"}]) get the hidden language link both ways,
@@ -4201,6 +4216,7 @@ def main():
 
     link_published_pairs(st)
 
+    log_pageviews(st)
     strip_live_boxes(st)
     pair_links(st)
     video_embeds(st)
