@@ -1472,7 +1472,8 @@
   "26155783d4677525",
   "4d37032d3a63abff",
   "05d47690ebe8fb05",
-  "22b21335cb37779f"
+  "22b21335cb37779f",
+  "c256a767838ee7d2"
  ],
  "pairs": [
   {
@@ -1492,7 +1493,6 @@
   }
  ],
  "recent_titles": [
-  "Jeep Mid-size SUV Launch Date, Expected Price, Specs",
   "Shanta Kumar calls for strict penalties to curb road accidents",
   "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027",
   "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
@@ -1891,14 +1891,15 @@
   "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
   "Honda Cars To Become More Expensive In India From January 1: Check Details",
   "Honda To Launch Its Sportiest Car For India Soon: Colour Already Available On The ALPHA EV",
-  "SCOOP! New Bajaj Pulsar 220F to launch in early 2027"
+  "SCOOP! New Bajaj Pulsar 220F to launch in early 2027",
+  "Renault Bridger Electric Launch Date, Expected Price, Specs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 453,
+ "feed_turn": 454,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2112,7 +2113,7 @@
   "herovidaubex": 1797205632.0,
   "skodaoctaviahybrid": 1797238360.0,
   "ducatidesertxv2": 1797238404.0,
-  "kochicitybuses": 1797242836.0,
+  "kochicitybuses": 1798197054.0,
   "cheryqev": 1797249644.0,
   "livewireelectricmotorcycle": 1797258101.0,
   "tvsapacheflexfuel": 1798195346.0,
@@ -2261,7 +2262,8 @@
   "tvsapacherte": 1798189550.0,
   "apsrtcbusandhrapradesh": 1798193448.0,
   "kochiinfoparkroadkerala": 1798195272.0,
-  "bajajpulsar220f": 1798177206.3877234
+  "bajajpulsar220f": 1798197030.0,
+  "renaultbridgerconcept": 1798178851.9763
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2391,8 +2393,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 4,
-  "card-6270183180308623613": 3
+  "card-5027885495289428667": 5,
+  "card-6270183180308623613": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2722,7 +2724,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-25",
- "en_count": 13,
+ "en_count": 15,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2782,7 +2784,9 @@
   "/2026/12/tvs-motor-flex-fuel-two-wheelers-launch.html",
   "/2026/12/road-accident-deaths-morth-report-2025.html",
   "/2026/12/honda-prelude-india-launch-bharat.html",
-  "/2026/12/kochi-ai-bus-scheduling-system-reckless.html"
+  "/2026/12/kochi-ai-bus-scheduling-system-reckless.html",
+  "/2026/12/ducati-desertx-v2-launch-price-specs.html",
+  "/2026/12/skoda-octavia-hybrid-superb-kodiaq-peaq.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2830,7 +2834,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-25",
- "en_backfill_today": 14,
+ "en_backfill_today": 16,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
