@@ -1479,7 +1479,12 @@
   "2f69a97ebc202aa9",
   "42c8899f253ccbdb",
   "c9ab4c8e8a073f83",
-  "70808c686d208fb2"
+  "70808c686d208fb2",
+  "f996e5e26d380572",
+  "9314f654900f5e92",
+  "ff4f230f63717200",
+  "fe1b0e9a46066888",
+  "b9c9ad3efbb6a3d2"
  ],
  "pairs": [
   {
@@ -1499,10 +1504,6 @@
   }
  ],
  "recent_titles": [
-  "Fortress on wheels: Mercedes launches its most exclusive S-Class in India at ₹12.90 crore",
-  "100 years on, MVD in Keralam invokes American dancer’s death as road safety lesson for women",
-  "Toyota Land Cruiser FJ India Launch Expected in 2027",
-  "Govt. notifies new rules for used car ownership transfers from Jan '27",
   "Don't Buy An SUV Just Yet: Upcoming SUVs Launching In 2027 That Will Make The Wait Worthwhile",
   "Alonso urges McLaren to kick on after season’s best qualifying",
   "Mercedes-AMG GLC 53: the Indian Car Of The Year gets AMG treatment",
@@ -1898,14 +1899,18 @@
   "Motor Vehicles Act Amendments: New Rules for DL, EVs, and RC",
   "Royal Enfield Hunter 350: Why Is It One of India's Best-Selling RE Bikes Every Month?",
   "Repeat traffic violations? Proposed rules could put your licence at risk",
-  "Volvo EX60 2027: Price Rs 75-85 lakh, Launch, Features, Rivals"
+  "Volvo EX60 2027: Price Rs 75-85 lakh, Launch, Features, Rivals",
+  "Kozhikode RTO operations paralysed by statewide flash strike",
+  "ട്രാഫിക് നിയമലംഘനം ആവർത്തിച്ചാൽ ലൈസൻസ് പോകും; 24 പോയിന്റ് കടന്നാൽ നടപടി, മോട്ടോർ വാഹന നിയമത്തിൽ സമഗ്ര...",
+  "Top Five 7-seater EVs under Rs 30 lakh",
+  "No Regular Mirrors? Mahindra Beacon Could Be India’s First Car With Digital ORVMs"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 459,
+ "feed_turn": 460,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2272,7 +2277,8 @@
   "renaultbridgerconcept": 1798198664.0,
   "hondaactiva125": 1798201464.0,
   "electricscooterindia": 1798203547.0,
-  "volvoex60": 1798196393.1791456
+  "volvoex60": 1798216196.0,
+  "mahindrabeacon": 1798200015.101326
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2402,8 +2408,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 10,
-  "card-6270183180308623613": 9
+  "card-5027885495289428667": 11,
+  "card-6270183180308623613": 10
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
