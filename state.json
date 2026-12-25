@@ -1475,7 +1475,8 @@
   "22b21335cb37779f",
   "c256a767838ee7d2",
   "24a9d8118a17d855",
-  "7e14b4d89129e9e2"
+  "7e14b4d89129e9e2",
+  "2f69a97ebc202aa9"
  ],
  "pairs": [
   {
@@ -1495,7 +1496,6 @@
   }
  ],
  "recent_titles": [
-  "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
   "2026 Toyota Innova Hycross Facelift: 5 Things You Should Know Before Buying It",
   "Hyundai Creta Electric vs Mg Windsor vs Tata Nexon Ev Comparison – Price, Mileage, Specs & Features 2026",
   "Fortress on wheels: Mercedes launches its most exclusive S-Class in India at ₹12.90 crore",
@@ -1894,14 +1894,15 @@
   "SCOOP! New Bajaj Pulsar 220F to launch in early 2027",
   "Renault Bridger Electric Launch Date, Expected Price, Specs",
   "SCOOP! Honda Activa models likely to get ABS in 2027",
-  "Motor Vehicles Act Amendments: New Rules for DL, EVs, and RC"
+  "Motor Vehicles Act Amendments: New Rules for DL, EVs, and RC",
+  "Royal Enfield Hunter 350: Why Is It One of India's Best-Selling RE Bikes Every Month?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 456,
+ "feed_turn": 457,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2101,13 +2102,13 @@
   "toyotaglanza": 1797097669.4042163,
   "tataaltroz": 1797165508.0,
   "roadsafetytrafficindia": 1797165507.0,
-  "volvoex90": 1797165706.0,
-  "royalenfieldflyingfleac6": 1797165704.0,
+  "volvoex90": 1798203566.0,
+  "royalenfieldflyingfleac6": 1798203564.0,
   "volkswagentaigun": 1797165505.0,
   "marutibaleno": 1797165504.0,
   "mercedesbenzglbelectric": 1797163544.0,
   "keralahighcourtkochi": 1797165506.0,
-  "royalenfieldhunter350": 1797675851.0,
+  "royalenfieldhunter350": 1798189351.9609208,
   "mahindrasuvs": 1797165767.0,
   "marutisuzukifactory": 1797178563.0,
   "ultraviolettetesseract": 1797192429.0,
@@ -2267,7 +2268,7 @@
   "bajajpulsar220f": 1798197030.0,
   "renaultbridgerconcept": 1798198664.0,
   "hondaactiva125": 1798201464.0,
-  "electricscooterindia": 1798183734.9041317
+  "electricscooterindia": 1798203547.0
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2397,8 +2398,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 7,
-  "card-6270183180308623613": 6
+  "card-5027885495289428667": 8,
+  "card-6270183180308623613": 7
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
