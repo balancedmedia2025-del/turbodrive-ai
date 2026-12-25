@@ -1494,7 +1494,9 @@
   "cf439b5b69fdf699",
   "daa2b2c47611d5d0",
   "3f6620936267edb5",
-  "8095fdda6a605198"
+  "8095fdda6a605198",
+  "f10408ef2ed7c336",
+  "c18184538d10f1ed"
  ],
  "pairs": [
   {
@@ -1514,7 +1516,6 @@
   }
  ],
  "recent_titles": [
-  "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027",
   "7 Upcoming Sub-4m SUVs in 2027: New Nexon, Sonet, Mahindra Vision S And More",
   "India May Hit 10% Electric Car Penetration Ahead Of 2030: Centre",
   "Upcoming Electric Car Launches in India in 2027: Price, Launch Timeline, and Battery Specs",
@@ -1913,14 +1914,15 @@
   "Check Out These Top 5 Sporty Bikes under 2 Lakh Before Their Price Hike",
   "2027 Kawasaki Ninja H2 and Ninja H2 Carbon Launched in India; Prices Start at Rs 40.80 Lakh",
   "Repeat traffic offenders risk losing driving licences under proposed new rules",
-  "TVS-Owned Norton To Launch In India On Republic Day 2027: Three Premium Motorcycles Expected"
+  "TVS-Owned Norton To Launch In India On Republic Day 2027: Three Premium Motorcycles Expected",
+  "Delhi govt plans to add over 6,000 electric buses over next two years"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 464,
+ "feed_turn": 465,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2291,7 +2293,8 @@
   "mahindrabeacon": 1798223975.0,
   "bajajpulsarns400z": 1798227231.0,
   "kawasakininjah2": 1798227312.0,
-  "nortonmotorcycle": 1798210680.1765304
+  "nortonmotorcycle": 1798230487.0,
+  "electricbusdelhipublictransport": 1798212423.9587724
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2421,8 +2424,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 15,
-  "card-6270183180308623613": 14
+  "card-5027885495289428667": 16,
+  "card-6270183180308623613": 15
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
