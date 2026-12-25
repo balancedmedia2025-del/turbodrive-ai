@@ -1458,7 +1458,11 @@
   "d16cb53b4f0510b9",
   "d834837b0920a02d",
   "4c99bafa445847af",
-  "3000acde172832f7"
+  "3000acde172832f7",
+  "20cc8d7698ae16ab",
+  "5f22800f6ab06494",
+  "13ea5c0c7f5b6532",
+  "1cd318641b2fcfb3"
  ],
  "pairs": [
   {
@@ -1478,8 +1482,6 @@
   }
  ],
  "recent_titles": [
-  "Mercedes-Benz GLC Electric Wins Premium Car Award by ICOTY 2027",
-  "The Next Frontier In India’s EV Market: Electronics, Software And Components",
   "2026 Hyundai Creta Variants Explained: Which One Gives You The Most For Your Money?",
   "E3 Electric.Ai Opens a New Experience Centre in Trichy",
   "Best Selling 6/7 Seater Cars in November 2026 – Ertiga, Scorpio, Bolero, Innova, XUV7XO",
@@ -1877,14 +1879,16 @@
   "Buying a car in 2027? Five upcoming models from Tata, Maruti, Mahindra and others worth watching",
   "PM E-DRIVE accelerates India’s electric mobility push with 26.59 lakh EV sales, ₹11,900-crore outlay",
   "CNG Penetration in Indian Cars – November 2026: Hyundai Aura Leads at 97%, Ertiga at 77%",
-  "Sangam vihar crash: Fresh CCTV video shows man caught between DTC bus's front wheels, child and other vic"
+  "Sangam vihar crash: Fresh CCTV video shows man caught between DTC bus's front wheels, child and other vic",
+  "Bounce raises $27 Mn led by Sofina as Eicher Motors enters as strategic investor",
+  "TVS Apache RTE Sets Two New National Records"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 448,
+ "feed_turn": 449,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1976,7 +1980,7 @@
   "royalenfieldhimalayan440": 1796697527.2037146,
   "tatanexonevcharging": 1796699539.3014333,
   "hyundaiindiacars": 1796721085.0,
-  "toyotainnovahycross": 1798040304.0,
+  "toyotainnovahycross": 1798187732.0,
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1797713347.0,
@@ -2242,11 +2246,12 @@
   "bajajdualsporttestmule": 1798146047.0,
   "youdhatejxelectricthreewheeler": 1798149666.0,
   "skodapeaqev": 1798153117.0,
-  "upcomingcarsindia2027": 1798186222.0,
-  "dtcelectricbusdelhi": 1798167909.786951
+  "upcomingcarsindia2027": 1798187730.0,
+  "dtcelectricbusdelhi": 1798187712.0,
+  "tvsapacherte": 1798169717.1789074
  },
  "pub_day": "2026-12-25",
- "pub_count": 2,
+ "pub_count": 3,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2371,7 +2376,8 @@
   "card-1962407570306840314": 4,
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
-  "card-1044207632127364235": 16
+  "card-1044207632127364235": 17,
+  "card-830495942308513146": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2700,7 +2706,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-25",
- "en_count": 2,
+ "en_count": 5,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2750,7 +2756,9 @@
   "/2026/12/india-ev-sales-november-2026-fada-report.html",
   "/2026/12/royal-enfield-himalayan-750-upcoming.html",
   "/2026/12/upcoming-cars-india-2027-tata-maruti.html",
-  "/2026/12/toyota-innova-hycross-vs-byd-emax7.html"
+  "/2026/12/toyota-innova-hycross-vs-byd-emax7.html",
+  "/2026/12/delhi-sangam-vihar-dtc-bus-crash-driver.html",
+  "/2026/12/royal-enfield-guerrilla-450-vs-triumph.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2798,7 +2806,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-25",
- "en_backfill_today": 4,
+ "en_backfill_today": 6,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
