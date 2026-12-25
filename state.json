@@ -1484,7 +1484,10 @@
   "9314f654900f5e92",
   "ff4f230f63717200",
   "fe1b0e9a46066888",
-  "b9c9ad3efbb6a3d2"
+  "b9c9ad3efbb6a3d2",
+  "661dde4ae90d066e",
+  "61129253d20ac47f",
+  "5d9e110ccf0b2909"
  ],
  "pairs": [
   {
@@ -1504,9 +1507,6 @@
   }
  ],
  "recent_titles": [
-  "Don't Buy An SUV Just Yet: Upcoming SUVs Launching In 2027 That Will Make The Wait Worthwhile",
-  "Alonso urges McLaren to kick on after season’s best qualifying",
-  "Mercedes-AMG GLC 53: the Indian Car Of The Year gets AMG treatment",
   "Electric Commercial Vehicles in India: What Logistics Must Fix",
   "'എനിക്ക് പി.ആർ. ടീമില്ല'; എസ്കോർട്ട് വാഹനത്തിലെ റീൽസ് ചിത്രീകരണ വിവാദത്തിൽ പ്രതികരിച്ച് മുഖ്യമന്ത്രി",
   "Updated Yamaha MT-15 India launch soon",
@@ -1903,14 +1903,17 @@
   "Kozhikode RTO operations paralysed by statewide flash strike",
   "ട്രാഫിക് നിയമലംഘനം ആവർത്തിച്ചാൽ ലൈസൻസ് പോകും; 24 പോയിന്റ് കടന്നാൽ നടപടി, മോട്ടോർ വാഹന നിയമത്തിൽ സമഗ്ര...",
   "Top Five 7-seater EVs under Rs 30 lakh",
-  "No Regular Mirrors? Mahindra Beacon Could Be India’s First Car With Digital ORVMs"
+  "No Regular Mirrors? Mahindra Beacon Could Be India’s First Car With Digital ORVMs",
+  "ഗതാഗത നിയമലംഘനങ്ങൾക്ക് പോയിന്റ് സംവിധാനം; മോട്ടോർ വാഹന നിയമഭേദഗതി ബില്ലിന് കേന്ദ്ര മന്ത്രിസഭ അംഗീകാരം | Point System for Traffic Violations",
+  "Bajaj Freedom 125 Now Available Only In One Variant; Prices Hiked By Rs. 2,200",
+  "Check Out These Top 5 Sporty Bikes under 2 Lakh Before Their Price Hike"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 460,
+ "feed_turn": 461,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2278,7 +2281,8 @@
   "hondaactiva125": 1798201464.0,
   "electricscooterindia": 1798203547.0,
   "volvoex60": 1798216196.0,
-  "mahindrabeacon": 1798200015.101326
+  "mahindrabeacon": 1798223975.0,
+  "bajajpulsarns400z": 1798204542.6049206
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2408,8 +2412,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 11,
-  "card-6270183180308623613": 10
+  "card-5027885495289428667": 12,
+  "card-6270183180308623613": 11
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
