@@ -1473,7 +1473,8 @@
   "4d37032d3a63abff",
   "05d47690ebe8fb05",
   "22b21335cb37779f",
-  "c256a767838ee7d2"
+  "c256a767838ee7d2",
+  "24a9d8118a17d855"
  ],
  "pairs": [
   {
@@ -1493,7 +1494,6 @@
   }
  ],
  "recent_titles": [
-  "Shanta Kumar calls for strict penalties to curb road accidents",
   "Hyundai Ioniq P and New Tata Nexon Launch in Q1, 2027",
   "Kerala’s Smart City Ambition: How Far Have Kochi and Thiruvananthapuram Come?",
   "2026 Toyota Innova Hycross Facelift: 5 Things You Should Know Before Buying It",
@@ -1892,14 +1892,15 @@
   "Honda Cars To Become More Expensive In India From January 1: Check Details",
   "Honda To Launch Its Sportiest Car For India Soon: Colour Already Available On The ALPHA EV",
   "SCOOP! New Bajaj Pulsar 220F to launch in early 2027",
-  "Renault Bridger Electric Launch Date, Expected Price, Specs"
+  "Renault Bridger Electric Launch Date, Expected Price, Specs",
+  "SCOOP! Honda Activa models likely to get ABS in 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 454,
+ "feed_turn": 455,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2111,8 +2112,8 @@
   "ultraviolettetesseract": 1797192429.0,
   "electricvehiclebatterychargingindia": 1797200214.0,
   "herovidaubex": 1797205632.0,
-  "skodaoctaviahybrid": 1797238360.0,
-  "ducatidesertxv2": 1797238404.0,
+  "skodaoctaviahybrid": 1798198683.0,
+  "ducatidesertxv2": 1798198681.0,
   "kochicitybuses": 1798197054.0,
   "cheryqev": 1797249644.0,
   "livewireelectricmotorcycle": 1797258101.0,
@@ -2263,7 +2264,8 @@
   "apsrtcbusandhrapradesh": 1798193448.0,
   "kochiinfoparkroadkerala": 1798195272.0,
   "bajajpulsar220f": 1798197030.0,
-  "renaultbridgerconcept": 1798178851.9763
+  "renaultbridgerconcept": 1798198664.0,
+  "hondaactiva125": 1798181664.4165795
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2393,8 +2395,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 5,
-  "card-6270183180308623613": 4
+  "card-5027885495289428667": 6,
+  "card-6270183180308623613": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2724,7 +2726,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-25",
- "en_count": 15,
+ "en_count": 17,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2786,7 +2788,9 @@
   "/2026/12/honda-prelude-india-launch-bharat.html",
   "/2026/12/kochi-ai-bus-scheduling-system-reckless.html",
   "/2026/12/ducati-desertx-v2-launch-price-specs.html",
-  "/2026/12/skoda-octavia-hybrid-superb-kodiaq-peaq.html"
+  "/2026/12/skoda-octavia-hybrid-superb-kodiaq-peaq.html",
+  "/2026/12/tata-motors-sanand-expansion-jsw-mg.html",
+  "/2026/12/hyundai-kia-india-record-annual-sales-9.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2834,7 +2838,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-25",
- "en_backfill_today": 16,
+ "en_backfill_today": 18,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
