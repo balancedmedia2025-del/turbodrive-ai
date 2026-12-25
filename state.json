@@ -1487,7 +1487,9 @@
   "b9c9ad3efbb6a3d2",
   "661dde4ae90d066e",
   "61129253d20ac47f",
-  "5d9e110ccf0b2909"
+  "5d9e110ccf0b2909",
+  "008d95a9fcc3ce2c",
+  "abf00956e24cb0c6"
  ],
  "pairs": [
   {
@@ -1507,7 +1509,6 @@
   }
  ],
  "recent_titles": [
-  "Electric Commercial Vehicles in India: What Logistics Must Fix",
   "'എനിക്ക് പി.ആർ. ടീമില്ല'; എസ്കോർട്ട് വാഹനത്തിലെ റീൽസ് ചിത്രീകരണ വിവാദത്തിൽ പ്രതികരിച്ച് മുഖ്യമന്ത്രി",
   "Updated Yamaha MT-15 India launch soon",
   "Honda Alpha Reaches Dealerships; Deliveries Expected To Begin In January 2027",
@@ -1906,14 +1907,15 @@
   "No Regular Mirrors? Mahindra Beacon Could Be India’s First Car With Digital ORVMs",
   "ഗതാഗത നിയമലംഘനങ്ങൾക്ക് പോയിന്റ് സംവിധാനം; മോട്ടോർ വാഹന നിയമഭേദഗതി ബില്ലിന് കേന്ദ്ര മന്ത്രിസഭ അംഗീകാരം | Point System for Traffic Violations",
   "Bajaj Freedom 125 Now Available Only In One Variant; Prices Hiked By Rs. 2,200",
-  "Check Out These Top 5 Sporty Bikes under 2 Lakh Before Their Price Hike"
+  "Check Out These Top 5 Sporty Bikes under 2 Lakh Before Their Price Hike",
+  "2027 Kawasaki Ninja H2 and Ninja H2 Carbon Launched in India; Prices Start at Rs 40.80 Lakh"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 461,
+ "feed_turn": 462,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2282,7 +2284,8 @@
   "electricscooterindia": 1798203547.0,
   "volvoex60": 1798216196.0,
   "mahindrabeacon": 1798223975.0,
-  "bajajpulsarns400z": 1798204542.6049206
+  "bajajpulsarns400z": 1798227231.0,
+  "kawasakininjah2": 1798207510.8127193
  },
  "pub_day": "2026-12-25",
  "pub_count": 6,
@@ -2412,8 +2415,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 12,
-  "card-6270183180308623613": 11
+  "card-5027885495289428667": 13,
+  "card-6270183180308623613": 12
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
