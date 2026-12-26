@@ -3254,5 +3254,9 @@
     "4988935975171777861",
     "3545673560756435733",
     "3962545801364787151"
-  ]
+  ],
+  "trends_watch": true,
+  "trends_auto_publish": false,
+  "trends_per_run": 2,
+  "_trends_note": "Google Trends (India) vehicle topics become DRAFTS + email/chat alerts. Set trends_auto_publish to true after AdSense approval."
 }

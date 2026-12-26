@@ -1349,6 +1349,84 @@ def looks_auto(title, summary=""):
     return bool((t | s) & AUTO_WORDS)
 
 
+
+TREND_STRICT = re.compile(r"\b(car|cars|bike|bikes|scooter|scooters|motorcycle|motorcycles|suv|suvs|sedan|hatchback|mpv|"
+                          r"electric vehicle|automobile|auto expo|showroom|mvd|rto|challan|traffic fine|"
+                          r"driving licen[cs]e|fastag|toll plaza|petrol price|diesel price|road accident)\b", re.I)
+TREND_BRANDS = re.compile(r"\b(maruti|suzuki|tata motors|tata|mahindra|hyundai|kia|toyota|honda|mg motor|mg|skoda|volkswagen|"
+                          r"renault|nissan|citroen|jeep|bmw|mercedes|audi|volvo|lexus|porsche|jaguar|land rover|byd|tesla|"
+                          r"vinfast|ola electric|ather|tvs|bajaj|hero motocorp|royal enfield|yamaha|ktm|kawasaki|triumph|"
+                          r"harley|jawa|yezdi|ultraviolette|ducati|lamborghini|ferrari|mclaren|formula 1|f1|motogp)\b", re.I)
+
+
+def trend_items(st):
+    """Google Trends 'Trending now' (India): vehicle searches people are making right now.
+    Each becomes a news item; while config trends_auto_publish is false they are saved as DRAFTS
+    and listed in turbodrive-images/site/trends.json, which the TurboDrive Follow script emails."""
+    if not CONFIG.get("trends_watch", True) or DRY_RUN:
+        return []
+    try:
+        r = requests.get(CONFIG.get("trends_rss", "https://trends.google.com/trending/rss?geo=IN"), timeout=20,
+                         headers={"User-Agent": "Mozilla/5.0 (TurboDrive news bot)"})
+        soup = BeautifulSoup(r.text, "html.parser")
+    except Exception as e:
+        print("trends fetch failed:", str(e)[:120])
+        return []
+    seen = st.setdefault("trends_seen", {})
+    now = time.time()
+    for k in [k for k, t in seen.items() if now - t > 7 * 86400]:
+        seen.pop(k, None)
+    out = []
+    for it in soup.find_all("item")[:40]:
+        q = it.find("title").get_text(" ", strip=True) if it.find("title") else ""
+        if not q or q.lower() in seen:
+            continue
+        traffic = it.find("ht:approx_traffic").get_text(strip=True) if it.find("ht:approx_traffic") else ""
+        news = []
+        for n in it.find_all("ht:news_item"):
+            t = n.find("ht:news_item_title")
+            u = n.find("ht:news_item_url")
+            s = n.find("ht:news_item_source")
+            if t and u:
+                news.append((html.unescape(t.get_text(" ", strip=True)), u.get_text(strip=True),
+                             s.get_text(" ", strip=True) if s else ""))
+        if not news:
+            continue
+        joined = q + " " + " ".join(n[0] for n in news)
+        if not (TREND_STRICT.search(joined) or TREND_BRANDS.search(joined)):
+            continue
+        seen[q.lower()] = now
+        title, link, src = news[0]
+        out.append({"published": "", "title": title, "link": link,
+                    "summary": f"Trending on Google in India: '{q}' ({traffic} searches). " + " | ".join(n[0] for n in news[1:3]),
+                    "source": src, "label_hint": "", "is_note": False, "trend": q, "traffic": traffic})
+        log(f"🔥 Google Trends vehicle topic: {q} ({traffic}) - {title[:70]}")
+        if len(out) >= CONFIG.get("trends_per_run", 2):
+            break
+    return out
+
+
+def save_trend_alerts(st):
+    """Writes the latest trend drafts to turbodrive-images/site/trends.json (read by the email alert)."""
+    alerts = st.get("trend_alerts", [])[-30:]
+    repo, token = _library_repo(), ENV("IMAGES_TOKEN", "").strip()
+    if not alerts or not repo or not token or DRY_RUN or not st.get("_trend_new"):
+        return
+    try:
+        import base64
+        path = "site/trends.json"
+        hdr = {"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"}
+        g = requests.get(f"https://api.github.com/repos/{repo}/contents/{path}", headers=hdr, timeout=30)
+        body = {"message": "trends: update alerts", "content": base64.b64encode(
+            json.dumps({"updated": int(time.time()), "alerts": alerts}, ensure_ascii=False, indent=1).encode()).decode()}
+        if g.status_code == 200:
+            body["sha"] = g.json().get("sha")
+        r = requests.put(f"https://api.github.com/repos/{repo}/contents/{path}", headers=hdr, json=body, timeout=30)
+        print("trends.json saved" if r.status_code in (200, 201) else f"trends.json failed {r.status_code}")
+        st.pop("_trend_new", None)
+    except Exception as e:
+        print("trends.json skipped:", str(e)[:120])
+
 def fetch_feed_items(start=0):
     """Reads every feed, then mixes them in turn (car, bike, EV, Kerala…) so each run
     covers different topics instead of only the first feed. 'start' rotates the order each run."""
@@ -4048,7 +4126,12 @@ def main():
         except Exception as e:
             log(f"❌ Press releases failed (will retry next run): {str(e)[:200]}")
     st["feed_turn"] = st.get("feed_turn", 0) + 1
-    items = blogger_notes() + ev_first(fetch_feed_items(st["feed_turn"]))
+    try:
+        trends = trend_items(st)
+    except Exception as e:
+        trends = []
+        log(f"🔥 trends check failed: {str(e)[:150]}")
+    items = blogger_notes() + trends + ev_first(fetch_feed_items(st["feed_turn"]))
     made = errors = skipped = 0
     try:
         mem = blog_memory()
@@ -4179,7 +4262,8 @@ def main():
             extra = _curated(a.get("image_query"), many=True)[1:CONFIG.get("gallery_photos", 6) + 1]
             if extra:
                 place_section_photos(a, extra, "ml")
-        publish = can_auto_publish(st, a) and not item["is_note"]
+        publish = can_auto_publish(st, a) and not item["is_note"] and \
+            (not item.get("trend") or CONFIG.get("trends_auto_publish", False))
         if publish and LAUNCH_CLAIM.search(a.get("title", "")) and not LAUNCH_SRC.search(item["title"]) \
                 and not CONFIG.get("auto_publish_unchecked"):
             publish = False   # headline says "launched" but the source didn't: keep for you to check
@@ -4258,10 +4342,22 @@ def main():
             except Exception as ex:
                 log(f"🇬🇧 English edition failed: {str(ex)[:200]}")
 
+        if item.get("trend"):
+            st.setdefault("trend_alerts", []).append({
+                "t": int(time.time()), "query": item["trend"], "traffic": item.get("traffic", ""),
+                "title": a.get("title", ""), "source": item.get("source", ""), "source_url": item.get("link", ""),
+                "edit": f"https://www.blogger.com/blog/post/edit/{ml_blog}/{post.get('id', '')}",
+                "status": "published" if publish else "draft"})
+            st["trend_alerts"] = st["trend_alerts"][-60:]
+            st["_trend_new"] = True
         log(line)
         made += 1
         time.sleep(CONFIG.get("pause_seconds", 15))  # stay under free-tier per-minute limits
 
+    try:
+        save_trend_alerts(st)
+    except Exception as e:
+        print("trend alerts:", e)
     link_published_pairs(st)
 
     log_pageviews(st)
