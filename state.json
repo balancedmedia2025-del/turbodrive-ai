@@ -1530,7 +1530,14 @@
   "49aaf3cdd6bcae9d",
   "b6300b3517a5ad56",
   "b9fe35ecf24f642e",
-  "31bafd044dd6bddc"
+  "31bafd044dd6bddc",
+  "58f752ec2daacc57",
+  "6fd4afa20f14fd28",
+  "3d2ec7caf62a8c0f",
+  "64086bb796fa431c",
+  "6f5572e71907ded6",
+  "3d9cf3a692626cc2",
+  "c6c3bf60b99b7685"
  ],
  "pairs": [
   {
@@ -1550,10 +1557,6 @@
   }
  ],
  "recent_titles": [
-  "Electric bus services on two routes from Sattari to Panaji",
-  "Aimen's Stunner Fires Sporting Club Delhi Past Wasteful Odisha FC",
-  "Buying or selling a used car? How new government rules promise easier process",
-  "Kunhalikutty gets nod to use ‘Kerala State 2’ on six vehicles",
   "എംവിഐമാർക്ക് സ്പെഷൽ ഡ്യൂട്ടി: ഗതാഗത പരിശോധന കുറഞ്ഞു, സർക്കാരിന്റെ വരുമാനവും",
   "Tesla expands after-sales service network in India with eight approved collision centres",
   "EXPLAINED: What is the F1 cost cap and why has it gone up?",
@@ -1949,14 +1952,18 @@
   "Buying The Maruti Fronx? Not Every Variant Gets These Engine Options!",
   "Kia India’s Second Growth Wave: From 45,000 Cars in 2019 to Over 3 Lakh in 2026",
   "4 killed as speeding roadways bus hits vehicles, crashes into electricity pole in Jaipur",
-  "No helmets, beer bottle in hand; Youths caught drinking openly while riding scooter in Kochi; probe launched"
+  "No helmets, beer bottle in hand; Youths caught drinking openly while riding scooter in Kochi; probe launched",
+  "Maruti Suzuki Says ‘Sold Out’: Offers 2027 Brezza and Victoris at 2026 Prices Ahead of January Price Hike",
+  "#AutoForward27: 2026: The Year The Electric Scooters Became Mainstream",
+  "Bi-Weekly Two-Wheeler News: Bajaj, Suzuki Access 125 and Triumph Updates",
+  "Sreenath Bhasi to skip police questioning in Kochi car accident case, undergoing treatment in Bengaluru"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 478,
+ "feed_turn": 479,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2336,7 +2343,7 @@
   "triumphbonnevillet40": 1798277413.0,
   "tvsorbiter": 1798281002.0,
   "marutisuzukifronx": 1798282976.0,
-  "keralamvdtrafficpolice": 1798264547.2308478
+  "keralamvdtrafficpolice": 1798284350.0
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2465,10 +2472,11 @@
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 19,
-  "card-830495942308513146": 6,
+  "card-830495942308513146": 7,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
-  "card-2131713261975187254": 1
+  "card-2131713261975187254": 1,
+  "card-5361317714551247685": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2798,7 +2806,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-26",
- "en_count": 16,
+ "en_count": 18,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2880,7 +2888,9 @@
   "/2026/12/jsw-mg-motor-india-price-hike-january.html",
   "/2026/12/volkswagen-virtus-facelift-adas-8-speed.html",
   "/2026/12/vehicle-tyre-upsizing-mvd-norms-kerala.html",
-  "/2026/12/jsw-combat-vs-kia-sorento-price-specs.html"
+  "/2026/12/jsw-combat-vs-kia-sorento-price-specs.html",
+  "/2026/12/kochi-youths-drinking-beer-scooter-mvd.html",
+  "/2026/12/jsw-increases-stake-in-mg-motor-india-to.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2928,7 +2938,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-26",
- "en_backfill_today": 16,
+ "en_backfill_today": 18,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2964,7 +2974,8 @@
   "/2026/12/norton-atlas-atlas-gt.html",
   "/2026/12/tromox-mc10-250.html",
   "/2026/12/ktm-adventure-rally-2027-27-31.html",
-  "/2026/12/8-adas-360.html"
+  "/2026/12/8-adas-360.html",
+  "/2026/12/govt-unveils-new-highway-ppp-model.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
@@ -2977,8 +2988,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11549",
-   "English": "528"
+   "Malayalam": "11557",
+   "English": "529"
   }
  }
 }
