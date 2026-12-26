@@ -1542,7 +1542,11 @@
   "d8fab64a8a8c2a8b",
   "c549f3e816494656",
   "f634ece5b7ad97eb",
-  "100f2a5390caf849"
+  "100f2a5390caf849",
+  "cad2b370e78cb136",
+  "845c9915d7c07e45",
+  "576ccc3e4453377e",
+  "1961aecda16ad605"
  ],
  "pairs": [
   {
@@ -1562,9 +1566,6 @@
   }
  ],
  "recent_titles": [
-  "Centre amends Central Motor Vehicles Rules for used-vehicle dealers",
-  "Nag Ashwin and Nikkhil Advani team up for India’s first Formula 1-based web series: Report",
-  "EV transition: India must plug holes in its battery recycling rules as green mobility picks up",
   "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership",
   "The Nissan Skyline Is Back! 5 Iconic Indian Cars We'd Love To See Make A Comeback",
   "Yamaha trademarks two names for electric MX bikes",
@@ -1961,14 +1962,17 @@
   "Sreenath Bhasi to skip police questioning in Kochi car accident case, undergoing treatment in Bengaluru",
   "2026 Maruti Swift Vs Tata Tiago: Both Offer CNG Automatics, But Which Should You Pick?",
   "SCOOP! Royal Enfield 250cc bike likely to debut by end 2027",
-  "Mercedes GLS Facelift 2027 – Specs, Rivals & Expected Price"
+  "Mercedes GLS Facelift 2027 – Specs, Rivals & Expected Price",
+  "Lewis Hamilton: Ferrari and Red Bull are 'in a different league' at Baku",
+  "Goa driving licence and vehicle registration fees",
+  "BYD Seal U PHEV: Price Rs 50-60 lakh, Launch April 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 482,
+ "feed_turn": 483,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2352,7 +2356,8 @@
   "marutiswiftvstatatiago": 1798272963.9744992,
   "tatatiago": 1798292766.0,
   "royalenfieldmotorcycle": 1798295778.0,
-  "mercedesbenzgls": 1798278903.3761852
+  "mercedesbenzgls": 1798301933.0,
+  "bydsealu": 1798282359.1802428
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2481,11 +2486,11 @@
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 19,
-  "card-830495942308513146": 9,
+  "card-830495942308513146": 10,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
   "card-2131713261975187254": 1,
-  "card-5361317714551247685": 3
+  "card-5361317714551247685": 4
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -3000,8 +3005,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11568",
-   "English": "535"
+   "Malayalam": "11581",
+   "English": "538"
   }
  }
 }
