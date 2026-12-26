@@ -1554,7 +1554,13 @@
   "069edb80e2ad1b22",
   "605080f435c63c6c",
   "cd52d073a73065f1",
-  "4e19fc7ecec8fcca"
+  "4e19fc7ecec8fcca",
+  "ff1eda3781a19249",
+  "161840e787753980",
+  "9a2e0b4b46031e8c",
+  "c5135b964aa0aeeb",
+  "c53f3dc2acc3626b",
+  "d3e16a3c66c7bd8f"
  ],
  "pairs": [
   {
@@ -1574,10 +1580,6 @@
   }
  ],
  "recent_titles": [
-  "India-EU FTA gives Tata Motors, M&M five-year shield from imported electric cars",
-  "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement",
-  "Auto LPG vehicles to touch 3 million mark by 2022: IAC",
-  "2027 Triumph Tiger 900 Range Launched In India From Rs. 14.75 Lakh",
   "Domestic PV sales up 5.5 pc in November, two-wheeler sales slip: SIAM",
   "Stellantis delays some payments to suppliers",
   "KTM Europe Adventure Rally 2027 Heads to Albania",
@@ -1973,14 +1975,18 @@
   "EVs, CNG lead growth as petrol and diesel lose share in 2026",
   "Dishonoured Cheque Alone Insufficient Without Proof of Debt: Kerala High Court",
   "2027 Kawasaki Ninja H2 and its Carbon variant Launched in India | Automotive and Technology - News and Reviews",
-  "Nissan Terrano: Expected Price, Launch, Features, Rivals"
+  "Nissan Terrano: Expected Price, Launch, Features, Rivals",
+  "Your next car could cost more in 2027 as automakers line up price hikes from January",
+  "F1 Academy: Alisha Palmowski's journey from Glossop to title",
+  "5 Upcoming Royal Enfield Motorcycles In 2027: Continental GT 750 To Flying Flea S6",
+  "New Tata Nexon EV 2027: Price Rs 14-20 Lakh, Debut July 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 484,
+ "feed_turn": 485,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2076,7 +2082,7 @@
   "marutigrandvitara": 1797249644.0,
   "mahindrabe6electricsuv": 1796978475.0,
   "kiasonet": 1797713347.0,
-  "tatanexonev": 1796978481.0,
+  "tatanexonev": 1798290308.5389678,
   "suzukieaccesselectricscooter": 1796978474.0,
   "renaultbridger": 1796730289.0,
   "tatasierraev": 1797780207.9903207,
@@ -2366,7 +2372,7 @@
   "royalenfieldmotorcycle": 1798295778.0,
   "mercedesbenzgls": 1798301933.0,
   "bydsealu": 1798302234.0,
-  "nissanterranosuv": 1798286099.606898
+  "nissanterranosuv": 1798305903.0
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2495,11 +2501,11 @@
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 19,
-  "card-830495942308513146": 11,
+  "card-830495942308513146": 12,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
   "card-2131713261975187254": 1,
-  "card-5361317714551247685": 5
+  "card-5361317714551247685": 6
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -3014,8 +3020,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11610",
-   "English": "542"
+   "Malayalam": "11629",
+   "English": "543"
   }
  }
 }
