@@ -1566,7 +1566,9 @@
   "d5b9db4bd11d0f7b",
   "55ef2d86cd7a0f99",
   "c117c9ae17dfd105",
-  "3092582dd25b0a61"
+  "3092582dd25b0a61",
+  "f7cf3c217312e1d3",
+  "85ce68c128c911de"
  ],
  "pairs": [
   {
@@ -1586,7 +1588,6 @@
   }
  ],
  "recent_titles": [
-  "Škoda Auto India to hike vehicle prices by up to 3% from January 1",
   "Toyota Innova Hycross Vs Innova Crysta Compared In Detail: Which Innova Makes More Sense In 2026?",
   "Team-BHP Two-Wheeler of the Year 2026: Which bike gets your vote?",
   "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners",
@@ -1985,14 +1986,15 @@
   "TVS iQube and Orbiter power made-in-India e-scooter exports in April-November 2026",
   "Hyundai Ioniq P to Get Pleos Connect, 3 Battery Packs & ADAS",
   "A year after India foray, Tesla trails BYD, BMW and Mercedes-Benz in premium EV sales",
-  "Top 5 Reasons Why Kawasaki Z900 Remains India's Best-selling Superbike"
+  "Top 5 Reasons Why Kawasaki Z900 Remains India's Best-selling Superbike",
+  "New Hyundai i20: Price Rs 7.5-14 lakh, Launch June 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 487,
+ "feed_turn": 488,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2380,7 +2382,8 @@
   "bydsealu": 1798302234.0,
   "nissanterranosuv": 1798305903.0,
   "bmwix1luxuryelectriccarindia": 1798312721.0,
-  "kawasakiz900": 1798293474.2947576
+  "kawasakiz900": 1798313284.0,
+  "hyundaii20": 1798295023.2809644
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2505,9 +2508,9 @@
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
-  "card-1962407570306840314": 6,
+  "card-1962407570306840314": 7,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 19,
+  "card-8087794905372448896": 20,
   "card-1044207632127364235": 19,
   "card-830495942308513146": 12,
   "card-5027885495289428667": 24,
@@ -3028,8 +3031,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11674",
-   "English": "544"
+   "Malayalam": "11689",
+   "English": "550"
   }
  },
  "unpublished_ids": [
