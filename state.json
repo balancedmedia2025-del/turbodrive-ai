@@ -1571,7 +1571,8 @@
   "85ce68c128c911de",
   "468e744f7e3262e0",
   "1ea3b878d179329c",
-  "d0298a7b5d91141c"
+  "d0298a7b5d91141c",
+  "643e642300877e5d"
  ],
  "pairs": [
   {
@@ -1591,7 +1592,6 @@
   }
  ],
  "recent_titles": [
-  "Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here's Why",
   "Kim Long, BYD open $130 million EV battery plant in Vietnam",
   "Honda QC3 electric scooter starts reaching dealerships",
   "Scooters to account for 44.1% of India's two-wheeler market by FY29, electric scooter share to more than double: Report",
@@ -1990,14 +1990,15 @@
   "New Hyundai i20: Price Rs 7.5-14 lakh, Launch June 2027",
   "Four injured, driver detained as speeding private bus rams into pedestrians near Lotus Temple in Delhi...",
   "Genesis GV70: Price Rs 70-80 lakh, Launch Feb 2028",
-  "Royal Enfield launches new authorised service centre in England"
+  "Royal Enfield launches new authorised service centre in England",
+  "Long waits, packed trains: What's going wrong with urban transport?"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 489,
+ "feed_turn": 490,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2511,28 +2512,28 @@
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
-  "card-1962407570306840314": 8,
+  "card-1962407570306840314": 9,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 21,
+  "card-8087794905372448896": 22,
   "card-1044207632127364235": 19,
   "card-830495942308513146": 12,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
   "card-2131713261975187254": 1,
   "card-5361317714551247685": 6,
-  "list-5180046683022208284": 1,
-  "list-2802095145444127912": 1,
-  "list-1864690428591914999": 1,
-  "list-7900474185345456519": 1,
-  "list-902708561164971966": 1,
-  "list-3384657770283928137": 1,
+  "list-5180046683022208284": 2,
+  "list-2802095145444127912": 2,
+  "list-1864690428591914999": 2,
+  "list-7900474185345456519": 2,
+  "list-902708561164971966": 2,
+  "list-3384657770283928137": 2,
   "list-1948303142415921976": 1,
-  "list-6580114268504430000": 1,
+  "list-6580114268504430000": 2,
   "list-4639271085980752462": 1,
-  "list-1928517320199241829": 1,
+  "list-1928517320199241829": 2,
   "list-1485634856731437874": 1,
   "list-5664043990275259496": 1,
-  "list-191566020684073927": 1,
+  "list-191566020684073927": 2,
   "list-4988935975171777861": 1,
   "list-3545673560756435733": 1
  },
@@ -3049,7 +3050,7 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11691",
+   "Malayalam": "11692",
    "English": "550"
   }
  },
