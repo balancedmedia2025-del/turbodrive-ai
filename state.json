@@ -1568,7 +1568,10 @@
   "c117c9ae17dfd105",
   "3092582dd25b0a61",
   "f7cf3c217312e1d3",
-  "85ce68c128c911de"
+  "85ce68c128c911de",
+  "468e744f7e3262e0",
+  "1ea3b878d179329c",
+  "d0298a7b5d91141c"
  ],
  "pairs": [
   {
@@ -1588,9 +1591,6 @@
   }
  ],
  "recent_titles": [
-  "Toyota Innova Hycross Vs Innova Crysta Compared In Detail: Which Innova Makes More Sense In 2026?",
-  "Team-BHP Two-Wheeler of the Year 2026: Which bike gets your vote?",
-  "Tata.Cars Service Centres Revamped: What's New And How It Helps Owners",
   "Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here's Why",
   "Kim Long, BYD open $130 million EV battery plant in Vietnam",
   "Honda QC3 electric scooter starts reaching dealerships",
@@ -1987,14 +1987,17 @@
   "Hyundai Ioniq P to Get Pleos Connect, 3 Battery Packs & ADAS",
   "A year after India foray, Tesla trails BYD, BMW and Mercedes-Benz in premium EV sales",
   "Top 5 Reasons Why Kawasaki Z900 Remains India's Best-selling Superbike",
-  "New Hyundai i20: Price Rs 7.5-14 lakh, Launch June 2027"
+  "New Hyundai i20: Price Rs 7.5-14 lakh, Launch June 2027",
+  "Four injured, driver detained as speeding private bus rams into pedestrians near Lotus Temple in Delhi...",
+  "Genesis GV70: Price Rs 70-80 lakh, Launch Feb 2028",
+  "Royal Enfield launches new authorised service centre in England"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 488,
+ "feed_turn": 489,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2383,7 +2386,7 @@
   "nissanterranosuv": 1798305903.0,
   "bmwix1luxuryelectriccarindia": 1798312721.0,
   "kawasakiz900": 1798313284.0,
-  "hyundaii20": 1798295023.2809644
+  "hyundaii20": 1798314823.0
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2508,15 +2511,30 @@
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
   "card-466526861760954933": 18,
-  "card-1962407570306840314": 7,
+  "card-1962407570306840314": 8,
   "card-3253700989632984954": 3,
-  "card-8087794905372448896": 20,
+  "card-8087794905372448896": 21,
   "card-1044207632127364235": 19,
   "card-830495942308513146": 12,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
   "card-2131713261975187254": 1,
-  "card-5361317714551247685": 6
+  "card-5361317714551247685": 6,
+  "list-5180046683022208284": 1,
+  "list-2802095145444127912": 1,
+  "list-1864690428591914999": 1,
+  "list-7900474185345456519": 1,
+  "list-902708561164971966": 1,
+  "list-3384657770283928137": 1,
+  "list-1948303142415921976": 1,
+  "list-6580114268504430000": 1,
+  "list-4639271085980752462": 1,
+  "list-1928517320199241829": 1,
+  "list-1485634856731437874": 1,
+  "list-5664043990275259496": 1,
+  "list-191566020684073927": 1,
+  "list-4988935975171777861": 1,
+  "list-3545673560756435733": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -3031,7 +3049,7 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11689",
+   "Malayalam": "11691",
    "English": "550"
   }
  },
