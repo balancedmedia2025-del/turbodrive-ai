@@ -1521,7 +1521,10 @@
   "f194989c4ccae7ea",
   "fa599f5f228314df",
   "9bb532d57528ccd3",
-  "71e5de5866f066f3"
+  "71e5de5866f066f3",
+  "cfb363d6ec636a28",
+  "0bbef73d10a4f8fe",
+  "1d1e85537b7d9f88"
  ],
  "pairs": [
   {
@@ -1541,7 +1544,6 @@
   }
  ],
  "recent_titles": [
-  "Honda QC3 Electric Scooter Reach Showroom - Deliveries Soon",
   "Tata Motors PV Signs ₹4,000 Crore MoU With Gujarat For New Sanand Manufacturing Unit",
   "Keralam CM announces scrutiny of ministers' residence renovation expenses",
   "Exclusive: Honda to launch a sports car in India at Auto Expo 2027",
@@ -1940,14 +1942,15 @@
   "FASTag, Traffic Rules, Challans And Driving Licences: 10 Major Changes That Affected Indian Motorists In 2026",
   "‘I Won My First F1 Grand Prix - Donald Trump Then Took Credit With 5-Word Comment’",
   "Most reliable car brands in 2027: Honda, Toyota, Lexus lead rankings, check top 10",
-  "SCOOP! Triumph Bonneville T40 to get tubeless tyres soon"
+  "SCOOP! Triumph Bonneville T40 to get tubeless tyres soon",
+  "Rising motorsport talent quits racing at 16 in radical career change"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 474,
+ "feed_turn": 475,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2324,7 +2327,7 @@
   "tatacurvv": 1798239239.0,
   "tatasafarievmahindrabeaconhyundaiioniqp": 1798252381.0869217,
   "hyundaiioniqpev": 1798273815.0,
-  "triumphbonnevillet40": 1798257610.5372422
+  "triumphbonnevillet40": 1798277413.0
  },
  "pub_day": "2026-12-26",
  "pub_count": 3,
@@ -2453,9 +2456,10 @@
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
-  "card-830495942308513146": 3,
+  "card-830495942308513146": 4,
   "card-5027885495289428667": 24,
-  "card-6270183180308623613": 24
+  "card-6270183180308623613": 24,
+  "card-2131713261975187254": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2785,7 +2789,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-26",
- "en_count": 8,
+ "en_count": 10,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2859,7 +2863,9 @@
   "/2026/12/bmw-7-series-petrol-740-m-sport-price.html",
   "/2026/12/west-bengal-vehicle-registration-code.html",
   "/2026/12/hyundai-ni1i-7-seater-suv-spied-testing.html",
-  "/2026/12/royal-enfield-upcoming-bikes-2027-india.html"
+  "/2026/12/royal-enfield-upcoming-bikes-2027-india.html",
+  "/2026/12/triumph-bonneville-t40-tubeless-tyres.html",
+  "/2026/12/tvs-motosoul-sixth-edition-goa-custom.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2907,7 +2913,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-26",
- "en_backfill_today": 8,
+ "en_backfill_today": 10,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2948,8 +2954,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11547",
-   "English": "526"
+   "Malayalam": "11548",
+   "English": "528"
   }
  }
 }
