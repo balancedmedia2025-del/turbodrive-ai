@@ -1514,7 +1514,9 @@
   "7eb77f951456bf67",
   "2eece8c2f777ca2d",
   "76eba00a6065ea4e",
-  "8d1a24c0389602d3"
+  "8d1a24c0389602d3",
+  "f8fb0a7f23f6bfb7",
+  "1730040733009ce8"
  ],
  "pairs": [
   {
@@ -1534,7 +1536,6 @@
   }
  ],
  "recent_titles": [
-  "December 2026 Discounts: Get Up To Rs 3.16 Lakh Off On These Popular Compact SUVs",
   "Proposed ABS norms may raise two-wheeler prices by up to 10%, weigh on demand: Kotak",
   "TVS Jupiter 125 ABS SXC Launched in India at Rs 96,900",
   "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027",
@@ -1933,14 +1934,15 @@
   "ഗതാഗത നിയമലംഘനങ്ങൾക്ക് ഇനി പോയിന്റ് അടിസ്ഥാനത്തിൽ ലൈസൻസ് റദ്ദാക്കും! മോട്ടോർ വാഹന നിയമ ഭേദഗതി ബില്ലിന് അംഗീകാരം",
   "Keeway Hypevolt-R On Road Price Sindagi Dec 2026 - ₹2.20L",
   "Auto companies riding high, set to cross new milestones in 2026",
-  "January Unveil Dates Of Mahindra Beacon, Tata Safari EV and Hyundai IONIQ P Revealed"
+  "January Unveil Dates Of Mahindra Beacon, Tata Safari EV and Hyundai IONIQ P Revealed",
+  "Hyundai To Unveil 2 New SUVs In January 2027: All You Need To Know"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 471,
+ "feed_turn": 472,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -1978,7 +1980,7 @@
   "royalenfieldmeteor350": 1796531178.0,
   "hondacb350": 1796721082.0,
   "tatasafariev": 1797700561.2427797,
-  "tatasafari": 1797722043.0,
+  "tatasafari": 1798272222.0,
   "autoexponewdelhi": 1796978498.0,
   "kiaseltosindia": 1796721080.0,
   "electricbusindia": 1798030440.0,
@@ -2308,17 +2310,18 @@
   "hondaactiva125": 1798201464.0,
   "electricscooterindia": 1798203547.0,
   "volvoex60": 1798216196.0,
-  "mahindrabeacon": 1798223975.0,
-  "bajajpulsarns400z": 1798227231.0,
+  "mahindrabeacon": 1798272219.0,
+  "bajajpulsarns400z": 1798272215.0,
   "kawasakininjah2": 1798227312.0,
   "nortonmotorcycle": 1798230487.0,
   "electricbusdelhipublictransport": 1798232226.0,
   "royalenfield250ccmotorcyclespied": 1798234152.0,
   "tatacurvv": 1798239239.0,
-  "tatasafarievmahindrabeaconhyundaiioniqp": 1798252381.0869217
+  "tatasafarievmahindrabeaconhyundaiioniqp": 1798252381.0869217,
+  "hyundaiioniqpev": 1798253978.3221402
  },
  "pub_day": "2026-12-26",
- "pub_count": 1,
+ "pub_count": 2,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2445,8 +2448,8 @@
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 17,
   "card-830495942308513146": 2,
-  "card-5027885495289428667": 22,
-  "card-6270183180308623613": 21
+  "card-5027885495289428667": 23,
+  "card-6270183180308623613": 22
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -2776,7 +2779,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-26",
- "en_count": 1,
+ "en_count": 4,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2844,7 +2847,9 @@
   "/2026/12/royal-enfield-flying-flea-c6-real-world.html",
   "/2026/12/volvo-ex90-electric-suv-india-launch.html",
   "/2026/12/top-5-sports-bikes-under-2-lakh-price.html",
-  "/2026/12/mahindra-beacon-digital-orvm-interior.html"
+  "/2026/12/mahindra-beacon-digital-orvm-interior.html",
+  "/2026/12/royal-enfield-hunter-350-sales-features.html",
+  "/2026/12/india-road-accident-fatalities-car.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2892,7 +2897,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-26",
- "en_backfill_today": 2,
+ "en_backfill_today": 4,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2932,7 +2937,7 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11532",
+   "Malayalam": "11536",
    "English": "526"
   }
  }
