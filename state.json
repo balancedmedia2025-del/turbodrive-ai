@@ -1546,7 +1546,15 @@
   "cad2b370e78cb136",
   "845c9915d7c07e45",
   "576ccc3e4453377e",
-  "1961aecda16ad605"
+  "1961aecda16ad605",
+  "01b4321cb0eae261",
+  "d9bc05074c124ee6",
+  "7554f1a79231ccab",
+  "3bde96b872f60505",
+  "069edb80e2ad1b22",
+  "605080f435c63c6c",
+  "cd52d073a73065f1",
+  "4e19fc7ecec8fcca"
  ],
  "pairs": [
   {
@@ -1566,11 +1574,6 @@
   }
  ],
  "recent_titles": [
-  "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership",
-  "The Nissan Skyline Is Back! 5 Iconic Indian Cars We'd Love To See Make A Comeback",
-  "Yamaha trademarks two names for electric MX bikes",
-  "Rising fuel costs, lower running expenses drive EV demand in J&K",
-  "Why F1 Mobile Racing is the ideal way to get your Formula 1 gaming fix on the go",
   "India-EU FTA gives Tata Motors, M&M five-year shield from imported electric cars",
   "‘If you want to fight for the title these things can’t happen’ – Verstappen frustrated by ‘unacceptable’ Melbourne retirement",
   "Auto LPG vehicles to touch 3 million mark by 2022: IAC",
@@ -1965,14 +1968,19 @@
   "Mercedes GLS Facelift 2027 – Specs, Rivals & Expected Price",
   "Lewis Hamilton: Ferrari and Red Bull are 'in a different league' at Baku",
   "Goa driving licence and vehicle registration fees",
-  "BYD Seal U PHEV: Price Rs 50-60 lakh, Launch April 2027"
+  "BYD Seal U PHEV: Price Rs 50-60 lakh, Launch April 2027",
+  "5+ All-New Bike Launches To Watch Out For In The New Year",
+  "EVs, CNG lead growth as petrol and diesel lose share in 2026",
+  "Dishonoured Cheque Alone Insufficient Without Proof of Debt: Kerala High Court",
+  "2027 Kawasaki Ninja H2 and its Carbon variant Launched in India | Automotive and Technology - News and Reviews",
+  "Nissan Terrano: Expected Price, Launch, Features, Rivals"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 483,
+ "feed_turn": 484,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2357,7 +2365,8 @@
   "tatatiago": 1798292766.0,
   "royalenfieldmotorcycle": 1798295778.0,
   "mercedesbenzgls": 1798301933.0,
-  "bydsealu": 1798282359.1802428
+  "bydsealu": 1798302234.0,
+  "nissanterranosuv": 1798286099.606898
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2486,11 +2495,11 @@
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 17,
   "card-1044207632127364235": 19,
-  "card-830495942308513146": 10,
+  "card-830495942308513146": 11,
   "card-5027885495289428667": 24,
   "card-6270183180308623613": 24,
   "card-2131713261975187254": 1,
-  "card-5361317714551247685": 4
+  "card-5361317714551247685": 5
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -3005,8 +3014,8 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11581",
-   "English": "538"
+   "Malayalam": "11610",
+   "English": "542"
   }
  }
 }
