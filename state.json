@@ -1574,7 +1574,8 @@
   "d0298a7b5d91141c",
   "643e642300877e5d",
   "2f6ba989f2c3b78d",
-  "84993e4826e443fe"
+  "84993e4826e443fe",
+  "81e3a6d0896d8038"
  ],
  "pairs": [
   {
@@ -1594,7 +1595,6 @@
   }
  ],
  "recent_titles": [
-  "Scooters to account for 44.1% of India's two-wheeler market by FY29, electric scooter share to more than double: Report",
   "F1 Fantasy tips to take on Antonelli in Miami and Canada",
   "Greaves Cotton Appoints Karn Singh Kanwal as Chief Strategy Officer",
   "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida",
@@ -1993,14 +1993,15 @@
   "Royal Enfield launches new authorised service centre in England",
   "Long waits, packed trains: What's going wrong with urban transport?",
   "Delhi road accidents rose for 3 years in a row, govt drew up no annual action plan: CAG",
-  "Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?"
+  "Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?",
+  "#AutoForward27: The Business Of EV Charging: What Will Shape 2027"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 492,
+ "feed_turn": 493,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2163,7 +2164,7 @@
   "royalenfieldflyingfleas6": 1796920286.0,
   "marutisuzukicarsindiashowroom": 1796926830.0,
   "marutifronxfacelift": 1796926902.0,
-  "royalenfieldclassic350": 1798312521.0,
+  "royalenfieldclassic350": 1798317926.0,
   "luminousedgefloevcharger": 1796927075.0,
   "olaelectricscooter": 1796935229.0,
   "indianracingleaguecarsstreetcircuit": 1798312520.0,
@@ -2390,7 +2391,8 @@
   "bmwix1luxuryelectriccarindia": 1798312721.0,
   "kawasakiz900": 1798313284.0,
   "hyundaii20": 1798314823.0,
-  "marutisuzukiymcev": 1798296776.4864206
+  "marutisuzukiymcev": 1798316591.0,
+  "mahindraevchargingstation": 1798298146.422101
  },
  "pub_day": "2026-12-26",
  "pub_count": 6,
@@ -2514,8 +2516,8 @@
   "card-8635506875739859185": 3,
   "card-6219271072027534055": 2,
   "card-8216717871964974025": 17,
-  "card-466526861760954933": 18,
-  "card-1962407570306840314": 11,
+  "card-466526861760954933": 19,
+  "card-1962407570306840314": 12,
   "card-3253700989632984954": 3,
   "card-8087794905372448896": 24,
   "card-1044207632127364235": 19,
@@ -2538,7 +2540,8 @@
   "list-5664043990275259496": 1,
   "list-191566020684073927": 2,
   "list-4988935975171777861": 1,
-  "list-3545673560756435733": 1
+  "list-3545673560756435733": 1,
+  "list-3962545801364787151": 1
  },
  "brand_photo_fix_v1": true,
  "brand_photo_fix_v2": true,
@@ -3053,7 +3056,7 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11693",
+   "Malayalam": "11697",
    "English": "550"
   }
  },
