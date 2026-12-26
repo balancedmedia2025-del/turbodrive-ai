@@ -1525,7 +1525,8 @@
   "cfb363d6ec636a28",
   "0bbef73d10a4f8fe",
   "1d1e85537b7d9f88",
-  "1883628474b60cb9"
+  "1883628474b60cb9",
+  "8d991886e79bbf98"
  ],
  "pairs": [
   {
@@ -1545,7 +1546,6 @@
   }
  ],
  "recent_titles": [
-  "Keralam CM announces scrutiny of ministers' residence renovation expenses",
   "Exclusive: Honda to launch a sports car in India at Auto Expo 2027",
   "F1 Fantasy is back for 2026",
   "Keeway Hypevolt-R Set for Srinagar Debut, Pre-Bookings Open",
@@ -1944,14 +1944,15 @@
   "Most reliable car brands in 2027: Honda, Toyota, Lexus lead rankings, check top 10",
   "SCOOP! Triumph Bonneville T40 to get tubeless tyres soon",
   "Rising motorsport talent quits racing at 16 in radical career change",
-  "SCOOP! TVS Orbiter with front disc brake and M1-S launch expected in 2027"
+  "SCOOP! TVS Orbiter with front disc brake and M1-S launch expected in 2027",
+  "Buying The Maruti Fronx? Not Every Variant Gets These Engine Options!"
  ],
  "sources_removed": true,
  "merged_labels": [
   "ലോഞ്ച്",
   "Launch"
  ],
- "feed_turn": 476,
+ "feed_turn": 477,
  "models": {
   "indianracingfestivalstreetrace": 1796482161.0,
   "tataandmahindraelectriccarsindia": 1796427920.0,
@@ -2329,10 +2330,11 @@
   "tatasafarievmahindrabeaconhyundaiioniqp": 1798252381.0869217,
   "hyundaiioniqpev": 1798273815.0,
   "triumphbonnevillet40": 1798277413.0,
-  "tvsorbiter": 1798261178.4913683
+  "tvsorbiter": 1798281002.0,
+  "marutisuzukifronx": 1798263175.492895
  },
  "pub_day": "2026-12-26",
- "pub_count": 4,
+ "pub_count": 5,
  "old_photos_fixed_v2": true,
  "photo_tries": {
   "3260586033010279913": 2,
@@ -2699,7 +2701,7 @@
  },
  "off_topic_hidden_v1": true,
  "model_photo_fix_v1": true,
- "_cards_tried": 2,
+ "_cards_tried": 0,
  "rival_photo_fix_v1": true,
  "rival_photo_fix_v2": true,
  "restore_v1": true,
@@ -2791,7 +2793,7 @@
   "1861385694349068717jsw-combat-vs-kia-sorento"
  ],
  "en_day": "2026-12-26",
- "en_count": 12,
+ "en_count": 14,
  "en_done": [],
  "en_from_done": [
   "/2026/12/mercedes-benz-glb-q1-2027-india-launch.html",
@@ -2869,7 +2871,9 @@
   "/2026/12/triumph-bonneville-t40-tubeless-tyres.html",
   "/2026/12/tvs-motosoul-sixth-edition-goa-custom.html",
   "/2026/12/upcoming-compact-suv-launches-india.html",
-  "/2026/12/india-road-accidents-fatalities-record.html"
+  "/2026/12/india-road-accidents-fatalities-record.html",
+  "/2026/12/jsw-mg-motor-india-price-hike-january.html",
+  "/2026/12/volkswagen-virtus-facelift-adas-8-speed.html"
  ],
  "custom_done": [
   "etihad-mclaren-787",
@@ -2917,7 +2921,7 @@
   "combat-vs-tomahawk-phev"
  ],
  "en_backfill_day": "2026-12-26",
- "en_backfill_today": 12,
+ "en_backfill_today": 14,
  "en_backfill_skip": [
   "/2026/12/honda-activa-tvs-jupiter-market-share.html",
   "/2026/12/best-4x4-suvs-under-30-lakh-india-2026.html",
@@ -2945,7 +2949,10 @@
   "/2026/12/kochi-infopark-bus-accident-licence.html",
   "/2026/12/mahindra-suvs-year-end-discounts.html",
   "/2026/12/tata-curvv-automatic-price-update-kerala.html",
-  "/2026/12/toyota-glanza-facelift-price-specs.html"
+  "/2026/12/toyota-glanza-facelift-price-specs.html",
+  "/2026/12/tvs-orbiter-disc-brake-m1-s-electric.html",
+  "/2026/12/tvs-tr300r-rally-bike-unveiled-motosoul.html",
+  "/2026/12/tata-motors-commercial-vehicle-price.html"
  ],
  "title_fixes_done": [
   "en:/2026/12/jsw-combat-drive-review-1100-suv.html:JSW Combat Drive Review: A 1,100 km Plug-in Hybrid SUV Taking On the Fortuner"
@@ -2958,7 +2965,7 @@
    "English": "501"
   },
   "2026-12-26": {
-   "Malayalam": "11548",
+   "Malayalam": "11549",
    "English": "528"
   }
  }
