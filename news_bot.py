@@ -594,9 +594,20 @@ def backfill_photos(st):
     st["_cards_tried"] = 0
     res = blogger("GET", f"/blogs/{blog}/posts", params={"status": "live", "view": "ADMIN", "fetchBodies": "true",
                                                          "maxResults": 25})
+    items = res.get("items", [])
+    for pid in [str(i) for i in CONFIG.get("backfill_ids", [])]:   # older posts listed by hand
+        if any(x.get("id") == pid for x in items) or st.get("photo_tries2", {}).get("list-" + pid, 0) >= 4:
+            continue
+        try:
+            x = blogger("GET", f"/blogs/{blog}/posts/{pid}", params={"view": "ADMIN"})
+            if x.get("status") == "LIVE" and "<img" not in x.get("content", ""):
+                x["_listed"] = True
+                items.append(x)
+        except Exception as ex:
+            print("backfill_ids:", pid, ex)
     done = 0
-    for p in res.get("items", []):
-        if done >= CONFIG.get("backfill_per_run", 8) or time_left() < 7:   # keep time for today's news
+    for p in items:
+        if done >= CONFIG.get("backfill_per_run", 8) + (8 if p.get("_listed") else 0) or time_left() < 7:   # keep time for today's news
             break
         content = p.get("content", "")
         card = re.search(r'<img[^>]+src="[^"]*-card\.(?:png|jpg)', content)
@@ -609,9 +620,10 @@ def backfill_photos(st):
             tries[ck] = tries.get(ck, 0) + 1
             last_try = False
         else:
-            if "<img" in content or tries.get(p["id"], 0) >= 5:
+            tk = ("list-" + p["id"]) if p.get("_listed") else p["id"]
+            if "<img" in content or tries.get(tk, 0) >= 5:
                 continue
-            last_try = tries.get(p["id"], 0) >= 3   # 4th try: if still nothing, a title card
+            last_try = tries.get(tk, 0) >= (1 if p.get("_listed") else 3)   # if still nothing, a title card
         soup = BeautifulSoup(content, "html.parser")
         tag = soup.find("span", class_="td-slug")
         key = soup.find("span", class_="td-key")
@@ -628,7 +640,7 @@ def backfill_photos(st):
         if not tag and not key and not q:
             log("🖼 post without bot data and no known model - add a photo by hand: " + p.get("title", "")[:60])
         if not card:
-            tries[p["id"]] = tries.get(p["id"], 0) + 1
+            tries[tk] = tries.get(tk, 0) + 1
         done += 1
         br = tag.get("data-brand", "") if tag else ""
         sl = CONFIG.get("scene_labels", ["മോട്ടോർസ്പോർട്സ്"])
