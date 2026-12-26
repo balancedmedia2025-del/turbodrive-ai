@@ -244,6 +244,32 @@ def unpublish_listed(st):
             log(f"🗂 Moved back to drafts (listed in unpublish_titles): {t[:70]}")
 
 
+
+def unpublish_ids(st):
+    """config.json -> unpublish_ids: post IDs to move back to drafts (nothing is deleted).
+    Each ID is handled once; remove it from the list to allow re-publishing it later."""
+    ids = [str(i) for i in CONFIG.get("unpublish_ids", []) if str(i).isdigit()]
+    blog = ENV("BLOG_ID_ML")
+    if not ids or DRY_RUN or not blog:
+        return
+    done = set(st.get("unpublished_ids", []))
+    n = 0
+    for pid in ids:
+        if pid in done:
+            continue
+        try:
+            p = blogger("GET", f"/blogs/{blog}/posts/{pid}", params={"view": "ADMIN", "fetchBody": "false"})
+            if p.get("status") == "LIVE":
+                blogger("POST", f"/blogs/{blog}/posts/{pid}/revert")
+                n += 1
+                log(f"🗂 Thin post moved back to drafts: {p.get('title', '')[:70]}")
+            done.add(pid)
+        except Exception as ex:
+            print("unpublish_ids:", pid, ex)
+    st["unpublished_ids"] = sorted(done)
+    if n:
+        log(f"🗂 {n} thin posts moved back to drafts (AdSense clean-up). Nothing deleted.")
+
 def fix_wrong_model_photos(st):
     """One-time repair: posts whose top photo is a car the story is not about (e.g. an EV-charging
     story that got a Honda City photo because 'electricity' contains 'city'). The wrong photo is
@@ -3943,6 +3969,7 @@ def main():
     try:
         hide_off_topic(st)
         unpublish_listed(st)
+        unpublish_ids(st)
         try:
             custom_posts(st)
         except Exception as ex:
